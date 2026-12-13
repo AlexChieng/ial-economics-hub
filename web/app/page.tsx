@@ -50,6 +50,10 @@ export default function HomePage() {
     <div className="container-x">
       {/* Hero */}
       <section className="py-14 text-center fade-in">
+        <div className="mx-auto mb-4 max-w-fit rounded-full border px-4 py-1.5 text-xs font-semibold tracking-wide"
+          style={{ borderColor: "var(--harrow-line)", background: "rgba(255,255,255,.7)", color: "var(--harrow-gold)" }}>
+          Pearson Edexcel IAL Economics · 双语全深度复习 · 卓越方案
+        </div>
         <div className="mx-auto mb-5 flex max-w-fit flex-wrap justify-center gap-2">
           <span className="chip navy">📖 23 节双语复习</span>
           <span className="chip green">🎯 {s.totalQuestions} 道真题</span>
@@ -115,6 +119,22 @@ export default function HomePage() {
             </div>
           ))}
         </div>
+      </section>
+
+      {/* 网站特色（老师要求） */}
+      <section className="mb-10 grid grid-cols-2 gap-3 text-center text-[13px] md:grid-cols-4">
+        {[
+          ["🌐", "中英双语", "EN / EN+中文 一键切换"],
+          ["📊", "关键表格", "23 节内含 72 张教材级表格"],
+          ["🛡️", "禁下载", "真题仅在线浏览，无下载入口"],
+          ["⚡", "考点雷达", "新闻自动关联考纲章节与真题"],
+        ].map(([icon, t, d]) => (
+          <div key={t} className="rounded-2xl border px-3 py-4" style={{ borderColor: "var(--harrow-line)", background: "rgba(255,255,255,.8)" }}>
+            <div className="text-xl">{icon}</div>
+            <div className="mt-1 font-bold">{t}</div>
+            <div style={{ color: "var(--harrow-muted)" }}>{d}</div>
+          </div>
+        ))}
       </section>
 
       <div className="note mb-12">

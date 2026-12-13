@@ -4,6 +4,8 @@ import { useEffect, useMemo, useState } from "react";
 import type { QuestionBank } from "@/lib/loadData";
 import { Zh } from "@/components/Zh";
 
+const PAGE = 60;
+
 function qtype(q: QuestionBank["questions"][0]): "MCQ" | "SAQ" {
   const x = q.stem + " " + q.parts.map((p) => p.text).join(" ");
   const opts = ["A", "B", "C", "D"].filter((o) => new RegExp(`[\\n\\s]${o}[\\s\\-–—]`).test(" " + x));
@@ -15,6 +17,7 @@ export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
   const [unit, setUnit] = useState("");
   const [type, setType] = useState("");
   const [kw, setKw] = useState("");
+  const [shown, setShown] = useState(PAGE);
 
   useEffect(() => {
     const p = new URLSearchParams(window.location.search).get("topic");
@@ -24,6 +27,10 @@ export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
       banks.find((b) => b.que_pdf.replace(/\.pdf$/, "").replace(/[.-]/g, "") === p.replace(/[.-]/g, ""));
     if (match) setTopic(match.que_pdf.replace(/\.pdf$/, ""));
   }, [banks]);
+
+  useEffect(() => {
+    setShown(PAGE); // 筛选变化时重置分页
+  }, [topic, unit, type, kw]);
 
   const filtered = useMemo(() => {
     const out: { bank: QuestionBank; q: QuestionBank["questions"][0] }[] = [];
@@ -41,6 +48,7 @@ export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
 
   const total = banks.reduce((s, b) => s + b.count, 0);
   const withYear = banks.reduce((s, b) => s + b.questions.filter((q) => q.year_label).length, 0);
+  const visible = filtered.slice(0, shown);
 
   return (
     <div className="container-x py-8">
@@ -97,10 +105,10 @@ export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
         />
       </div>
 
-      {filtered.map(({ bank, q }, i) => {
+      {visible.map(({ bank, q }, i) => {
         const t = qtype(q);
         return (
-          <div key={`${bank.que_pdf}-${q.question_no}-${i}`} className="card mb-3" style={{ borderLeft: `4px solid ${t === "MCQ" ? "var(--harrow-blue)" : "var(--harrow-green)"}` }}>
+          <div key={`${bank.que_pdf}-${q.question_no}-${i}`} className="card mb-3 fade-in" style={{ borderLeft: `4px solid ${t === "MCQ" ? "var(--harrow-blue)" : "var(--harrow-green)"}` }}>
             <div className="mb-1.5 flex flex-wrap justify-between gap-2">
               <span className="text-[15px] font-bold" style={{ color: "var(--harrow-wine)" }}>
                 Q{q.question_no}{q.paper_section && q.paper_section !== "?" ? ` · Section ${q.paper_section}` : ""}
@@ -125,7 +133,16 @@ export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
           </div>
         );
       })}
-      <div className="py-3 text-center text-xs" style={{ color: "var(--harrow-muted)" }}>— 显示 {filtered.length} 题 —</div>
+
+      <div className="py-4 text-center">
+        {shown < filtered.length ? (
+          <button className="btn navy" onClick={() => setShown(shown + PAGE)}>
+            ⬇ 加载更多（已显示 {shown} / {filtered.length} 题）
+          </button>
+        ) : (
+          <span className="text-xs" style={{ color: "var(--harrow-muted)" }}>— 已显示全部 {filtered.length} 题 —</span>
+        )}
+      </div>
     </div>
   );
 }

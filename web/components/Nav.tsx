@@ -15,12 +15,17 @@ const LINKS = [
 export default function Nav() {
   const pathname = usePathname();
   const [both, setBoth] = useState(true);
+  const [prog, setProg] = useState(0);
 
   useEffect(() => {
     const saved = localStorage.getItem("ialLang");
     const v = saved === null ? true : saved === "both";
     setBoth(v);
     document.body.classList.toggle("lang-en", !v);
+    setProg(JSON.parse(localStorage.getItem("ialBookProg") || "[]").length);
+    const onProg = (e: Event) => setProg((e as CustomEvent).detail);
+    window.addEventListener("ialProgress", onProg);
+    return () => window.removeEventListener("ialProgress", onProg);
   }, []);
 
   const toggle = () => {
@@ -54,6 +59,11 @@ export default function Nav() {
             </Link>
           ))}
         </nav>
+        <span className="hidden items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold lg:inline-flex"
+          style={{ borderColor: "var(--harrow-line)", background: "#fff" }}>
+          <span style={{ color: "var(--harrow-muted)" }}>复习进度</span>
+          <span style={{ color: "var(--harrow-green)" }}>{prog}/23</span>
+        </span>
         <button className="btn ghost" onClick={toggle}>
           {both ? "EN+中文" : "EN only"}
         </button>

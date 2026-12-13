@@ -23,11 +23,12 @@ function Reveal({ children, label = "展开满分答案" }: { children: React.Re
 function SectionView({ s }: { s: SectionContent }) {
   return (
     <div className="card" id={`sec-${s.id}`}>
-      <div className="text-xs" style={{ color: "var(--harrow-muted)" }}>
-        {s.unit} · {s.paper_code} &gt; {s.section_no}
+      <div className="flex flex-wrap items-center gap-2 text-xs">
+        <span className="chip navy">📄 Paper: {s.paper_code} · {s.section_no}</span>
+        <span className="chip yr">IAL 考纲锚定</span>
       </div>
-      <h2 className="text-2xl font-bold">
-        {s.title.en} <Zh>{s.title.zh}</Zh>
+      <h2 className="mt-2 text-2xl font-bold">
+        {s.section_no} · {s.title.en} <Zh>{s.title.zh}</Zh>
       </h2>
 
       <div className="blk">
@@ -54,11 +55,12 @@ function SectionView({ s }: { s: SectionContent }) {
         {s.concepts.map((c, i) => (
           <div key={i} className="my-3.5">
             <h5 className="text-[15px]" style={{ color: "var(--harrow-wine)" }}>
-              {c.title.en} <Zh>{c.title.zh}</Zh> <span className="tag">{c.ref}</span>
+              {c.title.en} <Zh>{c.title.zh}</Zh>{" "}
+              <span className="chip yr" style={{ fontSize: 10.5 }}>概念理解 · {c.ref}</span>
             </h5>
             <p className="text-sm"><b>EN:</b> {c.body_en}</p>
             <p className="text-sm zh"><b>中文要点：</b>{c.body_zh}</p>
-            {c.hook && <span className="hook">🧠 {c.hook}</span>}
+            {c.hook && <span className="hook">🧠 记忆钩子 Memory hook: {c.hook}</span>}
           </div>
         ))}
       </div>
@@ -113,6 +115,13 @@ function SectionView({ s }: { s: SectionContent }) {
 
       <div className="blk">
         <h4>🎯 Exam corner 考题链接 <span className="tag">先做再看答案</span></h4>
+        <div className="chk mb-3">
+          <b>IAL 分值规则 Mark tiers：</b>
+          <span className="chip navy">1 分 MCQ</span>
+          <span className="chip blue">4 分 SAQ</span>
+          <span className="chip green">8 分 Analyse</span>
+          <span className="chip gold">20 分 Essay（KAA + Evaluation，等级制）</span>
+        </div>
         {s.exam_corner.map((e, i) => (
           <div key={i} className="exam">
             <div className="eh">🎯 {e.tier}</div>
@@ -150,6 +159,11 @@ function SectionView({ s }: { s: SectionContent }) {
           })}
         </div>
       </div>
+
+      <div className="mt-6 border-t pt-4 text-center text-xs" style={{ borderColor: "var(--harrow-line)", color: "var(--harrow-muted)" }}>
+        All 23 specification sections · bilingual EN+中文 · progress saved on this device
+        <br /><span className="zh">全考纲 23 节 · 中英双语 · 进度保存在本机</span>
+      </div>
     </div>
   );
 }
@@ -158,7 +172,12 @@ function QuickFire({ q }: { q: SectionContent["quick_fire"][0] }) {
   const [open, setOpen] = useState(false);
   return (
     <div className="qf" onClick={() => setOpen(!open)}>
-      {q.q_en} <Zh>{q.q_zh}</Zh>
+      <div className="flex items-center justify-between gap-2">
+        <span>{q.q_en} <Zh>{q.q_zh}</Zh></span>
+        <span className="text-[11px] font-semibold" style={{ color: "var(--harrow-gold)" }}>
+          {open ? "▲ 收起" : "点击显示答案 Tap to reveal"}
+        </span>
+      </div>
       {open && <div className="qa">{q.a_en} <Zh>{q.a_zh}</Zh></div>}
     </div>
   );
@@ -185,7 +204,11 @@ export default function BookletClient({ units }: { units: Unit[] }) {
   }, [prog]);
 
   const mark = (id: string) => {
-    setProg((p) => (p.includes(id) ? p.filter((x) => x !== id) : [...p, id]));
+    setProg((p) => {
+      const next = p.includes(id) ? p.filter((x) => x !== id) : [...p, id];
+      window.dispatchEvent(new CustomEvent("ialProgress", { detail: next.length }));
+      return next;
+    });
   };
 
   const filtered = sections.filter((s) =>
