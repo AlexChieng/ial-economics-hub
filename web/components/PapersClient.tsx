@@ -18,12 +18,11 @@ export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
 
   useEffect(() => {
     const p = new URLSearchParams(window.location.search).get("topic");
-    if (p && banks.some((b) => b.que_pdf.replace(/\.pdf$/, "") === p)) setTopic(p);
-    // 兼容 content related_questions 的 slug 命名
-    if (p && !banks.some((b) => b.que_pdf.replace(/\.pdf$/, "") === p)) {
-      const match = banks.find((b) => b.que_pdf.replace(/\.pdf$/, "").replace(/[.-]/g, "") === p.replace(/[.-]/g, ""));
-      if (match) setTopic(match.que_pdf.replace(/\.pdf$/, ""));
-    }
+    if (!p) return;
+    const match =
+      banks.find((b) => b.que_pdf.replace(/\.pdf$/, "") === p) ||
+      banks.find((b) => b.que_pdf.replace(/\.pdf$/, "").replace(/[.-]/g, "") === p.replace(/[.-]/g, ""));
+    if (match) setTopic(match.que_pdf.replace(/\.pdf$/, ""));
   }, [banks]);
 
   const filtered = useMemo(() => {
@@ -44,23 +43,33 @@ export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
   const withYear = banks.reduce((s, b) => s + b.questions.filter((q) => q.year_label).length, 0);
 
   return (
-    <div className="mx-auto max-w-[1020px] px-4 py-6">
-      <h1 className="text-2xl font-bold">按章节练 · 真题题库总库</h1>
-      <p className="mt-1 text-sm" style={{ color: "var(--harrow-muted)" }}>
-        44 个主题册（对应考纲 4 单元）· 题目 + 年份标号 + 分值
-        <Zh>（按老师要求不含参考答案）</Zh>
-      </p>
-      <div className="mt-3">
-        <span className="chip">共 {total} 题</span>
-        <span className="chip yr">{withYear} 题带年份标号</span>
-        <span className="chip" style={{ background: "var(--harrow-wine)", color: "#fff", borderColor: "var(--harrow-wine)" }}>⚠ 仅供在线浏览 · 禁止下载/转载</span>
-      </div>
-      <div className="note">
-        💡 年份标号 = 题目数据情境年份（如 2016–2017）；题册汇编自旧考纲卷，无官方考季标签，未出现的标「年份未标」。本页不含参考答案。
-      </div>
+    <div className="container-x py-8">
+      <section className="fade-in">
+        <div className="flex flex-wrap items-end justify-between gap-3">
+          <div>
+            <h1 className="text-3xl font-extrabold">按章节练 · 真题题库总库</h1>
+            <p className="mt-1.5 text-sm" style={{ color: "var(--harrow-muted)" }}>
+              44 个主题册（对应考纲 4 单元）· 题目 + 年份标号 + 分值
+              <Zh>（按老师要求不含参考答案）</Zh>
+            </p>
+          </div>
+          <div>
+            <span className="chip navy">共 {total} 题</span>
+            <span className="chip yr">📅 {withYear} 题带年份标号</span>
+            <span className="chip wine">⚠ 仅供在线浏览 · 禁止下载</span>
+          </div>
+        </div>
+        <div className="note">
+          💡 年份标号 = 题目数据情境年份（如 2016–2017）；题册汇编自旧考纲卷，无官方考季标签，未出现的标「年份未标」。
+          <span className="zh">本页不含参考答案。</span>
+        </div>
+      </section>
 
-      <div className="mb-4 flex flex-wrap gap-2">
-        <select className="rounded-md border px-2 py-1.5 text-[13px]" style={{ borderColor: "var(--harrow-line)" }} value={topic} onChange={(e) => setTopic(e.target.value)}>
+      {/* 筛选栏 */}
+      <div className="sticky top-[66px] z-40 -mx-1 mb-5 mt-3 flex flex-wrap gap-2 rounded-2xl border p-2.5"
+        style={{ borderColor: "var(--harrow-line)", background: "rgba(253,251,245,.95)", backdropFilter: "blur(8px)", boxShadow: "var(--shadow-sm)" }}>
+        <select className="rounded-lg border bg-white px-2.5 py-2 text-[13px]" style={{ borderColor: "var(--harrow-line)" }}
+          value={topic} onChange={(e) => setTopic(e.target.value)}>
           <option value="">全部主题（按节）</option>
           {banks.map((b) => (
             <option key={b.que_pdf} value={b.que_pdf.replace(/\.pdf$/, "")}>
@@ -68,17 +77,19 @@ export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
             </option>
           ))}
         </select>
-        <select className="rounded-md border px-2 py-1.5 text-[13px]" style={{ borderColor: "var(--harrow-line)" }} value={unit} onChange={(e) => setUnit(e.target.value)}>
+        <select className="rounded-lg border bg-white px-2.5 py-2 text-[13px]" style={{ borderColor: "var(--harrow-line)" }}
+          value={unit} onChange={(e) => setUnit(e.target.value)}>
           <option value="">全部单元</option>
           <option>Unit 1</option><option>Unit 2</option><option>Unit 3</option><option>Unit 4</option>
         </select>
-        <select className="rounded-md border px-2 py-1.5 text-[13px]" style={{ borderColor: "var(--harrow-line)" }} value={type} onChange={(e) => setType(e.target.value)}>
+        <select className="rounded-lg border bg-white px-2.5 py-2 text-[13px]" style={{ borderColor: "var(--harrow-line)" }}
+          value={type} onChange={(e) => setType(e.target.value)}>
           <option value="">全部题型</option>
           <option value="MCQ">选择题为主</option>
           <option value="SAQ">简答为主</option>
         </select>
         <input
-          className="min-w-[170px] flex-1 rounded-md border px-2 py-1.5 text-[13px]"
+          className="min-w-[180px] flex-1 rounded-lg border bg-white px-3 py-2 text-[13px] outline-none"
           style={{ borderColor: "var(--harrow-line)" }}
           placeholder="🔍 搜索题干关键词"
           value={kw}
@@ -86,31 +97,34 @@ export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
         />
       </div>
 
-      {filtered.map(({ bank, q }, i) => (
-        <div key={`${bank.que_pdf}-${q.question_no}-${i}`} className="card mb-3">
-          <div className="mb-1.5 flex flex-wrap justify-between gap-2">
-            <span className="text-sm font-bold" style={{ color: "var(--harrow-wine)" }}>
-              Q{q.question_no}{q.paper_section && q.paper_section !== "?" ? ` · Section ${q.paper_section}` : ""}
-            </span>
-            <span>
-              <span className="chip">{bank.section}</span>
-              <span className="chip">{qtype(q)}</span>
-              <span className="chip">{q.marks_total ?? "?"} 分</span>
-              {q.year_label ? <span className="chip yr">📅 {q.year_label}</span> : <span className="chip">年份未标</span>}
-            </span>
-          </div>
-          <div className="text-sm whitespace-pre-line">{q.stem}</div>
-          {(q.parts.length ? q.parts : [{ letter: "", text: "", marks: null }]).map((p, j) => (
-            <div key={j} className="mt-2.5 rounded-lg border p-3" style={{ borderColor: "var(--harrow-line)", background: "#faf7ef" }}>
-              <div className="text-[13px] font-semibold">
-                {p.letter ? `(${p.letter}) ` : ""}
-                <span className="chip">{p.marks != null ? `${p.marks} 分` : "分值待核"}</span>
-              </div>
-              <div className="mt-1 text-sm whitespace-pre-line">{p.text || q.stem}</div>
+      {filtered.map(({ bank, q }, i) => {
+        const t = qtype(q);
+        return (
+          <div key={`${bank.que_pdf}-${q.question_no}-${i}`} className="card mb-3" style={{ borderLeft: `4px solid ${t === "MCQ" ? "var(--harrow-blue)" : "var(--harrow-green)"}` }}>
+            <div className="mb-1.5 flex flex-wrap justify-between gap-2">
+              <span className="text-[15px] font-bold" style={{ color: "var(--harrow-wine)" }}>
+                Q{q.question_no}{q.paper_section && q.paper_section !== "?" ? ` · Section ${q.paper_section}` : ""}
+              </span>
+              <span>
+                <span className="chip">{bank.section} · {bank.topic}</span>
+                <span className={"chip " + (t === "MCQ" ? "blue" : "green")}>{t === "MCQ" ? "选择题 MCQ" : "简答 SAQ"}</span>
+                <span className="chip navy">{q.marks_total ?? "?"} 分</span>
+                {q.year_label ? <span className="chip yr">📅 {q.year_label}</span> : <span className="chip">年份未标</span>}
+              </span>
             </div>
-          ))}
-        </div>
-      ))}
+            <div className="text-sm whitespace-pre-line">{q.stem}</div>
+            {(q.parts.length ? q.parts : [{ letter: "", text: "", marks: null }]).map((p, j) => (
+              <div key={j} className="mt-2.5 rounded-xl border p-3" style={{ borderColor: "var(--harrow-line)", background: "#faf7ef" }}>
+                <div className="text-[13px] font-semibold">
+                  {p.letter ? `(${p.letter}) ` : ""}
+                  <span className="chip yr">{p.marks != null ? `${p.marks} 分` : "分值待核"}</span>
+                </div>
+                <div className="mt-1 text-sm whitespace-pre-line">{p.text || q.stem}</div>
+              </div>
+            ))}
+          </div>
+        );
+      })}
       <div className="py-3 text-center text-xs" style={{ color: "var(--harrow-muted)" }}>— 显示 {filtered.length} 题 —</div>
     </div>
   );

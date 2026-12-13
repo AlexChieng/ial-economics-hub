@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { SectionContent } from "@/lib/loadData";
 import { Zh } from "@/components/Zh";
+import Diagram from "@/components/Diagram";
 
 type Unit = { no: string; code: string; en: string; zh: string; secs: SectionContent[] };
 
@@ -81,14 +82,8 @@ function SectionView({ s }: { s: SectionContent }) {
 
       {s.diagram && (
         <div className="blk">
-          <h4>📈 图表 <span className="tag">Diagram</span></h4>
-          <div className="chk">
-            {s.diagram.caption?.en} <Zh>{s.diagram.caption?.zh}</Zh>
-            <br />
-            <span className="text-xs" style={{ color: "var(--harrow-muted)" }}>
-              （正式版为互动 SVG：状态 {s.diagram.states?.join(" / ")}）
-            </span>
-          </div>
+          <h4>📈 互动图示 <span className="tag">Interactive diagram</span></h4>
+          <Diagram spec={s.diagram} />
         </div>
       )}
 

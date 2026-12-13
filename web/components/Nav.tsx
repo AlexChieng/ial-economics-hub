@@ -5,11 +5,11 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 
 const LINKS = [
-  { href: "/", label: "首页 Home" },
-  { href: "/booklet/", label: "复习手册 Booklet" },
-  { href: "/papers/", label: "真题题库 Papers" },
-  { href: "/news/", label: "财经新闻 News" },
-  { href: "/competitions/", label: "竞赛中心 Competitions" },
+  { href: "/", label: "首页", en: "Home" },
+  { href: "/booklet/", label: "复习手册", en: "Booklet" },
+  { href: "/papers/", label: "真题题库", en: "Papers" },
+  { href: "/news/", label: "财经新闻", en: "News" },
+  { href: "/competitions/", label: "竞赛中心", en: "Competitions" },
 ];
 
 export default function Nav() {
@@ -31,22 +31,26 @@ export default function Nav() {
   };
 
   return (
-    <header className="sticky top-0 z-50 border-b backdrop-blur bg-[rgba(253,251,245,0.93)]" style={{ borderColor: "var(--harrow-line)" }}>
-      <div className="mx-auto flex max-w-[1060px] flex-wrap items-center justify-between gap-2 px-4 py-2.5">
-        <Link href="/" className="text-lg font-bold no-underline" style={{ color: "var(--harrow-navy)" }}>
-          🎓 A-Level Economics Hub
-          <small className="block text-[11px] font-normal" style={{ color: "var(--harrow-muted)" }}>
-            Edexcel IAL Economics · 中英双语 · 四大模块
-          </small>
+    <header className="site-header">
+      <div className="container-x flex flex-wrap items-center justify-between gap-2 py-2.5">
+        <Link href="/" className="flex items-center gap-2.5">
+          <span className="flex h-9 w-9 items-center justify-center rounded-xl text-lg"
+            style={{ background: "linear-gradient(135deg, var(--harrow-navy), #2a4257)", boxShadow: "var(--shadow-sm)" }}>
+            🎓
+          </span>
+          <span>
+            <span className="block text-[17px] font-bold leading-tight" style={{ color: "var(--harrow-navy)" }}>
+              A-Level Economics Hub
+            </span>
+            <span className="block text-[11px] leading-tight" style={{ color: "var(--harrow-muted)" }}>
+              Edexcel IAL · 中英双语 · 四大模块
+            </span>
+          </span>
         </Link>
         <nav className="flex flex-wrap gap-1">
           {LINKS.map((l) => (
-            <Link
-              key={l.href}
-              href={l.href}
-              className={"nav-link" + (pathname === l.href ? " on" : "")}
-            >
-              {l.label}
+            <Link key={l.href} href={l.href} className={"nav-link" + (pathname === l.href ? " on" : "")}>
+              {l.label} <span className="zh">{l.en}</span>
             </Link>
           ))}
         </nav>
