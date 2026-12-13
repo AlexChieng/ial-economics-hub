@@ -1,0 +1,235 @@
+{
+ "id": "3.3.5",
+ "unit": "Unit 3",
+ "paper_code": "WEC13/01",
+ "section_no": "3.3.5",
+ "title": {
+  "en": "Government intervention",
+  "zh": "政府干预"
+ },
+ "shortest_way": {
+  "en": "Competition policy polices markets: blocking or remedying mergers that would damage consumers, while protecting suppliers squeezed by dominant buyers and employees against unfair practices.",
+  "zh": "竞争政策监管市场：阻止或修正损害消费者的并购，同时保护被强势买方压榨的供应商与受不公平对待的员工。"
+ },
+ "spec_checklist": [
+  {
+   "ref": "①",
+   "en": "Government intervention to control mergers: competition policy, the CMA, reasons for blocking, remedies (divestment, conditions). IAL toolkit: price regulation, profit regulation, quality standards, performance targets, referral to regulators, merger legislation (CMA used here as a UK example; the spec cites EU/US authorities).",
+   "zh": "政府干预控制并购：竞争政策、CMA、阻止的理由、补救措施（剥离、附条件）。 IAL 工具箱：价格监管、利润监管、质量标准、绩效目标、移送监管机构、并购立法（本文 CMA 为英国示例；考纲引用欧盟/美国机构）。"
+  },
+  {
+   "ref": "②",
+   "en": "Government intervention to protect suppliers and employees: monopsony power, regulation, minimum wages, employment protection.",
+   "zh": "政府干预保护供应商与员工：买方垄断势力、监管、最低工资、就业保护。"
+  }
+ ],
+ "concepts": [
+  {
+   "title": {
+    "en": "Competition policy and merger control",
+    "zh": "竞争政策与并购控制"
+   },
+   "ref": "①",
+   "body_en": "Competition authorities (in the UK, the Competition and Markets Authority) investigate mergers that could substantially lessen competition. They may BLOCK a merger, require REMEDIES (selling off parts of the business — divestment — or behavioural conditions), or clear it. Grounds for intervention: the merger creates or strengthens dominance, raises concentration (CR ratios), removes a maverick competitor, or raises entry barriers. Evaluation: authorities face imperfect information, the risk of blocking efficient mergers (economies of scale), regulatory capture, and slow decisions that create uncertainty.",
+   "body_zh": "竞争监管机构（英国为竞争与市场管理局 CMA）调查可能实质性削弱竞争的并购。它们可以阻止并购、要求补救措施（出售部分业务——剥离——或行为性条件）、或批准。干预理由：并购制造或强化支配地位、提高集中度（CR 比率）、移除搅局竞争者、抬高进入壁垒。评估：监管机构面临信息不完全、误杀高效并购（规模经济）的风险、监管俘获，以及决策缓慢带来的不确定性。",
+   "hook": "CMA: block / remedy (divestment) / clear. Intervention justified by concentration and entry barriers — but imperfect information is a risk."
+  },
+  {
+   "title": {
+    "en": "Protecting suppliers and employees",
+    "zh": "保护供应商与员工"
+   },
+   "ref": "②",
+   "body_en": "SUPPLIERS can be squeezed by MONOPSONY power — dominant buyers (supermarkets, platforms) demanding lower prices or unfair terms. Intervention: codes of practice for supermarkets, competition-law enforcement against abuse of buyer power, and promoting countervailing power. EMPLOYEES are protected by a NATIONAL MINIMUM WAGE (a price floor in the labour market), maximum working hours, health and safety regulation, anti-discrimination law, and employment protection (notice, unfair dismissal rights). Evaluation: minimum wages may raise costs and reduce hiring in competitive labour markets (though not necessarily in monopsony); regulation imposes compliance costs on firms — the trade-off between protection and flexibility is a classic exam theme.",
+   "body_zh": "供应商可能被买方垄断势力压榨——强势买方（超市、平台）压低价格或强加不公平条款。干预：超市行为守则、针对买方势力滥用的竞争法执法、促进对抗性力量。员工受全国最低工资（劳动力市场价格下限）、最长工时、健康与安全监管、反歧视法与就业保护（通知期、不当解雇权利）的保护。评估：最低工资在竞争性劳动力市场可能提高成本、减少雇佣（买方垄断中未必）；监管给企业带来合规成本——保护与灵活性之间的权衡是经典考题。",
+   "hook": "Monopsony squeeze → codes + competition law. Employees → minimum wage, safety, discrimination law. Trade-off: protection vs flexibility."
+  }
+ ],
+ "key_tables": [
+  {
+   "title": {
+    "en": "Merger control toolkit",
+    "zh": "并购控制工具箱表"
+   },
+   "headers": [
+    "工具 Tool",
+    "作用 Effect",
+    "问题 Problems"
+   ],
+   "rows": [
+    [
+     "阻止并购 Block",
+     "防止支配地位形成",
+     "可能误杀高效并购"
+    ],
+    [
+     "剥离 Divestment",
+     "出售部分业务恢复竞争",
+     "执行复杂、价值受损"
+    ],
+    [
+     "行为条件 Conditions",
+     "限价/开放接入承诺",
+     "监督成本高"
+    ],
+    [
+     "批准 Clear",
+     "允许高效整合",
+     "事后监督难"
+    ]
+   ]
+  },
+  {
+   "title": {
+    "en": "Protection measures for suppliers and employees",
+    "zh": "供应商与员工保护措施表"
+   },
+   "headers": [
+    "对象 Party",
+    "风险 Risk",
+    "干预 Intervention"
+   ],
+   "rows": [
+    [
+     "供应商 Suppliers",
+     "买方垄断压价、拖欠、不公平条款",
+     "行为守则、竞争法执法"
+    ],
+    [
+     "员工 Employees",
+     "低工资、超时、不安全、歧视",
+     "最低工资、工时/安全法规、反歧视法"
+    ],
+    [
+     "小企业 Small firms",
+     "被大买家排挤",
+     "迟付利息规则、仲裁渠道"
+    ]
+   ]
+  }
+ ],
+ "diagram": {
+  "type": "min-wage",
+  "states": [
+   "competitive",
+   "monopsony"
+  ],
+  "caption": {
+   "en": "A minimum wage above the competitive wage may cut employment; in a monopsony labour market it can raise both wages and employment.",
+   "zh": "高于竞争工资的最低工资可能减少就业；在买方垄断劳动力市场可同时提高工资与就业。"
+  }
+ },
+ "connections": [
+  {
+   "en": "Merger control targets the concentration analysed in 3.3.3.",
+   "zh": "并购控制针对 3.3.3 分析的集中度。"
+  },
+  {
+   "en": "Minimum wage analysis uses 1.3.6 price-floor tools and 3.3.4 monopsony.",
+   "zh": "最低工资分析使用 1.3.6 价格下限工具与 3.3.4 买方垄断。"
+  },
+  {
+   "en": "Micro intervention toolkit and government failure concepts from 1.3.6 apply throughout.",
+   "zh": "1.3.6 的微观干预工具箱与政府失灵概念贯穿适用。"
+  }
+ ],
+ "key_terms": [
+  {
+   "en": "Competition policy 竞争政策",
+   "zh": "竞争政策",
+   "def_en": "Government measures to promote competition and curb anti-competitive behaviour.",
+   "def_zh": "促进竞争、遏制反竞争行为的政府措施。"
+  },
+  {
+   "en": "CMA 竞争与市场管理局",
+   "zh": "竞争与市场管理局",
+   "def_en": "The UK competition authority that investigates mergers and market abuses.",
+   "def_zh": "调查并购与市场滥用的英国竞争监管机构。"
+  },
+  {
+   "en": "Divestment 剥离",
+   "zh": "剥离",
+   "def_en": "Selling parts of a merged business to restore competition.",
+   "def_zh": "出售合并后企业的一部分以恢复竞争。"
+  },
+  {
+   "en": "Abuse of monopsony power 买方垄断势力滥用",
+   "zh": "买方垄断势力滥用",
+   "def_en": "A dominant buyer exploiting suppliers through unfair prices or terms.",
+   "def_zh": "强势买方以不公平价格或条款剥削供应商。"
+  },
+  {
+   "en": "National minimum wage 全国最低工资",
+   "zh": "全国最低工资",
+   "def_en": "A legal wage floor protecting low-paid workers.",
+   "def_zh": "保护低收入劳动者的法定工资下限。"
+  }
+ ],
+ "exam_corner": [
+  {
+   "tier": "MCQ · Section A · 1 mark",
+   "marks": 1,
+   "question": {
+    "en": "A competition authority requires a merged firm to sell one of its divisions. This is an example of:",
+    "zh": "竞争监管机构要求合并后的企业出售其一个部门。这是："
+   },
+   "answer": {
+    "en": "A divestment remedy — restoring competition by breaking up part of the merged entity.",
+    "zh": "剥离补救措施——通过拆分合并实体的一部分恢复竞争。"
+   }
+  },
+  {
+   "tier": "Data response · Section B · Explain · 4 marks",
+   "marks": 4,
+   "question": {
+    "en": "Explain two ways a government can protect suppliers from the monopsony power of large buyers.",
+    "zh": "解释政府保护供应商免受大买家买方垄断势力侵害的两种方式。"
+   },
+   "answer": {
+    "en": "① Codes of practice: legally enforceable rules on prompt payment and fair terms for supermarkets' suppliers (2); ② Competition-law enforcement: the CMA investigates and fines abuse of buyer power, deterring exploitative practices (2); both need monitoring to work (1).",
+    "zh": "① 行为守则：对超市供应商的及时付款与公平条款的可执行规则（2 分）；② 竞争法执法：CMA 调查并处罚买方势力滥用，威慑剥削性做法（2 分）；两者都需监督才有效（1 分）。"
+   }
+  },
+  {
+   "tier": "Essay · Discuss · 20 marks",
+   "marks": 20,
+   "question": {
+    "en": "📰 Two large mobile-phone networks propose a merger that would give the merged firm 60% of the market. Discuss whether the government should block the merger.",
+    "zh": "📰 两家大型移动网络公司提议合并，合并后市场份额达 60%。讨论政府是否应阻止该并购。"
+   },
+   "answer": {
+    "en": "AO level-marked (IAL 20-mark essay; KAA 12 + Evaluation 8): merger control criteria — SLC (substantial lessening of competition), concentration; 60% share, high barriers context; case FOR blocking — dominance raises prices, reduces choice, weakens innovation incentives, raises entry barriers; case AGAINST — economies of scale lower costs, investment in 5G needs scale, contestability may discipline the merged firm; depends on remaining competitors, entry conditions, remedies available (divestment of spectrum); risk of regulatory error both ways; block or clear with remedies depending on contestability — a structural presumption of harm at 60% can be rebutted by efficiency and entry evidence.",
+    "zh": "按 IAL 20 分论文 AO 等级评分（KAA 12 + Evaluation 8）：并购控制标准——实质性削弱竞争（SLC）、集中度；60% 份额、高壁垒情境；支持阻止——支配地位提价、减少选择、弱化创新激励、抬高进入壁垒；反对阻止——规模经济降成本、5G 投资需规模、可竞争性可约束合并后企业；取决于剩余竞争者、进入条件、可用补救（频谱剥离）；两个方向都有监管失误风险；依可竞争性决定阻止或附条件批准——60% 份额的结构性损害推定可被效率与进入证据推翻。"
+   }
+  }
+ ],
+ "quick_fire": [
+  {
+   "q_en": "What is a divestment remedy?",
+   "q_zh": "什么是剥离补救措施？",
+   "a_en": "Selling parts of a merged business to restore competition.",
+   "a_zh": "出售合并后企业的一部分以恢复竞争。"
+  },
+  {
+   "q_en": "Name one way governments protect employees.",
+   "q_zh": "说出政府保护员工的一种方式。",
+   "a_en": "Minimum wage, working-hours/safety regulation, anti-discrimination law.",
+   "a_zh": "最低工资、工时/安全法规、反歧视法。"
+  },
+  {
+   "q_en": "What risk does a competition authority face when blocking mergers?",
+   "q_zh": "竞争监管机构阻止并购面临什么风险？",
+   "a_en": "Blocking efficient mergers that would deliver economies of scale.",
+   "a_zh": "误杀能带来规模经济的高效并购。"
+  }
+ ],
+ "related_questions": [
+  "data/questions/government-intervention-3-6.json"
+ ],
+ "source": {
+  "textbook": "教材/A LEVEL ECONOMICS STUDENT BOOK 2.pdf",
+  "handout": "1Economics-例题+笔记+讲义 2025/3.6 Government Intervention.pdf",
+  "note": "AI 初稿，改写自教材/讲义；上线前须教师审校。"
+ },
+ "status": "draft"
+}

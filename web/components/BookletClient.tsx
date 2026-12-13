@@ -1,0 +1,257 @@
+"use client";
+
+import Link from "next/link";
+import { useEffect, useMemo, useRef, useState } from "react";
+import type { SectionContent } from "@/lib/loadData";
+import { Zh } from "@/components/Zh";
+
+type Unit = { no: string; code: string; en: string; zh: string; secs: SectionContent[] };
+
+function Reveal({ children, label = "展开满分答案" }: { children: React.ReactNode; label?: string }) {
+  const [open, setOpen] = useState(false);
+  return (
+    <>
+      <button className="btn" onClick={() => setOpen(!open)} style={{ marginTop: 8 }}>
+        {open ? "收起答案" : label}
+      </button>
+      {open && children}
+    </>
+  );
+}
+
+function SectionView({ s }: { s: SectionContent }) {
+  return (
+    <div className="card" id={`sec-${s.id}`}>
+      <div className="text-xs" style={{ color: "var(--muted)" }}>
+        {s.unit} · {s.paper_code} &gt; {s.section_no}
+      </div>
+      <h2 className="text-2xl font-bold">
+        {s.title.en} <Zh>{s.title.zh}</Zh>
+      </h2>
+
+      <div className="blk">
+        <h4>⚡ 最短理解路径 <span className="tag">Shortest way</span></h4>
+        <div className="shortway">
+          <b>EN:</b> {s.shortest_way.en}
+          <Zh><br /><b>中文：</b>{s.shortest_way.zh}</Zh>
+        </div>
+      </div>
+
+      <div className="blk">
+        <h4>✅ 考纲清单 <span className="tag">Specification checklist · 一点不漏</span></h4>
+        <div className="chk">
+          <ul>
+            {s.spec_checklist.map((c, i) => (
+              <li key={i}>{c.ref} {c.en} <Zh>{c.zh}</Zh></li>
+            ))}
+          </ul>
+        </div>
+      </div>
+
+      <div className="blk">
+        <h4>📖 概念精讲 <span className="tag">Concepts</span></h4>
+        {s.concepts.map((c, i) => (
+          <div key={i} className="my-3.5">
+            <h5 className="text-[15px]" style={{ color: "var(--wine)" }}>
+              {c.title.en} <Zh>{c.title.zh}</Zh> <span className="tag">{c.ref}</span>
+            </h5>
+            <p className="text-sm"><b>EN:</b> {c.body_en}</p>
+            <p className="text-sm zh"><b>中文要点：</b>{c.body_zh}</p>
+            {c.hook && <span className="hook">🧠 {c.hook}</span>}
+          </div>
+        ))}
+      </div>
+
+      <div className="blk">
+        <h4>📊 关键表格 <span className="tag">Key tables</span></h4>
+        {s.key_tables.map((t, i) => (
+          <div key={i} className="mb-4">
+            <h5 className="text-sm font-bold">{t.title.en} <Zh>{t.title.zh}</Zh></h5>
+            <table className="kt">
+              <thead><tr>{t.headers.map((h, j) => <th key={j}>{h}</th>)}</tr></thead>
+              <tbody>
+                {t.rows.map((r, j) => (
+                  <tr key={j}>{r.map((c, k) => <td key={k}>{c}</td>)}</tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        ))}
+      </div>
+
+      {s.diagram && (
+        <div className="blk">
+          <h4>📈 图表 <span className="tag">Diagram</span></h4>
+          <div className="chk">
+            {s.diagram.caption?.en} <Zh>{s.diagram.caption?.zh}</Zh>
+            <br />
+            <span className="text-xs" style={{ color: "var(--muted)" }}>
+              （正式版为互动 SVG：状态 {s.diagram.states?.join(" / ")}）
+            </span>
+          </div>
+        </div>
+      )}
+
+      <div className="blk">
+        <h4>🔗 知识联系 <span className="tag">Connections</span></h4>
+        <ul className="text-[13px]">
+          {s.connections.map((c, i) => (
+            <li key={i} className="my-1">{c.en} <Zh>{c.zh}</Zh></li>
+          ))}
+        </ul>
+      </div>
+
+      <div className="blk">
+        <h4>🔤 核心术语 <span className="tag">Key terms EN ↔ 中文</span></h4>
+        <table className="kt">
+          <thead><tr><th>术语 Term</th><th>定义 Definition</th></tr></thead>
+          <tbody>
+            {s.key_terms.map((t, i) => (
+              <tr key={i}>
+                <td>{t.en}</td>
+                <td>{t.def_en} <Zh>{t.def_zh}</Zh></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <div className="blk">
+        <h4>🎯 Exam corner 考题链接 <span className="tag">先做再看答案</span></h4>
+        {s.exam_corner.map((e, i) => (
+          <div key={i} className="exam">
+            <div className="eh">🎯 {e.tier}</div>
+            <div className="eb">
+              <b>EN:</b> {e.question.en}
+              <Zh><div><b>中文：</b>{e.question.zh}</div></Zh>
+              <Reveal>
+                <div className="ans">
+                  <b>EN:</b> {e.answer.en}
+                  <Zh><div><b>中文：</b>{e.answer.zh}</div></Zh>
+                </div>
+              </Reveal>
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <div className="blk">
+        <h4>⚡ 快问快答 <span className="tag">Quick-fire recall</span></h4>
+        {s.quick_fire.map((q, i) => (
+          <QuickFire key={i} q={q} />
+        ))}
+      </div>
+
+      <div className="blk">
+        <h4>📚 本节真题 <span className="tag">Related questions</span></h4>
+        <div className="text-[13px]">
+          {s.related_questions.map((r, i) => {
+            const slug = r.split("/").pop()?.replace(/\.json$/, "");
+            return (
+              <span key={i}>
+                <Link href={`/papers/?topic=${slug}`}>🎯 {slug} →</Link>{" "}
+              </span>
+            );
+          })}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function QuickFire({ q }: { q: SectionContent["quick_fire"][0] }) {
+  const [open, setOpen] = useState(false);
+  return (
+    <div className="qf" onClick={() => setOpen(!open)}>
+      {q.q_en} <Zh>{q.q_zh}</Zh>
+      {open && <div className="qa">{q.a_en} <Zh>{q.a_zh}</Zh></div>}
+    </div>
+  );
+}
+
+export default function BookletClient({ units }: { units: Unit[] }) {
+  const sections = useMemo(() => units.flatMap((u) => u.secs), [units]);
+  const [prog, setProg] = useState<string[]>([]);
+  const [kw, setKw] = useState("");
+  const [active, setActive] = useState<string>(sections[0]?.id || "");
+  const loaded = useRef(false);
+
+  useEffect(() => {
+    setProg(JSON.parse(localStorage.getItem("ialBookProg") || "[]"));
+    const h = window.location.hash.replace("#", "");
+    if (h && sections.some((s) => s.id === h)) setActive(h);
+    loaded.current = true;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  useEffect(() => {
+    if (!loaded.current) return;
+    localStorage.setItem("ialBookProg", JSON.stringify(prog));
+  }, [prog]);
+
+  const mark = (id: string) => {
+    setProg((p) => (p.includes(id) ? p.filter((x) => x !== id) : [...p, id]));
+  };
+
+  const filtered = sections.filter((s) =>
+    `${s.section_no} ${s.title.en} ${s.title.zh}`.toLowerCase().includes(kw.toLowerCase())
+  );
+  const activeSec = sections.find((s) => s.id === active) || sections[0];
+
+  return (
+    <div className="mx-auto max-w-[1060px] px-4 py-5">
+      <div className="grid grid-cols-1 gap-5 md:grid-cols-[300px_1fr]">
+        <aside className="card sticky top-[70px] self-start" style={{ maxHeight: "calc(100vh - 90px)", overflow: "auto" }}>
+          <h3 className="text-sm tracking-wide" style={{ color: "var(--gold)" }}>CONTENTS 目录</h3>
+          <input
+            className="my-2 w-full rounded-md border px-2 py-1 text-xs"
+            style={{ borderColor: "var(--line)" }}
+            placeholder="🔍 搜索章节/知识点"
+            value={kw}
+            onChange={(e) => setKw(e.target.value)}
+          />
+          {units.map((u) => (
+            <div key={u.no}>
+              <div className="mt-2.5 text-sm font-bold">
+                {u.no} · {u.en} <Zh>{u.zh}</Zh>{" "}
+                <span className="text-[11px]" style={{ color: "var(--gold)" }}>{u.code}</span>
+              </div>
+              {u.secs.filter((s) => filtered.includes(s)).map((s) => (
+                <a
+                  key={s.id}
+                  className={"sec-link" + (s.id === active ? " on" : "")}
+                  href={`#${s.id}`}
+                  onClick={() => setActive(s.id)}
+                >
+                  {s.section_no} {s.title.en} <Zh>{s.title.zh}</Zh>
+                  {prog.includes(s.id) && <span style={{ color: "var(--green)" }}> ✓</span>}
+                </a>
+              ))}
+            </div>
+          ))}
+          <div className="mt-3 border-t pt-2 text-xs" style={{ borderColor: "var(--line)", color: "var(--muted)" }}>
+            Revision progress 复习进度<br />
+            <b style={{ color: "var(--green)" }}>{prog.length}</b> / {sections.length} 节
+            <button className="btn" style={{ marginTop: 6 }} onClick={() => setProg([])}>Reset 重置</button>
+          </div>
+        </aside>
+
+        <div>
+          {activeSec && (
+            <>
+              <div className="mb-3 flex items-center justify-between">
+                <button className="btn ghost" onClick={() => mark(activeSec.id)}>
+                  {prog.includes(activeSec.id) ? "已复习 ✓ Revised" : "标记已复习 Mark as revised"}
+                </button>
+                <span className="text-xs" style={{ color: "var(--muted)" }}>
+                  {sections.indexOf(activeSec) + 1} / {sections.length} 节
+                </span>
+              </div>
+              <SectionView s={activeSec} />
+            </>
+          )}
+        </div>
+      </div>
+    </div>
+  );
+}

@@ -1,0 +1,279 @@
+{
+ "id": "2.3.6",
+ "unit": "Unit 2",
+ "paper_code": "WEC12/01",
+ "section_no": "2.3.6",
+ "title": {
+  "en": "Macroeconomic objectives and policies",
+  "zh": "宏观经济目标与政策"
+ },
+ "shortest_way": {
+  "en": "Governments chase growth, low inflation, low unemployment and a stable balance of payments — but the goals collide (Phillips curve). Fiscal and monetary tools manage demand; supply-side tools build capacity.",
+  "zh": "政府追求增长、低通胀、低失业与国际收支稳定——但目标互相冲突（菲利普斯曲线）。财政与货币工具管理需求；供给侧工具建设产能。"
+ },
+ "spec_checklist": [
+  {
+   "ref": "①",
+   "en": "Macroeconomic objectives: growth, low inflation, low unemployment, balance of payments equilibrium, income distribution. Including a balanced government budget. Including a balanced government budget.",
+   "zh": "宏观目标：增长、低通胀、低失业、国际收支均衡、收入分配。 含政府预算平衡。 含政府预算平衡。"
+  },
+  {
+   "ref": "②",
+   "en": "Possible conflicts between objectives and policies: Phillips curve, growth vs inflation, growth vs environment/inequality.",
+   "zh": "目标与政策之间的可能冲突：菲利普斯曲线、增长 vs 通胀、增长 vs 环境/不平等。"
+  },
+  {
+   "ref": "③",
+   "en": "Macroeconomic policy instruments: fiscal policy, monetary policy, supply-side policies; demand-side vs supply-side. Monetary tools also include changes in lending criteria and reserve requirements; know the central bank's functions (incl. lender of last resort). Monetary tools also include changes in lending criteria and reserve requirements; know the central bank's functions (incl. lender of last resort).",
+   "zh": "宏观政策工具：财政政策、货币政策、供给侧政策；需求侧 vs 供给侧。 货币工具还包括贷款标准与准备金要求调整；掌握央行职能（含最后贷款人）。 货币工具还包括贷款标准与准备金要求调整；掌握央行职能（含最后贷款人）。"
+  },
+  {
+   "ref": "④",
+   "en": "Macroeconomic policies in a global context (links to Unit 4).",
+   "zh": "全球化背景下的宏观政策（关联 Unit 4）。"
+  }
+ ],
+ "concepts": [
+  {
+   "title": {
+    "en": "Objectives and conflicts",
+    "zh": "目标与冲突"
+   },
+   "ref": "①②",
+   "body_en": "The standard objectives: sustainable economic growth, low and stable inflation, low unemployment, and balance of payments equilibrium — plus fair income distribution. CONFLICTS: the short-run Phillips curve shows unemployment and inflation move in opposite directions — stimulus that cuts unemployment risks higher inflation. Growth can conflict with inflation (overheating), with the environment, with inequality, and with the current account (booming demand sucks in imports). Policy therefore involves TRADE-OFFS and priorities — examiners reward recognition of which objective is being sacrificed.",
+   "body_zh": "标准目标：可持续增长、低而稳定的通胀、低失业、国际收支均衡——外加公平的收入分配。冲突：短期菲利普斯曲线显示失业与通胀反向变动——压低失业的刺激政策有推高通胀的风险。增长可能与通胀（过热）、环境、不平等、经常账户（旺盛需求吸进进口）冲突。因此政策涉及权衡与优先级——答题时点明牺牲了哪个目标会拿高分。",
+   "hook": "Phillips curve: ↓unemployment ↔ ↑inflation. Growth ↔ environment, inequality, BoP. Policy = trade-offs."
+  },
+  {
+   "title": {
+    "en": "Fiscal and monetary policy",
+    "zh": "财政政策与货币政策"
+   },
+   "ref": "③",
+   "body_en": "FISCAL POLICY — government spending and taxation. Expansionary: higher G, lower T → AD rises via the multiplier; used in recessions. Contractionary: cuts spending, raises taxes to cool inflation and cut deficits. Problems: time lags, crowding out (government borrowing raises interest rates, displacing private investment), and rising national debt. MONETARY POLICY — the central bank sets the policy interest rate (and may use QE: buying bonds to inject liquidity). Lower rates → cheaper borrowing → C and I rise, and the currency falls, boosting X−M. Problems: time lags, zero lower bound, and weaker transmission when confidence is low.",
+   "body_zh": "财政政策——政府支出与税收。扩张性：G 增、T 减 → 经乘数 AD 上升；用于衰退。紧缩性：削减开支、增税以冷却通胀与削减赤字。问题：时滞、挤出（政府举债推高利率、挤出私人投资）、国债上升。货币政策——央行设定政策利率（并可能使用量化宽松 QE：购债注入流动性）。降息 → 借贷更便宜 → C 与 I 上升，且货币贬值提振 X−M。问题：时滞、零利率下限、信心低迷时传导弱化。",
+   "hook": "Fiscal = G & T (multiplier, but lags + crowding out). Monetary = interest rates & QE (rates → C, I, exchange rate)."
+  },
+  {
+   "title": {
+    "en": "Supply-side policies",
+    "zh": "供给侧政策"
+   },
+   "ref": "③④",
+   "body_en": "Supply-side policies raise POTENTIAL output by shifting LRAS right: education and training (human capital), tax incentives for investment, deregulation and competition policy, privatisation, labour-market flexibility, infrastructure, and support for innovation. They can achieve growth WITHOUT inflation — resolving the growth-inflation conflict. Costs: they take years (long lags), and some increase inequality (lower taxes on high earners, weaker employment protection). In a global context, competitiveness depends on supply-side performance — and mobile capital responds to tax and regulation, constraining national policy choices.",
+   "body_zh": "供给侧政策通过使 LRAS 右移提高潜在产出：教育与培训（人力资本）、投资税收激励、放松管制与竞争政策、私有化、劳动力市场灵活性、基础设施、支持创新。它们能在不引发通胀的情况下实现增长——化解增长-通胀冲突。代价：见效慢（时滞长），部分政策加剧不平等（对高收入者减税、弱化就业保护）。在全球化背景下，竞争力取决于供给侧表现——流动资本对税收与监管作出反应，约束着各国的政策选择。",
+   "hook": "Supply-side = LRAS right = growth WITHOUT inflation. But: long lags, inequality risk."
+  }
+ ],
+ "key_tables": [
+  {
+   "title": {
+    "en": "Policy toolkit summary",
+    "zh": "政策工具箱总表"
+   },
+   "headers": [
+    "政策 Policy",
+    "作用目标",
+    "机制 Mechanism",
+    "主要问题 Problems"
+   ],
+   "rows": [
+    [
+     "财政扩张 Expansionary fiscal",
+     "总需求 ↑（衰退）",
+     "G↑ / T↓ × 乘数",
+     "时滞、挤出、债务"
+    ],
+    [
+     "财政紧缩 Contractionary fiscal",
+     "通胀 ↓、赤字 ↓",
+     "G↓ / T↑",
+     "增长受损、政治阻力"
+    ],
+    [
+     "货币宽松 Loose monetary",
+     "C、I ↑、汇率 ↓",
+     "降息、QE",
+     "零下限、信心弱时失灵"
+    ],
+    [
+     "货币紧缩 Tight monetary",
+     "通胀 ↓",
+     "加息",
+     "时滞、增长受损"
+    ],
+    [
+     "供给侧 Supply-side",
+     "潜在产出 ↑（LRAS 右移）",
+     "培训、减税、放松管制、基建",
+     "时滞长、不平等"
+    ]
+   ]
+  },
+  {
+   "title": {
+    "en": "Common objective conflicts",
+    "zh": "常见目标冲突表"
+   },
+   "headers": [
+    "冲突 Conflicts",
+    "说明 Explanation"
+   ],
+   "rows": [
+    [
+     "失业 vs 通胀（菲利普斯）",
+     "短期刺激就业 → 通胀上升"
+    ],
+    [
+     "增长 vs 通胀",
+     "超产能增长 → 需求拉动型通胀"
+    ],
+    [
+     "增长 vs 环境",
+     "产出扩张 → 污染与资源耗竭"
+    ],
+    [
+     "增长 vs 经常账户",
+     "国内需求旺盛 → 进口吸走需求"
+    ],
+    [
+     "增长 vs 不平等",
+     "市场驱动的增长收益分配不均"
+    ],
+    [
+     "供给侧政策 vs 平等",
+     "放松管制/减税可能加剧不平等"
+    ]
+   ]
+  }
+ ],
+ "diagram": {
+  "type": "phillips",
+  "states": [
+   "short_run"
+  ],
+  "caption": {
+   "en": "The short-run Phillips curve: lower unemployment comes with higher inflation — the policy trade-off.",
+   "zh": "短期菲利普斯曲线：失业下降伴随通胀上升——政策权衡。"
+  }
+ },
+ "connections": [
+  {
+   "en": "AD tools act on 2.3.2; AS tools on 2.3.3; multiplier from 2.3.4.",
+   "zh": "AD 工具作用于 2.3.2；AS 工具作用于 2.3.3；乘数来自 2.3.4。"
+  },
+  {
+   "en": "Output gaps (2.3.5) tell which policy stance to take.",
+   "zh": "产出缺口（2.3.5）指示采取何种政策立场。"
+  },
+  {
+   "en": "Micro intervention toolkit in 1.3.6 is the market-level analogue.",
+   "zh": "1.3.6 的微观干预工具箱是市场层面的对应物。"
+  },
+  {
+   "en": "Global context → 4.3.5 the role of the state; policy coordination and constraints.",
+   "zh": "全球化背景 → 4.3.5 国家角色；政策协调与约束。"
+  }
+ ],
+ "key_terms": [
+  {
+   "en": "Fiscal policy 财政政策",
+   "zh": "财政政策",
+   "def_en": "Use of government spending and taxation to manage aggregate demand.",
+   "def_zh": "用政府支出与税收管理总需求。"
+  },
+  {
+   "en": "Monetary policy 货币政策",
+   "zh": "货币政策",
+   "def_en": "Central bank control of interest rates and money supply to manage demand and inflation.",
+   "def_zh": "央行通过利率与货币供应管理需求与通胀。"
+  },
+  {
+   "en": "Phillips curve 菲利普斯曲线",
+   "zh": "菲利普斯曲线",
+   "def_en": "The inverse short-run relationship between unemployment and inflation.",
+   "def_zh": "失业与通胀之间的短期反向关系。"
+  },
+  {
+   "en": "Crowding out 挤出效应",
+   "zh": "挤出效应",
+   "def_en": "Government borrowing raising interest rates and displacing private investment.",
+   "def_zh": "政府举债推高利率、挤出私人投资。"
+  },
+  {
+   "en": "Quantitative easing 量化宽松",
+   "zh": "量化宽松",
+   "def_en": "Central bank purchases of financial assets to inject liquidity and lower long rates.",
+   "def_zh": "央行购买金融资产注入流动性、压低长期利率。"
+  }
+ ],
+ "exam_corner": [
+  {
+   "tier": "MCQ · Section A · 1 mark",
+   "marks": 1,
+   "question": {
+    "en": "Which policy combination is most expansionary?",
+    "zh": "哪组政策组合最具扩张性？"
+   },
+   "answer": {
+    "en": "Lower interest rates + higher government spending — both shift AD right.",
+    "zh": "降息 + 增加政府支出——两者都使 AD 右移。"
+   }
+  },
+  {
+   "tier": "SAQ · Explain · 4 marks",
+   "marks": 4,
+   "question": {
+    "en": "Explain two limitations of monetary policy in a deep recession.",
+    "zh": "解释深度衰退中货币政策的两个局限。"
+   },
+   "answer": {
+    "en": "① Zero lower bound: rates cannot fall much below zero, so conventional easing runs out; ② Weak transmission: low confidence means firms and households may not borrow despite cheap credit (liquidity trap) — plus long time lags (two developed points ×2 + 1 structure).",
+    "zh": "① 零利率下限：利率无法远低于零，常规宽松用尽；② 传导弱：信心低迷使企业与家庭即使信贷便宜也不借贷（流动性陷阱）——且时滞长（两个展开要点各 2 分）。"
+   }
+  },
+  {
+   "tier": "Essay · Discuss · 20 marks",
+   "marks": 20,
+   "question": {
+    "en": "📰 A government faces rising inflation and slowing growth simultaneously (stagflation). Discuss the policies it could use.",
+    "zh": "📰 某政府同时面临通胀上升与增长放缓（滞胀）。讨论其可用的政策。"
+   },
+   "answer": {
+    "en": "AO level-marked (IAL 20-mark essay): stagflation = cost-push shock (SRAS left) + weak AD; the policy dilemma — demand stimulus worsens inflation, tightening worsens growth; supply-side policies (training, energy investment, tax reform) shift SRAS/LRAS right — the only policies that address both; demand tools trade one objective off against the other; supply-side policies have long lags; targeted demand support (fiscal) can cushion output while monetary policy anchors inflation expectations; sequencing matters; a supply-side-led package with cautious demand management is the best response to stagflation.",
+    "zh": "按 IAL 20 分论文 AO 等级评分：滞胀 = 成本推动冲击（SRAS 左移）+ AD 疲弱；政策两难——需求刺激恶化通胀，紧缩恶化增长；供给侧政策（培训、能源投资、税改）使 SRAS/LRAS 右移——唯一同时解决两者的政策；需求工具只能在两个目标间取舍；供给侧政策时滞长；定向财政支持可托底产出，同时货币政策锚定通胀预期；顺序重要；供给侧主导+谨慎需求管理是应对滞胀的最佳组合。"
+   }
+  }
+ ],
+ "quick_fire": [
+  {
+   "q_en": "What does the Phillips curve show?",
+   "q_zh": "菲利普斯曲线说明什么？",
+   "a_en": "An inverse short-run relationship between unemployment and inflation.",
+   "a_zh": "失业与通胀之间的短期反向关系。"
+  },
+  {
+   "q_en": "Name two supply-side policies.",
+   "q_zh": "说出两项供给侧政策。",
+   "a_en": "Education/training, tax incentives for investment, deregulation, privatisation, infrastructure.",
+   "a_zh": "教育培训、投资税收激励、放松管制、私有化、基础设施。"
+  },
+  {
+   "q_en": "What is crowding out?",
+   "q_zh": "什么是挤出效应？",
+   "a_en": "Government borrowing raises interest rates, displacing private investment.",
+   "a_zh": "政府举债推高利率，挤出私人投资。"
+  }
+ ],
+ "related_questions": [
+  "data/questions/demand-side-policies-2-6-2.json",
+  "data/questions/supply-side-policies-2-6-3.json",
+  "data/questions/conflicts-trade-offs-between-objectives-policies-2-6-4.json"
+ ],
+ "source": {
+  "textbook": "教材/AS ECONOMICS STUDENT BOOK 1.pdf",
+  "handout": "1Economics-例题+笔记+讲义 2025/2.6 Macroeconomic Objectives & Policies.pdf",
+  "note": "AI 初稿，改写自教材/讲义；上线前须教师审校。"
+ },
+ "status": "draft"
+}

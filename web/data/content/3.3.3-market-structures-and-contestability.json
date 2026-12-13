@@ -1,0 +1,299 @@
+{
+ "id": "3.3.3",
+ "unit": "Unit 3",
+ "paper_code": "WEC13/01",
+ "section_no": "3.3.3",
+ "title": {
+  "en": "Market structures and contestability",
+  "zh": "市场结构与可竞争性"
+ },
+ "shortest_way": {
+  "en": "Four structures span the spectrum from perfect competition to pure monopoly — efficiency, barriers and contestability decide how much market power a firm really has.",
+  "zh": "四种结构横跨从完全竞争到纯垄断的光谱——效率、壁垒与可竞争性决定企业真正拥有多少市场势力。"
+ },
+ "spec_checklist": [
+  {
+   "ref": "①",
+   "en": "Efficiency: productive, allocative, dynamic, X-efficiency — definitions and links to structures.",
+   "zh": "效率：生产、配置、动态、X 效率——定义及其与市场结构的联系。"
+  },
+  {
+   "ref": "②",
+   "en": "Concentration ratios: measurement and interpretation.",
+   "zh": "集中度：度量与解读。"
+  },
+  {
+   "ref": "③④⑤⑥⑦",
+   "en": "Perfect competition, monopolistic competition, oligopoly, monopoly, monopsony: assumptions, diagrams, efficiency, evaluation. Extension: natural monopoly; third-degree price discrimination.",
+   "zh": "完全竞争、垄断竞争、寡头、垄断、买方垄断：假设、图示、效率、评估。 拓展：自然垄断；三级价格歧视。"
+  },
+  {
+   "ref": "⑧",
+   "en": "Contestability: hit-and-run entry, sunk costs, contestable markets and their implications.",
+   "zh": "可竞争性：打了就跑的进入、沉没成本、可竞争市场及其含义。"
+  }
+ ],
+ "concepts": [
+  {
+   "title": {
+    "en": "Efficiency concepts",
+    "zh": "效率概念"
+   },
+   "ref": "①",
+   "body_en": "PRODUCTIVE efficiency: producing at the lowest point of the AC curve (minimum cost per unit). ALLOCATIVE efficiency: producing where P = MC — the mix consumers value most; no deadweight loss. DYNAMIC efficiency: innovation and improvement over time, financed by supernormal profit (hence linked to monopoly) and competition. X-EFFICIENCY: minimising costs for a GIVEN output — absent when monopoly insulates managers from competition (slack, waste). Perfect competition is productively and allocatively efficient in the long run but weak on dynamic efficiency; monopoly is the mirror image. Evaluation questions nearly always turn on these four concepts.",
+   "body_zh": "生产效率：在 AC 曲线最低点生产（单位成本最低）。配置效率：在 P=MC 处生产——消费者最珍视的产品组合；无无谓损失。动态效率：随时间创新改进，由超常利润融资（因此与垄断相关）也与竞争相关。X 效率：给定产量下成本最小化——当垄断使经理人免受竞争压力时缺失（懈怠、浪费）。完全竞争长期具有生产与配置效率但动态效率弱；垄断恰好相反。评估题几乎总围绕这四个概念展开。",
+   "hook": "Productive = lowest AC. Allocative = P = MC. Dynamic = innovation over time. X-efficiency = no slack."
+  },
+  {
+   "title": {
+    "en": "The four market structures",
+    "zh": "四种市场结构"
+   },
+   "ref": "③④⑤⑥",
+   "body_en": "PERFECT COMPETITION: many small firms, homogeneous products, no barriers, perfect information — firms are price takers; long-run equilibrium gives normal profit, productive and allocative efficiency (P = MC = AC). MONOPOLISTIC COMPETITION: many firms, differentiated products, low barriers — some price-making power, long-run normal profit but excess capacity (not productively efficient). OLIGOPOLY: few interdependent firms, high barriers — game theory (the kinked demand curve — rivals match price cuts but not rises — is a pre-2018 model; treat as extension), non-price competition, collusion risk. MONOPOLY: one firm, very high barriers, price maker — profit maximisation sets MC = MR with price above MC: supernormal profit, allocative inefficiency, potential dynamic efficiency and economies of scale. MONOPSONY: a single buyer exploits suppliers by pushing price below competitive levels.",
+   "body_zh": "完全竞争：众多小企业、同质产品、无壁垒、信息完全——企业是价格接受者；长期均衡获正常利润，生产与配置效率（P=MC=AC）。垄断竞争：企业众多、产品差异化、壁垒低——有一定定价权，长期正常利润但产能过剩（非生产有效）。寡头：少数相互依存的企业、高壁垒——博弈论（折弯需求曲线——对手跟进降价、不跟进涨价——为 2018 年前旧模型，作拓展了解）、非价格竞争、合谋风险。垄断：一家企业、极高壁垒、价格制定者——利润最大化使 MC=MR 且价格高于 MC：超常利润、配置无效率、潜在动态效率与规模经济。买方垄断：单一买方压低价格剥削供应商。",
+   "hook": "Perfect comp = price TAKER, P=MC. Monopoly = price MAKER, P>MC. Oligopoly = interdependence + kinked demand. Monopsony = single BUYER."
+  },
+  {
+   "title": {
+    "en": "Contestability",
+    "zh": "可竞争性"
+   },
+   "ref": "⑧",
+   "body_en": "A market is CONTESTABLE when entry and exit are free — no sunk costs, no legal barriers. Even a monopoly or oligopoly then behaves competitively: the THREAT of hit-and-run entry (enter, undercut, exit before incumbents react) forces incumbents to keep prices near cost and avoid supernormal profit. Contestability therefore matters as much as the number of firms: an airline route with two carriers can be competitive if rivals can freely enter. Policies to raise contestability: reduce sunk costs, open access to networks, deregulate, and enforce competition law.",
+   "body_zh": "当进入与退出自由——无沉没成本、无法律壁垒——市场具有可竞争性。此时即使垄断或寡头也会按竞争方式行事：打了就跑的进入威胁（进入、降价、在在位者反应前退出）迫使在位者把价格压在成本附近、放弃超常利润。因此可竞争性与企业数量同样重要：只有两家承运人的航线，若竞争者能自由进入也可保持竞争。提高可竞争性的政策：降低沉没成本、开放网络接入、放松管制、执行竞争法。",
+   "hook": "Contestability = NO sunk costs + free entry → monopoly BEHAVES competitively. Threat of entry, not the number of firms."
+  }
+ ],
+ "key_tables": [
+  {
+   "title": {
+    "en": "Market structures compared",
+    "zh": "市场结构对比总表"
+   },
+   "headers": [
+    "特征",
+    "完全竞争",
+    "垄断竞争",
+    "寡头",
+    "垄断"
+   ],
+   "rows": [
+    [
+     "企业数量",
+     "极多",
+     "多",
+     "少数几家",
+     "一家"
+    ],
+    [
+     "产品 Product",
+     "同质",
+     "差异化",
+     "同质或差异",
+     "无替代"
+    ],
+    [
+     "进入壁垒 Barriers",
+     "无",
+     "低",
+     "高",
+     "极高"
+    ],
+    [
+     "定价能力",
+     "价格接受者",
+     "有限",
+     "相互依存",
+     "价格制定者"
+    ],
+    [
+     "长期利润",
+     "正常",
+     "正常",
+     "可能超常",
+     "超常"
+    ],
+    [
+     "效率 Efficiency",
+     "生产+配置✓；动态弱",
+     "生产✗（过剩产能）",
+     "视竞争/合谋",
+     "配置✗；动态可能✓"
+    ]
+   ]
+  },
+  {
+   "title": {
+    "en": "Four efficiency concepts",
+    "zh": "四种效率概念表"
+   },
+   "headers": [
+    "效率 Efficiency",
+    "定义 Definition",
+    "条件 Condition",
+    "谁擅长"
+   ],
+   "rows": [
+    [
+     "生产 Productive",
+     "最低单位成本生产",
+     "AC 最低点",
+     "完全竞争长期、大企业"
+    ],
+    [
+     "配置 Allocative",
+     "产品组合符合消费者偏好",
+     "P = MC",
+     "完全竞争长期"
+    ],
+    [
+     "动态 Dynamic",
+     "随时间创新改进",
+     "超常利润再投资",
+     "有市场势力的企业"
+    ],
+    [
+     "X 效率 X-efficiency",
+     "给定产量成本最小",
+     "竞争压力",
+     "竞争市场；垄断常缺失"
+    ]
+   ]
+  }
+ ],
+ "diagram": {
+  "type": "structures",
+  "states": [
+   "perfect_competition",
+   "monopoly"
+  ],
+  "caption": {
+   "en": "Monopoly: MC = MR sets output below the competitive level; price exceeds MC — allocative inefficiency.",
+   "zh": "垄断：MC=MR 决定的产量低于竞争水平；价格高于 MC——配置无效率。"
+  }
+ },
+ "connections": [
+  {
+   "en": "Cost curves and profit maximisation come from 3.3.2.",
+   "zh": "成本曲线与利润最大化来自 3.3.2。"
+  },
+  {
+   "en": "Horizontal mergers raise concentration (3.3.1) → merger control in 3.3.5.",
+   "zh": "横向并购提高集中度（3.3.1）→ 3.3.5 并购控制。"
+  },
+  {
+   "en": "Monopsony and wage determination reappear in 3.3.4 labour markets.",
+   "zh": "买方垄断与工资决定重现于 3.3.4 劳动力市场。"
+  },
+  {
+   "en": "Monopoly as a source of market failure links to 1.3.5.",
+   "zh": "垄断作为市场失灵来源关联 1.3.5。"
+  }
+ ],
+ "key_terms": [
+  {
+   "en": "Price taker 价格接受者",
+   "zh": "价格接受者",
+   "def_en": "A firm too small to influence the market price (perfect competition).",
+   "def_zh": "规模小到无法影响市场价格的企业（完全竞争）。"
+  },
+  {
+   "en": "Concentration ratio 集中度",
+   "zh": "集中度",
+   "def_en": "The combined market share of the largest N firms (e.g. CR5).",
+   "def_zh": "最大 N 家企业的合计市场份额（如 CR5）。"
+  },
+  {
+   "en": "Barriers to entry 进入壁垒",
+   "zh": "进入壁垒",
+   "def_en": "Obstacles protecting incumbents: economies of scale, brand loyalty, legal patents, sunk costs.",
+   "def_zh": "保护在位者的障碍：规模经济、品牌忠诚、法律专利、沉没成本。"
+  },
+  {
+   "en": "Sunk costs 沉没成本",
+   "zh": "沉没成本",
+   "def_en": "Costs that cannot be recovered on exit (e.g. advertising); they deter entry and reduce contestability.",
+   "def_zh": "退出时无法收回的成本（如广告费）；抑制进入、降低可竞争性。"
+  },
+  {
+   "en": "Kinked demand curve 折弯需求曲线",
+   "zh": "折弯需求曲线",
+   "def_en": "Oligopoly model: rivals match price cuts but not rises, creating price stickiness.",
+   "def_zh": "寡头模型：对手跟进降价但不跟进涨价，造成价格粘性。"
+  }
+ ],
+ "exam_corner": [
+  {
+   "tier": "MCQ · Section A · 1 mark",
+   "marks": 1,
+   "question": {
+    "en": "In the long run, a perfectly competitive market achieves allocative efficiency because:",
+    "zh": "长期中完全竞争市场实现配置效率是因为："
+   },
+   "answer": {
+    "en": "Price equals marginal cost (P = MC) in long-run equilibrium.",
+    "zh": "长期均衡中价格等于边际成本（P=MC）。"
+   }
+  },
+  {
+   "tier": "Data response · Section B · Explain · 4 marks",
+   "marks": 4,
+   "question": {
+    "en": "Explain why a monopoly may be neither productively nor allocatively efficient.",
+    "zh": "解释为什么垄断可能既无生产效率也无配置效率。"
+   },
+   "answer": {
+    "en": "Productive inefficiency: insulated from competition, the monopolist need not produce at minimum AC — X-inefficiency (slack) (2). Allocative inefficiency: profit maximisation sets P > MC, so price exceeds the value of resources used; output is below the socially optimal level with deadweight loss (3).",
+    "zh": "生产无效率：免受竞争压力，垄断者无需在最低 AC 生产——X 无效率（懈怠）（2 分）。配置无效率：利润最大化使 P>MC，价格超过所用资源的价值；产量低于社会最优并有无谓损失（3 分）。"
+   }
+  },
+  {
+   "tier": "Essay · Discuss · 20 marks",
+   "marks": 20,
+   "question": {
+    "en": "📰 A market is served by only two firms, but entry barriers are low. Discuss whether consumers are harmed by this market structure.",
+    "zh": "📰 某市场仅由两家企业服务，但进入壁垒低。讨论消费者是否因此受损。"
+   },
+   "answer": {
+    "en": "AO level-marked (IAL 20-mark essay; KAA 12 + Evaluation 8): oligopoly + contestability concepts; duopoly with low barriers context; few firms might collude or set high prices (kinked demand); but LOW BARRIERS make the market contestable — hit-and-run entry threat disciplines pricing near cost; consumers keep low prices and choice; depends on sunk costs, brand loyalty, incumbent retaliation, and whether regulation polices collusion; the NUMBER of firms matters less than CONTESTABILITY — with free entry, consumers are largely protected.",
+    "zh": "按 IAL 20 分论文 AO 等级评分（KAA 12 + Evaluation 8）：寡头 + 可竞争性概念；低壁垒双寡头情境；少数企业可能合谋或定高价（折弯需求）；但低壁垒使市场可竞争——打了就跑的进入威胁把价格约束在成本附近；消费者保有低价与选择；取决于沉没成本、品牌忠诚、在位者报复与监管是否打击合谋；企业数量不如可竞争性重要——进入自由时消费者基本受保护。"
+   }
+  }
+ ],
+ "quick_fire": [
+  {
+   "q_en": "What is the condition for allocative efficiency?",
+   "q_zh": "配置效率的条件是什么？",
+   "a_en": "P = MC.",
+   "a_zh": "P = MC。"
+  },
+  {
+   "q_en": "What makes a market contestable?",
+   "q_zh": "什么使市场可竞争？",
+   "a_en": "No sunk costs and no legal barriers — free entry and exit.",
+   "a_zh": "无沉没成本与法律壁垒——进出自由。"
+  },
+  {
+   "q_en": "What is a concentration ratio?",
+   "q_zh": "什么是集中度？",
+   "a_en": "The combined market share of the largest N firms.",
+   "a_zh": "最大 N 家企业的合计市场份额。"
+  }
+ ],
+ "related_questions": [
+  "data/questions/efficiency-3-4-1.json",
+  "data/questions/perfect-competition-3-4-2.json",
+  "data/questions/monopolistic-competition-3-4-3.json",
+  "data/questions/oligopoly-3-4-4.json",
+  "data/questions/monopoly-3-4-5.json",
+  "data/questions/monopsony-3-4-6.json",
+  "data/questions/contestability-3-4-7.json"
+ ],
+ "source": {
+  "textbook": "教材/A LEVEL ECONOMICS STUDENT BOOK 2.pdf",
+  "handout": "1Economics-例题+笔记+讲义 2025/3.4 Market Structures.pdf",
+  "note": "AI 初稿，改写自教材/讲义；上线前须教师审校。"
+ },
+ "status": "draft"
+}

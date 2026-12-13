@@ -1,0 +1,267 @@
+{
+ "id": "4.3.3",
+ "unit": "Unit 4",
+ "paper_code": "WEC14/01",
+ "section_no": "4.3.3",
+ "title": {
+  "en": "Balance of payments, exchange rates and international competitiveness",
+  "zh": "国际收支、汇率与国际竞争力"
+ },
+ "shortest_way": {
+  "en": "The balance of payments tracks a country's dealings with the world; the exchange rate is the price that balances them. A depreciation should boost net exports — but only after the J-curve, and only if the Marshall-Lerner condition holds.",
+  "zh": "国际收支记录一国与世界的往来；汇率是使收支平衡的价格。贬值应能提振净出口——但只在 J 曲线之后，且需满足马歇尔-勒纳条件。"
+ },
+ "spec_checklist": [
+  {
+   "ref": "①",
+   "en": "Balance of payments: current account, capital and financial accounts; causes of deficits/surpluses; measures to reduce imbalances.",
+   "zh": "国际收支：经常账户、资本与金融账户；赤字/盈余成因；减少失衡的措施。"
+  },
+  {
+   "ref": "②",
+   "en": "Exchange rates: fixed, managed and floating systems; factors influencing floating rates; effects of changes (Marshall-Lerner, J-curve).",
+   "zh": "汇率：固定、有管理浮动与自由浮动制度；影响浮动汇率的因素；变化的影响（马歇尔-勒纳、J 曲线）。"
+  },
+  {
+   "ref": "③",
+   "en": "International competitiveness: measures (relative productivity rates, relative unit labour costs, relative export prices), determinants, policies.",
+   "zh": "国际竞争力：度量（单位劳动成本、贸易条件）、决定因素、政策。"
+  }
+ ],
+ "concepts": [
+  {
+   "title": {
+    "en": "The balance of payments",
+    "zh": "国际收支"
+   },
+   "ref": "①",
+   "body_en": "The CURRENT ACCOUNT records trade in goods, trade in services, income flows (interest, profits, dividends) and transfers. The CAPITAL AND FINANCIAL ACCOUNTS record capital flows: FDI, portfolio investment, and official reserves. The accounts balance by construction — a current-account deficit is matched by a capital/financial surplus (borrowing or selling assets). CAUSES of deficits: strong domestic growth sucking in imports, an overvalued currency, low competitiveness, high inflation relative to partners. MEASURES: expenditure-switching (depreciation, protection) and expenditure-reducing (contractionary policy) — both have costs, so evaluate.",
+   "body_zh": "经常账户记录货物贸易、服务贸易、收入流（利息、利润、股息）与转移支付。资本与金融账户记录资本流动：FDI、证券投资与官方储备。账户在构造上平衡——经常账户赤字由资本/金融账户盈余（借贷或出售资产）对应。赤字成因：国内强劲增长吸进进口、币值高估、竞争力低、通胀高于伙伴国。措施：支出转换（贬值、保护）与支出削减（紧缩政策）——两者都有代价，需评估。",
+   "hook": "Current account = goods + services + income + transfers. A deficit MUST be financed — by borrowing or selling assets."
+  },
+  {
+   "title": {
+    "en": "Exchange rates",
+    "zh": "汇率"
+   },
+   "ref": "②",
+   "body_en": "A FLOATING rate is set by demand and supply of the currency: influenced by relative interest rates, relative inflation (PPP), the current account, growth prospects, speculation and capital flight. A FIXED rate is pegged by the central bank buying/selling reserves; MANAGED floating combines market rates with official intervention. A DEPRECIATION (fall in value) makes exports cheaper and imports dearer: the current account improves only if the MARSHALL-LERNER condition holds (|PED exports| + |PED imports| > 1), and with a lag — the J-CURVE (initially the account worsens as prices adjust before volumes respond). Effects also include imported inflation, higher debt-service costs on foreign-currency debt, and FDI inflows/outflows.",
+   "body_zh": "浮动汇率由货币的供求决定：受相对利率、相对通胀（购买力平价）、经常账户、增长前景、投机与资本外逃影响。固定汇率由央行买卖储备钉住；有管理浮动结合市场汇率与官方干预。贬值（币值下降）使出口更便宜、进口更贵：只有满足马歇尔-勒纳条件（出口需求弹性与进口需求弹性的绝对值之和>1）经常账户才改善，且存在时滞——J 曲线（价格先调整而数量反应滞后，账户先恶化）。其他影响：输入型通胀、外币债务的偿债成本上升、FDI 流入/流出变化。",
+   "hook": "Depreciation → X cheaper, M dearer → BoP improves ONLY if |PEDx| + |PEDm| > 1, and AFTER the J-curve dip."
+  },
+  {
+   "title": {
+    "en": "International competitiveness",
+    "zh": "国际竞争力"
+   },
+   "ref": "③",
+   "body_en": "Competitiveness = the ability to sell goods and services in world markets at profitable prices. Official IAL measures: RELATIVE PRODUCTIVITY RATES, RELATIVE UNIT LABOUR COSTS (wage costs per unit of output, adjusted for productivity and compared across countries), and RELATIVE EXPORT PRICES. Note: the terms of trade (export prices ÷ import prices) are a trade-welfare indicator, NOT a competitiveness measure — a rising ToT can coexist with falling competitiveness. DETERMINANTS: productivity, wage growth, exchange rate, infrastructure, innovation, education, regulation and tax. POLICIES to improve it: supply-side measures (training, R&D incentives, competition policy, infrastructure), avoiding an overvalued currency, and cost discipline. Note: low competitiveness is not the same as a cheap currency — competitiveness reflects real productivity, which is why a weaker currency alone rarely sustains it.",
+   "body_zh": "竞争力 = 以可盈利价格在世界市场销售商品与服务的能力。IAL 官方度量：相对生产率、相对单位劳动成本（每单位产出的工资成本，经生产率调整并跨国比较）、相对出口价格。注意：贸易条件（出口价÷进口价）是贸易福利指标，不是竞争力度量——贸易条件上升可与竞争力下降并存。决定因素：生产率、工资增长、汇率、基础设施、创新、教育、监管与税收。改善政策：供给侧措施（培训、研发激励、竞争政策、基础设施）、避免币值高估、成本纪律。注意：低竞争力不等于货币便宜——竞争力反映真实生产率，因此单靠货币走弱难以维持。",
+   "hook": "Competitiveness = productivity ÷ costs. ULC = RELATIVE wage cost per unit of output. ToT ≠ competitiveness. A weaker currency ≠ competitiveness."
+  }
+ ],
+ "key_tables": [
+  {
+   "title": {
+    "en": "Exchange rate systems compared",
+    "zh": "汇率制度对比表"
+   },
+   "headers": [
+    "制度 System",
+    "汇率决定",
+    "优点",
+    "缺点"
+   ],
+   "rows": [
+    [
+     "自由浮动 Floating",
+     "市场供求",
+     "自动调节 BoP、政策自主",
+     "波动、投机、不确定性"
+    ],
+    [
+     "固定 Fixed",
+     "央行钉住",
+     "稳定、抑制通胀",
+     "需大量储备、丧失货币政策自主"
+    ],
+    [
+     "有管理浮动 Managed",
+     "市场+干预",
+     "兼顾稳定与灵活",
+     "干预成本、透明度低"
+    ]
+   ]
+  },
+  {
+   "title": {
+    "en": "Effects of a currency depreciation",
+    "zh": "货币贬值的影响表"
+   },
+   "headers": [
+    "渠道 Channel",
+    "影响 Effect",
+    "条件/时滞"
+   ],
+   "rows": [
+    [
+     "出口 Exports",
+     "更便宜 → 数量↑",
+     "需求弹性>0"
+    ],
+    [
+     "进口 Imports",
+     "更贵 → 数量↓",
+     "需求弹性>0"
+    ],
+    [
+     "经常账户 Current account",
+     "先恶化后改善（J 曲线）",
+     "马歇尔-勒纳条件 |PEDx+PEDm|>1"
+    ],
+    [
+     "通胀 Inflation",
+     "输入型通胀↑",
+     "进口占比大时显著"
+    ],
+    [
+     "外债 Foreign debt",
+     "本币偿债成本↑",
+     "外币债务重的国家"
+    ],
+    [
+     "FDI",
+     "资产变便宜 → 流入↑",
+     "视信心与制度"
+    ]
+   ]
+  }
+ ],
+ "diagram": {
+  "type": "jcurve",
+  "states": [
+   "base"
+  ],
+  "caption": {
+   "en": "The J-curve: after a depreciation the current account worsens first (prices adjust), then improves (volumes respond) if the Marshall-Lerner condition holds.",
+   "zh": "J 曲线：贬值后经常账户先恶化（价格调整）后改善（数量响应），前提是马歇尔-勒纳条件成立。"
+  }
+ },
+ "connections": [
+  {
+   "en": "BoP components feed 2.3.1 macroeconomic performance measures.",
+   "zh": "国际收支构成支撑 2.3.1 宏观表现指标。"
+  },
+  {
+   "en": "Exchange-rate channels transmit monetary policy (2.3.6).",
+   "zh": "汇率渠道传导货币政策（2.3.6）。"
+  },
+  {
+   "en": "Protectionist responses to deficits in 4.3.2.",
+   "zh": "赤字下的保护主义回应见 4.3.2。"
+  },
+  {
+   "en": "Exchange-rate crises hit developing economies hardest (4.3.6).",
+   "zh": "汇率危机对发展中经济体冲击最大（4.3.6）。"
+  }
+ ],
+ "key_terms": [
+  {
+   "en": "Current account 经常账户",
+   "zh": "经常账户",
+   "def_en": "Trade in goods and services plus income flows and transfers.",
+   "def_zh": "货物与服务贸易加收入流与转移支付。"
+  },
+  {
+   "en": "Depreciation 贬值",
+   "zh": "贬值",
+   "def_en": "A fall in a floating currency's external value.",
+   "def_zh": "浮动货币对外价值的下降。"
+  },
+  {
+   "en": "Marshall-Lerner condition 马歇尔-勒纳条件",
+   "zh": "马歇尔-勒纳条件",
+   "def_en": "Depreciation improves the current account only if |PED exports| + |PED imports| > 1.",
+   "def_zh": "只有当出口需求弹性与进口需求弹性绝对值之和>1 时贬值才改善经常账户。"
+  },
+  {
+   "en": "J-curve effect J 曲线效应",
+   "zh": "J 曲线效应",
+   "def_en": "The current account worsens before improving after a depreciation, due to adjustment lags.",
+   "def_zh": "贬值后经常账户因调整时滞先恶化后改善。"
+  },
+  {
+   "en": "Unit labour costs 单位劳动成本",
+   "zh": "单位劳动成本",
+   "def_en": "RELATIVE wage cost per unit of output compared across countries — a core competitiveness measure.",
+   "def_zh": "跨国比较的每单位产出工资成本——竞争力的核心度量。"
+  }
+ ],
+ "exam_corner": [
+  {
+   "tier": "MCQ · Section A · 1 mark",
+   "marks": 1,
+   "question": {
+    "en": "The Marshall-Lerner condition is satisfied when:",
+    "zh": "马歇尔-勒纳条件满足意味着："
+   },
+   "answer": {
+    "en": "The sum of the absolute values of export and import demand elasticities exceeds 1.",
+    "zh": "出口与进口需求弹性绝对值之和大于 1。"
+   }
+  },
+  {
+   "tier": "Data response · Section B · Explain · 4 marks",
+   "marks": 4,
+   "question": {
+    "en": "Explain why a depreciation may initially worsen the current account.",
+    "zh": "解释为什么贬值初期可能使经常账户恶化。"
+   },
+   "answer": {
+    "en": "Import prices rise immediately (price effect) while import volumes and export volumes adjust slowly — contracts, habits and supply chains take time (3). Only later do cheaper exports and dearer imports change quantities, improving the account — the J-curve (2).",
+    "zh": "进口价格立即上升（价格效应），而进出口数量调整缓慢——合同、习惯与供应链需要时间（3 分）。稍后更便宜的出口与更贵的进口才改变数量、改善账户——J 曲线（2 分）。"
+   }
+  },
+  {
+   "tier": "Essay · Discuss · 20 marks",
+   "marks": 20,
+   "question": {
+    "en": "📰 A country is running a large current-account deficit. Discuss the policies available to reduce it.",
+    "zh": "📰 某国经常账户出现巨额赤字。讨论可用的减赤政策。"
+   },
+   "answer": {
+    "en": "AO level-marked (IAL 20-mark essay; KAA 12 + Evaluation 8): deficit = imports + income outflows exceed exports; deficit country context; expenditure-switching — depreciation (works if Marshall-Lerner, J-curve lag, inflation risk), tariffs (retaliation risk, WTO); expenditure-reducing — contractionary fiscal/monetary policy (cuts import demand but also growth and jobs); supply-side — raise productivity and competitiveness (slow but sustainable); deficit may be sustainable if financing productive investment; policies trade off growth vs external balance; a supply-side-led strategy plus a moderate exchange-rate adjustment is usually superior to protection or austerity alone.",
+    "zh": "按 IAL 20 分论文 AO 等级评分（KAA 12 + Evaluation 8）：赤字=进口+收入流出超过出口；赤字国情境；支出转换——贬值（需马歇尔-勒纳条件、J 曲线时滞、通胀风险）、关税（报复风险、WTO）；支出削减——紧缩财政/货币政策（削减进口需求但也牺牲增长与就业）；供给侧——提高生产率与竞争力（慢但可持续）；若赤字为生产性投资融资则可持续；政策在增长与外部平衡间取舍；供给侧主导战略加适度汇率调整通常优于单纯保护或紧缩。"
+   }
+  }
+ ],
+ "quick_fire": [
+  {
+   "q_en": "What is the J-curve?",
+   "q_zh": "什么是 J 曲线？",
+   "a_en": "After depreciation the current account worsens first, then improves as volumes respond.",
+   "a_zh": "贬值后经常账户先恶化，随数量响应后改善。"
+  },
+  {
+   "q_en": "Name the three exchange rate systems.",
+   "q_zh": "说出三种汇率制度。",
+   "a_en": "Floating, fixed, managed floating.",
+   "a_zh": "自由浮动、固定、有管理浮动。"
+  },
+  {
+   "q_en": "What do unit labour costs measure?",
+   "q_zh": "单位劳动成本度量什么？",
+   "a_en": "Wage cost per unit of output — the core competitiveness indicator.",
+   "a_zh": "每单位产出的工资成本——核心竞争力指标。"
+  }
+ ],
+ "related_questions": [
+  "data/questions/balance-of-payments-exchange-rates-international-competitiveness-4-1-7-4-1-8-4-1.json"
+ ],
+ "source": {
+  "textbook": "教材/A LEVEL ECONOMICS STUDENT BOOK 2.pdf",
+  "handout": "1Economics-例题+笔记+讲义 2025/4.1 International Economics.pdf",
+  "note": "AI 初稿，改写自教材/讲义；上线前须教师审校。"
+ },
+ "status": "draft"
+}

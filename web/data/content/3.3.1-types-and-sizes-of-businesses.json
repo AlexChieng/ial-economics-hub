@@ -1,0 +1,262 @@
+{
+ "id": "3.3.1",
+ "unit": "Unit 3",
+ "paper_code": "WEC13/01",
+ "section_no": "3.3.1",
+ "title": {
+  "en": "Types and sizes of businesses",
+  "zh": "企业类型与规模"
+ },
+ "shortest_way": {
+  "en": "From sole trader to PLC, legal form changes risk and finance; size is measured by workers, turnover or capital; growth comes organically or by integration — and bigger isn't always better.",
+  "zh": "从个体经营者到上市公司，法律形式改变风险与融资；规模按员工、营业额或资本衡量；成长靠内生或并购——更大未必更好。"
+ },
+ "spec_checklist": [
+  {
+   "ref": "①",
+   "en": "Types of business organisations: sole trader, partnership, private/public limited companies, co-operatives — ownership, liability, control, finance.",
+   "zh": "企业组织形式：个体经营、合伙、私人/公众有限公司、合作社——所有权、责任、控制、融资。"
+  },
+  {
+   "ref": "②",
+   "en": "Size of businesses: measures (employees, turnover, capital employed); significance of small firms. Size measures per spec: small vs large firms (e.g. SMEs below 500 employees). Size measures per spec: small vs large firms (e.g. SMEs below 500 employees).",
+   "zh": "企业规模：度量（员工、营业额、投入资本）；小企业的意义。 考纲口径：小企业与大型企业（如 SME 低于 500 人）。 考纲口径：小企业与大型企业（如 SME 低于 500 人）。"
+  },
+  {
+   "ref": "③",
+   "en": "Business growth: motives, organic vs external growth, mergers (horizontal, vertical, conglomerate), advantages and disadvantages. Also: demergers, joint ventures, state-owned enterprises, not-for-profit organisations. Also: demergers, joint ventures, state-owned enterprises, not-for-profit organisations.",
+   "zh": "企业成长：动机、内生 vs 外部成长、并购（横向、纵向、混合）、优点与缺点。 另含：拆分（demerger）、合资、国有企业、非营利组织。 另含：拆分（demerger）、合资、国有企业、非营利组织。"
+  }
+ ],
+ "concepts": [
+  {
+   "title": {
+    "en": "Types of business organisation",
+    "zh": "企业组织形式"
+   },
+   "ref": "①",
+   "body_en": "A SOLE TRADER owns and runs the business alone: easy to set up, full control, keep all profits — but unlimited liability and limited finance. PARTNERSHIPS share ownership and skills but partners have unlimited liability (unless LLP). PRIVATE LIMITED COMPANIES (Ltd) have limited liability — shareholders lose only their investment — and can raise finance by selling shares privately, but shares cannot be sold to the public. PUBLIC LIMITED COMPANIES (PLC) sell shares on the stock exchange: access to vast capital, but face regulation, disclosure, and the DIVORCE OF OWNERSHIP FROM CONTROL (managers may not maximise owners' interests — the principal-agent problem). Co-operatives are owned by workers or consumers.",
+   "body_zh": "个体经营者独自拥有并经营：设立简单、完全控制、独享利润——但无限责任、融资有限。合伙企业共享所有权与技能，但合伙人承担无限责任（LLP 除外）。私人有限公司（Ltd）承担有限责任——股东最多损失出资——并可私下售股融资，但股份不能向公众发售。公众有限公司（PLC）在证交所售股：可获得巨额资本，但面临监管、信息披露，以及所有权与控制权分离（经理人未必最大化股东利益——委托-代理问题）。合作社由工人或消费者共同拥有。",
+   "hook": "Limited liability = shareholders lose only their stake. PLC = stock market capital + divorce of ownership and control."
+  },
+  {
+   "title": {
+    "en": "Business growth and mergers",
+    "zh": "企业成长与并购"
+   },
+   "ref": "③",
+   "body_en": "MOTIVES for growth: higher profits, economies of scale, market power, diversification (spreading risk), managerial empire-building. ORGANIC (internal) growth expands capacity — slower but controllable and financeable from retained profits. EXTERNAL growth happens through MERGERS and takeovers: HORIZONTAL (same industry, same stage — e.g. two banks: gains market share, may reduce competition), VERTICAL (different stages of production — backward to suppliers or forward to distribution: secures supply, cuts costs), CONGLOMERATE (unrelated industries: diversifies risk). Growth can bring diseconomies of scale, culture clashes, and regulatory scrutiny.",
+   "body_zh": "成长动机：更高利润、规模经济、市场势力、多元化（分散风险）、管理者扩张帝国。内生（内部）成长扩张产能——较慢但可控、可用留存利润融资。外部成长通过并购实现：横向（同行业同阶段——如两家银行：获取市场份额、可能削弱竞争）、纵向（不同生产阶段——向后整合供应商或向前整合分销：保障供给、降低成本）、混合（无关行业：分散风险）。成长也可能带来规模不经济、文化冲突与监管审查。",
+   "hook": "HORIZONTAL = same stage (market share). VERTICAL = supply chain. CONGLOMERATE = diversification."
+  }
+ ],
+ "key_tables": [
+  {
+   "title": {
+    "en": "Business types compared",
+    "zh": "企业组织形式对比表"
+   },
+   "headers": [
+    "形式 Type",
+    "责任 Liability",
+    "融资 Finance",
+    "控制 Control",
+    "优缺点要点"
+   ],
+   "rows": [
+    [
+     "个体经营 Sole trader",
+     "无限",
+     "自筹/贷款",
+     "完全自主",
+     "灵活但风险大、融资难"
+    ],
+    [
+     "合伙 Partnership",
+     "无限（LLP 有限）",
+     "合伙人集资",
+     "共管",
+     "技能互补但易冲突"
+    ],
+    [
+     "私人有限公司 Ltd",
+     "有限",
+     "私募股份",
+     "股东+董事",
+     "融资较好但股份不可公开转让"
+    ],
+    [
+     "公众有限公司 PLC",
+     "有限",
+     "公开上市",
+     "所有权与控制分离",
+     "资本雄厚但监管与代理问题"
+    ],
+    [
+     "合作社 Co-operative",
+     "有限",
+     "成员出资",
+     "一人一票",
+     "民主但决策慢"
+    ]
+   ]
+  },
+  {
+   "title": {
+    "en": "Types of merger",
+    "zh": "并购类型表"
+   },
+   "headers": [
+    "类型 Type",
+    "定义 Definition",
+    "优点 Pros",
+    "缺点 Cons"
+   ],
+   "rows": [
+    [
+     "横向 Horizontal",
+     "同行业同阶段合并",
+     "市场份额↑、规模经济",
+     "竞争↓、监管审查"
+    ],
+    [
+     "纵向 Vertical",
+     "供应链上下游整合",
+     "供给保障、成本↓",
+     "管理复杂、专注度↓"
+    ],
+    [
+     "混合 Conglomerate",
+     "无关行业合并",
+     "风险分散",
+     "协同少、管理跨度大"
+    ]
+   ]
+  }
+ ],
+ "diagram": {
+  "type": "growth",
+  "states": [
+   "organic",
+   "merger"
+  ],
+  "caption": {
+   "en": "Organic growth shifts the firm's capacity out gradually; a merger jumps it instantly.",
+   "zh": "内生成长使产能逐步外移；并购使其瞬间跃升。"
+  }
+ },
+ "connections": [
+  {
+   "en": "Economies of scale from growth → 3.3.2 cost curves.",
+   "zh": "成长带来的规模经济 → 3.3.2 成本曲线。"
+  },
+  {
+   "en": "Horizontal mergers and concentration → 3.3.3 market structures, 3.3.5 merger control.",
+   "zh": "横向并购与集中度 → 3.3.3 市场结构、3.3.5 并购控制。"
+  },
+  {
+   "en": "The principal-agent problem reappears in 3.3.3 (X-inefficiency) and the financial-sector content in 4.3.5.",
+   "zh": "委托-代理问题重现于 3.3.3（X 无效率）与 4.3.5 金融部门内容。"
+  }
+ ],
+ "key_terms": [
+  {
+   "en": "Limited liability 有限责任",
+   "zh": "有限责任",
+   "def_en": "Shareholders' losses are limited to the value of their investment.",
+   "def_zh": "股东损失以其出资额为限。"
+  },
+  {
+   "en": "Organic growth 内生成长",
+   "zh": "内生成长",
+   "def_en": "Internal expansion of a firm's own capacity.",
+   "def_zh": "企业自身产能的内部扩张。"
+  },
+  {
+   "en": "Horizontal merger 横向并购",
+   "zh": "横向并购",
+   "def_en": "Merger between firms in the same industry and stage of production.",
+   "def_zh": "同行业同生产阶段企业之间的合并。"
+  },
+  {
+   "en": "Vertical integration 纵向整合",
+   "zh": "纵向整合",
+   "def_en": "Merger between firms at different stages of the supply chain.",
+   "def_zh": "供应链不同阶段企业之间的合并。"
+  },
+  {
+   "en": "Principal-agent problem 委托-代理问题",
+   "zh": "委托-代理问题",
+   "def_en": "Managers (agents) may pursue their own interests rather than shareholders' (principals).",
+   "def_zh": "经理人（代理人）可能追求自身利益而非股东（委托人）利益。"
+  }
+ ],
+ "exam_corner": [
+  {
+   "tier": "MCQ · Section A · 1 mark",
+   "marks": 1,
+   "question": {
+    "en": "A car manufacturer merges with a tyre producer. This is an example of:",
+    "zh": "汽车制造商与轮胎生产商合并。这是哪种并购？"
+   },
+   "answer": {
+    "en": "Vertical integration (backward) — merging with a supplier at an earlier stage of production.",
+    "zh": "纵向整合（向后）——与上游供应商合并。"
+   }
+  },
+  {
+   "tier": "Data response · Section B · Explain · 4 marks",
+   "marks": 4,
+   "question": {
+    "en": "Explain two advantages of a public limited company over a sole trader.",
+    "zh": "解释公众有限公司相对个体经营者的两个优势。"
+   },
+   "answer": {
+    "en": "① Limited liability: shareholders risk only their investment, encouraging capital raising; ② Access to finance: shares sold on the stock exchange raise far larger funds for expansion (two developed points ×2 + 1 structure).",
+    "zh": "① 有限责任：股东只冒出资风险，鼓励筹资；② 融资渠道：证交所售股可筹集远大于个体经营的扩张资金（两个展开要点各 2 分）。"
+   }
+  },
+  {
+   "tier": "Essay · Discuss · 20 marks",
+   "marks": 20,
+   "question": {
+    "en": "📰 A large supermarket chain proposes a horizontal merger with a rival. Discuss the likely effects on consumers.",
+    "zh": "📰 某大型连锁超市提议与竞争对手横向合并。讨论对消费者的可能影响。"
+   },
+   "answer": {
+    "en": "AO level-marked (IAL 20-mark essay; KAA 12 + Evaluation 8): horizontal merger = same market, same stage; supermarkets context; economies of scale → lower costs and possibly lower prices; but market concentration rises → less competition, potential price rises, less choice and lower quality/service; outcome depends on remaining competition, entry barriers, and whether the competition authority blocks/imposes remedies; consumers may gain from efficiency or lose from market power — the CMA's assessment is decisive.",
+    "zh": "按 IAL 20 分论文 AO 等级评分（KAA 12 + Evaluation 8）：横向合并 = 同一市场同一阶段；超市情境；规模经济 → 成本下降、价格可能下降；但市场集中度上升 → 竞争减少、潜在涨价、选择与质量/服务下降；结果取决于剩余竞争、进入壁垒、以及竞争监管机构是否阻止或附加补救措施；消费者可能因效率受益或因市场势力受损——CMA 的评估是关键。"
+   }
+  }
+ ],
+ "quick_fire": [
+  {
+   "q_en": "What is the key advantage of limited liability?",
+   "q_zh": "有限责任的关键优势是什么？",
+   "a_en": "Shareholders risk only their investment, making it easier to raise capital.",
+   "a_zh": "股东只冒出资风险，筹资更容易。"
+  },
+  {
+   "q_en": "Name the three merger types.",
+   "q_zh": "说出三种并购类型。",
+   "a_en": "Horizontal, vertical, conglomerate.",
+   "a_zh": "横向、纵向、混合。"
+  },
+  {
+   "q_en": "What is the divorce of ownership and control?",
+   "q_zh": "什么是所有权与控制权分离？",
+   "a_en": "In PLCs, managers control the firm while shareholders own it — interests may diverge.",
+   "a_zh": "上市公司中经理人控制、股东拥有——利益可能背离。"
+  }
+ ],
+ "related_questions": [
+  "data/questions/business-growth-3-1-1-3-1-2-3-3-3.json",
+  "data/questions/business-objectives-3-2-1.json"
+ ],
+ "source": {
+  "textbook": "教材/A LEVEL ECONOMICS STUDENT BOOK 2.pdf",
+  "handout": "1Economics-例题+笔记+讲义 2025/3.1 Business Growth.pdf",
+  "note": "AI 初稿，改写自教材/讲义；上线前须教师审校。"
+ },
+ "status": "draft"
+}

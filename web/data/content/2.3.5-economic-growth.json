@@ -1,0 +1,255 @@
+{
+ "id": "2.3.5",
+ "unit": "Unit 2",
+ "paper_code": "WEC12/01",
+ "section_no": "2.3.5",
+ "title": {
+  "en": "Economic growth",
+  "zh": "经济增长"
+ },
+ "shortest_way": {
+  "en": "Growth is a rising production frontier. Actual growth uses idle resources; potential growth moves the frontier itself — and output gaps measure how far reality is from capacity.",
+  "zh": "增长是生产边界的扩张。实际增长使用闲置资源；潜在增长移动边界本身——产出缺口度量现实与产能的距离。"
+ },
+ "spec_checklist": [
+  {
+   "ref": "①",
+   "en": "Causes of growth: actual (demand-side, spare capacity) vs potential (quantity/quality of factors, technology).",
+   "zh": "增长原因：实际（需求侧、闲置产能）vs 潜在（要素数量/质量、技术）。"
+  },
+  {
+   "ref": "②",
+   "en": "Benefits of growth: living standards, employment, tax revenue, confidence.",
+   "zh": "增长的收益：生活水平、就业、税收、信心。"
+  },
+  {
+   "ref": "③",
+   "en": "Costs of growth: inflation, environmental damage, inequality, structural change, balance of payments strain.",
+   "zh": "增长的代价：通胀、环境破坏、不平等、结构变化、国际收支压力。"
+  },
+  {
+   "ref": "④",
+   "en": "Output gaps: positive/negative gaps, the output gap diagram, link to inflation and unemployment.",
+   "zh": "产出缺口：正/负缺口、缺口图示、与通胀和失业的联系。"
+  }
+ ],
+ "concepts": [
+  {
+   "title": {
+    "en": "Actual vs potential growth",
+    "zh": "实际增长与潜在增长"
+   },
+   "ref": "①",
+   "body_en": "ACTUAL growth = the observed rise in real GDP, driven in the short run by demand: rising C, I, G or X−M uses up spare capacity (AD moves right along a Keynesian AS). POTENTIAL growth = the rise in the economy's CAPACITY — LRAS shifting right through more capital, a larger or better-trained workforce, new technology and productivity gains. Actual growth above potential growth is unsustainable (inflationary); the aim of supply-side policy is to raise potential growth itself.",
+   "body_zh": "实际增长 = 实际 GDP 的观察到的上升，短期由需求驱动：C、I、G 或 X−M 上升使用闲置产能（AD 沿凯恩斯 AS 右移）。潜在增长 = 经济产能的上升——LRAS 右移，源于更多资本、更多或更优劳动力、新技术与生产率提升。实际增长超过潜在增长不可持续（通胀）；供给侧政策的目标正是提高潜在增长本身。",
+   "hook": "Actual growth = using capacity (demand). Potential growth = building capacity (supply)."
+  },
+  {
+   "title": {
+    "en": "Benefits and costs of growth",
+    "zh": "增长的收益与代价"
+   },
+   "ref": "②③",
+   "body_en": "BENEFITS: higher real incomes and living standards; more jobs (lower cyclical unemployment); higher tax revenues funding public services without higher rates; business confidence and investment; international prestige. COSTS: demand-pull inflation if growth outruns capacity; environmental degradation (resource depletion, pollution, climate change) unless growth is sustainable; widening inequality if gains concentrate at the top; structural unemployment as industries decline; balance-of-payments strain from rising import demand; and opportunity costs — time sacrificed for output (leisure, family). Sustainable growth means meeting today's needs without compromising future generations.",
+   "body_zh": "收益：实际收入与生活水平提高；就业增加（周期性失业下降）；税收增加使公共服务在税率不升的情况下得以融资；商业信心与投资；国际声望。代价：增长快于产能 → 需求拉动型通胀；环境退化（资源耗竭、污染、气候变化）——除非增长是可持续的；收益集中于顶层 → 不平等扩大；产业衰落 → 结构性失业；进口需求上升 → 国际收支压力；机会成本——为产出牺牲时间（闲暇、家庭）。可持续增长 = 满足当代需求而不损害后代。",
+   "hook": "Growth is not free: inflation, environment, inequality, BoP strain. Evaluate BOTH sides."
+  },
+  {
+   "title": {
+    "en": "Output gaps",
+    "zh": "产出缺口"
+   },
+   "ref": "④",
+   "body_en": "The output gap = actual output − potential (trend) output. A NEGATIVE gap means the economy operates below capacity: unemployment above the natural rate, downward pressure on inflation, spare capacity. A POSITIVE gap means demand exceeds capacity: overheating, demand-pull inflation, labour shortages. The gap is shown on a diagram with actual GDP fluctuating around a rising trend line of potential output. Policy: close a negative gap with demand stimulus; close a positive gap with contraction; in both cases the gap signals the stance policy should take.",
+   "body_zh": "产出缺口 = 实际产出 − 潜在（趋势）产出。负缺口：经济在产能之下运行——失业高于自然率、通胀承压、产能闲置。正缺口：需求超过产能——经济过热、需求拉动型通胀、劳动力短缺。图示中实际 GDP 围绕潜在产出的上升趋势线波动。政策：负缺口用需求刺激弥合；正缺口用紧缩弥合；缺口指示政策应有的立场。",
+   "hook": "NEGATIVE gap = spare capacity, unemployment. POSITIVE gap = overheating, inflation."
+  }
+ ],
+ "key_tables": [
+  {
+   "title": {
+    "en": "Benefits vs costs of economic growth",
+    "zh": "经济增长收益与代价对照表"
+   },
+   "headers": [
+    "收益 Benefits",
+    "代价 Costs"
+   ],
+   "rows": [
+    [
+     "实际收入与生活水平上升",
+     "需求拉动型通胀（增长超产能）"
+    ],
+    [
+     "就业增加、周期性失业下降",
+     "环境退化与资源耗竭"
+    ],
+    [
+     "税收增加 → 公共服务改善",
+     "不平等扩大"
+    ],
+    [
+     "信心与投资上升",
+     "结构性失业（衰落行业）"
+    ],
+    [
+     "国际地位与减贫能力",
+     "国际收支压力 + 闲暇牺牲"
+    ]
+   ]
+  },
+  {
+   "title": {
+    "en": "Output gaps and policy stance",
+    "zh": "产出缺口与政策立场表"
+   },
+   "headers": [
+    "状态 State",
+    "缺口 Gap",
+    "特征 Signs",
+    "政策 Stance"
+   ],
+   "rows": [
+    [
+     "衰退 Recession",
+     "负缺口 Negative",
+     "失业高、通胀低、产能闲置",
+     "扩张：降息/增支/减税"
+    ],
+    [
+     "正常 Normal",
+     "≈ 0",
+     "均衡增长",
+     "中性"
+    ],
+    [
+     "过热 Overheating",
+     "正缺口 Positive",
+     "通胀升、劳动力短缺",
+     "紧缩：加息/减支"
+    ]
+   ]
+  }
+ ],
+ "diagram": {
+  "type": "output-gap",
+  "states": [
+   "base"
+  ],
+  "caption": {
+   "en": "Actual GDP fluctuates around the rising trend of potential output; the vertical distance is the output gap.",
+   "zh": "实际 GDP 围绕潜在产出的上升趋势线波动；垂直距离即产出缺口。"
+  }
+ },
+ "connections": [
+  {
+   "en": "Potential growth = LRAS shifting right (2.3.3); the supply-side agenda of 2.3.6.",
+   "zh": "潜在增长 = LRAS 右移（2.3.3）；即 2.3.6 的供给侧议程。"
+  },
+  {
+   "en": "PPF shifts out (1.3.1) is the micro mirror of potential growth.",
+   "zh": "PPF 外移（1.3.1）是潜在增长的微观镜像。"
+  },
+  {
+   "en": "Growth benefits/costs underpin 2.3.6 objective conflicts (growth vs inflation vs environment).",
+   "zh": "增长收益/代价支撑 2.3.6 目标冲突（增长 vs 通胀 vs 环境）。"
+  },
+  {
+   "en": "Development (4.3.6) adds distribution and sustainability to growth.",
+   "zh": "发展（4.3.6）在增长之上加入分配与可持续性。"
+  }
+ ],
+ "key_terms": [
+  {
+   "en": "Actual growth 实际增长",
+   "zh": "实际增长",
+   "def_en": "The observed rise in real GDP using spare capacity.",
+   "def_zh": "使用闲置产能带来的实际 GDP 上升。"
+  },
+  {
+   "en": "Potential growth 潜在增长",
+   "zh": "潜在增长",
+   "def_en": "The rise in productive capacity (LRAS) from resources and technology.",
+   "def_zh": "资源与技术带来的产能（LRAS）上升。"
+  },
+  {
+   "en": "Output gap 产出缺口",
+   "zh": "产出缺口",
+   "def_en": "Actual output minus potential output; positive = overheating, negative = spare capacity.",
+   "def_zh": "实际产出减潜在产出；正=过热，负=产能闲置。"
+  },
+  {
+   "en": "Sustainable growth 可持续增长",
+   "zh": "可持续增长",
+   "def_en": "Growth meeting present needs without damaging future generations' prospects.",
+   "def_zh": "满足当代需求且不损害后代前景的增长。"
+  }
+ ],
+ "exam_corner": [
+  {
+   "tier": "MCQ · Section A · 1 mark",
+   "marks": 1,
+   "question": {
+    "en": "Which policy is most likely to increase POTENTIAL growth?",
+    "zh": "哪项政策最可能提高潜在增长？"
+   },
+   "answer": {
+    "en": "Investment in education and training — raising the quality of labour shifts LRAS right.",
+    "zh": "教育培训投资——提高劳动力质量使 LRAS 右移。"
+   }
+  },
+  {
+   "tier": "SAQ · Explain · 4 marks",
+   "marks": 4,
+   "question": {
+    "en": "Explain the difference between a negative and a positive output gap.",
+    "zh": "解释负产出缺口与正产出缺口的区别。"
+   },
+   "answer": {
+    "en": "A negative gap: actual output below potential — spare capacity, unemployment above the natural rate, weak inflation (2). A positive gap: actual output above potential — overheating, demand-pull inflation, labour shortages (2). Diagram: actual GDP below/above the trend line (1).",
+    "zh": "负缺口：实际产出低于潜在——产能闲置、失业高于自然率、通胀疲弱（2 分）。正缺口：实际产出高于潜在——过热、需求拉动型通胀、劳动力短缺（2 分）。图示：实际 GDP 位于趋势线之下/之上（1 分）。"
+   }
+  },
+  {
+   "tier": "Essay · Discuss · 20 marks",
+   "marks": 20,
+   "question": {
+    "en": "📰 An economy has grown rapidly for a decade but faces rising pollution and inequality. Discuss whether the benefits of economic growth outweigh the costs.",
+    "zh": "📰 某经济体高速增长十年，但污染与不平等加剧。讨论经济增长的收益是否大于代价。"
+   },
+   "answer": {
+    "en": "AO level-marked (IAL 20-mark essay): define growth; decade of rapid growth context; benefits — incomes, jobs, tax revenue, poverty reduction; costs — pollution (negative externality), inequality, resource depletion, inflation risk; depends on the TYPE of growth (sustainable vs resource-intensive), distribution of gains, and policy responses (green taxes, redistribution); growth raises welfare only if it is sustainable and inclusive — quality of growth matters as much as quantity.",
+    "zh": "按 IAL 20 分论文 AO 等级评分：定义增长；十年高增长情境；收益——收入、就业、税收、减贫；代价——污染（负外部性）、不平等、资源耗竭、通胀风险；取决于增长类型（可持续 vs 资源密集）、收益分配与政策响应（绿色税收、再分配）；只有可持续且包容的增长才提高福利——增长质量与数量同样重要。"
+   }
+  }
+ ],
+ "quick_fire": [
+  {
+   "q_en": "What is the difference between actual and potential growth?",
+   "q_zh": "实际增长与潜在增长的区别？",
+   "a_en": "Actual uses spare capacity (demand-side); potential expands capacity (supply-side).",
+   "a_zh": "实际增长使用闲置产能（需求侧）；潜在增长扩张产能（供给侧）。"
+  },
+  {
+   "q_en": "Name two costs of economic growth.",
+   "q_zh": "说出经济增长的两个代价。",
+   "a_en": "Inflation, environmental damage, inequality, BoP strain.",
+   "a_zh": "通胀、环境破坏、不平等、国际收支压力。"
+  },
+  {
+   "q_en": "What does a negative output gap imply for policy?",
+   "q_zh": "负产出缺口意味着什么政策？",
+   "a_en": "Spare capacity — expansionary demand policy is appropriate.",
+   "a_zh": "产能闲置——适合扩张性需求政策。"
+  }
+ ],
+ "related_questions": [
+  "data/questions/economic-growth-2-1-1-2-5.json"
+ ],
+ "source": {
+  "textbook": "教材/AS ECONOMICS STUDENT BOOK 1.pdf",
+  "handout": "1Economics-例题+笔记+讲义 2025/2.5 Economic Growth.pdf",
+  "note": "AI 初稿，改写自教材/讲义；上线前须教师审校。"
+ },
+ "status": "draft"
+}

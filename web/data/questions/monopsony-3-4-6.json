@@ -1,0 +1,140 @@
+{
+ "que_pdf": "Monopsony-3.4.6.pdf",
+ "section": "3.3.3",
+ "topic": "Monopsony",
+ "count": 8,
+ "questions": [
+  {
+   "question_no": 1,
+   "paper_section": "A",
+   "stem": "1 In August 2009 the Competition Commission published a Groceries Supply Code of Practice. Large supermarket chains were paying very low prices to some suppliers. Which type of market power does this suggest the large supermarket chains have? (1) A M",
+   "parts": [
+    {
+     "letter": "",
+     "text": "1 In August 2009 the Competition Commission published a Groceries Supply Code of Practice. Large supermarket chains were paying very low prices to some suppliers. Which type of market power does this suggest the large supermarket chains have? (1) A M",
+     "marks": null
+    }
+   ],
+   "marks_total": 4,
+   "years": [
+    2009
+   ],
+   "year_label": "2009"
+  },
+  {
+   "question_no": 2,
+   "paper_section": "B",
+   "stem": "Question 2 Supermarket price war, food waste and possible mergers Figure 1: Market shares by total revenue in the UK supermarket sector, 2010 and 2015 2010 Lidl Aldi 2.2% 2.8% Waitrose 4.1% Co-op 7.1% Morrisons 11.6% 2015 Others 7.7% Tesco 30.8% Asda",
+   "parts": [
+    {
+     "letter": "",
+     "text": "Question 2 Supermarket price war, food waste and possible mergers Figure 1: Market shares by total revenue in the UK supermarket sector, 2010 and 2015 2010 Lidl Aldi 2.2% 2.8% Waitrose 4.1% Co-op 7.1% Morrisons 11.6% 2015 Others 7.7% Tesco 30.8% Asda",
+     "marks": null
+    }
+   ],
+   "marks_total": 12,
+   "years": [
+    2010,
+    2015
+   ],
+   "year_label": "2010、2015"
+  },
+  {
+   "question_no": 3,
+   "paper_section": "B",
+   "stem": "3 Bananas Figure 1 Fruit importers’ profit margins, % 20 15 % Fyffes Chiquita 10 5 0 2004 06 08 10 12 13 Figure 2 Global market share of banana distributors (excluding supermarkets) Others 25% Dole 26% Noboa 5% Fyffes 7% Del Monte 15% Chiquita 22% (S",
+   "parts": [
+    {
+     "letter": "",
+     "text": "3 Bananas Figure 1 Fruit importers’ profit margins, % 20 15 % Fyffes Chiquita 10 5 0 2004 06 08 10 12 13 Figure 2 Global market share of banana distributors (excluding supermarkets) Others 25% Dole 26% Noboa 5% Fyffes 7% Del Monte 15% Chiquita 22% (S",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [
+    2004
+   ],
+   "year_label": "2004"
+  },
+  {
+   "question_no": 4,
+   "paper_section": "B",
+   "stem": "4 Egg farming, egg distribution, food manufacturing and supermarkets Extract 1 A letter from a chicken farmer Our problems started four years ago when the big egg packaging and distribution firms merged, purchasing nearly 70% of the eggs produced. I ",
+   "parts": [
+    {
+     "letter": "",
+     "text": "4 Egg farming, egg distribution, food manufacturing and supermarkets Extract 1 A letter from a chicken farmer Our problems started four years ago when the big egg packaging and distribution firms merged, purchasing nearly 70% of the eggs produced. I ",
+     "marks": null
+    }
+   ],
+   "marks_total": 4,
+   "years": [
+    2011
+   ],
+   "year_label": "2011"
+  },
+  {
+   "question_no": 7,
+   "paper_section": "B",
+   "stem": "7 Extract 1 Supermarket pricing makes merger of Chiquita and Fyffes necessary Bananas have become the biggest fruit on the planet in terms of production volume, as consumers eat ever more of them. Global banana production has doubled since 1990 to 10",
+   "parts": [
+    {
+     "letter": "",
+     "text": "7 Extract 1 Supermarket pricing makes merger of Chiquita and Fyffes necessary Bananas have become the biggest fruit on the planet in terms of production volume, as consumers eat ever more of them. Global banana production has doubled since 1990 to 10",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [
+    2004,
+    2012
+   ],
+   "year_label": "2004、2012"
+  },
+  {
+   "question_no": 9,
+   "paper_section": "B",
+   "stem": "9 (b) Evaluate the likely effects of supermarkets’ monopsony power on banana distributors. (8) 10 (Total for Question 3 = 12 marks) 11",
+   "parts": [
+    {
+     "letter": "(b)",
+     "text": "9 (b) Evaluate the likely effects of supermarkets’ monopsony power on banana distributors. (8) 10 (Total for Question 3 = 12 marks) 11",
+     "marks": 8
+    }
+   ],
+   "marks_total": 8,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 24,
+   "paper_section": "B",
+   "stem": "24 END OF SECTION C 25 (Total for Question 6 = 25 marks)",
+   "parts": [
+    {
+     "letter": "",
+     "text": "24 END OF SECTION C 25 (Total for Question 6 = 25 marks)",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 35,
+   "paper_section": "B",
+   "stem": "35 (a) With reference to Extract 1, explain one condition necessary for the existence of monopsony power. (4)",
+   "parts": [
+    {
+     "letter": "(a)",
+     "text": "35 (a) With reference to Extract 1, explain one condition necessary for the existence of monopsony power. (4)",
+     "marks": 4
+    }
+   ],
+   "marks_total": 4,
+   "years": [],
+   "year_label": null
+  }
+ ]
+}

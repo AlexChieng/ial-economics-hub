@@ -1,0 +1,650 @@
+{
+ "que_pdf": "Externalities-1.3.2-.pdf",
+ "section": "1.3.5",
+ "topic": "Externalities",
+ "count": 37,
+ "questions": [
+  {
+   "question_no": 1,
+   "paper_section": "A",
+   "stem": "1 (a) Define the term ‘external benefits’. (1) Diagram A shows the market for nursery school places. Diagram A Costs/ benefit £ MPC=MSC V R P1 Pe T MSB S MPB 0 Qe Q1 Quantity of nursery school places (b) Which one of the following measures could a go",
+   "parts": [
+    {
+     "letter": "(b)",
+     "text": "y school places. Diagram A Costs/ benefit £ MPC=MSC V R P1 Pe T MSB S MPB 0 Qe Q1 Quantity of nursery school places (b) Which one of the following measures could a government introduce to achieve the social optimum consumption of nursery school places? It could intr",
+     "marks": null
+    },
+    {
+     "letter": "(c)",
+     "text": "oduce a: (1) A maximum price of 0P1 per unit B subsidy of RS per unit C tax of VT per unit D minimum price of 0P1 per unit (c) Annotate on Diagram A the welfare gain area and the new social optimum output resulting from successful government intervention in the market for nursery places. (2) (Total for Question 1 = 4 marks) 1",
+     "marks": 1
+    }
+   ],
+   "marks_total": 4,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 2,
+   "paper_section": "A",
+   "stem": "2 The external benefits of higher education include increased tax revenue, faster economic growth, greater innovation and labour market flexibility. (Source adapted from: https://www.timeshighereducation.com/news/higher-education-itsgood-for-you-and-",
+   "parts": [
+    {
+     "letter": "(a)",
+     "text": "ey-answer) (a) Draw an externalities diagram to show the likely impact of the consumption of higher educa",
+     "marks": null
+    },
+    {
+     "letter": "(b)",
+     "text": "tion. (4) (b) On average, in the UK, a working-age graduate earns approximately £10 000 more per year than a non-graduate. (Source adapted from: https://assets.publishing.service.gov.uk/government/uploads/ system/uploads/attachment_data/file/701720/GLMS_2017.pdf ) This suggests a university degree provides a substantial (1) A external benefit B external cost C private benefit D social cost (Total for Question 2 = 5 marks) 2",
+     "marks": 4
+    }
+   ],
+   "marks_total": 5,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 3,
+   "paper_section": "A",
+   "stem": "3 Costs, benefits (£ MPC = MSC M T P1 Pe Z MSB R 0 Qe Q1 MPB Q2 Number of bus journeys The diagram shows the market for bus travel in which the current equilibrium quantity is Qe and price Pe. At this number of bus journeys there is (1) A government ",
+   "parts": [
+    {
+     "letter": "",
+     "text": "3 Costs, benefits (£ MPC = MSC M T P1 Pe Z MSB R 0 Qe Q1 MPB Q2 Number of bus journeys The diagram shows the market for bus travel in which the current equilibrium quantity is Qe and price Pe. At this number of bus journeys there is (1) A government ",
+     "marks": null
+    }
+   ],
+   "marks_total": 4,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 4,
+   "paper_section": "A",
+   "stem": "4 Costs/ benefit Marginal Private Cost = Marginal Social Cost P3 P2 M N Pe T Z Marginal Social Benefi G 0 Qe Q2 Marginal Private Benefi Quantity of vaccinations The diagram shows the market for vaccinations. Assume there are no external costs. Which ",
+   "parts": [
+    {
+     "letter": "",
+     "text": "4 Costs/ benefit Marginal Private Cost = Marginal Social Cost P3 P2 M N Pe T Z Marginal Social Benefi G 0 Qe Q2 Marginal Private Benefi Quantity of vaccinations The diagram shows the market for vaccinations. Assume there are no external costs. Which ",
+     "marks": null
+    }
+   ],
+   "marks_total": 4,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 6,
+   "paper_section": "A",
+   "stem": "6 Market for vaccinations Price per vaccination (£) MPC = MSC V R P1 T Pe MSB MPB W 0 X Y Z Quantity of vaccinations (millions) The diagram shows a free market for vaccinations in which the current equilibrium level of output is X and price Pe. At th",
+   "parts": [
+    {
+     "letter": "",
+     "text": "6 Market for vaccinations Price per vaccination (£) MPC = MSC V R P1 T Pe MSB MPB W 0 X Y Z Quantity of vaccinations (millions) The diagram shows a free market for vaccinations in which the current equilibrium level of output is X and price Pe. At th",
+     "marks": null
+    }
+   ],
+   "marks_total": 4,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 7,
+   "paper_section": "A",
+   "stem": "7 Price per unit £ Marginal social cost = Marginal private cost Z P1 Y W Pe X Marginal social benefi T Marginal private benefi 0 Qe Q1 Quantity of vaccinations The diagram shows the market for vaccinations. Assume there are no external costs. Which o",
+   "parts": [
+    {
+     "letter": "",
+     "text": "7 Price per unit £ Marginal social cost = Marginal private cost Z P1 Y W Pe X Marginal social benefi T Marginal private benefi 0 Qe Q1 Quantity of vaccinations The diagram shows the market for vaccinations. Assume there are no external costs. Which o",
+     "marks": null
+    }
+   ],
+   "marks_total": 4,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 8,
+   "paper_section": "A",
+   "stem": "8 Market for university education Price of university education £ Marginal Private Cost = Marginal Social Cost Z P1 W Pe X Y Marginal Social Benefit V Marginal Private Benefit 0 Qe Q1 Quantity of university education The diagram shows the market for ",
+   "parts": [
+    {
+     "letter": "",
+     "text": "8 Market for university education Price of university education £ Marginal Private Cost = Marginal Social Cost Z P1 W Pe X Y Marginal Social Benefit V Marginal Private Benefit 0 Qe Q1 Quantity of university education The diagram shows the market for ",
+     "marks": null
+    }
+   ],
+   "marks_total": 4,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 12,
+   "paper_section": "A",
+   "stem": "12 SECTION B Read all the figures and extracts before answering the questions. Write your answers in the spaces provided.",
+   "parts": [
+    {
+     "letter": "",
+     "text": "12 SECTION B Read all the figures and extracts before answering the questions. Write your answers in the spaces provided.",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 1,
+   "paper_section": "B",
+   "stem": "1 MIT US",
+   "parts": [
+    {
+     "letter": "",
+     "text": "1 MIT US",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 2,
+   "paper_section": "B",
+   "stem": "2 Adults for 7 Nights from Monday 25 May 2020",
+   "parts": [
+    {
+     "letter": "(b)",
+     "text": "2 (b) 86 (Total for Question 22 = 16 marks) 87 78",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [
+    2002,
+    2007,
+    2020
+   ],
+   "year_label": "2002–2020"
+  },
+  {
+   "question_no": 3,
+   "paper_section": "B",
+   "stem": "3 Oxford UK",
+   "parts": [
+    {
+     "letter": "",
+     "text": "3 Oxford UK",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 4,
+   "paper_section": "B",
+   "stem": "4 Stanford US 5 Berkeley, California US",
+   "parts": [
+    {
+     "letter": "",
+     "text": "4 Stanford US 5 Berkeley, California US",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 5,
+   "paper_section": "B",
+   "stem": "5 Extract C Why did Thomas Cook shut down? Thomas Cook Group plc ceased trading on 23 September 2019. The collapse of Thomas Cook left 600 000 travellers stranded overseas and approximately 21 000 worldwide employees were left without a job. Thomas C",
+   "parts": [
+    {
+     "letter": "",
+     "text": "5 Extract C Why did Thomas Cook shut down? Thomas Cook Group plc ceased trading on 23 September 2019. The collapse of Thomas Cook left 600 000 travellers stranded overseas and approximately 21 000 worldwide employees were left without a job. Thomas C",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [
+    1998,
+    2007,
+    2017,
+    2018,
+    2019
+   ],
+   "year_label": "2007–2019"
+  },
+  {
+   "question_no": 6,
+   "paper_section": "B",
+   "stem": "6 Yale US",
+   "parts": [
+    {
+     "letter": "",
+     "text": "6 Yale US",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 7,
+   "paper_section": "B",
+   "stem": "7 California IT US",
+   "parts": [
+    {
+     "letter": "",
+     "text": "7 California IT US",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 8,
+   "paper_section": "B",
+   "stem": "8 Princeton US",
+   "parts": [
+    {
+     "letter": "",
+     "text": "8 Princeton US",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 9,
+   "paper_section": "B",
+   "stem": "Question 9 The travel and tourism industry Figure 1: Package holiday market share of the six largest providers, booked by UK residents, 2019 TUI 29% 16% Jet2 Thomas Cook 13% 8% Expedia On The Beach BA Holidays 6% 4% (Source adapted from: https://know",
+   "parts": [
+    {
+     "letter": "",
+     "text": "Question 9 The travel and tourism industry Figure 1: Package holiday market share of the six largest providers, booked by UK residents, 2019 TUI 29% 16% Jet2 Thomas Cook 13% 8% Expedia On The Beach BA Holidays 6% 4% (Source adapted from: https://know",
+     "marks": null
+    }
+   ],
+   "marks_total": 8,
+   "years": [
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2019
+   ],
+   "year_label": "2003–2019"
+  },
+  {
+   "question_no": 10,
+   "paper_section": "B",
+   "stem": "Question 10 The market for higher education in the UK Figure 1: Average graduate earnings, according to subject studied, compared to average non-graduate earnings (per cent) 2018 selected subjects. Economics Medicine Architecture Business Law Psychol",
+   "parts": [
+    {
+     "letter": "",
+     "text": "Question 10 The market for higher education in the UK Figure 1: Average graduate earnings, according to subject studied, compared to average non-graduate earnings (per cent) 2018 selected subjects. Economics Medicine Architecture Business Law Psychol",
+     "marks": null
+    }
+   ],
+   "marks_total": 6,
+   "years": [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018
+   ],
+   "year_label": "2013–2018"
+  },
+  {
+   "question_no": 11,
+   "paper_section": "B",
+   "stem": "11 Bottled water Figure 1 UK bottled water market Year Consumption (million litres) Sales revenue (£ million) 2008 1 970 1 380 2009 2 010 1 400 2010 2 020 1 420 2011 2 070 1 500 2012 2 140 1 570 2013 2 360 1 770 2014 2 580 1 960 (Source: http://www.b",
+   "parts": [
+    {
+     "letter": "",
+     "text": "11 Bottled water Figure 1 UK bottled water market Year Consumption (million litres) Sales revenue (£ million) 2008 1 970 1 380 2009 2 010 1 400 2010 2 020 1 420 2011 2 070 1 500 2012 2 140 1 570 2013 2 360 1 770 2014 2 580 1 960 (Source: http://www.b",
+     "marks": null
+    }
+   ],
+   "marks_total": 14,
+   "years": [
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014
+   ],
+   "year_label": "2008–2014"
+  },
+  {
+   "question_no": 12,
+   "paper_section": "B",
+   "stem": "Question 12 Energy markets Figure 1: Annual surplus or shortage of uranium, measured in millions of kilograms 25 Kg millions Surplus 15 5 0 -5 -15 15 20 16 20 17 20 18 20 19 20 20 20 21 20 22 20 23 20 24 20 25 20 26 20 27 20 28 20 29 20 30 14 20 20 2",
+   "parts": [
+    {
+     "letter": "",
+     "text": "Question 12 Energy markets Figure 1: Annual surplus or shortage of uranium, measured in millions of kilograms 25 Kg millions Surplus 15 5 0 -5 -15 15 20 16 20 17 20 18 20 19 20 20 20 21 20 22 20 23 20 24 20 25 20 26 20 27 20 28 20 29 20 30 14 20 20 2",
+     "marks": null
+    }
+   ],
+   "marks_total": 20,
+   "years": [
+    2016
+   ],
+   "year_label": "2016"
+  },
+  {
+   "question_no": 13,
+   "paper_section": "B",
+   "stem": "13 Figure 2: Jet2 package holiday prices to Sorrento Price before Thomas Cook shutdown Price 12 hours after Thomas Cook shutdown",
+   "parts": [
+    {
+     "letter": "",
+     "text": "13 Figure 2: Jet2 package holiday prices to Sorrento Price before Thomas Cook shutdown Price 12 hours after Thomas Cook shutdown",
+     "marks": null
+    }
+   ],
+   "marks_total": 14,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 14,
+   "paper_section": "B",
+   "stem": "14 Extract A Marginal productivity of cabin crew Cabin crew are responsible for loading passengers and providing in-flight meals. United Airlines is planning to reduce the number of its cabin crew members onboard international flights. The airline cu",
+   "parts": [
+    {
+     "letter": "",
+     "text": "14 Extract A Marginal productivity of cabin crew Cabin crew are responsible for loading passengers and providing in-flight meals. United Airlines is planning to reduce the number of its cabin crew members onboard international flights. The airline cu",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [
+    2018
+   ],
+   "year_label": "2018"
+  },
+  {
+   "question_no": 17,
+   "paper_section": "B",
+   "stem": "17",
+   "parts": [
+    {
+     "letter": "",
+     "text": "17",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 18,
+   "paper_section": "B",
+   "stem": "18 Figure 3: Number of applications to UCAS according to median income of area lowest household income below £23 000 highest household income above £35 400 90 000 Number of applications 80 000 70 000 60 000 50 000 40 000 30 000 20 000 10 000 0 2007 2",
+   "parts": [
+    {
+     "letter": "",
+     "text": "18 Figure 3: Number of applications to UCAS according to median income of area lowest household income below £23 000 highest household income above £35 400 90 000 Number of applications 80 000 70 000 60 000 50 000 40 000 30 000 20 000 10 000 0 2007 2",
+     "marks": null
+    }
+   ],
+   "marks_total": 14,
+   "years": [
+    2009,
+    2010
+   ],
+   "year_label": "2009–2010"
+  },
+  {
+   "question_no": 19,
+   "paper_section": "B",
+   "stem": "19 Extract A Rethinking tuition fees The value of a degree is significant. The latest data shows that the median university graduate income was £10 000 more than the average non-graduate income in 2018. This ‘graduate premium’ means graduates will co",
+   "parts": [
+    {
+     "letter": "",
+     "text": "19 Extract A Rethinking tuition fees The value of a degree is significant. The latest data shows that the median university graduate income was £10 000 more than the average non-graduate income in 2018. This ‘graduate premium’ means graduates will co",
+     "marks": null
+    }
+   ],
+   "marks_total": 14,
+   "years": [
+    1997,
+    1998,
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2018
+   ],
+   "year_label": "2000–2018"
+  },
+  {
+   "question_no": 20,
+   "paper_section": "B",
+   "stem": "20 Using the concept of external costs, assess the possible economic effects of building the Pebble Mill copper mine in Alaska, referred to in Extract 2. Use an appropriate diagram in your answer. (14) 75 76",
+   "parts": [
+    {
+     "letter": "(a)",
+     "text": "20 (a) Distinguish between private costs and external costs. (4)",
+     "marks": 4
+    }
+   ],
+   "marks_total": 14,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 21,
+   "paper_section": "B",
+   "stem": "21 The Price of Sugar Figure 1: World price of sugar US cents per kilo 50 40 30 20 10 0 2007 2008 2009 Extract 1 Soaring price of sugar Sugar prices around the world more than doubled over the last few years, reaching 50.8 US cents per kilo in 2009, ",
+   "parts": [
+    {
+     "letter": "",
+     "text": "21 The Price of Sugar Figure 1: World price of sugar US cents per kilo 50 40 30 20 10 0 2007 2008 2009 Extract 1 Soaring price of sugar Sugar prices around the world more than doubled over the last few years, reaching 50.8 US cents per kilo in 2009, ",
+     "marks": null
+    }
+   ],
+   "marks_total": 14,
+   "years": [
+    2007,
+    2008,
+    2009
+   ],
+   "year_label": "2007–2009"
+  },
+  {
+   "question_no": 22,
+   "paper_section": "B",
+   "stem": "22 Rising Food Prices 8 2 2 \u0007 Figure 1 Food and Agricultural Organisation (FAO) Food Price Indices, 000– 00 250 Nominal 200 Real 150 8 7 2 2 2 2 2 2 2 2 2 000 001 00 003 004 005 006 00 00 100 Source: ftp://ftp.fao.org/docrep/fao/meeting/013/k2414e.pd",
+   "parts": [
+    {
+     "letter": "",
+     "text": "22 Rising Food Prices 8 2 2 \u0007 Figure 1 Food and Agricultural Organisation (FAO) Food Price Indices, 000– 00 250 Nominal 200 Real 150 8 7 2 2 2 2 2 2 2 2 2 000 001 00 003 004 005 006 00 00 100 Source: ftp://ftp.fao.org/docrep/fao/meeting/013/k2414e.pd",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 23,
+   "paper_section": "B",
+   "stem": "23 The Housing Market Extract 1 Record fall in house prices House prices fell by 13.4% between October 2007 and September 2008, the fastest rate for more than 50 years, according to Halifax Bank, Britain’s biggest mortgage lender. The average price o",
+   "parts": [
+    {
+     "letter": "(i)",
+     "text": "23 The Housing Market Extract 1 Record fall in house prices House prices fell by 13.4% between October 2007 and September 2008, the fastest rate for more than 50 years, according to Halifax Bank, Britain’s biggest mortgage lender. The average price of a house fell from £198,533 to £172,108 over the period. Rising unemployment has reduced consumer confidence and new mortgages (house purchase loans) have become difficult to obtain. Banks have become very cautious over whom they lend to after experiencing losses from bad debtors. Howard Archer, economist at Global Insight, predicted that the average house price will continue to fall to around £134,000 by 2010 due to concerns over the length of the economic downturn. The recent cuts in interest rates may have little impact as housing remains unaffordable for many people. (Source: adapted from: ‘House prices falling at fastest rate for 50 yea",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [
+    2007,
+    2008
+   ],
+   "year_label": "2007–2008"
+  },
+  {
+   "question_no": 24,
+   "paper_section": "B",
+   "stem": "24 Tuition fees in higher education Figure 1: World university rankings in academic research: top 10 University Country World ranking Harvard US",
+   "parts": [
+    {
+     "letter": "",
+     "text": "24 Tuition fees in higher education Figure 1: World university rankings in academic research: top 10 University Country World ranking Harvard US",
+     "marks": null
+    }
+   ],
+   "marks_total": 12,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 25,
+   "paper_section": "B",
+   "stem": "25 The only country with comparable fees is the United States. Top private colleges can charge more than the equivalent of £30 000 per year while state colleges can charge local students less than fees in England. Despite this, student numbers at Eng",
+   "parts": [
+    {
+     "letter": "",
+     "text": "25 The only country with comparable fees is the United States. Top private colleges can charge more than the equivalent of £30 000 per year while state colleges can charge local students less than fees in England. Despite this, student numbers at Eng",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [
+    1998,
+    2018
+   ],
+   "year_label": "2018"
+  },
+  {
+   "question_no": 28,
+   "paper_section": "B",
+   "stem": "28",
+   "parts": [
+    {
+     "letter": "",
+     "text": "28",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 29,
+   "paper_section": "B",
+   "stem": "29 Extract A Uranium: the unloved metal Uranium is a fuel source for nuclear energy production. The price of uranium has fallen to a 13-year low. Uranium is a relatively common metal but locating it in the right concentrations can be difficult. Austr",
+   "parts": [
+    {
+     "letter": "",
+     "text": "29 Extract A Uranium: the unloved metal Uranium is a fuel source for nuclear energy production. The price of uranium has fallen to a 13-year low. Uranium is a relatively common metal but locating it in the right concentrations can be difficult. Austr",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [
+    2011,
+    2016,
+    2018
+   ],
+   "year_label": "2011–2018"
+  },
+  {
+   "question_no": 30,
+   "paper_section": "B",
+   "stem": "30 However, applicants from low-income areas are much less likely to go to university than applicants from high-income areas. The Universities and Colleges Admissions Service (UCAS) found that in the most deprived 10% of postal areas about 20% of you",
+   "parts": [
+    {
+     "letter": "",
+     "text": "30 However, applicants from low-income areas are much less likely to go to university than applicants from high-income areas. The Universities and Colleges Admissions Service (UCAS) found that in the most deprived 10% of postal areas about 20% of you",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [
+    2018
+   ],
+   "year_label": "2018"
+  },
+  {
+   "question_no": 85,
+   "paper_section": "B",
+   "stem": "85 With reference to the concepts of private costs and external costs, assess the possible economic effects of ‘using intensive farming methods and genetically modified crops’ (Extract 1, lines 11 and 12). Use an appropriate diagram in your answer. (",
+   "parts": [
+    {
+     "letter": "",
+     "text": "85 With reference to the concepts of private costs and external costs, assess the possible economic effects of ‘using intensive farming methods and genetically modified crops’ (Extract 1, lines 11 and 12). Use an appropriate diagram in your answer. (",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 93,
+   "paper_section": "B",
+   "stem": "93 Extract One The case for increasing tuition fees in higher education University can give you a great start in life. You are more likely to be employed. You will earn, on average, well over £160,000 more over a lifetime than non-graduates with ‘A’ ",
+   "parts": [
+    {
+     "letter": "",
+     "text": "93 Extract One The case for increasing tuition fees in higher education University can give you a great start in life. You are more likely to be employed. You will earn, on average, well over £160,000 more over a lifetime than non-graduates with ‘A’ ",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [
+    2005,
+    2006
+   ],
+   "year_label": "2005–2006"
+  },
+  {
+   "question_no": 96,
+   "paper_section": "B",
+   "stem": "96 SECTION C Write your answer in the space provided. 25 In September 2016 the government approved the building of an £18 billion nuclear power station, Hinkley Point C, which will supply 7% of UK electricity for up to 60 years. The power station is ",
+   "parts": [
+    {
+     "letter": "",
+     "text": "96 SECTION C Write your answer in the space provided. 25 In September 2016 the government approved the building of an £18 billion nuclear power station, Hinkley Point C, which will supply 7% of UK electricity for up to 60 years. The power station is ",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [
+    2016
+   ],
+   "year_label": "2016"
+  }
+ ]
+}

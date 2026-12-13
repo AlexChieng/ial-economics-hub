@@ -1,0 +1,279 @@
+{
+ "id": "1.3.1",
+ "unit": "Unit 1",
+ "paper_code": "WEC11/01",
+ "section_no": "1.3.1",
+ "title": {
+  "en": "Introductory concepts",
+  "zh": "入门概念"
+ },
+ "shortest_way": {
+  "en": "Unlimited wants + finite resources = every choice has a cost. The PPF is the map of those choices.",
+  "zh": "欲望无限 + 资源有限 = 每个选择都有代价。生产可能性边界就是选择的地图。"
+ },
+ "spec_checklist": [
+  {
+   "ref": "①",
+   "en": "The nature of economics: social science, models, ceteris paribus.",
+   "zh": "经济学的本质：社会科学、模型、其他条件不变。"
+  },
+  {
+   "ref": "②",
+   "en": "Positive and normative economic statements.",
+   "zh": "实证与规范经济陈述。"
+  },
+  {
+   "ref": "③",
+   "en": "Scarcity and the need to make choices.",
+   "zh": "稀缺性与选择的必要性。"
+  },
+  {
+   "ref": "④",
+   "en": "Production possibility frontiers: max potential, unemployed resources, opportunity cost, growth shifts.",
+   "zh": "生产可能性边界：最大潜力、资源闲置、机会成本、增长移动。"
+  },
+  {
+   "ref": "⑤",
+   "en": "Specialisation and the division of labour.",
+   "zh": "专业化与分工。"
+  },
+  {
+   "ref": "⑥",
+   "en": "Free market, mixed and command economies.",
+   "zh": "自由市场、混合与指令经济。"
+  },
+  {
+   "ref": "⑦",
+   "en": "Extension: free goods vs economic goods; renewable vs non-renewable resources.",
+   "zh": "拓展：免费品 vs 经济品；可再生 vs 不可再生资源。"
+  },
+  {
+   "ref": "⑦",
+   "en": "Extension: free goods vs economic goods; renewable vs non-renewable resources.",
+   "zh": "拓展：免费品 vs 经济品；可再生 vs 不可再生资源。"
+  }
+ ],
+ "concepts": [
+  {
+   "title": {
+    "en": "Scarcity and opportunity cost",
+    "zh": "稀缺与机会成本"
+   },
+   "ref": "③",
+   "body_en": "Wants are unlimited but resources are finite, so consumers, producers and governments must all make choices. The cost of any choice is the value of the NEXT best alternative forgone — its opportunity cost. It is not the money price; it is what you gave up. Consumers: a phone instead of a holiday. Producers: wheat instead of rice. Government: defence instead of hospitals.",
+   "body_zh": "欲望无限而资源有限，消费者、生产者与政府都必须做选择。任何选择的代价是所放弃的次优选择的价值——机会成本。它不是花的钱，而是放弃的东西。消费者：买手机=放弃旅行；生产者：种小麦=放弃种水稻；政府：国防=放弃医院。",
+   "hook": "Opportunity cost = NEXT best alternative forgone (not ALL alternatives, not the money price)."
+  },
+  {
+   "title": {
+    "en": "Production possibility frontier (PPF)",
+    "zh": "生产可能性边界"
+   },
+   "ref": "④",
+   "body_en": "The PPF shows the maximum combinations of two goods producible with current resources and technology. ON the curve = full employment and productive efficiency; INSIDE = unemployed resources (recession); OUTSIDE = currently unattainable. Moving ALONG the curve shows opportunity cost. The curve SHIFTING OUT = economic growth (more/better resources, technology, training, migration); SHIFTING IN = a fall in productive potential (disasters, war, capital destruction).",
+   "body_zh": "PPF 表示现有资源与技术下两种产品的最大组合。曲线上=充分就业与生产效率；曲线内=资源闲置（衰退）；曲线外=目前不可得。沿曲线移动=机会成本。曲线外移=经济增长（资源更多更好、技术、培训、移民）；内移=生产潜力下降（灾害、战争、资本破坏）。",
+   "hook": "The 5 PPF jobs: Max potential, Opportunity cost, Out-of-work resources, Growth shifts, Possible vs unobtainable. (Inward shift = lost POTENTIAL, not 'negative growth'.) (Inward shift = lost POTENTIAL, not 'negative growth'.)"
+  },
+  {
+   "title": {
+    "en": "Specialisation and economic systems",
+    "zh": "专业化与经济体系"
+   },
+   "ref": "⑤⑥",
+   "body_en": "Specialisation — concentrating on a limited range of tasks or products — raises productivity and output, and is the basis of trade. Economies differ in how they answer the three questions (what, how, for whom to produce): free markets use the price mechanism, command economies use central planning, and mixed economies combine both with government intervention.",
+   "body_zh": "专业化——专注有限的任务或产品——提高生产率与产出，是贸易的基础。各经济体的区别在于如何回答三大问题（生产什么、如何生产、为谁生产）：自由市场靠价格机制，指令经济靠中央计划，混合经济两者结合并辅以政府干预。",
+   "hook": "Free market = price mechanism answers the 3 questions; command = the plan; mixed = market + government."
+  }
+ ],
+ "key_tables": [
+  {
+   "title": {
+    "en": "Economic systems compared",
+    "zh": "经济体系对比表"
+   },
+   "headers": [
+    "经济体系 System",
+    "资源配置机制",
+    "优点",
+    "缺点"
+   ],
+   "rows": [
+    [
+     "Free market 自由市场",
+     "价格机制 Price mechanism",
+     "效率高、选择多、激励强",
+     "外部性、公共品缺失、不平等"
+    ],
+    [
+     "Command 指令经济",
+     "中央计划 Central planning",
+     "公平、公共服务稳定",
+     "激励弱、信息失灵、短缺"
+    ],
+    [
+     "Mixed 混合经济",
+     "市场 + 政府干预",
+     "兼顾效率与公平",
+     "政府失灵风险"
+    ]
+   ]
+  },
+  {
+   "title": {
+    "en": "PPF points decoded",
+    "zh": "PPF 关键点含义表"
+   },
+   "headers": [
+    "位置 Position",
+    "含义 Meaning"
+   ],
+   "rows": [
+    [
+     "On the curve 曲线上",
+     "Full employment, productively efficient 充分就业、生产有效率"
+    ],
+    [
+     "Inside 曲线内",
+     "Unemployed resources 资源闲置"
+    ],
+    [
+     "Outside 曲线外",
+     "Unattainable with current resources 当前不可得"
+    ],
+    [
+     "Outward shift 外移",
+     "Economic growth 经济增长"
+    ],
+    [
+     "Inward shift 内移",
+     "Lost productive potential 生产潜力下降"
+    ]
+   ]
+  }
+ ],
+ "diagram": {
+  "type": "ppf",
+  "states": [
+   "base",
+   "out",
+   "in"
+  ],
+  "caption": {
+   "en": "A on the curve = full employment; B inside = unemployed resources; C outside = unattainable. Moving along the curve shows opportunity cost.",
+   "zh": "A 在曲线上=充分就业；B 在曲线内=资源闲置；C 在曲线外=不可得。沿曲线移动体现机会成本。"
+  }
+ },
+ "connections": [
+  {
+   "en": "PPF growth → more/better factors of production → same logic as real GDP growth (2.3.5).",
+   "zh": "PPF 外移 → 生产要素更多更好 → 与实际 GDP 增长同理（2.3.5）。"
+  },
+  {
+   "en": "Government spending choices = opportunity cost in action (fiscal policy 2.3.6 / 4.3.5).",
+   "zh": "政府支出选择 = 机会成本的体现（财政政策 2.3.6 / 4.3.5）。"
+  },
+  {
+   "en": "Specialisation → productivity → economies of scale (3.3.1 成长动机 / 3.3.2 成本曲线) and international trade (4.3.2).",
+   "zh": "专业化 → 生产率 → 规模经济（3.3.1 成长动机 / 3.3.2 成本曲线）与国际贸易（4.3.2）。"
+  }
+ ],
+ "key_terms": [
+  {
+   "en": "Scarcity 稀缺性",
+   "zh": "稀缺性",
+   "def_en": "Unlimited wants exceed finite resources, forcing choices.",
+   "def_zh": "欲望无限而资源有限，迫使选择。"
+  },
+  {
+   "en": "Opportunity cost 机会成本",
+   "zh": "机会成本",
+   "def_en": "The value of the next best alternative forgone when a choice is made.",
+   "def_zh": "做选择时放弃的次优选择的价值。"
+  },
+  {
+   "en": "PPF/PPC 生产可能性边界",
+   "zh": "生产可能性边界",
+   "def_en": "Diagram showing the maximum combinations of two goods producible with current resources and technology.",
+   "def_zh": "显示现有资源与技术下两种产品最大产出组合的图。"
+  },
+  {
+   "en": "Specialisation 专业化",
+   "zh": "专业化",
+   "def_en": "Concentrating on producing a limited range of goods/services to raise productivity.",
+   "def_zh": "专注生产有限产品以提高生产率。"
+  },
+  {
+   "en": "Ceteris paribus 其他条件不变",
+   "zh": "其他条件不变",
+   "def_en": "All other variables held constant when analysing a relationship.",
+   "def_zh": "分析关系时其他变量保持不变。"
+  }
+ ],
+ "exam_corner": [
+  {
+   "tier": "MCQ · Section A · 1 mark",
+   "marks": 1,
+   "question": {
+    "en": "Which statement is a normative economic statement?",
+    "zh": "哪一句是规范经济陈述？"
+   },
+   "answer": {
+    "en": "'The government should reduce income tax' — 'should' signals a value judgement; the others are testable positive statements.",
+    "zh": "「政府应当减税」——「应当」表示价值判断；其余为可检验的实证陈述。"
+   }
+  },
+  {
+   "tier": "SAQ · Explain · 4 marks",
+   "marks": 4,
+   "question": {
+    "en": "With reference to a production possibility frontier, explain how economic growth can be shown. (5)",
+    "zh": "结合 PPF 图解释如何表示经济增长。（5 分）"
+   },
+   "answer": {
+    "en": "Draw and label the PPF (1); an OUTWARD shift shows more of both goods producible (1); causes: more resources, better quality (education/training), technology (any two, 2); hence maximum potential output rises (1).",
+    "zh": "画出并标注 PPF（1）；曲线外移表示两种产品最大产出增加（1）；原因：资源增加、质量提升（教育培训）、技术进步（任二，2）；因此最大产出潜力上升（1）。"
+   }
+  },
+  {
+   "tier": "Essay · Discuss · 20 marks",
+   "marks": 20,
+   "question": {
+    "en": "Country X invests heavily in education. Country Y suffers an earthquake destroying factories. Discuss the likely effects on the PPFs of X and Y. (12)",
+    "zh": "X 国大力投资教育；Y 国地震摧毁工厂。讨论对两国 PPF 的可能影响。（12 分）"
+   },
+   "answer": {
+    "en": "AO level-marked (IAL 20-mark essay): PPF definition; X human capital↑, Y capital destroyed; X outward-shift chain (productivity → potential output); Y inward-shift chain (resources destroyed → forced trade-offs); which change is more durable/larger; X long-run gain vs Y long-run loss.",
+    "zh": "按 IAL 20 分论文 AO 等级评分：PPF 定义；X 人力资本↑，Y 资本被毁；X 外移链条（生产率→产出潜能），Y 内移链条（资源破坏→被迫取舍）；谁的变化更持久/更大；X 长期受益 vs Y 长期受损。"
+   }
+  }
+ ],
+ "quick_fire": [
+  {
+   "q_en": "Why can scarcity never be eliminated?",
+   "q_zh": "为什么稀缺永远无法消除？",
+   "a_en": "Wants are unlimited while resources are finite — no society, however rich, escapes this.",
+   "a_zh": "欲望无限、资源有限——任何社会都无法摆脱。"
+  },
+  {
+   "q_en": "Is the money price you paid the opportunity cost?",
+   "q_zh": "付的价钱就是机会成本吗？",
+   "a_en": "No — it is the next best alternative forgone, not the money spent.",
+   "a_zh": "不是——机会成本是放弃的次优选择的价值。"
+  },
+  {
+   "q_en": "Name 3 causes of positive economic growth.",
+   "q_zh": "说出经济增长的 3 个原因。",
+   "a_en": "More resources, better resource quality (education/training), technological progress.",
+   "a_zh": "资源增加、资源质量提升（教育培训）、技术进步。"
+  }
+ ],
+ "related_questions": [
+  "data/questions/ppf-opportunity-cost-1-1-3-1-1-4.json"
+ ],
+ "source": {
+  "textbook": "教材/AS ECONOMICS STUDENT BOOK 1.pdf",
+  "handout": "1Economics-例题+笔记+讲义 2025/1.1 Nature of Economics.pdf (16 页)",
+  "note": "AI 初稿，改写自教材/讲义；上线前须教师审校。"
+ },
+ "status": "draft"
+}

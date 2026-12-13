@@ -1,0 +1,244 @@
+{
+ "id": "2.3.4",
+ "unit": "Unit 2",
+ "paper_code": "WEC12/01",
+ "section_no": "2.3.4",
+ "title": {
+  "en": "National income",
+  "zh": "国民收入"
+ },
+ "shortest_way": {
+  "en": "Money flows round the circular flow; injections add, withdrawals leak. When injections rise, the multiplier turns each extra pound into several pounds of income — 1 ÷ (1 − MPC).",
+  "zh": "货币在循环流中流转；注入增加流量，漏出减少流量。注入上升时，乘数把每 1 英镑新增支出变成数英镑收入——1÷(1−MPC)。"
+ },
+ "spec_checklist": [
+  {
+   "ref": "①",
+   "en": "National income: the circular flow of income; income = output = expenditure.",
+   "zh": "国民收入：收入循环流；收入=产出=支出。"
+  },
+  {
+   "ref": "②",
+   "en": "Injections and withdrawals: investment, government spending, exports; savings, taxes, imports; equilibrium condition.",
+   "zh": "注入与漏出：投资、政府支出、出口；储蓄、税收、进口；均衡条件。"
+  },
+  {
+   "ref": "③",
+   "en": "Equilibrium levels of real national output: where AD = AS or injections = withdrawals.",
+   "zh": "实际国民产出的均衡水平：AD=AS 或 注入=漏出。"
+  },
+  {
+   "ref": "④",
+   "en": "The multiplier: formula 1/(1−MPC); effects of changes in injections; the multiplier in reverse.",
+   "zh": "乘数：公式 1/(1−MPC)；注入变化的影响；反向乘数。"
+  }
+ ],
+ "concepts": [
+  {
+   "title": {
+    "en": "The circular flow of income",
+    "zh": "收入循环流"
+   },
+   "ref": "①②",
+   "body_en": "Households supply factors to firms and receive income; they spend it on goods and services, returning money to firms — a circular flow where national income = national output = national expenditure. The flow is changed by INJECTIONS (investment I, government spending G, exports X — spending from outside the basic flow) and WITHDRAWALS (savings S, taxes T, imports M — money leaving the flow). The economy is in equilibrium when injections equal withdrawals (I + G + X = S + T + M); if injections exceed withdrawals, income and output expand — and vice versa.",
+   "body_zh": "家庭向企业提供要素并获得收入；再把收入用于购买商品与服务，货币流回企业——构成收入循环流，其中国民收入=国民产出=国民支出。流量因注入（投资 I、政府支出 G、出口 X——来自基本流量之外的支出）与漏出（储蓄 S、税收 T、进口 M——离开流量的货币）而改变。注入等于漏出（I+G+X = S+T+M）时经济均衡；注入大于漏出则收入与产出扩张，反之收缩。",
+   "hook": "Equilibrium: INJECTIONS = WITHDRAWALS (I+G+X = S+T+M). Inject > withdraw → income grows."
+  },
+  {
+   "title": {
+    "en": "The multiplier",
+    "zh": "乘数"
+   },
+   "ref": "④",
+   "body_en": "An initial change in spending (say, new government investment) becomes someone's income; that person spends a fraction (the MPC) which becomes the next person's income, and so on. The final change in national income = the initial injection × the MULTIPLIER = 1 ÷ (1 − MPC). If MPC = 0.8, the multiplier is 5: a £1bn injection raises GDP by £5bn. A higher MPC (lower MPS, tax and import leakages) means a larger multiplier. In reverse, cuts in spending contract income by a multiple — recessions spread through the same mechanism.",
+   "body_zh": "一笔初始支出（如新的政府投资）成为某人的收入；此人按 MPC 花掉一部分，成为下一人的收入，如此循环。国民收入的最终变化 = 初始注入 × 乘数 = 1÷(1−MPC)。MPC=0.8 时乘数为 5：10 亿英镑注入使 GDP 增加 50 亿。MPC 越高（MPS、税收、进口漏出越低）乘数越大。反向亦然：支出削减使收入成倍收缩——衰退正是通过同一机制扩散。",
+   "hook": "Multiplier = 1 ÷ (1 − MPC). MPC 0.8 → multiplier 5. Leakages (savings, tax, imports) shrink it."
+  }
+ ],
+ "key_tables": [
+  {
+   "title": {
+    "en": "Injections vs withdrawals",
+    "zh": "注入与漏出对照表"
+   },
+   "headers": [
+    "注入 Injections (J)",
+    "漏出 Withdrawals (W)",
+    "对应关系"
+   ],
+   "rows": [
+    [
+     "投资 Investment (I)",
+     "储蓄 Saving (S)",
+     "I 与 S 关联利率"
+    ],
+    [
+     "政府支出 Government spending (G)",
+     "税收 Taxation (T)",
+     "财政政策调节"
+    ],
+    [
+     "出口 Exports (X)",
+     "进口 Imports (M)",
+     "汇率/国外收入决定"
+    ]
+   ]
+  },
+  {
+   "title": {
+    "en": "Multiplier worked example",
+    "zh": "乘数计算示例表"
+   },
+   "headers": [
+    "轮次 Round",
+    "新增支出/收入",
+    "累计增加"
+   ],
+   "rows": [
+    [
+     "1",
+     "£100m（初始注入）",
+     "£100m"
+    ],
+    [
+     "2",
+     "£80m（MPC=0.8）",
+     "£180m"
+    ],
+    [
+     "3",
+     "£64m",
+     "£244m"
+    ],
+    [
+     "… 至收敛",
+     "→ 0",
+     "£100m × 1/(1−0.8) = £500m"
+    ]
+   ]
+  }
+ ],
+ "diagram": {
+  "type": "circular-flow",
+  "states": [
+   "base"
+  ],
+  "caption": {
+   "en": "Circular flow: households supply factors and receive income; firms supply goods and receive spending. Injections enter, withdrawals leave.",
+   "zh": "循环流：家庭提供要素并获得收入；企业提供商品并获得支出。注入进入，漏出离开。"
+  }
+ },
+ "connections": [
+  {
+   "en": "The multiplier magnifies AD shifts (2.3.2) — the mechanism of demand-side policy (2.3.6).",
+   "zh": "乘数放大 AD 移动（2.3.2）——需求侧政策（2.3.6）的机制。"
+  },
+  {
+   "en": "Injections and withdrawals link to the BoP (X−M) in 2.3.1.",
+   "zh": "注入与漏出关联 2.3.1 国际收支（X−M）。"
+  },
+  {
+   "en": "Keynesian equilibrium logic re-appears in 2.3.3 LRAS and 2.3.5 output gaps.",
+   "zh": "凯恩斯均衡逻辑重现于 2.3.3 LRAS 与 2.3.5 产出缺口。"
+  }
+ ],
+ "key_terms": [
+  {
+   "en": "Circular flow 循环流",
+   "zh": "循环流",
+   "def_en": "The flow of income and spending between households, firms, government and the rest of the world.",
+   "def_zh": "家庭、企业、政府与国外部门之间的收入与支出流转。"
+  },
+  {
+   "en": "Injection 注入",
+   "zh": "注入",
+   "def_en": "Spending entering the flow from outside: I, G, X.",
+   "def_zh": "从外部进入流量的支出：I、G、X。"
+  },
+  {
+   "en": "Withdrawal 漏出",
+   "zh": "漏出",
+   "def_en": "Income leaving the flow: S, T, M.",
+   "def_zh": "离开流量的收入：S、T、M。"
+  },
+  {
+   "en": "Multiplier 乘数",
+   "zh": "乘数",
+   "def_en": "The ratio of the final change in national income to the initial change in spending: 1/(1−MPC).",
+   "def_zh": "国民收入最终变化与初始支出变化之比：1/(1−MPC)。"
+  },
+  {
+   "en": "MPC/MPS 边际消费/储蓄倾向",
+   "zh": "边际消费/储蓄倾向",
+   "def_en": "Fractions of extra income consumed / saved; MPC + MPS = 1.",
+   "def_zh": "新增收入中用于消费/储蓄的比例；MPC+MPS=1。"
+  }
+ ],
+ "exam_corner": [
+  {
+   "tier": "SAQ · Calculate · 4 marks",
+   "marks": 4,
+   "question": {
+    "en": "An economy has an MPC of 0.75. The government increases spending by £200m. Calculate the final change in national income.",
+    "zh": "某经济体 MPC=0.75。政府增加支出 2 亿英镑。计算国民收入的最终变化。"
+   },
+   "answer": {
+    "en": "Multiplier = 1/(1−0.75) = 4 (2 marks). Final change = £200m × 4 = £800m (2 marks).",
+    "zh": "乘数 = 1/(1−0.75) = 4（2 分）。最终变化 = 2 亿 × 4 = 8 亿英镑（2 分）。"
+   }
+  },
+  {
+   "tier": "SAQ · Explain · 4 marks",
+   "marks": 4,
+   "question": {
+    "en": "Explain why the multiplier is smaller in an open economy with high taxes.",
+    "zh": "解释为何在高税收的开放经济中乘数更小。"
+   },
+   "answer": {
+    "en": "Taxes and imports are WITHDRAWALS: each round of spending leaks more out of the circular flow, so less is re-spent domestically; the effective MPC on domestic output falls, reducing 1/(1−MPC) (2 developed reasons ×2 + 1 structure).",
+    "zh": "税收与进口是漏出：每一轮支出从循环流漏出更多，国内再支出减少；对国内产出的有效 MPC 下降，使 1/(1−MPC) 变小（两个展开原因各 2 分）。"
+   }
+  },
+  {
+   "tier": "Essay · Discuss · 20 marks",
+   "marks": 20,
+   "question": {
+    "en": "📰 A government announces a large increase in infrastructure investment. Discuss the likely effect on national income.",
+    "zh": "📰 某政府宣布大规模增加基建投资。讨论对国民收入的可能影响。"
+   },
+   "answer": {
+    "en": "AO level-marked (IAL 20-mark essay): investment is an injection; multiplier process; infrastructure context — jobs, supply chains; initial injection raises income; workers spend (MPC), successive rounds amplify; ΔY = ΔJ × 1/(1−MPC); size depends on leakages (savings, taxes, imports), spare capacity (if near full employment → crowding out and inflation instead of output), and confidence; national income rises by a multiple in a recession with spare capacity; less, or purely prices, at full employment.",
+    "zh": "按 IAL 20 分论文 AO 等级评分：投资是注入；乘数过程；基建情境——就业、供应链；初始注入提高收入；工人按 MPC 消费，逐轮放大；ΔY = ΔJ × 1/(1−MPC)；规模取决于漏出（储蓄、税收、进口）、闲置产能（若接近充分就业则挤出与通胀而非产出）与信心；有闲置产能的衰退中国民收入成倍增长；充分就业时增长有限甚至只有物价。"
+   }
+  }
+ ],
+ "quick_fire": [
+  {
+   "q_en": "State the multiplier formula.",
+   "q_zh": "写出乘数公式。",
+   "a_en": "1 ÷ (1 − MPC), or 1 ÷ (MPS + MPT + MPM) with leakages.",
+   "a_zh": "1÷(1−MPC)，含漏出时为 1÷(MPS+MPT+MPM)。"
+  },
+  {
+   "q_en": "When is an economy in equilibrium in the circular flow?",
+   "q_zh": "循环流中经济何时均衡？",
+   "a_en": "When injections equal withdrawals: I+G+X = S+T+M.",
+   "a_zh": "注入等于漏出：I+G+X = S+T+M。"
+  },
+  {
+   "q_en": "MPC rises from 0.5 to 0.8. What happens to the multiplier?",
+   "q_zh": "MPC 从 0.5 升到 0.8，乘数如何变化？",
+   "a_en": "It rises from 2 to 5 — more income is re-spent each round.",
+   "a_zh": "从 2 升至 5——每轮再支出更多。"
+  }
+ ],
+ "related_questions": [
+  "data/questions/national-income-2-4.json"
+ ],
+ "source": {
+  "textbook": "教材/AS ECONOMICS STUDENT BOOK 1.pdf",
+  "handout": "1Economics-例题+笔记+讲义 2025/2.4 National Income.pdf",
+  "note": "AI 初稿，改写自教材/讲义；上线前须教师审校。"
+ },
+ "status": "draft"
+}

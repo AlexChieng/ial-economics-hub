@@ -1,0 +1,231 @@
+{
+ "id": "2.3.2",
+ "unit": "Unit 2",
+ "paper_code": "WEC12/01",
+ "section_no": "2.3.2",
+ "title": {
+  "en": "Aggregate demand (AD)",
+  "zh": "总需求"
+ },
+ "shortest_way": {
+  "en": "AD = C + I + G + (X − M) — everything spent in an economy. It slopes down because prices affect real wealth, interest rates and competitiveness; each component has its own drivers.",
+  "zh": "AD = C + I + G + (X−M)——经济中所有支出之和。它向下倾斜，因为物价影响实际财富、利率与竞争力；每个组成部分都有自己的驱动因素。"
+ },
+ "spec_checklist": [
+  {
+   "ref": "①",
+   "en": "The AD curve: why it slopes downward (real balance, interest rate, international trade effects).",
+   "zh": "AD 曲线：为何向下倾斜（实际余额、利率、国际贸易效应）。"
+  },
+  {
+   "ref": "②③④⑤",
+   "en": "Components and determinants: Consumption (C), Investment (I), Government expenditure (G), Net trade (X−M).",
+   "zh": "组成部分与决定因素：消费（C）、投资（I）、政府支出（G）、净出口（X−M）。"
+  }
+ ],
+ "concepts": [
+  {
+   "title": {
+    "en": "The AD curve",
+    "zh": "总需求曲线"
+   },
+   "ref": "①",
+   "body_en": "Aggregate demand = total planned spending on domestic output at each price level: AD = C + I + G + (X − M). The curve slopes DOWN because of three effects: the real balance effect (a lower price level raises the real value of money and wealth, boosting consumption); the interest rate effect (lower prices → lower interest rates → more borrowing and investment); and the international trade effect (lower domestic prices → exports more competitive, imports less attractive). A change in the price level moves ALONG the curve; any change in the components shifts the whole curve.",
+   "body_zh": "总需求 = 每个物价水平下对国内产出的计划支出总额：AD = C+I+G+(X−M)。曲线向下倾斜源于三大效应：实际余额效应（物价下降提高货币与实际财富价值，刺激消费）；利率效应（物价降 → 利率降 → 借贷与投资增加）；国际贸易效应（国内物价降 → 出口更有竞争力、进口更不划算）。物价水平变化 → 沿曲线移动；任何组成部分变化 → 整条曲线移动。",
+   "hook": "AD slopes down: REAL BALANCE + INTEREST RATE + TRADE effects. Movement = price level; shift = C, I, G, X, M."
+  },
+  {
+   "title": {
+    "en": "Consumption and investment",
+    "zh": "消费与投资"
+   },
+   "ref": "②③",
+   "body_en": "CONSUMPTION (~60% of AD) rises with real disposable income (the marginal propensity to consume), wealth (house prices), consumer confidence, and low interest rates; it falls with higher taxes and debt. INVESTMENT (~15%, the most volatile component) is spending on capital goods. It rises with business confidence, falling interest rates, improving technology, lower corporation tax, and accelerator effects (rising demand → more capacity needed); it falls in recessions and uncertainty. Government spending (G) reflects fiscal policy choices; net exports (X−M) depend on foreign incomes, exchange rates and competitiveness.",
+   "body_zh": "消费（约占 AD 六成）随实际可支配收入（边际消费倾向）、财富（房价）、消费者信心上升而增加，随低利率增加；增税与债务使其下降。投资（约 15%，最易波动的部分）是资本品支出。它随商业信心、利率下降、技术进步、公司税下降与加速效应（需求上升 → 需要更多产能）而增加；衰退与不确定性使其下降。政府支出（G）反映财政政策选择；净出口（X−M）取决于国外收入、汇率与竞争力。",
+   "hook": "C = income + wealth + confidence. I = confidence + interest + accelerator. Investment is the MOST volatile component."
+  }
+ ],
+ "key_tables": [
+  {
+   "title": {
+    "en": "Components of AD and their determinants",
+    "zh": "AD 组成部分与决定因素表"
+   },
+   "headers": [
+    "组成部分 Component",
+    "占比 Share",
+    "上升因素 Increases with",
+    "下降因素 Falls with"
+   ],
+   "rows": [
+    [
+     "消费 C Consumption",
+     "约 60%",
+     "收入↑、财富↑、信心↑、利率↓",
+     "税收↑、债务↑、信心↓"
+    ],
+    [
+     "投资 I Investment",
+     "约 15%",
+     "信心↑、利率↓、技术↑、需求加速",
+     "衰退、不确定性、税收↑"
+    ],
+    [
+     "政府支出 G Government",
+     "约 20%",
+     "财政扩张、公共项目",
+     "紧缩、削减开支"
+    ],
+    [
+     "净出口 X−M Net trade",
+     "约 5%（可为负）",
+     "国外收入↑、汇率贬值",
+     "国外衰退、汇率升值"
+    ]
+   ]
+  },
+  {
+   "title": {
+    "en": "Shifts in AD — direction and cause",
+    "zh": "AD 移动方向与原因表"
+   },
+   "headers": [
+    "移动方向 Shift",
+    "原因 Causes"
+   ],
+   "rows": [
+    [
+     "右移 AD ↑",
+     "减税、降息、信心上升、政府支出增加、出口需求增加、财富效应"
+    ],
+    [
+     "左移 AD ↓",
+     "增税、加息、信心下降、财政紧缩、国外衰退、汇率升值"
+    ]
+   ]
+  }
+ ],
+ "diagram": {
+  "type": "adas",
+  "states": [
+   "base",
+   "ad_right",
+   "ad_left"
+  ],
+  "caption": {
+   "en": "A rise in consumer confidence shifts AD right: higher price level and output at the new equilibrium.",
+   "zh": "消费者信心上升使 AD 右移：新均衡处物价与产出更高。"
+  }
+ },
+ "connections": [
+  {
+   "en": "AD + AS (2.3.3) determine equilibrium price level and output.",
+   "zh": "AD 与 AS（2.3.3）共同决定均衡物价与产出。"
+  },
+  {
+   "en": "Multiplier (2.3.4) magnifies any change in C, I, G or X−M.",
+   "zh": "乘数（2.3.4）放大 C/I/G/X−M 的任何变化。"
+  },
+  {
+   "en": "AD management = demand-side policy in 2.3.6.",
+   "zh": "AD 管理 = 2.3.6 的需求侧政策。"
+  },
+  {
+   "en": "Investment also appears in 3.3.1 business growth (capacity).",
+   "zh": "投资也出现在 3.3.1 企业成长（产能）中。"
+  }
+ ],
+ "key_terms": [
+  {
+   "en": "Aggregate demand 总需求",
+   "zh": "总需求",
+   "def_en": "Total planned spending on domestic output at each price level: C+I+G+(X−M).",
+   "def_zh": "每个物价水平下对国内产出的计划支出总额：C+I+G+(X−M)。"
+  },
+  {
+   "en": "Marginal propensity to consume 边际消费倾向",
+   "zh": "边际消费倾向",
+   "def_en": "The fraction of extra income spent on consumption.",
+   "def_zh": "新增收入中用于消费的比例。"
+  },
+  {
+   "en": "Accelerator effect 加速效应",
+   "zh": "加速效应",
+   "def_en": "Rising demand induces investment in capacity, amplifying the cycle.",
+   "def_zh": "需求上升诱发产能投资，放大经济周期。"
+  },
+  {
+   "en": "Real balance effect 实际余额效应",
+   "zh": "实际余额效应",
+   "def_en": "Lower price level raises the real value of wealth, boosting consumption.",
+   "def_zh": "物价下降提高财富实际价值，刺激消费。"
+  }
+ ],
+ "exam_corner": [
+  {
+   "tier": "MCQ · Section A · 1 mark",
+   "marks": 1,
+   "question": {
+    "en": "Which change is most likely to shift the AD curve to the left?",
+    "zh": "哪项变化最可能使 AD 曲线左移？"
+   },
+   "answer": {
+    "en": "A rise in interest rates — cutting borrowing, consumption and investment.",
+    "zh": "利率上升——抑制借贷、消费与投资。"
+   }
+  },
+  {
+   "tier": "SAQ · Explain · 4 marks",
+   "marks": 4,
+   "question": {
+    "en": "Explain two reasons why investment is the most volatile component of aggregate demand.",
+    "zh": "解释投资为何是总需求中最易波动的组成部分（两个原因）。"
+   },
+   "answer": {
+    "en": "① Investment depends heavily on business confidence ('animal spirits') which swings with the cycle — firms delay capital spending when uncertain; ② The accelerator effect: investment responds to CHANGES in demand, so small demand swings cause disproportionately large investment swings (2+2 developed points + 1 structure).",
+    "zh": "① 投资高度依赖随周期波动的商业信心（「动物精神」）——不确定时企业推迟资本开支；② 加速效应：投资对需求的「变化」作出反应，小需求波动引发大投资波动（两个展开要点各 2 分）。"
+   }
+  },
+  {
+   "tier": "Essay · Discuss · 20 marks",
+   "marks": 20,
+   "question": {
+    "en": "📰 Consumer confidence in an economy has fallen sharply. Discuss the likely macroeconomic effects.",
+    "zh": "📰 某经济体消费者信心骤降。讨论可能的宏观经济影响。"
+   },
+   "answer": {
+    "en": "AO level-marked (IAL 20-mark essay): C is ~60% of AD; AD=C+I+G+(X−M); confidence fall → saving up, spending down; AD shifts left → output falls, unemployment rises (cyclical), price pressure eases; multiplier magnifies the fall; investment may follow via accelerator; magnitude depends on confidence depth, policy offset (rate cuts), openness; likely recession risk unless policy responds — demand-side stimulus appropriate.",
+    "zh": "按 IAL 20 分论文 AO 等级评分：C 占 AD 约六成；AD=C+I+G+(X−M)；信心下降 → 储蓄上升、支出下降；AD 左移 → 产出下降、失业上升（周期性）、价格压力缓和；乘数放大下滑；投资经加速效应跟跌；幅度取决于信心深度、政策对冲（降息）、开放度；除非政策响应，否则有衰退风险——需求侧刺激适用。"
+   }
+  }
+ ],
+ "quick_fire": [
+  {
+   "q_en": "Write the AD equation.",
+   "q_zh": "写出 AD 等式。",
+   "a_en": "AD = C + I + G + (X − M).",
+   "a_zh": "AD = C + I + G + (X−M)。"
+  },
+  {
+   "q_en": "Why does the AD curve slope down?",
+   "q_zh": "AD 曲线为何向下倾斜？",
+   "a_en": "Real balance, interest rate, and international trade effects.",
+   "a_zh": "实际余额、利率与国际贸易效应。"
+  },
+  {
+   "q_en": "Does a fall in the price level shift AD or move along it?",
+   "q_zh": "物价水平下降是移动 AD 还是沿曲线移动？",
+   "a_en": "It moves ALONG the curve; only changes in C, I, G, X or M shift it.",
+   "a_zh": "沿曲线移动；只有 C/I/G/X/M 的变化才移动曲线。"
+  }
+ ],
+ "related_questions": [
+  "data/questions/aggregate-demand-aggregate-supply-2-2-2-3.json"
+ ],
+ "source": {
+  "textbook": "教材/AS ECONOMICS STUDENT BOOK 1.pdf",
+  "handout": "1Economics-例题+笔记+讲义 2025/2.2 Aggregate Demand (AD).pdf",
+  "note": "AI 初稿，改写自教材/讲义；上线前须教师审校。"
+ },
+ "status": "draft"
+}

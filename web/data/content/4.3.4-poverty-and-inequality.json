@@ -1,0 +1,259 @@
+{
+ "id": "4.3.4",
+ "unit": "Unit 4",
+ "paper_code": "WEC14/01",
+ "section_no": "4.3.4",
+ "title": {
+  "en": "Poverty and inequality",
+  "zh": "贫困与不平等"
+ },
+ "shortest_way": {
+  "en": "Poverty is absolute or relative; inequality is measured by the Lorenz curve and Gini coefficient. Growth does not automatically reduce either — redistribution policy has to fight the trade-off with incentives.",
+  "zh": "贫困分绝对与相对；不平等由洛伦兹曲线与基尼系数度量。增长不会自动减少二者——再分配政策必须面对与激励的权衡。"
+ },
+ "spec_checklist": [
+  {
+   "ref": "①",
+   "en": "Poverty: absolute vs relative poverty; causes of poverty; the poverty trap.",
+   "zh": "贫困：绝对 vs 相对贫困；贫困成因；贫困陷阱。"
+  },
+  {
+   "ref": "②",
+   "en": "Inequality: income vs wealth; the Lorenz curve and Gini coefficient; causes of inequality.",
+   "zh": "不平等：收入 vs 财富；洛伦兹曲线与基尼系数；不平等成因。"
+  },
+  {
+   "ref": "③",
+   "en": "Policies to reduce poverty and inequality: taxes, benefits, minimum wages, education; the equity-efficiency trade-off.",
+   "zh": "减贫与减不平等的政策：税收、福利、最低工资、教育；公平-效率权衡。"
+  },
+  {
+   "ref": "③",
+   "en": "Extension note: anti-poverty policies are examined mainly under 4.3.5 (the role of the state) — this section focuses on measures and causes.",
+   "zh": "拓展说明：减贫政策主要在 4.3.5（国家角色）考查——本节聚焦度量与成因。"
+  }
+ ],
+ "concepts": [
+  {
+   "title": {
+    "en": "Measuring poverty and inequality",
+    "zh": "度量贫困与不平等"
+   },
+   "ref": "①②",
+   "body_en": "ABSOLUTE poverty: income below the level needed for basic subsistence (e.g. $2.15/day, World Bank) — falling globally with growth. RELATIVE poverty: income below a fraction (e.g. 60%) of median income — can rise even in growing economies. INCOME is a flow; WEALTH is a stock (assets) — wealth inequality is typically much larger. The LORENZ CURVE plots cumulative income share against cumulative population; the GINI COEFFICIENT = area between the Lorenz curve and the 45° line ÷ the whole triangle (0 = perfect equality, 1 = all income to one person). Causes of inequality: market wages/skills gaps, capital ownership, globalisation and technology, tax and benefit systems, discrimination, inheritance.",
+   "body_zh": "绝对贫困：收入低于基本生存水平（如世界银行 2.15 美元/天）——随增长在全球下降。相对贫困：收入低于中位收入的某一比例（如 60%）——即使经济增长也可能上升。收入是流量；财富是存量（资产）——财富不平等通常大得多。洛伦兹曲线按人口累计百分比绘出收入累计份额；基尼系数 = 洛伦兹曲线与 45° 线之间面积 ÷ 整个三角形（0=完全平等，1=全部收入归一人）。不平等成因：市场工资/技能差距、资本所有权、全球化与技术、税收与福利制度、歧视、遗产继承。",
+   "hook": "Absolute = subsistence line. Relative = % of median. Gini 0 = equal, 1 = total concentration. Wealth inequality > income inequality."
+  },
+  {
+   "title": {
+    "en": "Causes of poverty and policy responses",
+    "zh": "贫困成因与政策回应"
+   },
+   "ref": "①③",
+   "body_en": "CAUSES of poverty: unemployment and low wages, low skills and education, ill health and disability, discrimination, geographic disadvantage, and the POVERTY TRAP (extension concept) — low income prevents the investment (in education, health, capital) needed to escape poverty, so poverty self-perpetuates; benefit withdrawal can reinforce the trap. POLICIES: progressive taxation and cash transfers; the national minimum wage; free education and healthcare (breaking the trap via human capital); universal benefits vs means-testing (means-testing targets the poor but creates disincentives and stigma); supply-side measures raising productivity of low earners. The EQUITY-EFFICIENCY TRADE-OFF: heavy redistribution can blunt work, saving and investment incentives — evaluation requires balancing fairness against growth.",
+   "body_zh": "贫困成因：失业与低工资、低技能与教育、疾病与残障、歧视、地理劣势，以及贫困陷阱（拓展概念）——低收入使人无法进行摆脱贫困所需的投资（教育、健康、资本），贫困因此自我延续；福利随收入退出会强化陷阱。政策：累进税与现金转移；全国最低工资；免费教育与医疗（以人力资本打破陷阱）；普惠福利 vs 家计调查（家计调查瞄准穷人但制造负激励与耻辱感）；提高低收入者生产率的供给侧措施。公平-效率权衡：重度再分配会钝化工作、储蓄与投资激励——评估需在公平与增长间平衡。",
+   "hook": "Poverty trap = can't afford the investment to escape poverty. Policies: progressive tax, transfers, minimum wage, education. Beware the equity-efficiency trade-off."
+  }
+ ],
+ "key_tables": [
+  {
+   "title": {
+    "en": "Absolute vs relative poverty",
+    "zh": "绝对贫困 vs 相对贫困表"
+   },
+   "headers": [
+    "维度",
+    "绝对贫困 Absolute",
+    "相对贫困 Relative"
+   ],
+   "rows": [
+    [
+     "定义",
+     "低于生存所需收入",
+     "低于中位收入的固定比例（如 60%）"
+    ],
+    [
+     "与经济的关系",
+     "随增长下降",
+     "增长中也可能上升"
+    ],
+    [
+     "度量",
+     "国际贫困线（如 $2.15/天）",
+     "各国相对线"
+    ],
+    [
+     "政策含义",
+     "增长+基本保障",
+     "再分配"
+    ]
+   ]
+  },
+  {
+   "title": {
+    "en": "Anti-poverty policy toolkit",
+    "zh": "减贫政策工具箱表"
+   },
+   "headers": [
+    "政策 Policy",
+    "机制 Mechanism",
+    "代价/风险 Cost/Risk"
+   ],
+   "rows": [
+    [
+     "累进税 Progressive tax",
+     "高收入多缴 → 再分配",
+     "抑制工作/投资激励、避税"
+    ],
+    [
+     "现金转移 Transfers",
+     "直接增加低收入者收入",
+     "财政负担、依赖、家计调查成本"
+    ],
+    [
+     "最低工资 Minimum wage",
+     "托底劳动收入",
+     "竞争市场可能减少就业"
+    ],
+    [
+     "免费教育/医疗 Education/health",
+     "人力资本 → 打破贫困陷阱",
+     "财政成本、见效慢"
+    ],
+    [
+     "供给侧培训 Training",
+     "提高低收入者生产率",
+     "时滞、匹配问题"
+    ]
+   ]
+  }
+ ],
+ "diagram": {
+  "type": "lorenz",
+  "states": [
+   "base",
+   "more_equal"
+  ],
+  "caption": {
+   "en": "The Lorenz curve bows away from the 45° line with inequality; the Gini coefficient is the area ratio.",
+   "zh": "洛伦兹曲线随不平等偏离 45° 线；基尼系数为该面积之比。"
+  }
+ },
+ "connections": [
+  {
+   "en": "Growth's effect on poverty links to 2.3.5 benefits/costs of growth.",
+   "zh": "增长对贫困的影响关联 2.3.5 增长的收益与代价。"
+  },
+  {
+   "en": "Minimum wage analysis from 3.3.4 labour markets.",
+   "zh": "最低工资分析来自 3.3.4 劳动力市场。"
+  },
+  {
+   "en": "Development strategies target poverty directly in 4.3.6.",
+   "zh": "4.3.6 的发展战略直接以贫困为目标。"
+  },
+  {
+   "en": "Taxation design continues in 4.3.5 (progressive vs regressive).",
+   "zh": "税收设计在 4.3.5 继续（累进 vs 累退）。"
+  }
+ ],
+ "key_terms": [
+  {
+   "en": "Absolute poverty 绝对贫困",
+   "zh": "绝对贫困",
+   "def_en": "Income below the minimum needed for basic subsistence.",
+   "def_zh": "低于基本生存最低需要的收入。"
+  },
+  {
+   "en": "Relative poverty 相对贫困",
+   "zh": "相对贫困",
+   "def_en": "Income below a set fraction of median income.",
+   "def_zh": "低于中位收入某一比例的收入。"
+  },
+  {
+   "en": "Gini coefficient 基尼系数",
+   "zh": "基尼系数",
+   "def_en": "0–1 measure of inequality derived from the Lorenz curve.",
+   "def_zh": "由洛伦兹曲线导出的 0–1 不平等度量。"
+  },
+  {
+   "en": "Poverty trap 贫困陷阱",
+   "zh": "贫困陷阱",
+   "def_en": "Self-reinforcing poverty: too poor to afford the investment needed to escape poverty.",
+   "def_zh": "自我强化的贫困：穷到无法负担摆脱贫困所需的投资。"
+  },
+  {
+   "en": "Equity-efficiency trade-off 公平-效率权衡",
+   "zh": "公平-效率权衡",
+   "def_en": "Redistribution may reduce work, saving and investment incentives.",
+   "def_zh": "再分配可能削弱工作、储蓄与投资激励。"
+  }
+ ],
+ "exam_corner": [
+  {
+   "tier": "MCQ · Section A · 1 mark",
+   "marks": 1,
+   "question": {
+    "en": "A Gini coefficient of 0 means:",
+    "zh": "基尼系数为 0 意味着："
+   },
+   "answer": {
+    "en": "Perfect income equality — the Lorenz curve coincides with the 45° line.",
+    "zh": "收入完全平等——洛伦兹曲线与 45° 线重合。"
+   }
+  },
+  {
+   "tier": "Data response · Section B · Explain · 4 marks",
+   "marks": 4,
+   "question": {
+    "en": "Explain how the poverty trap can prevent a poor household from escaping poverty.",
+    "zh": "解释贫困陷阱如何阻止贫困家庭脱贫。"
+   },
+   "answer": {
+    "en": "Low income leaves nothing to invest in education, health or capital — the very inputs that raise future income (2); children inherit low skills, and benefit withdrawal as income rises penalises work (2); poverty therefore reproduces itself across generations without intervention (1).",
+    "zh": "低收入使人无力投资教育、健康或资本——正是提高未来收入的要素（2 分）；子女继承低技能，且收入上升时福利退出惩罚工作（2 分）；因此贫困在没有干预时代际自我复制（1 分）。"
+   }
+  },
+  {
+   "tier": "Essay · Discuss · 20 marks",
+   "marks": 20,
+   "question": {
+    "en": "📰 A government wants to reduce income inequality. Discuss the policies it could use and their trade-offs.",
+    "zh": "📰 某政府希望缩小收入不平等。讨论可用的政策及其权衡。"
+   },
+   "answer": {
+    "en": "AO level-marked (IAL 20-mark essay; KAA 12 + Evaluation 8): inequality measures (Gini), causes (skills, capital, tax system); policy menu — progressive taxation, transfers, minimum wage, education; progressive taxes and transfers redistribute directly but risk blunting incentives and encouraging avoidance; minimum wage helps the low-paid but may cut employment in competitive markets; education and training attack the ROOT cause (skill gaps) with long lags; the equity-efficiency trade-off — the best mix depends on the source of inequality and the economy's flexibility; prioritise human-capital policies plus a moderate redistributive floor — extreme redistribution damages the growth that ultimately funds the safety net.",
+    "zh": "按 IAL 20 分论文 AO 等级评分（KAA 12 + Evaluation 8）：不平等度量（基尼）、成因（技能、资本、税制）；政策菜单——累进税、转移支付、最低工资、教育；累进税与转移直接再分配但可能钝化激励并诱发避税；最低工资帮助低收入者但可能在竞争市场减少就业；教育与培训攻击根源（技能差距）但时滞长；公平-效率权衡——最佳组合取决于不平等来源与经济弹性；优先人力资本政策加适度再分配托底——极端再分配会损害最终为安全网提供资金的增长。"
+   }
+  }
+ ],
+ "quick_fire": [
+  {
+   "q_en": "What is the difference between income and wealth?",
+   "q_zh": "收入与财富的区别？",
+   "a_en": "Income is a flow (earnings); wealth is a stock (assets).",
+   "a_zh": "收入是流量（所得）；财富是存量（资产）。"
+  },
+  {
+   "q_en": "What does the Lorenz curve show?",
+   "q_zh": "洛伦兹曲线展示什么？",
+   "a_en": "Cumulative income share vs cumulative population share.",
+   "a_zh": "收入累计份额与人口累计份额的关系。"
+  },
+  {
+   "q_en": "What is the equity-efficiency trade-off?",
+   "q_zh": "什么是公平-效率权衡？",
+   "a_en": "Redistribution may reduce incentives to work, save and invest.",
+   "a_zh": "再分配可能削弱工作、储蓄与投资激励。"
+  }
+ ],
+ "related_questions": [
+  "data/questions/poverty-inequality-4-2.json"
+ ],
+ "source": {
+  "textbook": "教材/A LEVEL ECONOMICS STUDENT BOOK 2.pdf",
+  "handout": "1Economics-例题+笔记+讲义 2025/4.2 Poverty & Inequality.pdf",
+  "note": "AI 初稿，改写自教材/讲义；上线前须教师审校。"
+ },
+ "status": "draft"
+}

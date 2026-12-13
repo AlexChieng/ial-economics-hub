@@ -1,0 +1,261 @@
+{
+ "id": "1.3.3",
+ "unit": "Unit 1",
+ "paper_code": "WEC11/01",
+ "section_no": "1.3.3",
+ "title": {
+  "en": "Supply",
+  "zh": "供给"
+ },
+ "shortest_way": {
+  "en": "Supply slopes up — higher prices raise profit and cover rising marginal costs, so firms offer more. PES measures how quickly they can respond.",
+  "zh": "供给曲线向上倾斜——价格上涨提高利润并覆盖上升的边际成本，厂商愿意多供。PES 度量厂商反应的快慢。"
+ },
+ "spec_checklist": [
+  {
+   "ref": "①",
+   "en": "The supply curve: law of supply; movement along vs shift; factors shifting supply (costs of production, technology, taxes/subsidies, weather, number of firms, prices of related goods).",
+   "zh": "供给曲线：供给定律；沿曲线移动与整条曲线移动；使供给移动的因素（生产成本、技术、税/补贴、天气、厂商数量、相关品价格）。"
+  },
+  {
+   "ref": "②",
+   "en": "Price elasticity of supply (PES): formula, interpretation of values, determinants (time period, spare capacity, stock levels, ease of switching factors of production).",
+   "zh": "供给价格弹性：公式、数值含义、决定因素（时间长短、闲置产能、库存水平、要素转换难易）。"
+  }
+ ],
+ "concepts": [
+  {
+   "title": {
+    "en": "The supply curve",
+    "zh": "供给曲线"
+   },
+   "ref": "①",
+   "body_en": "The law of supply: ceteris paribus, quantity supplied rises as price rises — a higher price increases profit margins and covers the rising marginal cost of producing extra units. A change in the good's own price causes a MOVEMENT ALONG the curve; changes in production costs, technology, indirect taxes/subsidies, weather, the number of firms, or prices of related goods SHIFT the whole curve. Lower costs → supply shifts right (more supplied at every price); higher costs or new taxes → supply shifts left.",
+   "body_zh": "供给定律：其他条件不变，价格上涨供给量上升——涨价扩大利润空间并覆盖增产的边际成本。商品自身价格变化 → 沿曲线移动；生产成本、技术、间接税/补贴、天气、厂商数量、相关品价格变化 → 整条曲线移动。成本下降 → 右移（每个价格下供给更多）；成本上升或加税 → 左移。",
+   "hook": "MOVE = own price. SHIFT = costs & conditions. 'Price does not shift the supply curve.'"
+  },
+  {
+   "title": {
+    "en": "Price elasticity of supply (PES)",
+    "zh": "供给价格弹性"
+   },
+   "ref": "②",
+   "body_en": "PES = %Δ quantity supplied ÷ %Δ price (always positive). PES > 1 elastic; PES < 1 inelastic; PES = 0 perfectly inelastic (e.g. stadium seats tonight); PES = ∞ perfectly elastic. Supply is more elastic when: the time period is long (firms can build capacity), there is spare capacity, stocks/inventories exist, and factors of production switch easily between uses. Agricultural goods have low PES in the short run (long growing cycles); manufactured goods have higher PES.",
+   "body_zh": "PES = 供给量变化% ÷ 价格变化%（恒为正）。PES>1 富有弹性；<1 缺乏弹性；=0 完全无弹性（如当晚的球场座位）；=∞ 完全弹性。供给越富弹性：时间越长（可扩产能）、有闲置产能、有库存、要素易转产。农产品短期 PES 低（生长周期长）；制成品 PES 较高。",
+   "hook": "PES: how FAST firms respond — time, spare capacity, stocks, factor mobility."
+  }
+ ],
+ "key_tables": [
+  {
+   "title": {
+    "en": "Interpreting PES values",
+    "zh": "PES 数值含义表"
+   },
+   "headers": [
+    "PES 值",
+    "类型 Type",
+    "含义 Meaning"
+   ],
+   "rows": [
+    [
+     "= 0",
+     "完全无弹性 Perfectly inelastic",
+     "价格变化供给量不变（如当场门票）"
+    ],
+    [
+     "0 < PES < 1",
+     "缺乏弹性 Inelastic",
+     "供给量变化% < 价格变化%（农产品短期）"
+    ],
+    [
+     "= 1",
+     "单位弹性 Unitary",
+     "供给量变化% = 价格变化%"
+    ],
+    [
+     "PES > 1",
+     "富有弹性 Elastic",
+     "供给量变化% > 价格变化%（制成品、长期）"
+    ],
+    [
+     "→ ∞",
+     "完全弹性 Perfectly elastic",
+     "该价格下无限供给"
+    ]
+   ]
+  },
+  {
+   "title": {
+    "en": "What shifts the supply curve",
+    "zh": "供给曲线移动因素表"
+   },
+   "headers": [
+    "因素 Factor",
+    "右移 Right shift（供给增加）",
+    "左移 Left shift（供给减少）"
+   ],
+   "rows": [
+    [
+     "生产成本 Costs of production",
+     "工资/原材料/能源价格下降",
+     "成本上升"
+    ],
+    [
+     "技术 Technology",
+     "技术进步提高生产率",
+     "技术退步（罕见）"
+    ],
+    [
+     "税收与补贴 Taxes/subsidies",
+     "补贴增加 / 减税",
+     "加税 / 取消补贴"
+    ],
+    [
+     "外部条件 Weather etc.",
+     "风调雨顺（农产品）",
+     "天灾、疫情"
+    ],
+    [
+     "厂商数量 Number of firms",
+     "新企业进入",
+     "企业退出"
+    ],
+    [
+     "相关品价格 Related goods",
+     "替代生产品价格下降",
+     "替代生产品价格上涨"
+    ]
+   ]
+  }
+ ],
+ "diagram": {
+  "type": "supply",
+  "states": [
+   "base",
+   "shift_right",
+   "shift_left"
+  ],
+  "caption": {
+   "en": "A fall in production costs shifts the supply curve right: more is supplied at every price.",
+   "zh": "生产成本下降使供给曲线右移：在每一个价格水平上供给量都增加。"
+  }
+ },
+ "connections": [
+  {
+   "en": "Supply + demand meet in 1.3.4 Price determination (equilibrium).",
+   "zh": "供给与需求在 1.3.4 价格决定（均衡）中交汇。"
+  },
+  {
+   "en": "Indirect taxes and subsidies shift supply — see 1.3.4 and 1.3.6.",
+   "zh": "间接税与补贴移动供给曲线——见 1.3.4 与 1.3.6。"
+  },
+  {
+   "en": "Short-run AS in 2.3.3 is built on the same logic: costs shift the curve.",
+   "zh": "2.3.3 短期总供给基于同一逻辑：成本移动曲线。"
+  },
+  {
+   "en": "Costs of production link to 3.3.2 Revenue, costs and profits.",
+   "zh": "生产成本直接关联 3.3.2 收入、成本与利润。"
+  }
+ ],
+ "key_terms": [
+  {
+   "en": "Law of supply 供给定律",
+   "zh": "供给定律",
+   "def_en": "Ceteris paribus, quantity supplied rises as price rises.",
+   "def_zh": "其他条件不变，价格上涨供给量上升。"
+  },
+  {
+   "en": "PES 供给价格弹性",
+   "zh": "供给价格弹性",
+   "def_en": "Responsiveness of quantity supplied to a change in price: %ΔQS ÷ %ΔP.",
+   "def_zh": "供给量对价格变化的反应程度：%ΔQS ÷ %ΔP。"
+  },
+  {
+   "en": "Spare capacity 闲置产能",
+   "zh": "闲置产能",
+   "def_en": "Unused productive capacity; its existence makes supply more elastic.",
+   "def_zh": "未使用的生产能力；其存在使供给更富弹性。"
+  },
+  {
+   "en": "Production costs 生产成本",
+   "zh": "生产成本",
+   "def_en": "Payments for factors of production; rises shift the supply curve left.",
+   "def_zh": "生产要素的支出；成本上升使供给曲线左移。"
+  },
+  {
+   "en": "Subsidy 补贴",
+   "zh": "补贴",
+   "def_en": "A government payment to producers that lowers costs and shifts supply right.",
+   "def_zh": "政府给生产者的支付，降低成本并使供给右移。"
+  }
+ ],
+ "exam_corner": [
+  {
+   "tier": "SAQ · Calculate · 4 marks",
+   "marks": 4,
+   "question": {
+    "en": "Between 2016 and 2017 the average price of new-build houses in the UK rose by 5.4%, while the quantity built rose from 134,612 to 162,880. Calculate the PES. Show your workings.",
+    "zh": "2016–2017 年英国新房均价上涨 5.4%，建造量从 134,612 增至 162,880。计算供给价格弹性并展示步骤。"
+   },
+   "answer": {
+    "en": "%ΔQ = (162,880 − 134,612) ÷ 134,612 × 100 = 21.0%. PES = 21.0% ÷ 5.4% = 3.9 → relatively price elastic (1 mark formula, 1 mark value + interpretation).",
+    "zh": "%ΔQ = (162,880 − 134,612) ÷ 134,612 × 100 = 21.0%。PES = 21.0% ÷ 5.4% = 3.9 → 相对富有弹性（公式 1 分，数值与解读 1 分）。"
+   }
+  },
+  {
+   "tier": "MCQ · Section A · 1 mark",
+   "marks": 1,
+   "question": {
+    "en": "Which of the following is most likely to make the supply of a good MORE price elastic?",
+    "zh": "以下哪项最可能使某商品的供给更富价格弹性？"
+   },
+   "answer": {
+    "en": "A longer time period for production (e.g. a year rather than a week) — firms can expand capacity and switch resources.",
+    "zh": "更长的生产时间（如一年而非一周）——厂商可扩产能、转换资源。"
+   }
+  },
+  {
+   "tier": "SAQ · Explain · 4 marks",
+   "marks": 4,
+   "question": {
+    "en": "Explain two reasons why the supply of fresh vegetables may be price inelastic in the short run.",
+    "zh": "解释新鲜蔬菜短期供给缺乏价格弹性的两个原因。"
+   },
+   "answer": {
+    "en": "① Long growing cycles: output cannot be increased until the next harvest, so quantity supplied barely responds to price rises; ② Perishability: produce cannot be stored as inventory to smooth supply, so firms cannot release stocks when prices rise (two developed points, 2×2).",
+    "zh": "① 生长周期长：下个收获季前无法增产，供给量几乎不随涨价变化；② 易腐坏：无法以库存平滑供给，涨价时没有存货可投放（两个展开要点各 2 分）。"
+   }
+  }
+ ],
+ "quick_fire": [
+  {
+   "q_en": "Why does the supply curve slope upwards?",
+   "q_zh": "为什么供给曲线向上倾斜？",
+   "a_en": "Higher prices raise profit per unit and cover the rising marginal cost of extra output.",
+   "a_zh": "涨价提高单位利润并覆盖增产的边际成本。"
+  },
+  {
+   "q_en": "Name 3 factors that make supply more elastic.",
+   "q_zh": "说出使供给更富弹性的 3 个因素。",
+   "a_en": "Longer time period, spare capacity, large stocks.",
+   "a_zh": "时间更长、有闲置产能、库存充足。"
+  },
+  {
+   "q_en": "A subsidy to producers shifts supply which way?",
+   "q_zh": "给生产者的补贴使供给向哪边移动？",
+   "a_en": "Right — it lowers production costs, so more is supplied at every price.",
+   "a_zh": "右移——降低成本，每个价格下供给更多。"
+  }
+ ],
+ "related_questions": [
+  "data/questions/supply-demand-1-2-2-1-2-4.json",
+  "data/questions/elasticities-1-2-3-1-2-5.json"
+ ],
+ "source": {
+  "textbook": "教材/AS ECONOMICS STUDENT BOOK 1.pdf",
+  "handout": "1Economics-例题+笔记+讲义 2025/1.2 How Markets Work.pdf (44 页)",
+  "note": "AI 初稿，改写自教材/讲义；上线前须教师审校。"
+ },
+ "status": "draft"
+}

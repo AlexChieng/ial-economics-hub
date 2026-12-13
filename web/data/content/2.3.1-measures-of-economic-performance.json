@@ -1,0 +1,268 @@
+{
+ "id": "2.3.1",
+ "unit": "Unit 2",
+ "paper_code": "WEC12/01",
+ "section_no": "2.3.1",
+ "title": {
+  "en": "Measures of economic performance",
+  "zh": "经济表现指标"
+ },
+ "shortest_way": {
+  "en": "Four dials on the macro dashboard: growth (real GDP), inflation (CPI), unemployment, and the balance of payments — each has limits as a measure.",
+  "zh": "宏观仪表盘上的四个表盘：增长（实际 GDP）、通胀（CPI）、失业与国际收支——每个指标都有其度量局限。"
+ },
+ "spec_checklist": [
+  {
+   "ref": "①",
+   "en": "Economic growth: real vs nominal GDP, GDP per capita, limits of GDP as a measure of living standards.",
+   "zh": "经济增长：实际与名义 GDP、人均 GDP、GDP 作为生活水平指标的局限。"
+  },
+  {
+   "ref": "②",
+   "en": "Inflation: CPI (and the producer price index as a forward indicator) measurement, causes (demand-pull, cost-push, monetary growth), effects. Also: disinflation vs deflation. Also: disinflation vs deflation.",
+   "zh": "通货膨胀：CPI 度量（PPI 为前瞻指标）、成因（需求拉动、成本推动、货币增长）、影响。 另注意：反通胀 vs 通缩的区别。 另注意：反通胀 vs 通缩的区别。"
+  },
+  {
+   "ref": "③",
+   "en": "Employment and unemployment: measures (claimant count, ILO/LFS), types (frictional, structural, cyclical, seasonal), effects. Related: underemployment and economic inactivity. Related: underemployment and economic inactivity.",
+   "zh": "就业与失业：度量（申领人数、ILO/劳动力调查）、类型（摩擦、结构、周期、季节）、影响。 相关：不充分就业与经济不活跃。 相关：不充分就业与经济不活跃。"
+  },
+  {
+   "ref": "④",
+   "en": "Balance of payments: current account components; deficits/surpluses; significance.",
+   "zh": "国际收支：经常账户构成；赤字与盈余；意义。"
+  }
+ ],
+ "concepts": [
+  {
+   "title": {
+    "en": "Economic growth and real GDP",
+    "zh": "经济增长与实际 GDP"
+   },
+   "ref": "①",
+   "body_en": "Economic growth = the increase in an economy's output over time, measured by the percentage change in real GDP (nominal GDP adjusted for inflation). Growth can come from using unemployed resources (actual growth) or from expanding capacity — more/better factors of production and technology (potential growth). GDP per capita divides output by population, better approximating average living standards. But GDP misses non-marketed output, the underground economy, income distribution, leisure, environmental damage and quality of life — examiners expect these limitations.",
+   "body_zh": "经济增长 = 一国产出随时间增加，用实际 GDP（剔除通胀的名义 GDP）的百分比变化度量。增长可来自使用闲置资源（实际增长）或扩张产能——更多/更好的生产要素与技术（潜在增长）。人均 GDP 把产出除以人口，更接近平均生活水平。但 GDP 漏掉非市场产出、地下经济、收入分配、闲暇、环境破坏与生活质量——这些局限是考试常考点。",
+   "hook": "Real GDP = growth. Per capita = living standards. GDP ≠ welfare (inequality, pollution, informal economy)."
+  },
+  {
+   "title": {
+    "en": "Inflation",
+    "zh": "通货膨胀"
+   },
+   "ref": "②",
+   "body_en": "Inflation is a sustained rise in the general price level, measured by the CPI (with the producer price index as a forward-looking indicator). CAUSES: demand-pull — aggregate demand growing faster than supply when the economy nears capacity; cost-push — rising costs (wages, energy, imports, a falling exchange rate) shifting SRAS left; and excessive growth of the money supply (quantity theory). EFFECTS: savers and fixed incomes lose purchasing power; menu costs and shoe-leather costs; uncertainty deters investment; borrowers gain if inflation is unexpected; export competitiveness falls. Deflation (falling prices) can be worse — consumers delay spending, real debt burdens rise.",
+   "body_zh": "通胀是物价总水平的持续上升，用 CPI 度量（生产者价格指数 PPI 为前瞻指标）。成因：需求拉动——经济接近产能时总需求增长快于供给；成本推动——成本上升（工资、能源、进口、汇率贬值）使 SRAS 左移；以及货币供应过度增长（货币数量论）。影响：储蓄者与固定收入者购买力受损；菜单成本与皮鞋成本；不确定性抑制投资；非预期通胀使借款人受益；出口竞争力下降。通缩（物价下跌）可能更糟——消费者推迟支出、实际债务负担上升。",
+   "hook": "Demand-pull = AD outruns AS. Cost-push = SRAS shifts left. Money growth = the long-run fuel."
+  },
+  {
+   "title": {
+    "en": "Unemployment",
+    "zh": "失业"
+   },
+   "ref": "③",
+   "body_en": "Unemployment = those willing and able to work at current wage rates but without jobs. Measured by the ILO definition — those actively seeking work in the last four weeks (the Claimant Count of benefit claims is a UK-specific alternative — extension). TYPES: frictional (between jobs — short-lived, healthy); structural (mismatch of skills/regions — needs retraining); cyclical/demand-deficient (recessions — needs demand stimulus); seasonal (tourism, farming). COSTS: lost output (GDP gap), lower tax revenue + higher benefit spending, hysteresis — long-term unemployment erodes skills, making cyclical unemployment persist (a consequence, not a separate type), social costs (health, crime). The unemployment rate can fall while conditions worsen if discouraged workers drop out of the labour force.",
+   "body_zh": "失业 = 愿意并有能力在当前工资水平工作却无工作的人。度量：ILO 定义——过去四周内积极求职者（福利申领人数为英国本土口径——拓展）。类型：摩擦性（换工作间隙——短暂且健康）；结构性（技能/地区错配——需再培训）；周期性/需求不足（衰退——需刺激需求）；季节性（旅游、农业）。代价：产出损失（GDP 缺口）、税收减少+福利支出增加、滞后效应——长期失业侵蚀技能，使周期性失业持续（是后果而非独立类型）、社会成本（健康、犯罪）。若沮丧工人退出劳动力大军，失业率会虚假下降。",
+   "hook": "FRICTION = between jobs. STRUCTURE = skills mismatch. CYCLE = recession. HYSTERESIS = it sticks."
+  }
+ ],
+ "key_tables": [
+  {
+   "title": {
+    "en": "Types of unemployment",
+    "zh": "失业类型表"
+   },
+   "headers": [
+    "类型 Type",
+    "成因 Cause",
+    "对策 Policy"
+   ],
+   "rows": [
+    [
+     "摩擦性 Frictional",
+     "换工作的正常时间差",
+     "信息平台、无需干预"
+    ],
+    [
+     "结构性 Structural",
+     "技能/产业/地区错配",
+     "再培训、流动性、供给侧政策"
+    ],
+    [
+     "周期性 Cyclical",
+     "总需求不足（衰退）",
+     "财政/货币扩张"
+    ],
+    [
+     "季节性 Seasonal",
+     "行业淡旺季",
+     "就业多元化、弹性用工"
+    ],
+    [
+     "古典/实际工资 Classical (real-wage)",
+     "工资高于均衡（工会/最低工资）",
+     "工资弹性、供给侧改革"
+    ]
+   ]
+  },
+  {
+   "title": {
+    "en": "GDP as a measure — pros and cons",
+    "zh": "GDP 指标的优缺点表"
+   },
+   "headers": [
+    "优点 Strengths",
+    "局限 Limitations"
+   ],
+   "rows": [
+    [
+     "国际可比、易度量、随时间可比",
+     "漏掉非市场产出（家务、志愿）与地下经济"
+    ],
+    [
+     "与就业/收入高度相关",
+     "不反映收入分配（人均掩盖不均）"
+    ],
+    [
+     "增长与生活水平正相关",
+     "不反映闲暇、环境破坏、健康与幸福"
+    ],
+    [
+     "可分解为消费/投资/政府/净出口",
+     "购买力差异需 PPP 调整"
+    ]
+   ]
+  }
+ ],
+ "diagram": {
+  "type": "adas",
+  "states": [
+   "base",
+   "demand_pull",
+   "cost_push"
+  ],
+  "caption": {
+   "en": "Demand-pull inflation: AD shifts right along an upward-sloping AS, raising price level and output.",
+   "zh": "需求拉动型通胀：AD 沿向上倾斜的 AS 右移，物价与产出同升。"
+  }
+ },
+ "connections": [
+  {
+   "en": "GDP growth targets link to 2.3.5 Economic growth (actual vs potential).",
+   "zh": "GDP 增长目标关联 2.3.5 经济增长（实际与潜在）。"
+  },
+  {
+   "en": "Inflation causes are modelled in 2.3.2 AD / 2.3.3 AS.",
+   "zh": "通胀成因在 2.3.2 AD / 2.3.3 AS 中建模。"
+  },
+  {
+   "en": "Unemployment trade-off with inflation → 2.3.6 Phillips curve conflicts.",
+   "zh": "失业与通胀的权衡 → 2.3.6 菲利普斯曲线冲突。"
+  },
+  {
+   "en": "BoP current account feeds 4.3.3 exchange rates and competitiveness.",
+   "zh": "经常账户通往 4.3.3 汇率与国际竞争力。"
+  }
+ ],
+ "key_terms": [
+  {
+   "en": "Real GDP 实际 GDP",
+   "zh": "实际 GDP",
+   "def_en": "Output measured at constant prices (inflation removed).",
+   "def_zh": "按不变价格计量的产出（剔除通胀）。"
+  },
+  {
+   "en": "CPI 消费者价格指数",
+   "zh": "消费者价格指数",
+   "def_en": "Weighted index of a representative basket of consumer goods and services.",
+   "def_zh": "代表性消费品与服务篮子的加权指数。"
+  },
+  {
+   "en": "Claimant count 申领人数",
+   "zh": "申领人数",
+   "def_en": "Unemployment measured by benefit claims — underestimates true joblessness.",
+   "def_zh": "按福利申领计量的失业——低估真实失业。"
+  },
+  {
+   "en": "Current account 经常账户",
+   "zh": "经常账户",
+   "def_en": "Trade in goods and services plus income flows and transfers.",
+   "def_zh": "货物与服务贸易加上收入流与转移支付。"
+  },
+  {
+   "en": "Hysteresis 滞后效应",
+   "zh": "滞后效应",
+   "def_en": "Long-term unemployment eroding skills so cyclical unemployment persists.",
+   "def_zh": "长期失业侵蚀技能，使周期性失业持续存在。"
+  }
+ ],
+ "exam_corner": [
+  {
+   "tier": "MCQ · Section A · 1 mark",
+   "marks": 1,
+   "question": {
+    "en": "Real GDP measures output at:",
+    "zh": "实际 GDP 按什么计量产出？"
+   },
+   "answer": {
+    "en": "Constant prices — nominal GDP deflated to remove inflation.",
+    "zh": "不变价格——名义 GDP 剔除通胀后所得。"
+   }
+  },
+  {
+   "tier": "SAQ · Explain · 4 marks",
+   "marks": 4,
+   "question": {
+    "en": "Explain two limitations of using GDP per capita to compare living standards between countries.",
+    "zh": "解释用人均 GDP 比较国家间生活水平的两个局限。"
+   },
+   "answer": {
+    "en": "① It ignores income distribution — a high average can hide mass poverty; ② It excludes non-marketed output and quality-of-life factors (leisure, environment, health), and currencies need PPP adjustment (two developed points, 2+2, plus 1 for structure).",
+    "zh": "① 忽略收入分配——高平均可能掩盖大量贫困；② 排除非市场产出与生活质量因素（闲暇、环境、健康），且货币需 PPP 调整（两个展开要点各 2 分）。"
+   }
+  },
+  {
+   "tier": "Essay · Discuss · 20 marks",
+   "marks": 20,
+   "question": {
+    "en": "📰 Inflation in an economy has risen to 8%. Discuss the likely effects on the economy's stakeholders.",
+    "zh": "📰 某经济体通胀升至 8%。讨论对各利益相关方的可能影响。"
+   },
+   "answer": {
+    "en": "AO level-marked (IAL 20-mark essay): inflation = sustained general price rise; 8% unexpected inflation context; savers/fixed incomes lose purchasing power; borrowers' real debts fall; firms face menu costs and uncertainty → investment falls; export competitiveness falls; effects depend on whether inflation is anticipated, wage indexation, and the cause (cost-push hurts more than demand-pull); net harm concentrated on fixed-income groups; policy: tighten demand if demand-pull.",
+    "zh": "按 IAL 20 分论文 AO 等级评分：通胀=物价总水平持续上升；8% 且非预期的情境；储蓄者/固定收入者购买力受损；借款人实际债务下降；企业面临菜单成本与不确定性 → 投资下降；出口竞争力下降；影响取决于是否被预期、工资指数化与成因（成本推动比需求拉动伤害更大）；净伤害集中于固定收入群体；若为需求拉动应紧缩需求。"
+   }
+  }
+ ],
+ "quick_fire": [
+  {
+   "q_en": "What is the difference between real and nominal GDP?",
+   "q_zh": "实际与名义 GDP 的区别？",
+   "a_en": "Nominal is at current prices; real removes inflation, measuring true output growth.",
+   "a_zh": "名义按现价；实际剔除通胀，度量真实产出增长。"
+  },
+  {
+   "q_en": "Name two causes of inflation.",
+   "q_zh": "说出通胀的两个成因。",
+   "a_en": "Demand-pull (AD growth) and cost-push (rising costs shift SRAS left).",
+   "a_zh": "需求拉动（AD 增长）与成本推动（成本上升使 SRAS 左移）。"
+  },
+  {
+   "q_en": "Which type of unemployment falls in a recession's recovery?",
+   "q_zh": "衰退复苏时哪种失业会下降？",
+   "a_en": "Cyclical (demand-deficient) unemployment.",
+   "a_zh": "周期性（需求不足型）失业。"
+  }
+ ],
+ "related_questions": [
+  "data/questions/economic-growth-2-1-1-2-5.json",
+  "data/questions/inflation-deflation-2-1-2.json",
+  "data/questions/employment-unemployment-2-1-3.json",
+  "data/questions/balance-of-payments-2-1-4.json"
+ ],
+ "source": {
+  "textbook": "教材/AS ECONOMICS STUDENT BOOK 1.pdf",
+  "handout": "1Economics-例题+笔记+讲义 2025/2.1 Measures of Economic Performance.pdf",
+  "note": "AI 初稿，改写自教材/讲义；上线前须教师审校。"
+ },
+ "status": "draft"
+}

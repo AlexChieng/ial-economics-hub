@@ -1,0 +1,276 @@
+{
+ "id": "4.3.2",
+ "unit": "Unit 4",
+ "paper_code": "WEC14/01",
+ "section_no": "4.3.2",
+ "title": {
+  "en": "Trade and the global economy",
+  "zh": "贸易与全球经济"
+ },
+ "shortest_way": {
+  "en": "Countries trade because comparative advantage makes everyone better off — yet every country still protects something. Tariffs and quotas protect producers but tax consumers; blocs and the WTO set the rules.",
+  "zh": "各国贸易因为比较优势让所有人受益——但每个国家仍保护某些产业。关税与配额保护生产者却向消费者征税；贸易集团与 WTO 制定规则。"
+ },
+ "spec_checklist": [
+  {
+   "ref": "①",
+   "en": "Specialisation and comparative advantage: theory of comparative advantage, gains from trade.",
+   "zh": "专业化与比较优势：比较优势理论、贸易收益。"
+  },
+  {
+   "ref": "②",
+   "en": "Patterns and volume of world trade: changing patterns, trade in goods and services.",
+   "zh": "世界贸易的格局与规模：格局变化、货物与服务贸易。"
+  },
+  {
+   "ref": "③",
+   "en": "Terms of trade: definition, measurement, factors influencing.",
+   "zh": "贸易条件：定义、度量、影响因素。"
+  },
+  {
+   "ref": "④",
+   "en": "Trading blocs and the WTO: free trade areas, customs unions, single markets; WTO functions.",
+   "zh": "贸易集团与 WTO：自贸区、关税同盟、单一市场；WTO 职能。"
+  },
+  {
+   "ref": "⑤",
+   "en": "Restrictions on free trade: tariffs, quotas, non-tariff barriers, subsidies; effects and evaluation.",
+   "zh": "自由贸易限制：关税、配额、非关税壁垒、补贴；影响与评估。"
+  }
+ ],
+ "concepts": [
+  {
+   "title": {
+    "en": "Comparative advantage and trade",
+    "zh": "比较优势与贸易"
+   },
+   "ref": "①②",
+   "body_en": "ABSOLUTE advantage: producing more output with the same inputs. COMPARATIVE advantage: producing a good at a LOWER OPPORTUNITY COST than another country. Even if one country is absolutely better at everything, both gain by specialising where their opportunity cost is lower and trading — total world output rises. ASSUMPTIONS of the theory: no transport costs, perfect knowledge, perfect factor mobility, constant returns, no trade barriers. World trade patterns reflect specialisation, and have shifted: manufactured exports from emerging Asia, services growing, global supply chains fragmenting production into tasks rather than whole products.",
+   "body_zh": "绝对优势：同样投入产出更多。比较优势：以比另一国更低的机会成本生产某种商品。即使一国样样绝对领先，双方仍可通过在各自机会成本更低处专业化并贸易而获益——世界总产出上升。理论假设：无运输成本、信息完全、要素完全流动、规模报酬不变、无贸易壁垒。世界贸易格局反映专业化并持续演变：亚洲新兴经济体的制成品出口、服务贸易增长、全球供应链把生产拆解为任务而非整件产品。",
+   "hook": "Comparative advantage = LOWER OPPORTUNITY COST. Both countries gain from trade. Theory assumes no transport costs, no barriers."
+  },
+  {
+   "title": {
+    "en": "Trading blocs and the WTO",
+    "zh": "贸易集团与 WTO"
+   },
+   "ref": "④",
+   "body_en": "Trading blocs integrate groups of countries in steps: a FREE TRADE AREA removes tariffs between members (each keeps its own external tariffs — USMCA); a CUSTOMS UNION adds a common external tariff (Mercosur); a SINGLE MARKET adds free movement of factors (the EU); monetary union adds a single currency (the eurozone). Effects: TRADE CREATION (efficient members' goods replace less efficient domestic production — welfare gain) vs TRADE DIVERSION (efficient non-members replaced by less efficient members — welfare loss). The WTO oversees global rules: negotiating tariff reductions, settling disputes, and policing discrimination between members.",
+   "body_zh": "贸易集团分步整合国家：自由贸易区取消成员间关税（各自保留对外关税——USMCA）；关税同盟加上共同对外关税（南方共同市场）；单一市场加上要素自由流动（欧盟）；货币联盟加上统一货币（欧元区）。效应：贸易创造（高效成员的商品取代低效的国内生产——福利增）vs 贸易转移（高效非成员被低效成员取代——福利损）。WTO 监督全球规则：谈判减税、解决争端、约束成员间歧视。",
+   "hook": "FTA → customs union → single market → monetary union. Trade creation = good; trade diversion = bad."
+  },
+  {
+   "title": {
+    "en": "Protectionism",
+    "zh": "保护主义"
+   },
+   "ref": "⑤",
+   "body_en": "Protectionist tools: TARIFFS (import taxes — raise price, cut imports, raise revenue), QUOTAS (physical import limits), NON-TARIFF BARRIERS (regulations, standards, red tape), and EXPORT SUBSIDIES (make domestic exports artificially cheap). ARGUMENTS FOR protection: protect infant industries, save jobs in declining industries, national security, prevent dumping, correct trade deficits, raise revenue, retaliate. ARGUMENTS AGAINST: higher prices for consumers and firms (a tariff is a tax on domestic buyers), less choice, X-inefficiency without competition, retaliation and trade wars, and distortion of comparative advantage. Diagrams show the welfare loss (deadweight triangles) plus revenue/rent transfers.",
+   "body_zh": "保护工具：关税（进口税——提价、减量、增收）、配额（进口数量限制）、非关税壁垒（法规、标准、行政程序）、出口补贴（人为压低本国出口价格）。支持保护的理由：保护幼稚产业、挽救衰退产业就业、国家安全、反倾销、修正贸易赤字、增加收入、报复。反对理由：消费者与企业支付更高价格（关税是对国内买家的税）、选择减少、无竞争下的 X 无效率、报复与贸易战、扭曲比较优势。图示展示福利损失（无谓损失三角）与收入/租金转移。",
+   "hook": "Tariff = tax on consumers + producer gain + deadweight loss. Quota = rent to importers. Evaluate with retaliation risk."
+  }
+ ],
+ "key_tables": [
+  {
+   "title": {
+    "en": "Levels of economic integration",
+    "zh": "经济一体化层级表"
+   },
+   "headers": [
+    "层级 Stage",
+    "特征 Features",
+    "例子 Example"
+   ],
+   "rows": [
+    [
+     "自由贸易区 FTA",
+     "成员间零关税、各自对外关税",
+     "USMCA"
+    ],
+    [
+     "关税同盟 Customs union",
+     "+ 共同对外关税",
+     "南方共同市场"
+    ],
+    [
+     "单一市场 Single market",
+     "+ 要素自由流动",
+     "欧盟"
+    ],
+    [
+     "货币联盟 Monetary union",
+     "+ 统一货币与央行",
+     "欧元区"
+    ]
+   ]
+  },
+  {
+   "title": {
+    "en": "Protectionist tools and effects",
+    "zh": "保护工具与效应表"
+   },
+   "headers": [
+    "工具 Tool",
+    "对价格/数量",
+    "对政府",
+    "对消费者"
+   ],
+   "rows": [
+    [
+     "关税 Tariff",
+     "价格↑ 进口↓",
+     "财政收入↑",
+     "更贵、选择少"
+    ],
+    [
+     "配额 Quota",
+     "数量上限、价格↑",
+     "无直接收入（可拍卖）",
+     "更贵、可能短缺"
+    ],
+    [
+     "非关税壁垒 NTB",
+     "变相提价/减量",
+     "合规成本",
+     "选择少、价格高"
+    ],
+    [
+     "出口补贴 Subsidy",
+     "出口价↓",
+     "财政支出",
+     "国内纳税人买单"
+    ]
+   ]
+  }
+ ],
+ "diagram": {
+  "type": "tariff",
+  "states": [
+   "base",
+   "tariff"
+  ],
+  "caption": {
+   "en": "A tariff shifts the world supply line up: imports fall, domestic price rises, government gains revenue, consumers lose surplus, deadweight loss appears.",
+   "zh": "关税使世界供给线上移：进口下降、国内价格上升、政府获收入、消费者损失剩余、出现无谓损失。"
+  }
+ },
+ "connections": [
+  {
+   "en": "Comparative advantage builds on opportunity cost (1.3.1) and specialisation.",
+   "zh": "比较优势建立在机会成本（1.3.1）与专业化之上。"
+  },
+  {
+   "en": "Exchange-rate effects on trade flows in 4.3.3.",
+   "zh": "汇率对贸易流的影响见 4.3.3。"
+  },
+  {
+   "en": "Trade strategy is a development lever in 4.3.6 (export-led vs import substitution).",
+   "zh": "贸易战略是 4.3.6 的发展杠杆（出口导向 vs 进口替代）。"
+  },
+  {
+   "en": "Trade wars feed news-room case studies (模块三).",
+   "zh": "贸易战是新闻室（模块三）的常客案例。"
+  }
+ ],
+ "key_terms": [
+  {
+   "en": "Comparative advantage 比较优势",
+   "zh": "比较优势",
+   "def_en": "Producing at a lower opportunity cost than another country.",
+   "def_zh": "以低于另一国的机会成本生产。"
+  },
+  {
+   "en": "Terms of trade 贸易条件",
+   "zh": "贸易条件",
+   "def_en": "Ratio of export prices to import prices; rising = improving.",
+   "def_zh": "出口价格与进口价格之比；上升=改善。"
+  },
+  {
+   "en": "Trade creation 贸易创造",
+   "zh": "贸易创造",
+   "def_en": "Bloc members replacing higher-cost domestic production with cheaper member imports.",
+   "def_zh": "集团成员以更便宜的成员进口取代高成本国内生产。"
+  },
+  {
+   "en": "Trade diversion 贸易转移",
+   "zh": "贸易转移",
+   "def_en": "Bloc members replacing cheaper non-member imports with dearer member goods.",
+   "def_zh": "集团成员以更贵的成员商品取代更便宜的非成员进口。"
+  },
+  {
+   "en": "Infant industry 幼稚产业",
+   "zh": "幼稚产业",
+   "def_en": "A new industry needing temporary protection to reach competitive scale.",
+   "def_zh": "需临时保护以达到竞争规模的新兴产业。"
+  }
+ ],
+ "exam_corner": [
+  {
+   "tier": "MCQ · Section A · 1 mark",
+   "marks": 1,
+   "question": {
+    "en": "A country can produce a good at a lower opportunity cost than its trading partner. It has:",
+    "zh": "某国能以比贸易伙伴更低的机会成本生产一种商品。它具有："
+   },
+   "answer": {
+    "en": "A comparative advantage in that good.",
+    "zh": "该商品的比较优势。"
+   }
+  },
+  {
+   "tier": "Data response · Section B · Explain · 4 marks",
+   "marks": 4,
+   "question": {
+    "en": "Explain how a tariff on imported steel affects domestic consumers and producers.",
+    "zh": "解释钢铁进口关税对国内消费者和生产者的影响。"
+   },
+   "answer": {
+    "en": "The tariff raises the domestic price: consumers buy less steel at a higher price, losing consumer surplus (2); domestic producers expand output — they gain producer surplus and revenue as imports fall (2); government gains tariff revenue on remaining imports (1).",
+    "zh": "关税提高国内价格：消费者以更高价格购买更少钢铁，损失消费者剩余（2 分）；国内生产者扩大产出——进口下降使他们获得生产者剩余与收入（2 分）；政府对剩余进口获得关税收入（1 分）。"
+   }
+  },
+  {
+   "tier": "Essay · Discuss · 20 marks",
+   "marks": 20,
+   "question": {
+    "en": "📰 A government is considering tariffs on imported electric vehicles. Discuss the economic case for and against this protection.",
+    "zh": "📰 某政府考虑对进口电动汽车加征关税。讨论这一保护措施的经济理由与反对理由。"
+   },
+   "answer": {
+    "en": "AO level-marked (IAL 20-mark essay; KAA 12 + Evaluation 8): tariff diagram effects — price, imports, revenue, welfare loss; EVs context — infant domestic industry, green goals; FOR — protect domestic EV jobs/firms, nurture infant industry, national security/supply chains, revenue, retaliation against foreign subsidies; AGAINST — higher prices and less choice for consumers, protected firms lose X-efficiency, input costs rise for downstream firms, retaliation risks a trade war, and the tariff distorts comparative advantage; depends on the industry's prospects, the deadweight loss vs job gains, and whether subsidies/competition policy would achieve the goal more efficiently; temporary, transparent protection tied to competitiveness benchmarks may be defensible — permanent tariffs generally reduce welfare.",
+    "zh": "按 IAL 20 分论文 AO 等级评分（KAA 12 + Evaluation 8）：关税图示效应——价格、进口、收入、福利损失；电动车情境——国内幼稚产业、绿色目标；支持——保护国内电动车岗位与企业、培育幼稚产业、国家安全/供应链、财政收入、反制外国补贴；反对——消费者价格更高选择更少、受保护企业失去 X 效率、下游企业投入成本上升、报复引发贸易战、扭曲比较优势；取决于产业前景、无谓损失 vs 岗位收益、补贴/竞争政策是否更高效地达成目标；与竞争力基准挂钩的临时透明保护或有道理——永久性关税通常降低福利。"
+   }
+  }
+ ],
+ "quick_fire": [
+  {
+   "q_en": "What is comparative advantage?",
+   "q_zh": "什么是比较优势？",
+   "a_en": "Producing at a lower opportunity cost than another country.",
+   "a_zh": "以低于另一国的机会成本生产。"
+  },
+  {
+   "q_en": "Distinguish trade creation from trade diversion.",
+   "q_zh": "区分贸易创造与贸易转移。",
+   "a_en": "Creation: cheaper member goods replace dearer domestic output. Diversion: dearer member goods replace cheaper non-member imports.",
+   "a_zh": "创造：更便宜的成员商品取代更贵的国内产出。转移：更贵的成员商品取代更便宜的非成员进口。"
+  },
+  {
+   "q_en": "Name three protectionist tools.",
+   "q_zh": "说出三种保护主义工具。",
+   "a_en": "Tariffs, quotas, non-tariff barriers, export subsidies.",
+   "a_zh": "关税、配额、非关税壁垒、出口补贴。"
+  }
+ ],
+ "related_questions": [
+  "data/questions/trading-blocs-the-wto-4-1-5.json",
+  "data/questions/protectionism-4-1-6.json",
+  "data/questions/globalisation-specialisation-trade-pattern-of-trade-terms-of-trade-4-1-1-4-1-2-4.json"
+ ],
+ "source": {
+  "textbook": "教材/A LEVEL ECONOMICS STUDENT BOOK 2.pdf",
+  "handout": "1Economics-例题+笔记+讲义 2025/4.1 International Economics.pdf",
+  "note": "AI 初稿，改写自教材/讲义；上线前须教师审校。"
+ },
+ "status": "draft"
+}
