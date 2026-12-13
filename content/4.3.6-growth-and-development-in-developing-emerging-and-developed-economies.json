@@ -1,0 +1,268 @@
+{
+ "id": "4.3.6",
+ "unit": "Unit 4",
+ "paper_code": "WEC14/01",
+ "section_no": "4.3.6",
+ "title": {
+  "en": "Growth and development in developing, emerging and developed economies",
+  "zh": "发展中、新兴与发达经济体的增长与发展"
+ },
+ "shortest_way": {
+  "en": "Growth is bigger GDP; development is better lives — measured by the HDI. Poor countries can pursue market-oriented or interventionist strategies: the debate is which mix actually lifts people out of poverty.",
+  "zh": "增长是 GDP 变大；发展是生活更好——用 HDI 度量。穷国可走市场导向或干预主义路线：争论在于哪种组合真正让人脱贫。"
+ },
+ "spec_checklist": [
+  {
+   "ref": "①",
+   "en": "Measures of development: GDP per capita vs HDI (health, education, income); other indicators; limitations.",
+   "zh": "发展度量：人均 GDP vs HDI（健康、教育、收入）；其他指标；局限。"
+  },
+  {
+   "ref": "②",
+   "en": "Factors influencing growth and development: investment, education, health, institutions, trade, aid, debt, corruption, primary-product dependence. Include: foreign currency gap, capital flight, access to credit, infrastructure; theories named in the spec: Prebisch-Singer (declining terms of trade), Harrod-Domar (capital gap).",
+   "zh": "影响增长与发展的因素：投资、教育、健康、制度、贸易、援助、债务、腐败、初级产品依赖。 含：外汇缺口、资本外逃、信贷可及性、基础设施；考纲命名的理论：普雷维什-辛格（贸易条件恶化）、哈罗德-多马（资本缺口）。"
+  },
+  {
+   "ref": "③",
+   "en": "Measures to promote growth and development: market-oriented (liberalisation, FDI, privatisation, microfinance) vs interventionist (human capital, protection, infrastructure, managed exchange rates). Interventionist strategies also include: joint ventures with TNCs, buffer stock schemes.",
+   "zh": "促进增长与发展的措施：市场导向（自由化、FDI、私有化、小额信贷）vs 干预主义（人力资本、保护、基础设施、有管理汇率）。 干预主义战略另含：与跨国公司合资、缓冲库存计划。"
+  }
+ ],
+ "concepts": [
+  {
+   "title": {
+    "en": "Measuring development",
+    "zh": "度量发展"
+   },
+   "ref": "①",
+   "body_en": "DEVELOPMENT is broader than growth: it includes health, education, life expectancy and freedom. GDP per capita captures average income but hides distribution and non-market activity. The HUMAN DEVELOPMENT INDEX (HDI) combines life expectancy, education (years of schooling) and GNI per capita into a 0–1 score. Other indicators: infant mortality, access to clean water, gender equality, environmental sustainability. LIMITATIONS: HDI still misses inequality within countries (IHDI adjusts for it), political freedom, and sustainability — use multiple indicators together.",
+   "body_zh": "发展比增长更宽泛：包括健康、教育、预期寿命与自由。人均 GDP 反映平均收入但掩盖分配与非市场活动。人类发展指数（HDI）把预期寿命、教育（受教育年限）与人均 GNI 合成为 0–1 评分。其他指标：婴儿死亡率、清洁水可及性、性别平等、环境可持续性。局限：HDI 仍遗漏国内不平等（IHDI 对此调整）、政治自由与可持续性——应多指标并用。",
+   "hook": "HDI = health + education + income. Growth ≠ development. Use multiple indicators."
+  },
+  {
+   "title": {
+    "en": "Constraints on development",
+    "zh": "发展的约束"
+   },
+   "ref": "②",
+   "body_en": "Why countries stay poor: low savings and investment (capital shortage), weak education and health (low human capital), poor INSTITUTIONS (corruption, weak property rights deter investment), PRIMARY-PRODUCT DEPENDENCE (volatile commodity prices, declining terms of trade, Dutch disease), rapid population growth diluting capital per worker, high debt and debt-service burdens, and protectionist barriers in rich-country markets. Geography, conflict and climate vulnerability compound these. Development economics increasingly stresses institutions and governance as the decisive constraint.",
+   "body_zh": "国家为何贫穷：储蓄与投资低（资本短缺）、教育与健康薄弱（人力资本低）、制度不佳（腐败、产权弱抑制投资）、初级产品依赖（大宗商品价格波动、贸易条件恶化、荷兰病）、人口快速增长稀释人均资本、高债务与偿债负担、富国市场的保护壁垒。地理、冲突与气候脆弱性加重约束。发展经济学日益强调制度与治理是决定性约束。",
+   "hook": "Constraints: capital, human capital, institutions, primary-product dependence, debt, population. Institutions are decisive."
+  },
+  {
+   "title": {
+    "en": "Market-oriented vs interventionist strategies",
+    "zh": "市场导向 vs 干预主义战略"
+   },
+   "ref": "③",
+   "body_en": "MARKET-ORIENTED (Washington consensus): trade liberalisation, promotion of FDI, privatisation, deregulation, floating exchange rates, microfinance — the state retreats and markets allocate. Success: East Asian export-led growth. Risks: inequality, volatile capital flows, infant industries crushed. INTERVENTIONIST: developing human capital (education/health), protecting infant industries, managed exchange rates, infrastructure investment, land reform — the state leads. Success: China, the Asian tigers' early stages. Risks: government failure, corruption, inefficient state firms. Modern consensus: market mechanisms where they work, state action for public goods, human capital and institutions — the debate is about the MIX, and evidence shows no single formula fits all.",
+   "body_zh": "市场导向（华盛顿共识）：贸易自由化、促进 FDI、私有化、放松管制、浮动汇率、小额信贷——国家后退、市场配置。成功案例：东亚出口导向增长。风险：不平等、资本流动波动、幼稚产业被扼杀。干预主义：发展人力资本（教育/健康）、保护幼稚产业、有管理汇率、基础设施投资、土地改革——国家主导。成功案例：中国、亚洲四小龙早期。风险：政府失灵、腐败、低效国企。现代共识：市场机制在其有效处发挥作用，国家对公共品、人力资本与制度发挥作用——争论在于组合，证据表明没有放之四海而皆准的公式。",
+   "hook": "Market-oriented = liberalise, privatise, attract FDI. Interventionist = human capital, protection, infrastructure. Modern answer: the right MIX."
+  }
+ ],
+ "key_tables": [
+  {
+   "title": {
+    "en": "Market-oriented vs interventionist strategies",
+    "zh": "市场导向 vs 干预主义战略对比表"
+   },
+   "headers": [
+    "维度",
+    "市场导向 Market-oriented",
+    "干预主义 Interventionist"
+   ],
+   "rows": [
+    [
+     "贸易 Trade",
+     "自由化、开放",
+     "选择性保护幼稚产业"
+    ],
+    [
+     "资本 Capital",
+     "吸引 FDI、私有化",
+     "国家投资、基础设施"
+    ],
+    [
+     "人力资本 Human capital",
+     "市场提供",
+     "国家提供教育/健康"
+    ],
+    [
+     "汇率 Exchange rate",
+     "浮动",
+     "有管理"
+    ],
+    [
+     "风险 Risks",
+     "不平等、资本波动",
+     "政府失灵、腐败"
+    ],
+    [
+     "成功案例",
+     "东亚出口导向",
+     "中国、四小龙早期"
+    ]
+   ]
+  },
+  {
+   "title": {
+    "en": "HDI components",
+    "zh": "HDI 构成表"
+   },
+   "headers": [
+    "维度 Dimension",
+    "指标 Indicator",
+    "含义"
+   ],
+   "rows": [
+    [
+     "健康 Health",
+     "出生时预期寿命",
+     "生存质量"
+    ],
+    [
+     "教育 Education",
+     "受教育年限（预期+平均）",
+     "人力资本"
+    ],
+    [
+     "收入 Income",
+     "人均 GNI（PPP）",
+     "生活水准"
+    ],
+    [
+     "评分 Score",
+     "0–1 合成",
+     "越接近 1 发展水平越高"
+    ]
+   ]
+  }
+ ],
+ "diagram": {
+  "type": "development",
+  "states": [
+   "base"
+  ],
+  "caption": {
+   "en": "The development trap: low income → low savings and human capital → low productivity → low income.",
+   "zh": "发展陷阱：低收入 → 低储蓄与人力资本 → 低生产率 → 低收入。"
+  }
+ },
+ "connections": [
+  {
+   "en": "Growth vs development distinction extends 2.3.5 economic growth.",
+   "zh": "增长 vs 发展的区分延伸自 2.3.5 经济增长。"
+  },
+  {
+   "en": "Poverty and inequality measures from 4.3.4 are core development outcomes.",
+   "zh": "4.3.4 的贫困与不平等度量是核心发展结果。"
+  },
+  {
+   "en": "Trade strategy debates from 4.3.2 (protection vs liberalisation).",
+   "zh": "贸易战略之争来自 4.3.2（保护 vs 自由化）。"
+  },
+  {
+   "en": "Debt and institutions link to 4.3.5 public finances and the financial sector.",
+   "zh": "债务与制度关联 4.3.5 公共财政与金融部门。"
+  }
+ ],
+ "key_terms": [
+  {
+   "en": "Development 发展",
+   "zh": "发展",
+   "def_en": "Broad improvement in living standards: health, education, income, freedom.",
+   "def_zh": "生活水平的全面改善：健康、教育、收入、自由。"
+  },
+  {
+   "en": "HDI 人类发展指数",
+   "zh": "人类发展指数",
+   "def_en": "Composite index of life expectancy, education and GNI per capita.",
+   "def_zh": "预期寿命、教育与人均 GNI 的合成指数。"
+  },
+  {
+   "en": "Primary-product dependence 初级产品依赖",
+   "zh": "初级产品依赖",
+   "def_en": "Heavy reliance on commodity exports, exposing the economy to price volatility.",
+   "def_zh": "高度依赖大宗商品出口，使经济暴露于价格波动。"
+  },
+  {
+   "en": "Dutch disease 荷兰病",
+   "zh": "荷兰病",
+   "def_en": "A commodity boom appreciating the currency and deindustrialising other sectors.",
+   "def_zh": "大宗商品繁荣使本币升值、其他部门去工业化。"
+  },
+  {
+   "en": "Microfinance 小额信贷",
+   "zh": "小额信贷",
+   "def_en": "Small loans to poor entrepreneurs without collateral, expanding access to capital.",
+   "def_zh": "向无抵押的贫困创业者提供小额贷款，扩大资本可及性。"
+  }
+ ],
+ "exam_corner": [
+  {
+   "tier": "MCQ · Section A · 1 mark",
+   "marks": 1,
+   "question": {
+    "en": "The HDI measures:",
+    "zh": "HDI 度量的是："
+   },
+   "answer": {
+    "en": "Life expectancy, education and income per capita combined.",
+    "zh": "预期寿命、教育与人均收入的合成。"
+   }
+  },
+  {
+   "tier": "Data response · Section B · Explain · 4 marks",
+   "marks": 4,
+   "question": {
+    "en": "Explain two problems caused by primary-product dependence for developing economies.",
+    "zh": "解释初级产品依赖给发展中经济体造成的两个问题。"
+   },
+   "answer": {
+    "en": "① Price volatility: commodity prices swing with world demand, making export revenue and government budgets unstable (2); ② Declining terms of trade and Dutch disease: commodity booms appreciate the currency, harming manufacturing and diversification (2); plus low value-added and limited job creation (1).",
+    "zh": "① 价格波动：大宗商品价格随世界需求剧烈波动，出口收入与政府预算不稳定（2 分）；② 贸易条件恶化与荷兰病：商品繁荣使本币升值，损害制造业与多元化（2 分）；外加附加值低、就业创造有限（1 分）。"
+   }
+  },
+  {
+   "tier": "Essay · Discuss · 20 marks",
+   "marks": 20,
+   "question": {
+    "en": "📰 A low-income country is choosing between market-oriented and interventionist development strategies. Discuss which approach is more likely to raise living standards.",
+    "zh": "📰 某低收入国家正选择市场导向还是干预主义发展战略。讨论哪种路径更可能提高生活水平。"
+   },
+   "answer": {
+    "en": "AO level-marked (IAL 20-mark essay; KAA 12 + Evaluation 8): the two strategies and their tools; low-income country context; market-oriented — liberalisation and FDI bring capital, technology and export growth (East Asia), but risks inequality, infant-industry destruction and capital volatility; interventionist — human capital, infrastructure and selective protection build foundations (China), but risks government failure, corruption and inefficiency; success depends on institutions, sequencing, and country conditions — no single formula; the most successful cases combined openness with strong state investment in education and infrastructure; a mixed strategy — market mechanisms plus state provision of human capital, infrastructure and institutions — is most likely to raise living standards sustainably.",
+    "zh": "按 IAL 20 分论文 AO 等级评分（KAA 12 + Evaluation 8）：两种战略及其工具；低收入国家情境；市场导向——自由化与 FDI 带来资本、技术与出口增长（东亚），但有不平等、幼稚产业被毁与资本波动风险；干预主义——人力资本、基础设施与选择性保护打基础（中国），但有政府失灵、腐败与低效风险；成败取决于制度、顺序与国情——没有单一公式；最成功的案例结合了开放与国家对教育基础设施的强力投入；混合战略——市场机制加上国家提供人力资本、基础设施与制度——最可能可持续地提高生活水平。"
+   }
+  }
+ ],
+ "quick_fire": [
+  {
+   "q_en": "What does HDI combine?",
+   "q_zh": "HDI 综合了哪三项？",
+   "a_en": "Life expectancy, education, and GNI per capita.",
+   "a_zh": "预期寿命、教育、人均 GNI。"
+  },
+  {
+   "q_en": "What is Dutch disease?",
+   "q_zh": "什么是荷兰病？",
+   "a_en": "A commodity boom appreciates the currency and deindustrialises other sectors.",
+   "a_zh": "大宗商品繁荣使本币升值、其他部门去工业化。"
+  },
+  {
+   "q_en": "Name one market-oriented and one interventionist policy.",
+   "q_zh": "各举一项市场导向与干预主义政策。",
+   "a_en": "Market: trade liberalisation / privatisation / FDI promotion. Interventionist: education investment / infant-industry protection / infrastructure.",
+   "a_zh": "市场：贸易自由化/私有化/促进 FDI。干预：教育投资/幼稚产业保护/基础设施。"
+  }
+ ],
+ "related_questions": [
+  "data/questions/emerging-developing-economies-4-3.json"
+ ],
+ "source": {
+  "textbook": "教材/A LEVEL ECONOMICS STUDENT BOOK 2.pdf",
+  "handout": "1Economics-例题+笔记+讲义 2025/4.3 Emerging & Developing Economies.pdf",
+  "note": "AI 初稿，改写自教材/讲义；上线前须教师审校。"
+ },
+ "status": "draft"
+}

@@ -1,0 +1,691 @@
+{
+ "que_pdf": "Oligopoly-3.4.4.pdf",
+ "section": "3.3.3",
+ "topic": "Oligopoly",
+ "count": 41,
+ "questions": [
+  {
+   "question_no": 1,
+   "paper_section": "A",
+   "stem": "1 The following table shows global sales of PCs by company in 2015. Company Sales of PCs (million) Lenovo 57 182 HP 53 534 Dell 39 049 Apple 20 794 Acer Group 19 680 Others 86 461 Total 276 700 Calculate the five-firm concentration ratio. You are adv",
+   "parts": [
+    {
+     "letter": "",
+     "text": "1 The following table shows global sales of PCs by company in 2015. Company Sales of PCs (million) Lenovo 57 182 HP 53 534 Dell 39 049 Apple 20 794 Acer Group 19 680 Others 86 461 Total 276 700 Calculate the five-firm concentration ratio. You are adv",
+     "marks": null
+    }
+   ],
+   "marks_total": 2,
+   "years": [
+    2015
+   ],
+   "year_label": "2015"
+  },
+  {
+   "question_no": 2,
+   "paper_section": "A",
+   "stem": "2 The following table shows the sales (millions) of tablet computers in quarter 3, 2012 and quarter 3, 2013: Sales of tablets (millions) Manufacturer Quarter 3, 2012 Quarter 3, 2013 Apple 14.0 14.1 Samsung 4.3 9.7 Asus 2.3 3.5 Lenovo 0.4 2.3 Acer 0.3",
+   "parts": [
+    {
+     "letter": "(a)",
+     "text": "",
+     "marks": null
+    },
+    {
+     "letter": "(b)",
+     "text": "The following table shows the sales (millions) of tablet computers in quarter 3, 2012 and quarter 3, 2013: Sales of tablets (millions) Manufacturer Quarter 3, 2012 Quarter 3, 2013 Apple 14",
+     "marks": null
+    },
+    {
+     "letter": "(c)",
+     "text": ".0 14.1 Samsung 4.3 9.7 Asus 2.3 3.5 Lenovo 0.4 2.3 Acer 0.3 1.2 others 13.5 16.8 Total 34.8 47.6 (a) The 3-firm concentration ratio in quarter 3, 2012 was 59.2%. Calculate the 3-firm concentration ratio in quarter 3, 2013 in this market. You are advised to show your working. (2) (b) It can be deduced from this data that the tablet computer market is: A monopolistically competitive B perfectly competitive C oligopolistic D a natural monopoly Answer 2 (1) (c) Explain one barrier to entry that is likely to exist in the tablet computer market. (2) (Total for Question 2 = 5 marks) 3",
+     "marks": 2
+    }
+   ],
+   "marks_total": 5,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 3,
+   "paper_section": "A",
+   "stem": "3 The following matrix shows the possible revenue outcomes (£ per day) for two firms tendering for contracts to supply in-service training programmes to local authorities. Assuming Hanna Ltd and Jax Ltd have colluded, and agreed a price that will giv",
+   "parts": [
+    {
+     "letter": "",
+     "text": "3 The following matrix shows the possible revenue outcomes (£ per day) for two firms tendering for contracts to supply in-service training programmes to local authorities. Assuming Hanna Ltd and Jax Ltd have colluded, and agreed a price that will giv",
+     "marks": null
+    }
+   ],
+   "marks_total": 4,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 4,
+   "paper_section": "A",
+   "stem": "4 The diagram shows the market share of the cell [mobile] phone market in the USA. T-Mobile USA Other 2% 13% Verizon 34% Sprint 19% AT&T 32% In August 2014, after a failed attempt at a merger, a price war broke out between T-Mobile USA and Sprint. Un",
+   "parts": [
+    {
+     "letter": "",
+     "text": "4 The diagram shows the market share of the cell [mobile] phone market in the USA. T-Mobile USA Other 2% 13% Verizon 34% Sprint 19% AT&T 32% In August 2014, after a failed attempt at a merger, a price war broke out between T-Mobile USA and Sprint. Un",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [
+    2014
+   ],
+   "year_label": "2014"
+  },
+  {
+   "question_no": 5,
+   "paper_section": "A",
+   "stem": "5 Explanation (3) (Total for Question 4 = 4 marks) 6 5 \u0013%P%E\u001a3 *0E4F .\u001aP% :E0 %# L\u001a 3%L 84:OL%EF %38Q L.% \u001aP%E\u001a-% 8FL 8* :E8#O L085> \u0014.% 48FL 302%3S E%\u001aF85 *8E L.0F :E0 05- :830 S 0F L8 1/2 \u0001 05 E%\u001aF% #0F% 85840%F 8* F \u001a3% \u0002 05 E%\u001aF% \u001aEE0%EF L8 %5LES",
+   "parts": [
+    {
+     "letter": "",
+     "text": "5 Explanation (3) (Total for Question 4 = 4 marks) 6 5 \u0013%P%E\u001a3 *0E4F .\u001aP% :E0 %# L\u001a 3%L 84:OL%EF %38Q L.% \u001aP%E\u001a-% 8FL 8* :E8#O L085> \u0014.% 48FL 302%3S E%\u001aF85 *8E L.0F :E0 05- :830 S 0F L8 1/2 \u0001 05 E%\u001aF% #0F% 85840%F 8* F \u001a3% \u0002 05 E%\u001aF% \u001aEE0%EF L8 %5LES",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 9,
+   "paper_section": "A",
+   "stem": "9 Supermarkets selling freshly baked bread are operating in an oligopoly. They tend to keep prices stable for a popular, frequently compared product, an 800 gram white loaf. One reason for this might be (1) A supermarkets know that the pricing decisi",
+   "parts": [
+    {
+     "letter": "",
+     "text": "9 Supermarkets selling freshly baked bread are operating in an oligopoly. They tend to keep prices stable for a popular, frequently compared product, an 800 gram white loaf. One reason for this might be (1) A supermarkets know that the pricing decisi",
+     "marks": null
+    }
+   ],
+   "marks_total": 4,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 12,
+   "paper_section": "A",
+   "stem": "12 The following matrix shows the possible revenue outcomes of two firms tendering building services to the government. Assuming Hanna Ltd and Jax Ltd have agreed a pricing strategy that will give each a revenue of £1000, what change in pricing strat",
+   "parts": [
+    {
+     "letter": "",
+     "text": "12 The following matrix shows the possible revenue outcomes of two firms tendering building services to the government. Assuming Hanna Ltd and Jax Ltd have agreed a pricing strategy that will give each a revenue of £1000, what change in pricing strat",
+     "marks": null
+    }
+   ],
+   "marks_total": 4,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 13,
+   "paper_section": "A",
+   "stem": "13 Firms tendering for a private finance scheme from the government verbally agree with each other to fix a higher price than if there were independent bids. This is an example of: (1) A tacit collusion B overt collusion C symmetric information D mon",
+   "parts": [
+    {
+     "letter": "",
+     "text": "13 Firms tendering for a private finance scheme from the government verbally agree with each other to fix a higher price than if there were independent bids. This is an example of: (1) A tacit collusion B overt collusion C symmetric information D mon",
+     "marks": null
+    }
+   ],
+   "marks_total": 4,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 14,
+   "paper_section": "A",
+   "stem": "14 The following pie chart shows market shares in the UK grocery industry in 2009. 12.4% Other supermarkets 4.0% Waitrose 30.7% Tesco 8.0% Co-operative/Somerfield 11.7% Morrisons 17.3% Asda 15.9% Sainsbury’s Source: adapted from http://www.tnsglobal.",
+   "parts": [
+    {
+     "letter": "",
+     "text": "14 The following pie chart shows market shares in the UK grocery industry in 2009. 12.4% Other supermarkets 4.0% Waitrose 30.7% Tesco 8.0% Co-operative/Somerfield 11.7% Morrisons 17.3% Asda 15.9% Sainsbury’s Source: adapted from http://www.tnsglobal.",
+     "marks": null
+    }
+   ],
+   "marks_total": 4,
+   "years": [
+    2009
+   ],
+   "year_label": "2009"
+  },
+  {
+   "question_no": 15,
+   "paper_section": "A",
+   "stem": "15 Game theory can be used to illustrate which of the following examples of competitive behaviour? (1) A Price leadership in perfect competition B Revenue maximisation in monopolistic competition C Limit pricing in monopolistic competition D Tacit co",
+   "parts": [
+    {
+     "letter": "",
+     "text": "15 Game theory can be used to illustrate which of the following examples of competitive behaviour? (1) A Price leadership in perfect competition B Revenue maximisation in monopolistic competition C Limit pricing in monopolistic competition D Tacit co",
+     "marks": null
+    }
+   ],
+   "marks_total": 4,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 16,
+   "paper_section": "A",
+   "stem": "16 A firm might aim to maximise sales rather than profits in the short run because: (1) A it knows its marginal cost and marginal revenue B it is in a market with no other competitors C it wishes to deter the entry of new firms D supplies of raw mate",
+   "parts": [
+    {
+     "letter": "",
+     "text": "16 A firm might aim to maximise sales rather than profits in the short run because: (1) A it knows its marginal cost and marginal revenue B it is in a market with no other competitors C it wishes to deter the entry of new firms D supplies of raw mate",
+     "marks": null
+    }
+   ],
+   "marks_total": 4,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 17,
+   "paper_section": "A",
+   "stem": "17 The following chart shows the percentage market shares of the US Airline Industry in 2006. US Airways, 7.7% Others, 19.3% American Airlines, 17.7% United Airlines, 14.9% Delta, 12.6% Southwest, 8.6% Northwest, 9.2% Continental, 10.0% (Source: Adap",
+   "parts": [
+    {
+     "letter": "",
+     "text": "17 The following chart shows the percentage market shares of the US Airline Industry in 2006. US Airways, 7.7% Others, 19.3% American Airlines, 17.7% United Airlines, 14.9% Delta, 12.6% Southwest, 8.6% Northwest, 9.2% Continental, 10.0% (Source: Adap",
+     "marks": null
+    }
+   ],
+   "marks_total": 4,
+   "years": [
+    2006
+   ],
+   "year_label": "2006"
+  },
+  {
+   "question_no": 18,
+   "paper_section": "A",
+   "stem": "18 The grid below shows the possible pricing strategies of two ice-cream companies Juju and APJ. Assuming that demand is price inelastic, which of the following strategies shown in the grid would maximise the revenue of the two firms? (1) Juju’s pric",
+   "parts": [
+    {
+     "letter": "",
+     "text": "18 The grid below shows the possible pricing strategies of two ice-cream companies Juju and APJ. Assuming that demand is price inelastic, which of the following strategies shown in the grid would maximise the revenue of the two firms? (1) Juju’s pric",
+     "marks": null
+    }
+   ],
+   "marks_total": 4,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 21,
+   "paper_section": "A",
+   "stem": "21 SECTION B Read all extracts/figures before answering. Write your answers in the spaces provided.",
+   "parts": [
+    {
+     "letter": "",
+     "text": "21 SECTION B Read all extracts/figures before answering. Write your answers in the spaces provided.",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 3,
+   "paper_section": "B",
+   "stem": "3 Kenco 17 of which other Kenco",
+   "parts": [
+    {
+     "letter": "",
+     "text": "3 Kenco 17 of which other Kenco",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 4,
+   "paper_section": "B",
+   "stem": "4 Kenco Really Rich",
+   "parts": [
+    {
+     "letter": "",
+     "text": "4 Kenco Really Rich",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 5,
+   "paper_section": "B",
+   "stem": "5 British Gas, which supplies both gas or electricity to half of UK households, cut its electricity prices by 5% in February 2012 but kept gas prices unchanged. This was quickly followed by SSE cutting 4.5% from its gas prices. British Gas had been e",
+   "parts": [
+    {
+     "letter": "",
+     "text": "5 British Gas, which supplies both gas or electricity to half of UK households, cut its electricity prices by 5% in February 2012 but kept gas prices unchanged. This was quickly followed by SSE cutting 4.5% from its gas prices. British Gas had been e",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [
+    2012
+   ],
+   "year_label": "2012"
+  },
+  {
+   "question_no": 6,
+   "paper_section": "B",
+   "stem": "6 April 2017 and https://www.asa.org.uk/news/tougher-new-food-anddrink-rules-come-into-effect-in-children-s-media.html 30 June 2017) 23 5 10 15 Extract B Taxing HFSS foods and subsidising healthy eating widens inequality Since low-income groups spend",
+   "parts": [
+    {
+     "letter": "",
+     "text": "6 April 2017 and https://www.asa.org.uk/news/tougher-new-food-anddrink-rules-come-into-effect-in-children-s-media.html 30 June 2017) 23 5 10 15 Extract B Taxing HFSS foods and subsidising healthy eating widens inequality Since low-income groups spend",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [
+    2017
+   ],
+   "year_label": "2017"
+  },
+  {
+   "question_no": 10,
+   "paper_section": "B",
+   "stem": "10 (a) With reference to Figure 1 and Extract A, explain what is meant by a ‘highly concentrated’ market for potato crisps (Extract A, lines 2–3). (5) 25 (b) In Extract A, lines 15–16, it was suggested that some firms may respond to the advertising b",
+   "parts": [
+    {
+     "letter": "(a)",
+     "text": "10 (a) With reference to Figure 1, briefly explain the market structure that best describes the UK branded coffee shop market. (5)",
+     "marks": 5
+    },
+    {
+     "letter": "(b)",
+     "text": "10 (a) With reference to Figure 1 and Extract A, explain what is meant by a ‘highly concentrated’ market for potato crisps (Extract A, lines 2–3). (5) 25 (b) In Extract A, lines 15–16, it was suggested that some firms may respond to the advertising ban by cutting the prices of their products. Using game theory and the information provided in Figure 1 and Extract A, discuss the effects on firms of cutting prices in an oligopolistic market. (12) 26 27 (Total for Question 19 = 17 marks)",
+     "marks": 5
+    }
+   ],
+   "marks_total": 10,
+   "years": [
+    2007,
+    2008
+   ],
+   "year_label": "2007–2008"
+  },
+  {
+   "question_no": 15,
+   "paper_section": "B",
+   "stem": "15 Says Harris: “It also identified that Costa Express brings drivers into the forecourt. 57% of the people asked said that Costa Express increases the likelihood of them visiting a forecourt, with over a third saying they would go out of their way t",
+   "parts": [
+    {
+     "letter": "",
+     "text": "15 Says Harris: “It also identified that Costa Express brings drivers into the forecourt. 57% of the people asked said that Costa Express increases the likelihood of them visiting a forecourt, with over a third saying they would go out of their way t",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 19,
+   "paper_section": "B",
+   "stem": "Question 19 Markets for food and drinks high in fat, salt or sugar (HFSS) Figure 1: UK market share of potato crisps, 2017 Firm Walkers Brand Size All Walkers Market share of firm Price (£) 55.3% of which: Regular Standard 35 g 28.1% 0.45 Regular Max",
+   "parts": [
+    {
+     "letter": "",
+     "text": "Question 19 Markets for food and drinks high in fat, salt or sugar (HFSS) Figure 1: UK market share of potato crisps, 2017 Firm Walkers Brand Size All Walkers Market share of firm Price (£) 55.3% of which: Regular Standard 35 g 28.1% 0.45 Regular Max",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 20,
+   "paper_section": "B",
+   "stem": "Question 20 Branded coffee shops Figure 1: Market share of UK branded coffee shops, 2015, percentages Others 29% Costa Coffee 31% Pret a Manger 5% Morrisons 6% Tesco 7% Starbucks 13% Caffè Nero 9%",
+   "parts": [
+    {
+     "letter": "(a)",
+     "text": "20 (a) Briefly explain the market structure which best describes the UK instant coffee market. (4) 116 *(b) Assess the methods by which the manufacturers of instant coffee might compete with each other in both the UK and the US. (16) 117 118 (Total for Question 37 = 20 marks) 119",
+     "marks": 4
+    }
+   ],
+   "marks_total": 4,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 21,
+   "paper_section": "B",
+   "stem": "21 Theatre and cinema markets Extract A West End ticket prices reach all time high The price of West End theatre tickets in London has reached an all-time high. In the past year alone, up to January 2013, the average top-price ticket has risen by alm",
+   "parts": [
+    {
+     "letter": "",
+     "text": "21 Theatre and cinema markets Extract A West End ticket prices reach all time high The price of West End theatre tickets in London has reached an all-time high. In the past year alone, up to January 2013, the average top-price ticket has risen by alm",
+     "marks": null
+    }
+   ],
+   "marks_total": 10,
+   "years": [
+    2013
+   ],
+   "year_label": "2013"
+  },
+  {
+   "question_no": 22,
+   "paper_section": "B",
+   "stem": "22 Extract A The effects of a total ban on advertising of HFSS foods Food and drinks which are high in fat, salt or sugar (HFSS) tend to be sold in highly concentrated markets. Tough new rules banning advertisements for HFSS products, such as those f",
+   "parts": [
+    {
+     "letter": "",
+     "text": "22 Extract A The effects of a total ban on advertising of HFSS foods Food and drinks which are high in fat, salt or sugar (HFSS) tend to be sold in highly concentrated markets. Tough new rules banning advertisements for HFSS products, such as those f",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [
+    2010,
+    2015
+   ],
+   "year_label": "2010、2015"
+  },
+  {
+   "question_no": 23,
+   "paper_section": "B",
+   "stem": "23 Motorway Service Areas (MSAs) in the UK Figure 1 Market share of MSA sites in the UK (103 sites) Other 13% Moto 39% Roadchef 21% Welcome Break 27% Extract 1 Letter concerning monopoly pricing at Motorway Service Areas I am writing to bring to your",
+   "parts": [
+    {
+     "letter": "",
+     "text": "23 Motorway Service Areas (MSAs) in the UK Figure 1 Market share of MSA sites in the UK (103 sites) Other 13% Moto 39% Roadchef 21% Welcome Break 27% Extract 1 Letter concerning monopoly pricing at Motorway Service Areas I am writing to bring to your",
+     "marks": null
+    }
+   ],
+   "marks_total": 4,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 24,
+   "paper_section": "B",
+   "stem": "24 Source: http://www.brandrepublic.com/InDepth/Features/790070-Insight-Coffee---Inst Extract 1 Changing Tastes The rise of the coffee shop has brought urban café culture to the UK. While consumers are connoisseurs of brewed and filter coffee on the ",
+   "parts": [
+    {
+     "letter": "",
+     "text": "24 Source: http://www.brandrepublic.com/InDepth/Features/790070-Insight-Coffee---Inst Extract 1 Changing Tastes The rise of the coffee shop has brought urban café culture to the UK. While consumers are connoisseurs of brewed and filter coffee on the ",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 26,
+   "paper_section": "B",
+   "stem": "26 The chewing gum market Figure 1 Global market shares for chewing gum manufacturers Hershey’s (USA) 2% Others 17% Perfetti Van Melle (Italy) 6% Wrigley Company (USA) 35% Lotte (South Korea + Japan) 14% Cadbury Trebor Bassett (UK) 26% Extract 1 Brit",
+   "parts": [
+    {
+     "letter": "",
+     "text": "26 The chewing gum market Figure 1 Global market shares for chewing gum manufacturers Hershey’s (USA) 2% Others 17% Perfetti Van Melle (Italy) 6% Wrigley Company (USA) 35% Lotte (South Korea + Japan) 14% Cadbury Trebor Bassett (UK) 26% Extract 1 Brit",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [
+    2005,
+    2006,
+    2012
+   ],
+   "year_label": "2005–2012"
+  },
+  {
+   "question_no": 27,
+   "paper_section": "B",
+   "stem": "27 Camera retailing Extract 1 Peter Jones reopens Jessops Jessops, the photography retailer, made a surprise return to the high street in March 2013 when Peter Jones, one of Britain’s best-known entrepreneurs on the BBC programme Dragons’ Den, relaun",
+   "parts": [
+    {
+     "letter": "",
+     "text": "27 Camera retailing Extract 1 Peter Jones reopens Jessops Jessops, the photography retailer, made a surprise return to the high street in March 2013 when Peter Jones, one of Britain’s best-known entrepreneurs on the BBC programme Dragons’ Den, relaun",
+     "marks": null
+    }
+   ],
+   "marks_total": 16,
+   "years": [
+    2013
+   ],
+   "year_label": "2013"
+  },
+  {
+   "question_no": 28,
+   "paper_section": "B",
+   "stem": "28",
+   "parts": [
+    {
+     "letter": "",
+     "text": "28",
+     "marks": null
+    }
+   ],
+   "marks_total": 16,
+   "years": [
+    2011
+   ],
+   "year_label": "2011"
+  },
+  {
+   "question_no": 29,
+   "paper_section": "B",
+   "stem": "29 Figure 2: Number of Starbucks coffee shops worldwide, 2003–2016 Number of coﬀee shops 30 000 25 085 25 000 23 043 21 366 19 767 20 000 16 680 16 63516 858 15 011 15 000 10 000 17 00318 066 12 440 8 569 10 241 7 225 5 000 0 2003 2004 2005 2006 2007",
+   "parts": [
+    {
+     "letter": "",
+     "text": "29 Figure 2: Number of Starbucks coffee shops worldwide, 2003–2016 Number of coﬀee shops 30 000 25 085 25 000 23 043 21 366 19 767 20 000 16 680 16 63516 858 15 011 15 000 10 000 17 00318 066 12 440 8 569 10 241 7 225 5 000 0 2003 2004 2005 2006 2007",
+     "marks": null
+    }
+   ],
+   "marks_total": 4,
+   "years": [
+    1998,
+    2010,
+    2011,
+    2015,
+    2016
+   ],
+   "year_label": "2010–2016"
+  },
+  {
+   "question_no": 30,
+   "paper_section": "B",
+   "stem": "30 (a) With reference to Figure 1, what can be deduced about the market structure of petrol retailing in the UK? (4) 43 *(b) Evaluate strategies that petrol retailing firms could use to increase profit. (16) 44",
+   "parts": [
+    {
+     "letter": "(a)",
+     "text": "30 (a) With reference to Figure 1, what can be deduced about the market structure of petrol retailing in the UK? (4) 43 *(b) Evaluate strategies that petrol retailing firms could use to increase profit. (16) 44 45 (Total for Question 22 = 20 marks) 46",
+     "marks": 4
+    }
+   ],
+   "marks_total": 12,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 32,
+   "paper_section": "B",
+   "stem": "32 The UK Banking Sector Extract 1 RBS fined £28 million for sharing price data Royal Bank of Scotland (RBS) was fined £28.6 million in March 2010 for breaking competition law in the first big case brought against a financial services company, and on",
+   "parts": [
+    {
+     "letter": "",
+     "text": "32 The UK Banking Sector Extract 1 RBS fined £28 million for sharing price data Royal Bank of Scotland (RBS) was fined £28.6 million in March 2010 for breaking competition law in the first big case brought against a financial services company, and on",
+     "marks": null
+    }
+   ],
+   "marks_total": 16,
+   "years": [
+    2008,
+    2010
+   ],
+   "year_label": "2008、2010"
+  },
+  {
+   "question_no": 33,
+   "paper_section": "B",
+   "stem": "33 (b) With reference to Figure 3 and other information provided, discuss the price and non-price strategies that Starbucks may use to increase profitability. (12) 34 35",
+   "parts": [
+    {
+     "letter": "(b)",
+     "text": "33 (b) With reference to Figure 3 and other information provided, discuss the price and non-price strategies that Starbucks may use to increase profitability. (12) 34 35 (Total for Question 20 = 17 marks) 36",
+     "marks": 12
+    }
+   ],
+   "marks_total": 12,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 34,
+   "paper_section": "B",
+   "stem": "34 Chocolate Manufacturing and Retailing Extract 1 Profits rise at Thorntons Mike Davies, Thorntons’ chief executive of the UK’s remaining large chocolate manufacturer, reported 25% higher profit, despite a small fall in total sales. As well as from ",
+   "parts": [
+    {
+     "letter": "",
+     "text": "34 Chocolate Manufacturing and Retailing Extract 1 Profits rise at Thorntons Mike Davies, Thorntons’ chief executive of the UK’s remaining large chocolate manufacturer, reported 25% higher profit, despite a small fall in total sales. As well as from ",
+     "marks": null
+    }
+   ],
+   "marks_total": 12,
+   "years": [
+    1993,
+    2001,
+    2005,
+    2009,
+    2011
+   ],
+   "year_label": "2001–2011"
+  },
+  {
+   "question_no": 35,
+   "paper_section": "B",
+   "stem": "35 Evaluate price and non-price strategies newspaper organisations may pursue to increase profitability. (16) 106 107 (Total for Question 35 = 16 marks) 108",
+   "parts": [
+    {
+     "letter": "",
+     "text": "35 Evaluate price and non-price strategies newspaper organisations may pursue to increase profitability. (16) 106 107 (Total for Question 35 = 16 marks) 108",
+     "marks": null
+    }
+   ],
+   "marks_total": 16,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 36,
+   "paper_section": "B",
+   "stem": "36 The German Electricity Market Extract 1 Electricity prices in Germany On 22 April 2009, just days after Germany’s competition regulator said it had started an investigation into electricity generating companies, RWE, Germany’s second largest elect",
+   "parts": [
+    {
+     "letter": "",
+     "text": "36 The German Electricity Market Extract 1 Electricity prices in Germany On 22 April 2009, just days after Germany’s competition regulator said it had started an investigation into electricity generating companies, RWE, Germany’s second largest elect",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [
+    1997,
+    2008,
+    2009,
+    2010,
+    2011
+   ],
+   "year_label": "2008–2011"
+  },
+  {
+   "question_no": 37,
+   "paper_section": "B",
+   "stem": "37 The market for instant coffee Figure 1: UK Instant coffee market shares, 2007–8 Coffee brand Market share (%) Nescafé 51 of which Nescafé original 25 Nescafé Gold Blend 13 other Nescafé",
+   "parts": [
+    {
+     "letter": "",
+     "text": "37 The market for instant coffee Figure 1: UK Instant coffee market shares, 2007–8 Coffee brand Market share (%) Nescafé 51 of which Nescafé original 25 Nescafé Gold Blend 13 other Nescafé",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 38,
+   "paper_section": "B",
+   "stem": "38 The Pharmaceutical Industry Figure 1: Global Pharmaceutical Companies by market capitalisation, March 2009, $bn $bn 0 50 100 150 Roche/Genentech* Roche Genentech Pfizer/Wyeth* Pfizer Wyeth 200 Johnson & Johnson Novartis Merck/Schering-Plough* Merc",
+   "parts": [
+    {
+     "letter": "(b)",
+     "text": "38 The Pharmaceutical Industry Figure 1: Global Pharmaceutical Companies by market capitalisation, March 2009, $bn $bn 0 50 100 150 Roche/Genentech* Roche Genentech Pfizer/Wyeth* Pfizer Wyeth 200 Johnson & Johnson Novartis Merck/Schering-Plough* Merck ScheringPlough GlaxoSmithKline Abbott Laboratories Sanofi-Aventis *Assuming deal goes ahead Extract 1 Merck’s manoeuvres In recent times there has been a series of mergers between pharmaceutical companies. Merck, a US company, has agreed to take over Schering-Plough; Pfizer is acquiring Wyeth; and Roche, a Swiss pharmaceutical company, is paying $46.8bn for 44% of Genentech, an American firm. Big drugs companies hope mergers and takeovers will solve their various problems: the lack of new blockbuster drugs coming through their research pipelines; competition from generic (non-brand name) drugs as patents expire, the global economic crisis, ",
+     "marks": 4
+    }
+   ],
+   "marks_total": 16,
+   "years": [
+    2009
+   ],
+   "year_label": "2009"
+  },
+  {
+   "question_no": 39,
+   "paper_section": "B",
+   "stem": "39 In October 2017 Scania, the Volkswagen-owned truck maker, was fined €880 million (£771 million) by the European Commission for colluding with five other truck manufacturers over a 14-year period. The firms had agreed to coordinate prices after exp",
+   "parts": [
+    {
+     "letter": "",
+     "text": "39 In October 2017 Scania, the Volkswagen-owned truck maker, was fined €880 million (£771 million) by the European Commission for colluding with five other truck manufacturers over a 14-year period. The firms had agreed to coordinate prices after exp",
+     "marks": null
+    }
+   ],
+   "marks_total": 25,
+   "years": [
+    2017
+   ],
+   "year_label": "2017"
+  },
+  {
+   "question_no": 40,
+   "paper_section": "B",
+   "stem": "40 (a) Assess the evidence that the electricity generating companies in Germany are operating as a cartel. (8) 111 *(b) Apart from operating as a cartel, discuss the ways in which firms might compete in the German electricity generating market. Refer",
+   "parts": [
+    {
+     "letter": "(a)",
+     "text": "40 (a) Assess the evidence that the electricity generating companies in Germany are operating as a cartel. (8) 111 *(b) Apart from operating as a cartel, discuss the ways in which firms might compete in the German electricity generating market. Refer to game theory in your answer. (12) 112 (Total for Question 36 = 20 marks) 113",
+     "marks": 8
+    }
+   ],
+   "marks_total": 8,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 95,
+   "paper_section": "B",
+   "stem": "95 (a) Using the information provided, explain the market structure in the supply of yogurt. (4) 96 * (b) With reference to Extract 2, discuss how the launch of the new product Yoplait Greek yogurt may influence the behaviour of rival firms. (16) 97",
+   "parts": [
+    {
+     "letter": "(a)",
+     "text": "95 (a) Using the information provided, explain the market structure in the supply of yogurt. (4) 96 * (b) With reference to Extract 2, discuss how the launch of the new product Yoplait Greek yogurt may influence the behaviour of rival firms. (16) 97 98 (Total for Question 33 = 20 marks) 99",
+     "marks": 4
+    }
+   ],
+   "marks_total": 4,
+   "years": [],
+   "year_label": null
+  }
+ ]
+}

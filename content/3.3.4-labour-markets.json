@@ -1,0 +1,115 @@
+{
+  "id": "3.3.4",
+  "unit": "Unit 3",
+  "paper_code": "WEC13/01",
+  "section_no": "3.3.4",
+  "title": {"en": "Labour markets", "zh": "劳动力市场"},
+  "shortest_way": {
+    "en": "Firms demand labour because consumers demand what it produces (derived demand); workers supply it based on wages and non-wage factors. Wages clear where they meet — unless workers cannot move between jobs or regions.",
+    "zh": "企业因消费者需要其产品而需求劳动（派生需求）；劳动者按工资与非工资因素供给。两者交汇决定工资——除非劳动者无法在职业或地区间流动。"
+  },
+  "spec_checklist": [
+    {"ref": "①", "en": "The demand for labour: derived demand; factors affecting the elasticity of demand for labour (substitutability of capital, share of labour costs, elasticity of demand for the product).", "zh": "劳动需求：派生需求；影响劳动需求弹性的因素（资本替代性、劳动成本占比、产品需求弹性）。"},
+    {"ref": "②", "en": "The supply of labour: factors (population and migration, taxation and benefits, regulation, trade unions); elasticity of supply (skills, time period, mobility).", "zh": "劳动供给：因素（人口与移民、税收与福利、监管、工会）；供给弹性（技能、时间、流动性）。"},
+    {"ref": "③", "en": "Wage determination: competitive labour market equilibrium; wages in the public sector and state-owned enterprises.", "zh": "工资决定：竞争性劳动力市场均衡；公共部门与国有企业的工资。"},
+    {"ref": "④", "en": "Market failure in labour markets: geographic immobility and occupational immobility.", "zh": "劳动力市场失灵：地理流动性障碍与职业流动性障碍。"}
+  ],
+  "concepts": [
+    {
+      "title": {"en": "Demand for and supply of labour", "zh": "劳动需求与劳动供给"},
+      "ref": "①②",
+      "body_en": "DEMAND for labour is DERIVED: firms hire workers because consumers demand the goods and services they produce. The ELASTICITY of labour demand is higher when: capital can easily substitute for labour, labour costs are a large share of total costs, and the product's demand is price elastic. SUPPLY of labour shifts with population and migration, taxation and welfare benefits (higher taxes/benefits may reduce the incentive to work), regulation (working-hours and safety rules) and trade unions (restricting entry or bargaining collectively). The ELASTICITY of supply is higher when skills are common rather than specialist, the time period is longer, and workers are occupationally and geographically mobile.",
+      "body_zh": "劳动需求是派生的：企业雇人是因为消费者需要其生产的产品与服务。劳动需求弹性更高当：资本容易替代劳动、劳动成本占总成本比重大、产品需求富有价格弹性。劳动供给随人口与移民、税收与福利（税负/福利上升可能降低工作激励）、监管（工时与安全规则）与工会（限制进入或集体谈判）而移动。供给弹性更高当：技能通用而非专精、时间更长、劳动者职业与地理流动性强。",
+      "hook": "Derived demand = from the product's demand. Demand elasticity: capital substitutability + cost share + product PED. Supply elasticity: skills + time + mobility."
+    },
+    {
+      "title": {"en": "Wage determination and labour market failure", "zh": "工资决定与劳动力市场失灵"},
+      "ref": "③④",
+      "body_en": "In a COMPETITIVE labour market, the wage is set where demand for labour equals supply: above it there is excess supply (unemployment), below it excess demand (labour shortages). Wages differ across occupations because productivity, skills, risk and non-wage conditions differ. In the PUBLIC SECTOR and state-owned enterprises, pay is set administratively — often by national pay scales and negotiation — rather than purely by the market; this can create shortages of scarce skills (e.g. nurses, teachers) when public pay falls below market rates, or queues of applicants when it is generous. MARKET FAILURE arises from IMMOBILITY: GEOGRAPHIC immobility (workers cannot or will not move — housing costs, family ties, regional price differences) and OCCUPATIONAL immobility (workers lack the skills for available jobs — training gaps). Policies: relocation incentives, regional development, subsidised housing; and training, apprenticeships and education for occupational mobility.",
+      "body_zh": "竞争性劳动力市场中，工资由劳动需求与供给的均衡决定：工资之上有超额供给（失业）、之下有超额需求（劳动力短缺）。职业间工资差异源于生产率、技能、风险与非工资条件不同。公共部门与国有企业中，薪酬由行政设定——通常按全国薪酬表与谈判——而非纯粹由市场决定；当公共薪酬低于市场水平时会造成稀缺技能短缺（如护士、教师），过高时则申请者排长队。市场失灵源于流动性障碍：地理流动性障碍（劳动者无法或不愿迁移——住房成本、家庭纽带、地区价格差异）与职业流动性障碍（劳动者缺乏现有岗位所需技能——培训缺口）。政策：搬迁激励、区域发展、住房补贴；以及培训、学徒制与教育以提升职业流动性。",
+      "hook": "Competitive wage = D = S. Public sector pay = administrative (shortages if below market). Market failure = GEOGRAPHIC + OCCUPATIONAL immobility."
+    },
+    {
+      "title": {"en": "拓展：旧考纲内容（不在 2018 IAL 考纲，供兴趣阅读）", "zh": "拓展：旧考纲内容（不在 2018 IAL 考纲，供兴趣阅读）"},
+      "ref": "EXT",
+      "body_en": "The pre-2018 specification also covered: marginal revenue product theory of labour demand (hire while MRP > wage), backward-bending individual labour supply (income vs substitution effects), monopsony employers holding wages below competitive levels, minimum wages in monopsony, and discrimination as a labour-market failure. These are NOT required by the current IAL specification — learn the four checklist items above for the exam.",
+      "body_zh": "2018 年以前的考纲还包含：劳动需求的边际收益产品理论（MRP>工资时雇佣）、向后弯曲的个人劳动供给（收入效应 vs 替代效应）、买方垄断雇主把工资压到竞争水平之下、买方垄断中的最低工资、以及作为劳动力市场失灵的歧视。这些不在现行 IAL 考纲内——考试按上面四条清单准备即可。",
+      "hook": ""
+    }
+  ],
+  "key_tables": [
+    {
+      "title": {"en": "Factors shifting labour demand and supply", "zh": "劳动需求与供给移动因素表"},
+      "headers": ["需求右移 Demand ↑", "供给右移 Supply ↑"],
+      "rows": [
+        ["产品需求上升", "人口增长 / 净移民流入"],
+        ["生产率上升（培训、技术）", "税收与福利改革提高工作激励"],
+        ["资本价格上升（替代劳动）", "放松监管（工时/准入）"],
+        ["经济扩张", "工会影响力下降"],
+        ["劳动密集度上升", "非工资条件改善（安全、灵活）"]
+      ]
+    },
+    {
+      "title": {"en": "Elasticity of labour demand and supply", "zh": "劳动需求与供给弹性表"},
+      "headers": ["更富弹性当 More elastic when", "劳动需求 Demand", "劳动供给 Supply"],
+      "rows": [
+        ["资本易替代劳动 / 技能通用", "✓", "✓"],
+        ["劳动成本占比大 / 时间更长", "✓", "✓"],
+        ["产品需求富有弹性 / 流动性强", "✓", "✓"]
+      ]
+    },
+    {
+      "title": {"en": "Labour market failure: two immobilities", "zh": "劳动力市场失灵：两类流动性障碍表"},
+      "headers": ["类型 Type", "成因 Causes", "对策 Policies"],
+      "rows": [
+        ["地理流动性障碍 Geographic immobility", "住房成本、家庭纽带、地区价格差异、信息缺乏", "搬迁激励、区域发展、住房补贴、信息平台"],
+        ["职业流动性障碍 Occupational immobility", "技能缺口、培训不足、资格壁垒", "培训、学徒制、再教育、资格互认"]
+      ]
+    }
+  ],
+  "diagram": {"type": "labour", "states": ["equilibrium"],
+    "caption": {"en": "Competitive labour market: the wage is set where labour demand equals labour supply.", "zh": "竞争性劳动力市场：工资由劳动需求与供给的均衡决定。"}},
+  "connections": [
+    {"en": "Labour immobility reuses 1.3.5 market failure concepts (information gaps, immobility of factors).", "zh": "劳动流动性障碍复用 1.3.5 市场失灵概念（信息缺口、要素不流动）。"},
+    {"en": "Wage differences feed 4.3.4 poverty and inequality.", "zh": "工资差异影响 4.3.4 贫困与不平等。"},
+    {"en": "Labour-market flexibility is a supply-side policy in 2.3.6.", "zh": "劳动力市场灵活性是 2.3.6 的供给侧政策。"},
+    {"en": "Trade unions and regulation also appear in 3.3.5 government intervention.", "zh": "工会与监管也见于 3.3.5 政府干预。"}
+  ],
+  "key_terms": [
+    {"en": "Derived demand 派生需求", "zh": "派生需求", "def_en": "Demand for a factor arising from demand for the product it produces.", "def_zh": "由其所生产产品的需求派生的要素需求。"},
+    {"en": "Geographic immobility 地理流动性障碍", "zh": "地理流动性障碍", "def_en": "Workers unable or unwilling to move between regions for work.", "def_zh": "劳动者无法或不愿跨地区流动就业。"},
+    {"en": "Occupational immobility 职业流动性障碍", "zh": "职业流动性障碍", "def_en": "Workers unable to switch occupations because they lack the required skills.", "def_zh": "劳动者因缺乏所需技能无法转换职业。"},
+    {"en": "Trade union 工会", "zh": "工会", "def_en": "An organisation representing workers, affecting labour supply through entry restrictions or collective bargaining.", "def_zh": "代表劳动者的组织，通过进入限制或集体谈判影响劳动供给。"},
+    {"en": "Competitive wage 竞争性工资", "zh": "竞争性工资", "def_en": "The wage where labour demand equals labour supply in a competitive market.", "def_zh": "竞争市场中劳动需求等于劳动供给时的工资。"}
+  ],
+  "exam_corner": [
+    {
+      "tier": "MCQ · Section A · 1 mark", "marks": 1,
+      "question": {"en": "The demand for nurses is best described as:", "zh": "对护士的需求的最佳描述是："},
+      "answer": {"en": "Derived demand — hospitals hire nurses because patients demand healthcare.", "zh": "派生需求——医院因患者需要医疗服务而雇佣护士。"}
+    },
+    {
+      "tier": "Data response · Section B · 4 marks", "marks": 4,
+      "question": {"en": "Explain two factors that make the demand for labour more elastic.", "zh": "解释使劳动需求更富弹性的两个因素。"},
+      "answer": {"en": "① Capital substitutability: if machines can easily replace workers, firms cut employment sharply when wages rise; ② Large labour-cost share: when wages are a big part of total costs, a wage rise has a big effect on costs and therefore on employment (two developed points, 2×2).", "zh": "① 资本替代性：若机器易于替代工人，工资上涨时企业大幅裁员；② 劳动成本占比大：工资占总成本比重大时，涨工资对成本影响大，从而对就业影响大（两个展开要点各 2 分）。"}
+    },
+    {
+      "tier": "Essay · Discuss · 20 marks", "marks": 20,
+      "question": {"en": "📰 A region has high unemployment while firms elsewhere report labour shortages. Discuss the causes of this labour-market failure and the policies that could reduce it.", "zh": "📰 某地区失业高企，而其他地区的企业却报告劳动力短缺。讨论这一劳动力市场失灵的成因及可减少它的政策。"},
+      "answer": {"en": "Define labour-market failure and the two immobilities (geographic: housing costs, family ties, information gaps; occupational: skills mismatch, training gaps). Analyse: high regional unemployment coexists with shortages because workers cannot or will not move (geographic) and lack the skills demanded (occupational) — market forces fail to clear separate labour markets. Policies: relocation subsidies and affordable housing, regional development and infrastructure to bring jobs to workers, information platforms; education, training and apprenticeships for occupational mobility. Evaluate: policies have long lags, fiscal costs and behavioural barriers (family, culture); effectiveness depends on targeting and complementary demand-side measures. Conclude: a combined mobility package is needed — training alone cannot cure geographic immobility and vice versa.",
+      "zh": "定义劳动力市场失灵与两类流动性障碍（地理：住房成本、家庭纽带、信息缺口；职业：技能错配、培训缺口）。分析：区域高失业与外地短缺并存，因为劳动者不能或不愿迁移（地理），也缺乏所需求技能（职业）——市场机制无法让分割的劳动力市场出清。政策：搬迁补贴与可负担住房、区域发展与基础设施把岗位带到劳动者身边、信息平台；教育、培训与学徒制提升职业流动性。评估：政策时滞长、有财政成本与行为障碍（家庭、文化）；有效性取决于目标精准与配套需求侧措施。结论：需要组合型流动性政策——只培训治不了地理障碍，反之亦然。"}
+    }
+  ],
+  "quick_fire": [
+    {"q_en": "Why is labour demand called 'derived'?", "q_zh": "为什么劳动需求称为「派生」需求？", "a_en": "It arises from the demand for the goods and services labour produces.", "a_zh": "它来自劳动所产商品与服务的需求。"},
+    {"q_en": "Name the two types of labour immobility.", "q_zh": "说出两类劳动流动性障碍。", "a_en": "Geographic immobility and occupational immobility.", "a_zh": "地理流动性障碍与职业流动性障碍。"},
+    {"q_en": "One policy for occupational immobility?", "q_zh": "职业流动性障碍的一项对策？", "a_en": "Training, apprenticeships and education to build missing skills.", "a_zh": "培训、学徒制与教育补齐技能缺口。"}
+  ],
+  "related_questions": ["data/questions/labour-market-3-5.json"],
+  "source": {
+    "textbook": "教材/A LEVEL ECONOMICS STUDENT BOOK 2.pdf",
+    "handout": "1Economics-例题+笔记+讲义 2025/3.5 Labour Market.pdf",
+    "note": "AI 初稿 v2：按 2018 IAL 考纲 3.3.4 重写（审计修正：移除旧考纲 MRP/买方垄断等超纲内容，保留为拓展标注）；上线前须教师审校。"
+  },
+  "status": "draft"
+}

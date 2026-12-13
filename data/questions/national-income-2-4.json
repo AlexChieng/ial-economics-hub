@@ -1,0 +1,491 @@
+{
+ "que_pdf": "National-Income-2.4.pdf",
+ "section": "2.3.4",
+ "topic": "National income and the multiplier",
+ "count": 24,
+ "questions": [
+  {
+   "question_no": 1,
+   "paper_section": "A",
+   "stem": "1 After the Global Financial Crisis of 2008, the US President introduced expansionary fiscal policies of $800 billion. The International Monetary Fund estimated that the multiplier at the time was approximately 1.5. (Source adapted from: https://www.",
+   "parts": [
+    {
+     "letter": "(a)",
+     "text": "adapted from: https://www.economist.com/the-economist-explains/2016/09/07/ what-is-the-keynesian-multiplier) (a) Which one of the following is",
+     "marks": null
+    },
+    {
+     "letter": "(b)",
+     "text": "a withdrawal from the circular flow of income? (1) A Exports B Government spending C Investment D Taxation (b) Calculate the total final increase in US aggregate demand as a result of the President’s ‘expansionary fiscal policies’, assuming no other changes. (2) (Total for Question 1 = 3 marks) 1",
+     "marks": 1
+    }
+   ],
+   "marks_total": 3,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 2,
+   "paper_section": "A",
+   "stem": "2 The planned investment in the redevelopment of Dover Port will cost £115 million. The Chief Executive said it will lead to many ‘new job opportunities for local people and a transformed waterfront experience’ with new cafés, bars, and shops. (Sourc",
+   "parts": [
+    {
+     "letter": "(a)",
+     "text": "‑ redevelopment‑work‑to‑start‑118581/) (a) If the value of the multiplier is 1.8, which one of the following will be the total increase in GDP from the redevelopment, assuming other things are equal? (1) A £64 million B £115",
+     "marks": 1
+    },
+    {
+     "letter": "(b)",
+     "text": "million C £207 million D £230 million (b) Using the example above, explain how the multiplier process leads to an increase in aggregate demand. (4) (Total for Question 2 = 5 marks) 2",
+     "marks": 4
+    }
+   ],
+   "marks_total": 5,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 3,
+   "paper_section": "A",
+   "stem": "3 It is estimated that building a second runway at Gatwick airport will require an investment of £9.3 billion. The total increase in UK GDP as a result of this injection is expected to be around £44.1 billion. (Source: adapted from www.gov.uk/governm",
+   "parts": [
+    {
+     "letter": "(a)",
+     "text": "",
+     "marks": null
+    },
+    {
+     "letter": "(b)",
+     "text": "",
+     "marks": null
+    },
+    {
+     "letter": "(c)",
+     "text": "3 It is estimated that building a second runway at Gatwick airport will require an investment of £9.3 billion. The total increase in UK GDP as a result of this injection is expected to be around £44.1 billion. (Source: adapted from www.gov.uk/government/uploads/system/uploads/attachment_ data/file/ 452267/AC01_tagged_amend_25_11.pdf © Crown Copyright) (a) Define the term ‘injection’ in this context. (1) (b) Calculate the value of the multiplier based on the data given. You are advised to show your working. (2) (c) Which one of the following is a likely cause of a decrease in the value of the UK’s multiplier? (1) A A decrease in the marginal propensity to save B A decrease in the marginal propensity to tax C An increase in the marginal propensity to consume D An increase in the marginal propensity to import (Total for Question 3 = 4 marks) 3",
+     "marks": 1
+    }
+   ],
+   "marks_total": 4,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 4,
+   "paper_section": "A",
+   "stem": "4 The chart below shows the UK unemployment rate, seasonally adjusted, from 2008 to 2015 2015 2014 2013 2012 2011 2010 2009 2008 9.0 8.0 7.0 6.0 % of all 5.0 economically 4.0 active 3.0 2.0 1.0 0.0 Year (Source: http://www.ons.gov.uk/ons/rel/lms/labo",
+   "parts": [
+    {
+     "letter": "",
+     "text": "4 The chart below shows the UK unemployment rate, seasonally adjusted, from 2008 to 2015 2015 2014 2013 2012 2011 2010 2009 2008 9.0 8.0 7.0 6.0 % of all 5.0 economically 4.0 active 3.0 2.0 1.0 0.0 Year (Source: http://www.ons.gov.uk/ons/rel/lms/labo",
+     "marks": null
+    }
+   ],
+   "marks_total": 4,
+   "years": [
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015
+   ],
+   "year_label": "2008–2015"
+  },
+  {
+   "question_no": 5,
+   "paper_section": "A",
+   "stem": "5 The table below shows marginal propensity to save data for an economy. Year Marginal propensity to save (mps) 2010 0.11 2011 0.09 2012 0.07 2013 0.05 2014 0.05 2015 0.04 (a) Explain one possible reason for the changes in the marginal propensity to ",
+   "parts": [
+    {
+     "letter": "(a)",
+     "text": "",
+     "marks": null
+    },
+    {
+     "letter": "(b)",
+     "text": "5 The table below shows marginal propensity to save data for an economy. Year Marginal propensity to save (mps) 2010 0.11 2011 0.09 2012 0.07 2013 0.05 2014 0.05 2015 0.04 (a) Explain one possible reason for the changes in the marginal propensity to save as shown in the table. (2) (b) Explain the likely effect of a fall in the marginal propensity to save on the value of the multiplier if other things remain equal. (2)",
+     "marks": 2
+    },
+    {
+     "letter": "(c)",
+     "text": "5 An economy has marginal propensity to save of 0.1, marginal propensity to tax of 0.2 and marginal propensity to import of 0.1. (c) Which one of the following is the correct size of the multiplier? (1) A 0.4 B 0.6 C 1.7 D 2.5 (Total for Question 5 = 5 marks) 6",
+     "marks": 1
+    }
+   ],
+   "marks_total": 5,
+   "years": [
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015
+   ],
+   "year_label": "2010–2015"
+  },
+  {
+   "question_no": 6,
+   "paper_section": "A",
+   "stem": "6 The chart below shows the results from a survey of UK consumers’ confidence in their financial situation. A negative balance means that, on average, consumers reported their financial situation got worse, a positive balance means they reported it i",
+   "parts": [
+    {
+     "letter": "",
+     "text": "6 The chart below shows the results from a survey of UK consumers’ confidence in their financial situation. A negative balance means that, on average, consumers reported their financial situation got worse, a positive balance means they reported it i",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015
+   ],
+   "year_label": "2008–2015"
+  },
+  {
+   "question_no": 7,
+   "paper_section": "A",
+   "stem": "7 (a) Define the term ‘national income’. (1) (b) Which one of the following is an injection into the circular flow of income? (1) A Taxation B Imports C Investment D Saving (c) Define the term ‘circular flow of income’. (2) (Total for Question 7 = 4 ",
+   "parts": [
+    {
+     "letter": "(b)",
+     "text": "",
+     "marks": null
+    },
+    {
+     "letter": "(c)",
+     "text": "7 (a) Define the term ‘national income’. (1) (b) Which one of the following is an injection into the circular flow of income? (1) A Taxation B Imports C Investment D Saving (c) Define the term ‘circular flow of income’. (2) (Total for Question 7 = 4 marks) 8",
+     "marks": 1
+    }
+   ],
+   "marks_total": 4,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 8,
+   "paper_section": "A",
+   "stem": "8 In 2014 the Bank of England estimated the marginal propensity to consume of UK consumers to be 0.5. In 2014 the Chancellor of the Exchequer announced a £15 billion investment programme into UK road infrastructure. (Sources: http://www.bankofengland",
+   "parts": [
+    {
+     "letter": "",
+     "text": "8 In 2014 the Bank of England estimated the marginal propensity to consume of UK consumers to be 0.5. In 2014 the Chancellor of the Exchequer announced a £15 billion investment programme into UK road infrastructure. (Sources: http://www.bankofengland",
+     "marks": null
+    }
+   ],
+   "marks_total": 3,
+   "years": [
+    2014
+   ],
+   "year_label": "2014"
+  },
+  {
+   "question_no": 9,
+   "paper_section": "A",
+   "stem": "9 SECTION B Read all extracts/figures before answering. Write your answers in the spaces provided.",
+   "parts": [
+    {
+     "letter": "",
+     "text": "9 SECTION B Read all extracts/figures before answering. Write your answers in the spaces provided.",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 2,
+   "paper_section": "B",
+   "stem": "2 Millions 1.5 1 0.5 0 2010 2011 2012 ILO 2013 2014 2015 Claimant count 10 2016 Figure 2: Household savings*, 2010-2015 12 % 10 8 6 4 2 0 2010 2011 2012 2013 2014 2015 * Savings as a percentage of household disposable income Figure 3: UK average hous",
+   "parts": [
+    {
+     "letter": "",
+     "text": "2 Millions 1.5 1 0.5 0 2010 2011 2012 ILO 2013 2014 2015 Claimant count 10 2016 Figure 2: Household savings*, 2010-2015 12 % 10 8 6 4 2 0 2010 2011 2012 2013 2014 2015 * Savings as a percentage of household disposable income Figure 3: UK average hous",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [
+    1997,
+    2006,
+    2008,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018
+   ],
+   "year_label": "2006–2018"
+  },
+  {
+   "question_no": 9,
+   "paper_section": "B",
+   "stem": "Question 9 The UK economy Figure 1: Unemployment – International Labour Organisation (ILO) and the claimant count, millions, 2010-2016 3 2.5",
+   "parts": [
+    {
+     "letter": "",
+     "text": "Question 9 The UK economy Figure 1: Unemployment – International Labour Organisation (ILO) and the claimant count, millions, 2010-2016 3 2.5",
+     "marks": null
+    }
+   ],
+   "marks_total": 6,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 10,
+   "paper_section": "B",
+   "stem": "Question 10 UK incomes, inflation and monetary policy Figure 1 – UK average weekly household real income 700 680 660 £ 640 620 600 580 2006 2007 2008 2009 2010 2011 2012 2013 (Source: http://www.ons.gov.uk/ons/rel/family-spending/family-spending/ 201",
+   "parts": [
+    {
+     "letter": "(a)",
+     "text": "10 (a) With reference to Figure 1, explain the term ‘real income’. (4)",
+     "marks": 4
+    }
+   ],
+   "marks_total": 4,
+   "years": [
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013
+   ],
+   "year_label": "2006–2013"
+  },
+  {
+   "question_no": 12,
+   "paper_section": "B",
+   "stem": "12 Growth, Productivity and Unemployment Figure 1 UK Growth, percentage change in real GDP from previous quarter 1.0 0.5 0 –0.5 –1.0 –1.5 –2.0 –2.5 2006 07 08 09 10 11",
+   "parts": [
+    {
+     "letter": "",
+     "text": "12 Growth, Productivity and Unemployment Figure 1 UK Growth, percentage change in real GDP from previous quarter 1.0 0.5 0 –0.5 –1.0 –1.5 –2.0 –2.5 2006 07 08 09 10 11",
+     "marks": null
+    }
+   ],
+   "marks_total": 12,
+   "years": [
+    2008
+   ],
+   "year_label": "2008"
+  },
+  {
+   "question_no": 13,
+   "paper_section": "B",
+   "stem": "13",
+   "parts": [
+    {
+     "letter": "",
+     "text": "13",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017
+   ],
+   "year_label": "2008–2017"
+  },
+  {
+   "question_no": 14,
+   "paper_section": "B",
+   "stem": "14 Extract A Britons should not fear rise in interest rates The Monetary Policy Committee (MPC) of the Bank of England is prepared to raise interest rates “in the near future” if inflation increases, one of its senior policymakers has warned. Kristin",
+   "parts": [
+    {
+     "letter": "",
+     "text": "14 Extract A Britons should not fear rise in interest rates The Monetary Policy Committee (MPC) of the Bank of England is prepared to raise interest rates “in the near future” if inflation increases, one of its senior policymakers has warned. Kristin",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [
+    1999,
+    2008,
+    2013,
+    2015
+   ],
+   "year_label": "2008–2015"
+  },
+  {
+   "question_no": 16,
+   "paper_section": "B",
+   "stem": "16 (b) Assess the likely impact of falling real incomes on UK consumers. (10) 17 18 (Total for Question 10 = 14 marks) 19 -1 \u0012\u0016@&*#6\u001b \u0007\u0004\u000f\u001b $,?6&*# )\u00165' < \u0016* ),* <\u00165C .,",
+   "parts": [
+    {
+     "letter": "(b)",
+     "text": "16 (b) Assess the likely impact of falling real incomes on UK consumers. (10) 17 18 (Total for Question 10 = 14 marks) 19 -1 \u0012\u0016@&*#6\u001b \u0007\u0004\u000f\u001b $,?6&*# )\u00165' < \u0016* ),* <\u00165C .,(&\u0019C \u0006&#?5 - \u0014 $,?6 $,( 6\u0016@&*#6 5\u0016<&,\u0017 \b\u0010 \u0010 \u0005\u0010 \u0010 \u0006\u0010 \u000f\u0010 \u0010 \u0001\b \u0001\u000f \u0001\u000e \u0001\u0006 \u0001\b \u0001\u000f \u0001\u000e \u0001\u0006 \u0001\b \u0001\u000f \u0001\u000e \u0001\u0006 \u0001\b \u0001\u000f \u0001\u000e \u000f\u0010\b\u0010 \u000f\u0010\b\b \u000f\u0010\b\u000f \u000f\u0010\u0010\u0007 \u0001\u0006 \u0001\b \u000f\u0010\b\u000e \u001b\u0013\u0019L,1)B \u0019B \u0019 6\"A \"1G\u0019)\" 4& *4JB\"*4/! !,B64B\u0019 /\" ,1 40\" 7\u00134JA \" *GG6 EEMMM:41B:)4L:J.E41BE6J /, \u0019G,41BEA\"+A\"&\"A\"1 \"G\u0019 /\"B:*G0/<\"!,G,41%G 09H\u0001CC+HI(###8 \u0006&#?5 > \u0014 \u0007\u0004\u000f \u0016* \u0007\u0004\u000f #5,A<$ /3?\u00165< 5 ,* 3?\u00165< 50 \u0002 \u0011\u0010\u0004 \u0002\u0001\u0003 \u000f \u0007\u0005\u0006\u0006\u0005 \b \u0012 \u0007\u0015\u0015\u0003\u0015\u0015\u0015 \u0012 \u0015\u0003\u0015\u0015\u0015 \u0002\u0001\u0003 \u0013 \u0002 \u0012\u0004\u0015\u0003\u0015\u0015\u0015 \u0002 \u0001 \u0014\u0011\b \u0012\u000e\u0015\u0003\u0015\u0015\u0015 \u0012\u000f\u0015\u0003\u0015\u0015\u0015 \u0015 \u0012\u0006\u0015\u0003\u0015\u0015\u0015 \u0012\u0007\u0015\u0003\u0015\u0015\u0015 \u0005 \u0012\u0012\u0015\u0003\u0015\u0015\u0015 \u0012\u0013\u0015\u0003\u0015\u0015\u0015 \u0005\u0013 \u0012 \u0015\u0003\u0015\u0015\u0015 \u0005\u0012 \u0012\u0015\u0015\u0003\u0015\u0015\u0015 \u0002 \u0002\u0013 \u0002\u0012 \u0002\u0007 \u0002 \u0013\u0015\u0015\u0012 \u0013\u0015\u0015\u0007 \u0002 \u0002 \u0002 \u0013\u0015\u0015\u0006 \u0013\u0015\u0015\u000f \u0002 \u0013\u0015\u0015\u000e \u0002 \u0013\u0015\u0015\u0004 \u0002 \u0013\u0015\u0015 \u0002 \u0002 \u0013\u0015 \u0015 \u0013\u0015 \u0002 \u0002\u0013 \u0002\u0012 \u0013\u0015 \u0013 \u0013\u0015 \u0012 7\u00134JA \" *GG6 EEMMM:41B:)4L:J.E41BEA\"B4JA \"BE&,)JA\"HKG 0CC+HHI#2':61)8 20 \u0006&#?5 = \u000f 5\u0019 *<\u0016# \u0016**?\u0016( \u0019$\u0016*# &* \u0014 $,?6 .5&\u0019 6 \u0002\u0006\u0003\u0018 \u0012\u0010 !\u0006\u0003\u0018 \u0015 \u0005 \u0003\u0010 \u0006 \u0015 \u0013\" \u001a\u0016 \u0015 \" \b \b\u0013\" \b\u0013 \u0001\u0003\u000e \u0003 \b \"",
+     "marks": 10
+    }
+   ],
+   "marks_total": 8,
+   "years": [
+    1997,
+    2010,
+    2011,
+    2014
+   ],
+   "year_label": "2010–2014"
+  },
+  {
+   "question_no": 17,
+   "paper_section": "B",
+   "stem": "17 Economic Growth and Unemployment Extract 1 The World Economy – a glimmer of hope? The worst of the economic downturn is over only in the sense that the pace of global decline has peaked. Thanks to expansionary – and unsustainable – fiscal and mone",
+   "parts": [
+    {
+     "letter": "",
+     "text": "17 Economic Growth and Unemployment Extract 1 The World Economy – a glimmer of hope? The worst of the economic downturn is over only in the sense that the pace of global decline has peaked. Thanks to expansionary – and unsustainable – fiscal and mone",
+     "marks": null
+    }
+   ],
+   "marks_total": 4,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 18,
+   "paper_section": "B",
+   "stem": "Question 18 Measures of economic performance Figure 1 Measures of economic performance, selected developed countries Economic growth % (2006) France Germany Spain United Kingdom 2.0 2.0 2.7 2.3 Current account Inflation Human of the Balance of (% inc",
+   "parts": [
+    {
+     "letter": "",
+     "text": "Question 18 Measures of economic performance Figure 1 Measures of economic performance, selected developed countries Economic growth % (2006) France Germany Spain United Kingdom 2.0 2.0 2.7 2.3 Current account Inflation Human of the Balance of (% inc",
+     "marks": null
+    }
+   ],
+   "marks_total": 4,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 19,
+   "paper_section": "B",
+   "stem": "19 Source: statistics.gov.uk 42 5 10 Figure 2 Unemployment: ILO and the Claimant Count Millions 3.5 3 2.5 2 ILO Claimant count 1.5 1 0.5 197 4 197 8 198 2 198 6 199 0 199 4 199 8 20 02 20 06 201 0 0 Years Source: www.statistics.gov.uk Extract 2 Unemp",
+   "parts": [
+    {
+     "letter": "",
+     "text": "19 Source: statistics.gov.uk 42 5 10 Figure 2 Unemployment: ILO and the Claimant Count Millions 3.5 3 2.5 2 ILO Claimant count 1.5 1 0.5 197 4 197 8 198 2 198 6 199 0 199 4 199 8 20 02 20 06 201 0 0 Years Source: www.statistics.gov.uk Extract 2 Unemp",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [
+    1990,
+    1998,
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2010
+   ],
+   "year_label": "2000–2010"
+  },
+  {
+   "question_no": 28,
+   "paper_section": "B",
+   "stem": "28 (a) With reference to Figure 1, explain how the forecast change in the savings ratio from 2010 might affect the value of the multiplier. (8) 29 *(b) With reference to Figure 2, discuss two likely consequences of the output gap from 2009. (12) 30",
+   "parts": [
+    {
+     "letter": "(a)",
+     "text": "28 (a) With reference to Figure 1, explain how the forecast change in the savings ratio from 2010 might affect the value of the multiplier. (8) 29 *(b) With reference to Figure 2, discuss two likely consequences of the output gap from 2009. (12) 30 (Total for Question 13 = 20 marks) 31 -4 \u0011 \u0016( *\u0019,) \u0016* \u0014* ).(,C) *< \u0005B<5\u0016\u0019< - \u0014 $,?6 $,( 64 5 \u0016( &6.,6\u0016\u0018( &*\u0019,) 6 \u000e I \u0007\u0004\u0010 #+(G= > >)2I = \u0017. )2G> )2. +>42>\u0017\u001a. +0\u001b2/ > #\u0017..+0( \u001aK L8!7 +0 FL3L8 \u0014)+> +> D) #+=>D D+/ D) / \u0017>G= )\u0017> #\u0017.. 0 >+0\u001b 31!38 \u000e2/+0\u0017. I\u0017( (=2ID) ( G4 I+D) \u0017H =\u0017( \u0017=0+0(> =+>+0( F8E7 +0 D) K \u0017= D2 \u00170G\u0017=K FL338 \u0014)+> \u001700G\u0017. (=2ID) =\u0017D #2= I2=- =>< 4\u0017K I\u0017> /\u0017+0.K =+H 0 \u001aK \u001a20G> 4\u0017K/ 0D> +0 D) #+0\u00170\u001b \u00170 \u001aG>+0 >> > =H+\u001b > > \u001bD2=8 \u00170I)+. \u0003\u0010 +0#.\u0017D+20 I\u0017> '8L7 +0 \u00170G\u0017=K FL338 & 5\u00132G=\u001b \u0001 \u00174D #=2/ \u00170 \u0017=D+\u001b. \u001aK \u0002=+\u00170 \u0007=22/ #=2/ D) \u0006+0\u00170\u001b+\u0017. \u0014+/ > 20 3@ \u0017=\u001b) FL33 \u0014) \u0006+0\u00170\u001b+\u0017. \u0014+/ > +/+D FL336 \u0006&#?5 - \u0014 ?* ).(,C) *< \u0016< -7%C \u00165 $&#$\u001b )&((&,*6",
+     "marks": 8
+    }
+   ],
+   "marks_total": 8,
+   "years": [
+    2009,
+    2010
+   ],
+   "year_label": "2009–2010"
+  },
+  {
+   "question_no": 41,
+   "paper_section": "B",
+   "stem": "41 Gross Domestic 39 Product 37 35 33 0 1990_91 1994_95 1998_99 2002_03 Government tax receipts 2006_07 2010_11 Government spending 2014_15 (Source for Figures 1–3: © Crown Copyright Office of Budget Responsibility Economic and Fiscal Outlook, Novemb",
+   "parts": [
+    {
+     "letter": "",
+     "text": "41 Gross Domestic 39 Product 37 35 33 0 1990_91 1994_95 1998_99 2002_03 Government tax receipts 2006_07 2010_11 Government spending 2014_15 (Source for Figures 1–3: © Crown Copyright Office of Budget Responsibility Economic and Fiscal Outlook, Novemb",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 43,
+   "paper_section": "B",
+   "stem": "43 Percentage of",
+   "parts": [
+    {
+     "letter": "",
+     "text": "43 Percentage of",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 45,
+   "paper_section": "B",
+   "stem": "45",
+   "parts": [
+    {
+     "letter": "",
+     "text": "45",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 49,
+   "paper_section": "B",
+   "stem": "49 Forecast 47 45",
+   "parts": [
+    {
+     "letter": "",
+     "text": "49 Forecast 47 45",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [],
+   "year_label": null
+  }
+ ]
+}

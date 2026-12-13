@@ -1,0 +1,590 @@
+{
+ "que_pdf": "Labour-Market-3.5.pdf",
+ "section": "3.3.4",
+ "topic": "Labour markets",
+ "count": 31,
+ "questions": [
+  {
+   "question_no": 1,
+   "paper_section": "A",
+   "stem": "1 Statement 1: Since Poland joined the European Union (EU) in 2004, over one million of its workforce have migrated to other countries in the EU. Statement 2: Many engineers have left Poland for higher paid jobs in other countries in the EU. Explain ",
+   "parts": [
+    {
+     "letter": "",
+     "text": "1 Statement 1: Since Poland joined the European Union (EU) in 2004, over one million of its workforce have migrated to other countries in the EU. Statement 2: Many engineers have left Poland for higher paid jobs in other countries in the EU. Explain ",
+     "marks": null
+    }
+   ],
+   "marks_total": 4,
+   "years": [
+    2004
+   ],
+   "year_label": "2004"
+  },
+  {
+   "question_no": 5,
+   "paper_section": "A",
+   "stem": "5 Which of the following is most likely to increase the occupational mobility of labour? (1) A An increase in the provision of public goods B An increase in the Stamp duty on buying a property C Training programmes for the unemployed D Relocation sub",
+   "parts": [
+    {
+     "letter": "",
+     "text": "5 Which of the following is most likely to increase the occupational mobility of labour? (1) A An increase in the provision of public goods B An increase in the Stamp duty on buying a property C Training programmes for the unemployed D Relocation sub",
+     "marks": null
+    }
+   ],
+   "marks_total": 4,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 6,
+   "paper_section": "A",
+   "stem": "6 Which of the following is most likely to reduce the geographical mobility of labour? (1) A An improvement in the skill level of the workforce B A shortage of affordable housing across the UK C Relocation grants for key workers D A reduction in petr",
+   "parts": [
+    {
+     "letter": "",
+     "text": "6 Which of the following is most likely to reduce the geographical mobility of labour? (1) A An improvement in the skill level of the workforce B A shortage of affordable housing across the UK C Relocation grants for key workers D A reduction in petr",
+     "marks": null
+    }
+   ],
+   "marks_total": 4,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 7,
+   "paper_section": "A",
+   "stem": "7 Labour market for bricklayers Price per house £ Wage rate £ S P S W D 0 Qh Quantity of houses D 0 Qb Quantity of bricklayers The diagrams show the market for newly-built housing and the labour market for bricklayers. New housing is a normal good. T",
+   "parts": [
+    {
+     "letter": "",
+     "text": "7 Labour market for bricklayers Price per house £ Wage rate £ S P S W D 0 Qh Quantity of houses D 0 Qb Quantity of bricklayers The diagrams show the market for newly-built housing and the labour market for bricklayers. New housing is a normal good. T",
+     "marks": null
+    }
+   ],
+   "marks_total": 4,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 8,
+   "paper_section": "A",
+   "stem": "8 M35967A_GCE_AS_Economics_Jan_2015 5 03/09/2009 10:58:50",
+   "parts": [
+    {
+     "letter": "",
+     "text": "8 M35967A_GCE_AS_Economics_Jan_2015 5 03/09/2009 10:58:50",
+     "marks": null
+    }
+   ],
+   "marks_total": 4,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 9,
+   "paper_section": "A",
+   "stem": "9 M35967A_GCE_AS_Economics_Jan_2019 9 03/09/2009 10:58:51 SECTION B Read all extracts/figures before answering. Write your answers in the spaces provided.",
+   "parts": [
+    {
+     "letter": "",
+     "text": "9 M35967A_GCE_AS_Economics_Jan_2019 9 03/09/2009 10:58:51 SECTION B Read all extracts/figures before answering. Write your answers in the spaces provided.",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 2,
+   "paper_section": "B",
+   "stem": "2 Adults for 7 Nights from Monday 25 May 2020",
+   "parts": [
+    {
+     "letter": "",
+     "text": "2 Adults for 7 Nights from Monday 25 May 2020",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [
+    2015,
+    2020
+   ],
+   "year_label": "2015、2020"
+  },
+  {
+   "question_no": 5,
+   "paper_section": "B",
+   "stem": "5 Extract C Why did Thomas Cook shut down? Thomas Cook Group plc ceased trading on 23 September 2019. The collapse of Thomas Cook left 600 000 travellers stranded overseas and approximately 21 000 worldwide employees were left without a job. Thomas C",
+   "parts": [
+    {
+     "letter": "",
+     "text": "5 Extract C Why did Thomas Cook shut down? Thomas Cook Group plc ceased trading on 23 September 2019. The collapse of Thomas Cook left 600 000 travellers stranded overseas and approximately 21 000 worldwide employees were left without a job. Thomas C",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [
+    2007,
+    2008,
+    2017,
+    2018,
+    2019
+   ],
+   "year_label": "2007–2019"
+  },
+  {
+   "question_no": 8,
+   "paper_section": "B",
+   "stem": "8 Scottish Power 11",
+   "parts": [
+    {
+     "letter": "",
+     "text": "8 Scottish Power 11",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 9,
+   "paper_section": "B",
+   "stem": "Question 9 The travel and tourism industry Figure 1: Package holiday market share of the six largest providers, booked by UK residents, 2019 TUI 29% 16% Jet2 Thomas Cook 13% 8% Expedia On The Beach BA Holidays 6% 4% (Source adapted from: https://know",
+   "parts": [
+    {
+     "letter": "",
+     "text": "Question 9 The travel and tourism industry Figure 1: Package holiday market share of the six largest providers, booked by UK residents, 2019 TUI 29% 16% Jet2 Thomas Cook 13% 8% Expedia On The Beach BA Holidays 6% 4% (Source adapted from: https://know",
+     "marks": null
+    }
+   ],
+   "marks_total": 5,
+   "years": [
+    2019
+   ],
+   "year_label": "2019"
+  },
+  {
+   "question_no": 10,
+   "paper_section": "B",
+   "stem": "Question 10 The UK energy market Figure 1: UK retail electricity and gas real price indices, 2004–2015 Gas Indices: 2010 (base) = 100 Electricity 140 index 120 100 80 60 40 20 0 2004 2006 2008 2010 2012 2014 2016 (Source: https://assets.publishing.se",
+   "parts": [
+    {
+     "letter": "",
+     "text": "Question 10 The UK energy market Figure 1: UK retail electricity and gas real price indices, 2004–2015 Gas Indices: 2010 (base) = 100 Electricity 140 index 120 100 80 60 40 20 0 2004 2006 2008 2010 2012 2014 2016 (Source: https://assets.publishing.se",
+     "marks": null
+    }
+   ],
+   "marks_total": 15,
+   "years": [
+    2004,
+    2006,
+    2008,
+    2010,
+    2012,
+    2014,
+    2016
+   ],
+   "year_label": "2004–2016"
+  },
+  {
+   "question_no": 11,
+   "paper_section": "B",
+   "stem": "11 Extract A Marginal productivity of cabin crew Cabin crew are responsible for loading passengers and providing in-flight meals. United Airlines is planning to reduce the number of its cabin crew members onboard international flights. The airline cu",
+   "parts": [
+    {
+     "letter": "",
+     "text": "11 Extract A Marginal productivity of cabin crew Cabin crew are responsible for loading passengers and providing in-flight meals. United Airlines is planning to reduce the number of its cabin crew members onboard international flights. The airline cu",
+     "marks": null
+    }
+   ],
+   "marks_total": 12,
+   "years": [
+    2018
+   ],
+   "year_label": "2018"
+  },
+  {
+   "question_no": 12,
+   "paper_section": "B",
+   "stem": "12 Total 100 100 (Sources: https://www.ofgem.gov.uk/chart/ electricity-supply-market-shares-company-domestic-gb and https://www.ofgem.gov.uk/data-portal/retail-market-indicators) Extract A Competition and Markets Authority (CMA) report into the UK en",
+   "parts": [
+    {
+     "letter": "",
+     "text": "12 Total 100 100 (Sources: https://www.ofgem.gov.uk/chart/ electricity-supply-market-shares-company-domestic-gb and https://www.ofgem.gov.uk/data-portal/retail-market-indicators) Extract A Competition and Markets Authority (CMA) report into the UK en",
+     "marks": null
+    }
+   ],
+   "marks_total": 12,
+   "years": [
+    1991,
+    1992,
+    1993,
+    1994,
+    1995,
+    1996,
+    1997,
+    1998,
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020
+   ],
+   "year_label": "2000–2020"
+  },
+  {
+   "question_no": 13,
+   "paper_section": "B",
+   "stem": "13 SSE 16",
+   "parts": [
+    {
+     "letter": "",
+     "text": "13 SSE 16",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 14,
+   "paper_section": "B",
+   "stem": "14",
+   "parts": [
+    {
+     "letter": "",
+     "text": "14",
+     "marks": null
+    }
+   ],
+   "marks_total": 14,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 15,
+   "paper_section": "B",
+   "stem": "15 Discuss two possible government measures to improve the mobility of labour in the coal mining industry. (14) 44 45 (Total for Question 15 = 14 marks) 46",
+   "parts": [
+    {
+     "letter": "(a)",
+     "text": "15 (a) Explain one reason why the government intervenes in labour markets by imposing a National Minimum Wage. (4)",
+     "marks": 4
+    }
+   ],
+   "marks_total": 14,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 16,
+   "paper_section": "B",
+   "stem": "16 The National Minimum Wage Extract 1 A modest rise in the National Minimum Wage The government announced today that the National Minimum Wage (NMW) will rise by 7p, or 1.2%, to £5.80 an hour, in October 2009. This rate applies to workers aged 22 an",
+   "parts": [
+    {
+     "letter": "",
+     "text": "16 The National Minimum Wage Extract 1 A modest rise in the National Minimum Wage The government announced today that the National Minimum Wage (NMW) will rise by 7p, or 1.2%, to £5.80 an hour, in October 2009. This rate applies to workers aged 22 an",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [
+    2009
+   ],
+   "year_label": "2009"
+  },
+  {
+   "question_no": 17,
+   "paper_section": "B",
+   "stem": "17 The Motor vehicle market Figure 1: UK new car sales Year UK new car sales (million) 2003 2.58 2004 2.57 2005 2.44 2006 2.35 2007 2.40 2008 2.26 2009 (forecast) 2.16 Source: Society of Motor Manufacturers and Traders fact sheet 2009; www.smmt.co.uk",
+   "parts": [
+    {
+     "letter": "",
+     "text": "17 The Motor vehicle market Figure 1: UK new car sales Year UK new car sales (million) 2003 2.58 2004 2.57 2005 2.44 2006 2.35 2007 2.40 2008 2.26 2009 (forecast) 2.16 Source: Society of Motor Manufacturers and Traders fact sheet 2009; www.smmt.co.uk",
+     "marks": null
+    }
+   ],
+   "marks_total": 6,
+   "years": [
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008
+   ],
+   "year_label": "2003–2008"
+  },
+  {
+   "question_no": 18,
+   "paper_section": "B",
+   "stem": "18 The national living wage, the minimum wage for 25-year-olds and over, is expected to rise to more than £10.50 an hour in 2024 compared with £8.72 in 2020. The wage does not apply to the UK’s self-employed and ‘gig economy’ workers. Some economists",
+   "parts": [
+    {
+     "letter": "",
+     "text": "18 The national living wage, the minimum wage for 25-year-olds and over, is expected to rise to more than £10.50 an hour in 2024 compared with £8.72 in 2020. The wage does not apply to the UK’s self-employed and ‘gig economy’ workers. Some economists",
+     "marks": null
+    }
+   ],
+   "marks_total": 25,
+   "years": [
+    2020,
+    2024
+   ],
+   "year_label": "2020、2024"
+  },
+  {
+   "question_no": 19,
+   "paper_section": "B",
+   "stem": "19 In July 2017 it was announced that only a third of the BBC’s 96 top earning presenters were women and that its seven highest-paid presenters were all men. According to the High Pay Centre, in 2018, UK chief executives can earn 120 times more than ",
+   "parts": [
+    {
+     "letter": "",
+     "text": "19 In July 2017 it was announced that only a third of the BBC’s 96 top earning presenters were women and that its seven highest-paid presenters were all men. According to the High Pay Centre, in 2018, UK chief executives can earn 120 times more than ",
+     "marks": null
+    }
+   ],
+   "marks_total": 25,
+   "years": [
+    2017,
+    2018
+   ],
+   "year_label": "2017–2018"
+  },
+  {
+   "question_no": 20,
+   "paper_section": "B",
+   "stem": "20",
+   "parts": [
+    {
+     "letter": "",
+     "text": "20",
+     "marks": null
+    }
+   ],
+   "marks_total": 25,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 22,
+   "paper_section": "B",
+   "stem": "22 April 2009. 57 5 10 15",
+   "parts": [
+    {
+     "letter": "",
+     "text": "22 April 2009. 57 5 10 15",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [
+    2009
+   ],
+   "year_label": "2009"
+  },
+  {
+   "question_no": 26,
+   "paper_section": "B",
+   "stem": "26",
+   "parts": [
+    {
+     "letter": "",
+     "text": "26",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 27,
+   "paper_section": "B",
+   "stem": "27 Figure 5: UK fiscal deficit, public sector net borrowing (PSNB) 80 Forecast 40 £ billion 0 –40 –80 –120 1991 1992 1993 1994 1995 1996 1997 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 201",
+   "parts": [
+    {
+     "letter": "",
+     "text": "27 Figure 5: UK fiscal deficit, public sector net borrowing (PSNB) 80 Forecast 40 £ billion 0 –40 –80 –120 1991 1992 1993 1994 1995 1996 1997 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 201",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [
+    1991,
+    1992,
+    1993,
+    1994,
+    1995,
+    1996,
+    1997,
+    1998,
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020
+   ],
+   "year_label": "2000–2020"
+  },
+  {
+   "question_no": 28,
+   "paper_section": "B",
+   "stem": "28 Figure 6: Labour productivity per head, selected countries France Spain UK Indices: 2008 Q1(base) = 100 120 115 110 105 100 Index 95 90 85 80 75 1999 2001 2003 2005 2007 2009 2011 2013 (Source: http://www.bankofengland.co.uk/publications/Documents",
+   "parts": [
+    {
+     "letter": "",
+     "text": "28 Figure 6: Labour productivity per head, selected countries France Spain UK Indices: 2008 Q1(base) = 100 120 115 110 105 100 Index 95 90 85 80 75 1999 2001 2003 2005 2007 2009 2011 2013 (Source: http://www.bankofengland.co.uk/publications/Documents",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [
+    1999,
+    2001,
+    2003,
+    2005,
+    2007,
+    2009,
+    2011,
+    2013
+   ],
+   "year_label": "2001–2013"
+  },
+  {
+   "question_no": 29,
+   "paper_section": "B",
+   "stem": "29 Extract C The National Living Wage (NLW) The Government has announced that from 2016 it will introduce a Living Wage Premium that will apply on top of the National Minimum Wage (NMW) for employees aged 25 and over to deliver a National Living Wage",
+   "parts": [
+    {
+     "letter": "",
+     "text": "29 Extract C The National Living Wage (NLW) The Government has announced that from 2016 it will introduce a Living Wage Premium that will apply on top of the National Minimum Wage (NMW) for employees aged 25 and over to deliver a National Living Wage",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [
+    2013,
+    2016,
+    2020
+   ],
+   "year_label": "2013–2020"
+  },
+  {
+   "question_no": 36,
+   "paper_section": "B",
+   "stem": "36 EON 16",
+   "parts": [
+    {
+     "letter": "",
+     "text": "36 EON 16",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 37,
+   "paper_section": "B",
+   "stem": "37 Extract 1 Benefits and costs of the tidal barrage Plans for an 11 mile tidal power barrage across the Severn Estuary have been proposed by private consortium Corlan Hafren. The scheme would generate around 5% of the UK’s electricity needs and be f",
+   "parts": [
+    {
+     "letter": "",
+     "text": "37 Extract 1 Benefits and costs of the tidal barrage Plans for an 11 mile tidal power barrage across the Severn Estuary have been proposed by private consortium Corlan Hafren. The scheme would generate around 5% of the UK’s electricity needs and be f",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [
+    2007
+   ],
+   "year_label": "2007"
+  },
+  {
+   "question_no": 48,
+   "paper_section": "B",
+   "stem": "48 (b) With reference to the last paragraph of Extract 2, analyse why government failure might result from an increase in the National Minimum Wage. (6) 49 *(c) With reference to Extract 2, to what extent might an increase in the National Minimum Wag",
+   "parts": [
+    {
+     "letter": "(b)",
+     "text": "48 (b) With reference to the last paragraph of Extract 2, analyse why government failure might result from an increase in the National Minimum Wage. (6) 49 *(c) With reference to Extract 2, to what extent might an increase in the National Minimum Wage lead to job losses in hairdressing? Illustrate your answer with an appropriate labour market diagram. (14) 50 51 52 *(d) Apart from the National Minimum Wage, discuss the factors which might influence the supply of labour to hairdressing or to another occupation of your choice. (14) 53 54 (Total for Question 16 = 38 marks) 55",
+     "marks": 6
+    }
+   ],
+   "marks_total": 6,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 56,
+   "paper_section": "B",
+   "stem": "56 Extract 1 Impact of the economic downturn on the UK car market The purchase of a car is the second largest expenditure item for consumers after buying a house. Not surprisingly, the economic downturn has caused a drastic fall in demand for new car",
+   "parts": [
+    {
+     "letter": "",
+     "text": "56 Extract 1 Impact of the economic downturn on the UK car market The purchase of a car is the second largest expenditure item for consumers after buying a house. Not surprisingly, the economic downturn has caused a drastic fall in demand for new car",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [],
+   "year_label": null
+  },
+  {
+   "question_no": 58,
+   "paper_section": "B",
+   "stem": "58 SECTION C Write your answers in the spaces provided.",
+   "parts": [
+    {
+     "letter": "",
+     "text": "58 SECTION C Write your answers in the spaces provided.",
+     "marks": null
+    }
+   ],
+   "marks_total": null,
+   "years": [],
+   "year_label": null
+  }
+ ]
+}

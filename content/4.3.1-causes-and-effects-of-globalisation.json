@@ -1,0 +1,259 @@
+{
+ "id": "4.3.1",
+ "unit": "Unit 4",
+ "paper_code": "WEC14/01",
+ "section_no": "4.3.1",
+ "title": {
+  "en": "Causes and effects of globalisation",
+  "zh": "全球化的原因与影响"
+ },
+ "shortest_way": {
+  "en": "Globalisation is the deepening integration of the world economy — driven by technology, falling trade barriers and rising MNCs — and it creates winners and losers in every country.",
+  "zh": "全球化是世界经济的深度一体化——由技术、贸易壁垒下降与跨国企业扩张驱动——在每个国家都制造赢家与输家。"
+ },
+ "spec_checklist": [
+  {
+   "ref": "①",
+   "en": "Characteristics of globalisation: trade intensity, capital and labour mobility, MNCs, technology diffusion.",
+   "zh": "全球化特征：贸易强度、资本与劳动力流动、跨国公司、技术扩散。"
+  },
+  {
+   "ref": "②",
+   "en": "Causes of globalisation: falling transport/communication costs, trade liberalisation, MNC growth, technology, international institutions.",
+   "zh": "全球化原因：运输/通信成本下降、贸易自由化、跨国公司成长、技术、国际机构。"
+  },
+  {
+   "ref": "③",
+   "en": "Effects of globalisation: on consumers, producers, governments, the environment, developing economies.",
+   "zh": "全球化的影响：对消费者、生产者、政府、环境、发展中经济体。"
+  }
+ ],
+ "concepts": [
+  {
+   "title": {
+    "en": "What globalisation is and why it grew",
+    "zh": "什么是全球化及其成长原因"
+   },
+   "ref": "①②",
+   "body_en": "Globalisation = the increasing integration and interdependence of national economies through trade, capital flows, migration and technology. CHARACTERISTICS: a rising trade-to-GDP ratio, geographically mobile multinational corporations, global supply chains and capital markets, and instant technology diffusion. CAUSES: containerisation and falling transport costs; the IT revolution cutting communication costs to near zero; trade liberalisation (WTO rounds, regional free-trade agreements); the growth of MNCs seeking lower costs and new markets; and institutions (WTO, IMF, World Bank) reducing the risk of international exchange.",
+   "body_zh": "全球化 = 各国经济通过贸易、资本流动、移民与技术日益一体化、相互依赖。特征：贸易占 GDP 比重上升、不受地域束缚的跨国公司、全球供应链与资本市场、即时技术扩散。原因：集装箱化与运输成本下降；IT 革命把通信成本压至近零；贸易自由化（WTO 回合、区域自贸协定）；跨国公司寻求低成本与新市场而扩张；国际机构（WTO、IMF、世界银行）降低国际交换的风险。",
+   "hook": "Globalisation = trade + capital + migration + technology integration. Drivers: transport costs ↓, IT, liberalisation, MNCs."
+  },
+  {
+   "title": {
+    "en": "Effects of globalisation",
+    "zh": "全球化的影响"
+   },
+   "ref": "③",
+   "body_en": "CONSUMERS gain lower prices and wider choice from global competition and specialisation. PRODUCERS gain bigger markets and cheaper inputs, but face intense competition — many domestic firms lose out to imports. GOVERNMENTS gain growth and tax revenue, but lose policy autonomy (geographically mobile capital disciplines tax and regulation) and face structural unemployment in declining industries. DEVELOPING ECONOMIES attract FDI, technology and export-led growth — but risk exploitation, 'race to the bottom' on labour/environmental standards, and volatile capital flows. Globalisation also spreads shocks faster (2008 crisis, pandemics) and raises environmental costs from transport and scale. Evaluation: effects depend on a country's competitiveness, institutions and adjustment policies.",
+   "body_zh": "消费者因全球竞争与专业化获得更低价格与更多选择。生产者获得更大市场与更便宜投入，但面临激烈竞争——许多国内企业败于进口。政府获得增长与税收，但失去政策自主（不受地域束缚的资本约束税收与监管），并面对衰落产业的结构性失业。发展中经济体获得 FDI、技术与出口导向增长——但面临剥削风险、劳工/环境标准的「逐底竞争」与资本流动的波动。全球化还加速冲击传播（2008 危机、疫情），并因运输与规模带来环境成本。评估：影响取决于一国的竞争力、制度与调整政策。",
+   "hook": "Winners: consumers, MNCs, export sectors. Losers: import-competing firms/workers, governments' autonomy. Evaluate by country type."
+  }
+ ],
+ "key_tables": [
+  {
+   "title": {
+    "en": "Causes of globalisation",
+    "zh": "全球化原因表"
+   },
+   "headers": [
+    "原因 Cause",
+    "机制 Mechanism",
+    "例子 Example"
+   ],
+   "rows": [
+    [
+     "运输成本下降",
+     "集装箱化、巨型货轮",
+     "亚欧航线运费骤降"
+    ],
+    [
+     "通信成本下降",
+     "互联网、移动通信",
+     "全球即时办公"
+    ],
+    [
+     "贸易自由化",
+     "关税下降、自贸协定",
+     "WTO、RCEP"
+    ],
+    [
+     "跨国公司扩张",
+     "全球供应链、离岸生产",
+     "苹果/丰田全球布局"
+    ],
+    [
+     "国际机构",
+     "规则、融资、稳定",
+     "WTO、IMF、世界银行"
+    ]
+   ]
+  },
+  {
+   "title": {
+    "en": "Effects of globalisation by stakeholder",
+    "zh": "全球化影响分主体表"
+   },
+   "headers": [
+    "主体 Stakeholder",
+    "收益 Gains",
+    "代价 Costs"
+   ],
+   "rows": [
+    [
+     "消费者 Consumers",
+     "低价、更多选择",
+     "同质化、质量风险"
+    ],
+    [
+     "生产者 Producers",
+     "大市场、低成本投入",
+     "竞争加剧、破产风险"
+    ],
+    [
+     "政府 Governments",
+     "增长与税收",
+     "政策自主受限、结构性失业"
+    ],
+    [
+     "发展中经济体 Developing",
+     "FDI、技术、出口增长",
+     "逐底竞争、资本波动"
+    ],
+    [
+     "环境 Environment",
+     "绿色技术扩散",
+     "运输排放、资源耗竭"
+    ]
+   ]
+  }
+ ],
+ "diagram": {
+  "type": "trade",
+  "states": [
+   "base",
+   "globalised"
+  ],
+  "caption": {
+   "en": "Globalisation shifts world supply and demand together: prices fall and volumes rise for traded goods.",
+   "zh": "全球化使世界供需同时扩张：贸易品价格下降、数量上升。"
+  }
+ },
+ "connections": [
+  {
+   "en": "Trade effects analysed with comparative advantage in 4.3.2.",
+   "zh": "贸易影响用 4.3.2 的比较优势分析。"
+  },
+  {
+   "en": "Exchange rates and capital flows in 4.3.3 transmit globalisation's shocks.",
+   "zh": "4.3.3 的汇率与资本流动传导全球化冲击。"
+  },
+  {
+   "en": "Development outcomes in 4.3.6 depend on a country's globalisation strategy.",
+   "zh": "4.3.6 的发展结果取决于一国的全球化策略。"
+  },
+  {
+   "en": "Micro mirror: specialisation and division of labour in 1.3.1.",
+   "zh": "微观镜像：1.3.1 的专业化与分工。"
+  }
+ ],
+ "key_terms": [
+  {
+   "en": "Globalisation 全球化",
+   "zh": "全球化",
+   "def_en": "Increasing integration and interdependence of national economies.",
+   "def_zh": "各国经济日益一体化与相互依赖。"
+  },
+  {
+   "en": "MNC 跨国公司",
+   "zh": "跨国公司",
+   "def_en": "A firm operating production and sales in multiple countries.",
+   "def_zh": "在多个国家开展生产与销售的企业。"
+  },
+  {
+   "en": "FDI 外商直接投资",
+   "zh": "外商直接投资",
+   "def_en": "Cross-border investment in productive capacity (factories, subsidiaries).",
+   "def_zh": "对生产性产能（工厂、子公司）的跨境投资。"
+  },
+  {
+   "en": "Trade liberalisation 贸易自由化",
+   "zh": "贸易自由化",
+   "def_en": "Reduction of tariffs and other barriers to international trade.",
+   "def_zh": "降低关税与其他国际贸易壁垒。"
+  },
+  {
+   "en": "Race to the bottom 逐底竞争",
+   "zh": "逐底竞争",
+   "def_en": "Countries competing by cutting labour and environmental standards to attract investment.",
+   "def_zh": "各国为吸引投资竞相降低劳工与环境标准。"
+  }
+ ],
+ "exam_corner": [
+  {
+   "tier": "MCQ · Section A · 1 mark",
+   "marks": 1,
+   "question": {
+    "en": "Which of the following has most contributed to globalisation since 1990?",
+    "zh": "1990 年以来哪项对全球化的贡献最大？"
+   },
+   "answer": {
+    "en": "The fall in communication and transport costs, plus trade liberalisation.",
+    "zh": "通信与运输成本下降，加上贸易自由化。"
+   }
+  },
+  {
+   "tier": "Data response · Section B · Explain · 4 marks",
+   "marks": 4,
+   "question": {
+    "en": "Explain two benefits of globalisation for consumers.",
+    "zh": "解释全球化给消费者带来的两个好处。"
+   },
+   "answer": {
+    "en": "① Lower prices: global competition and specialisation cut production costs, passed on as cheaper goods (2); ② Greater choice: imports bring varieties unavailable domestically — cars, electronics, food year-round (2); plus access to foreign innovation (1).",
+    "zh": "① 价格更低：全球竞争与专业化降低生产成本，传导为更便宜的商品（2 分）；② 选择更多：进口带来国内没有的品种——汽车、电子、全年食品（2 分）；外加接触国外创新（1 分）。"
+   }
+  },
+  {
+   "tier": "Essay · Discuss · 20 marks",
+   "marks": 20,
+   "question": {
+    "en": "📰 A developing economy is opening its markets to global trade and investment. Discuss the likely effects on its economy.",
+    "zh": "📰 某发展中经济体正开放市场参与全球贸易与投资。讨论对其经济的可能影响。"
+   },
+   "answer": {
+    "en": "AO level-marked (IAL 20-mark essay; KAA 12 + Evaluation 8): globalisation = integration via trade/capital/technology; developing-economy context; gains — export-led growth, FDI brings capital and technology, cheaper inputs, jobs in export sectors; costs — import competition kills infant industries, race to the bottom on standards, capital-flow volatility, dependence on commodity prices; outcomes depend on institutions, education, exchange-rate management and sequencing of liberalisation; net benefit likely IF liberalisation is gradual and paired with supply-side investment — otherwise risks exceed gains.",
+    "zh": "按 IAL 20 分论文 AO 等级评分（KAA 12 + Evaluation 8）：全球化=经贸易/资本/技术一体化；发展中经济体情境；收益——出口导向增长、FDI 带来资本与技术、更便宜投入、出口部门就业；代价——进口竞争扼杀幼稚产业、标准逐底竞争、资本流动波动、依赖大宗商品价格；结果取决于制度、教育、汇率管理与自由化顺序；若自由化渐进且配以供给侧投资则净收益可能为正——否则风险大于收益。"
+   }
+  }
+ ],
+ "quick_fire": [
+  {
+   "q_en": "Name two causes of globalisation.",
+   "q_zh": "说出全球化的两个原因。",
+   "a_en": "Falling transport/communication costs, trade liberalisation, MNC growth.",
+   "a_zh": "运输/通信成本下降、贸易自由化、跨国公司扩张。"
+  },
+  {
+   "q_en": "What is FDI?",
+   "q_zh": "什么是 FDI？",
+   "a_en": "Foreign direct investment — cross-border investment in productive capacity.",
+   "a_zh": "外商直接投资——对生产性产能的跨境投资。"
+  },
+  {
+   "q_en": "One cost of globalisation for governments?",
+   "q_zh": "全球化给政府的一个代价？",
+   "a_en": "Lost policy autonomy — footloose capital disciplines tax and regulation.",
+   "a_zh": "政策自主受限——无根脚资本约束税收与监管。"
+  }
+ ],
+ "related_questions": [
+  "data/questions/globalisation-specialisation-trade-pattern-of-trade-terms-of-trade-4-1-1-4-1-2-4.json"
+ ],
+ "source": {
+  "textbook": "教材/A LEVEL ECONOMICS STUDENT BOOK 2.pdf",
+  "handout": "1Economics-例题+笔记+讲义 2025/4.1 International Economics.pdf",
+  "note": "AI 初稿，改写自教材/讲义；上线前须教师审校。"
+ },
+ "status": "draft"
+}

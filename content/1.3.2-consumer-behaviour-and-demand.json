@@ -1,0 +1,322 @@
+{
+ "id": "1.3.2",
+ "unit": "Unit 1",
+ "paper_code": "WEC11/01",
+ "section_no": "1.3.2",
+ "title": {
+  "en": "Consumer behaviour and demand",
+  "zh": "消费者行为与需求"
+ },
+ "shortest_way": {
+  "en": "Consumers aim to maximise utility; the demand curve slopes down because price rises cut purchasing power and switch people to substitutes — elasticity measures exactly how much quantity responds.",
+  "zh": "消费者追求效用最大化；需求曲线向下倾斜，因为涨价削弱购买力并让人们转向替代品——弹性精确度量需求量对价格/收入/相关品价格的反应程度。"
+ },
+ "spec_checklist": [
+  {
+   "ref": "①",
+   "en": "Rational decision making: consumers maximise utility; producers maximise profits; the assumption and its limits (behavioural biases).",
+   "zh": "理性决策：消费者追求效用最大化、生产者追求利润最大化；该假设及其局限（行为偏差）。"
+  },
+  {
+   "ref": "②",
+   "en": "The demand curve: law of demand, movement along the curve vs shifts; factors shifting demand (income, tastes, substitutes/complements, expectations, population).",
+   "zh": "需求曲线：需求定律，沿曲线移动与整条曲线移动的区别；导致需求移动的因素（收入、偏好、替代/互补品、预期、人口）。"
+  },
+  {
+   "ref": "③",
+   "en": "Price, income and cross elasticities of demand: formulas, interpretation of values, factors determining PED, significance for firms and government (revenue, taxation).",
+   "zh": "需求价格弹性/收入弹性/交叉弹性：公式、数值含义、决定 PED 的因素、对企业与政府的意义（收入、税收）。"
+  },
+  {
+   "ref": "④",
+   "en": "Extension: diminishing marginal utility; advertising/branding and framing effects as demand shifters.",
+   "zh": "拓展：边际效用递减；广告/品牌与框架效应作为需求移动因素。"
+  },
+  {
+   "ref": "④",
+   "en": "Extension: diminishing marginal utility; advertising/branding and framing effects as demand shifters.",
+   "zh": "拓展：边际效用递减；广告/品牌与框架效应作为需求移动因素。"
+  }
+ ],
+ "concepts": [
+  {
+   "title": {
+    "en": "Rational decision making",
+    "zh": "理性决策"
+   },
+   "ref": "①",
+   "body_en": "Classical theory assumes economic agents weigh the net benefits of each choice and pick the option with the highest payoff: consumers maximise utility, producers maximise profit, workers weigh pay against conditions, governments maximise social welfare. In reality choices are bounded by imperfect information and behavioural biases — impulse buying, habit, herd behaviour — so the assumption is a simplification, not a description. Examiners reward you for challenging it.",
+   "body_zh": "古典理论假设经济主体权衡每个选择的净收益并选出收益最大者：消费者最大化效用、生产者最大化利润、劳动者在工资与条件间权衡、政府最大化社会福利。现实中选择受信息不完全与行为偏差约束——冲动消费、习惯、从众——因此该假设是简化而非事实描述。考试中主动质疑这个假设是拿高分的手法。",
+   "hook": "RATIONAL = choose the option with the highest NET benefit; examiners love 'rationality is bounded' as an evaluation point."
+  },
+  {
+   "title": {
+    "en": "The demand curve",
+    "zh": "需求曲线"
+   },
+   "ref": "②",
+   "body_en": "The law of demand: ceteris paribus, as price falls quantity demanded rises — the income effect (a lower price raises real purchasing power) and the substitution effect (the good becomes relatively cheaper than substitutes). A change in the good's own price causes a MOVEMENT ALONG the curve (a change in quantity demanded); any other influence (income, tastes, price of substitutes/complements, expectations, population) SHIFTS the whole curve (a change in demand). Shifts right = demand rises at every price; shifts left = demand falls.",
+   "body_zh": "需求定律：其他条件不变，价格下降需求量上升——收入效应（降价提高实际购买力）+ 替代效应（该商品相对替代品变便宜）。商品自身价格变化 → 沿曲线移动（需求量变）；其他因素（收入、偏好、替代/互补品价格、预期、人口）→ 整条曲线移动（需求变）。右移=每个价格下需求增加；左移=需求减少。",
+   "hook": "MOVE along = OWN price changed; SHIFT = anything else changed. 'Price does not shift the demand curve.'"
+  },
+  {
+   "title": {
+    "en": "Price, income and cross elasticities of demand",
+    "zh": "需求价格弹性、收入弹性与交叉弹性"
+   },
+   "ref": "③",
+   "body_en": "PED = %Δ quantity demanded ÷ %Δ price (always negative — quote the absolute value). |PED| > 1 elastic (luxuries, many substitutes, large budget share, long time period); |PED| < 1 inelastic (necessities, addictive goods, few substitutes). Elasticity drives revenue: for inelastic goods a price rise raises total revenue; for elastic goods a price cut raises it. YED = %Δ demand ÷ %Δ income: positive for normal goods (>1 luxury, 0–1 necessity), negative for inferior goods. XED = %Δ demand for good A ÷ %Δ price of good B: positive for substitutes, negative for complements, ~0 for unrelated goods. Governments use PED to predict indirect tax revenue and firms use it for pricing strategy.",
+   "body_zh": "PED = 需求量变化% ÷ 价格变化%（恒为负，答题引用绝对值）。|PED|>1 富有弹性（奢侈品、替代品多、占预算比重大、时间长）；|PED|<1 缺乏弹性（必需品、成瘾品、替代品少）。弹性决定收入：缺乏弹性的商品涨价增收；富有弹性的商品降价增收。YED = 需求量变化% ÷ 收入变化%：正为正常品（>1 奢侈品，0–1 必需品），负为低档品。XED = A 商品需求量变化% ÷ B 商品价格变化%：正为替代品，负为互补品，约 0 为无关品。政府用 PED 预测间接税收入，企业用于定价。",
+   "hook": "PED: Elastic = price cut RAISES revenue (think airline sales). Inelastic = price rise raises revenue (think cigarettes)."
+  }
+ ],
+ "key_tables": [
+  {
+   "title": {
+    "en": "Interpreting PED values",
+    "zh": "PED 数值含义表"
+   },
+   "headers": [
+    "|PED| 值",
+    "类型 Type",
+    "含义 Meaning",
+    "涨价对收入的影响 TR"
+   ],
+   "rows": [
+    [
+     "= 0",
+     "完全无弹性 Perfectly inelastic",
+     "需求量不随价格变化",
+     "TR ↑ 同比例"
+    ],
+    [
+     "0 < |PED| < 1",
+     "缺乏弹性 Inelastic",
+     "需求量变化% < 价格变化%",
+     "TR ↑"
+    ],
+    [
+     "= 1",
+     "单位弹性 Unitary",
+     "需求量变化% = 价格变化%",
+     "TR 不变"
+    ],
+    [
+     "|PED| > 1",
+     "富有弹性 Elastic",
+     "需求量变化% > 价格变化%",
+     "TR ↓"
+    ],
+    [
+     "→ ∞",
+     "完全弹性 Perfectly elastic",
+     "价格稍涨需求量归零",
+     "TR → 0"
+    ]
+   ]
+  },
+  {
+   "title": {
+    "en": "PED vs YED vs XED comparison",
+    "zh": "三种弹性对比表"
+   },
+   "headers": [
+    "弹性",
+    "公式 Formula",
+    "符号 Sign",
+    "判断规则 Rule of thumb"
+   ],
+   "rows": [
+    [
+     "PED 价格弹性",
+     "%ΔQD ÷ %ΔP",
+     "恒为负（取绝对值）",
+     ">1 弹性 / <1 缺乏弹性；决定定价与税收归宿"
+    ],
+    [
+     "YED 收入弹性",
+     "%ΔQD ÷ %ΔY",
+     "+ 正常品 / − 低档品",
+     ">1 奢侈品；0–1 必需品；<0 低档品；决定经济周期中行业表现"
+    ],
+    [
+     "XED 交叉弹性",
+     "%ΔQ(A) ÷ %ΔP(B)",
+     "+ 替代品 / − 互补品 / 0 无关",
+     "绝对值越大替代/互补关系越强；决定竞争策略"
+    ]
+   ]
+  },
+  {
+   "title": {
+    "en": "Movement along vs shift of demand",
+    "zh": "沿曲线移动 vs 曲线移动对比表"
+   },
+   "headers": [
+    "情形",
+    "原因 Cause",
+    "表现 Effect",
+    "术语 Terminology"
+   ],
+   "rows": [
+    [
+     "商品自身价格变化",
+     "Own price change",
+     "沿曲线移动",
+     "Quantity demanded 变化（需求量）"
+    ],
+    [
+     "收入/偏好/相关品价格/预期/人口变化",
+     "Other determinants change",
+     "整条曲线左/右移",
+     "Demand 变化（需求）"
+    ]
+   ]
+  }
+ ],
+ "diagram": {
+  "type": "demand",
+  "states": [
+   "base",
+   "shift_right",
+   "shift_left"
+  ],
+  "caption": {
+   "en": "A rise in income shifts the demand curve right: at every price, more is demanded.",
+   "zh": "收入上升使需求曲线右移：在每一个价格水平上需求量都增加。"
+  }
+ },
+ "connections": [
+  {
+   "en": "PED → firms' total revenue in 3.3.2 Revenue, costs and profits.",
+   "zh": "PED → 3.3.2 企业的总收入与定价策略。"
+  },
+  {
+   "en": "PED → incidence of indirect taxes in 1.3.4 Price determination (who bears the tax).",
+   "zh": "PED → 1.3.4 间接税的归宿（谁承担税负）。"
+  },
+  {
+   "en": "YED → demand shifts during booms/recessions in 2.3.1/2.3.5.",
+   "zh": "YED → 2.3.1/2.3.5 经济周期中各行业的需求变化。"
+  },
+  {
+   "en": "XED → substitutes' prices in competition analysis, 3.3.3 Market structures.",
+   "zh": "XED → 3.3.3 市场结构中的替代品竞争分析。"
+  },
+  {
+   "en": "Marshall-Lerner condition in 4.3.3 uses elasticities of exports and imports.",
+   "zh": "4.3.3 马歇尔-勒纳条件 = 进出口弹性的直接应用。"
+  }
+ ],
+ "key_terms": [
+  {
+   "en": "Utility 效用",
+   "zh": "效用",
+   "def_en": "The satisfaction gained from consuming a good or service.",
+   "def_zh": "消费商品或服务获得的满足感。"
+  },
+  {
+   "en": "Law of demand 需求定律",
+   "zh": "需求定律",
+   "def_en": "Ceteris paribus, quantity demanded falls as price rises.",
+   "def_zh": "其他条件不变时，价格上涨需求量下降。"
+  },
+  {
+   "en": "PED 需求价格弹性",
+   "zh": "需求价格弹性",
+   "def_en": "Responsiveness of quantity demanded to a change in price: %ΔQD ÷ %ΔP.",
+   "def_zh": "需求量对价格变化的反应程度：%ΔQD ÷ %ΔP。"
+  },
+  {
+   "en": "YED 收入弹性",
+   "zh": "收入弹性",
+   "def_en": "Responsiveness of demand to a change in income: %ΔQD ÷ %ΔY.",
+   "def_zh": "需求对收入变化的反应程度：%ΔQD ÷ %ΔY。"
+  },
+  {
+   "en": "XED 交叉弹性",
+   "zh": "交叉弹性",
+   "def_en": "Responsiveness of demand for good A to the price of good B: %ΔQ(A) ÷ %ΔP(B).",
+   "def_zh": "A 商品需求对 B 商品价格变化的反应程度：%ΔQ(A) ÷ %ΔP(B)。"
+  },
+  {
+   "en": "Inferior good 低档品",
+   "zh": "低档品",
+   "def_en": "A good whose demand falls as income rises (negative YED).",
+   "def_zh": "收入上升需求反而下降的商品（YED 为负）。"
+  }
+ ],
+ "exam_corner": [
+  {
+   "tier": "MCQ · Section A · 1 mark",
+   "marks": 1,
+   "question": {
+    "en": "The income elasticity of demand for bus travel is estimated to be −1.5. This implies that:",
+    "zh": "公交出行的收入弹性为 −1.5，这意味着："
+   },
+   "answer": {
+    "en": "D — bus travel is an inferior good: negative YED means demand falls as income rises.",
+    "zh": "D——公交出行是低档品：YED 为负表示收入上升需求下降。"
+   }
+  },
+  {
+   "tier": "Data response · Section B · 4 marks",
+   "marks": 4,
+   "question": {
+    "en": "A 12% rise in the price of cinema tickets causes an 18% fall in the quantity demanded. Calculate the price elasticity of demand. Show your workings.",
+    "zh": "电影票价格上涨 12% 使需求量下降 18%。计算需求价格弹性并展示步骤。"
+   },
+   "answer": {
+    "en": "PED = %ΔQD ÷ %ΔP = −18% ÷ +12% = −1.5, so |PED| = 1.5 → price elastic (formula 1, calculation 2, interpretation 1).",
+    "zh": "PED = %ΔQD ÷ %ΔP = −18% ÷ +12% = −1.5，|PED|=1.5 → 富有价格弹性（公式 1 分、计算 2 分、解读 1 分）。"
+   }
+  },
+  {
+   "tier": "SAQ · Explain · 4 marks",
+   "marks": 4,
+   "question": {
+    "en": "Explain why a firm might try to reduce the price elasticity of demand for its products.",
+    "zh": "解释企业为什么可能设法降低其产品的需求价格弹性。"
+   },
+   "answer": {
+    "en": "Lower PED makes demand less responsive to price: ① the firm can raise price without losing many sales, raising total revenue (analysis via revenue rule); ② price competition from rivals hurts less, strengthening market power; ③ demand becomes more stable, easing planning and capacity decisions.",
+    "zh": "PED 降低使需求对价格更不敏感：① 涨价不会失去大量销量，总收入上升（用收入规则分析）；② 对手的价格竞争伤害变小，增强市场势力；③ 需求更稳定，便于产能与规划决策。"
+   }
+  }
+ ],
+ "quick_fire": [
+  {
+   "q_en": "Why is PED always quoted as a positive number?",
+   "q_zh": "为什么 PED 总用正数表示？",
+   "a_en": "The % changes move in opposite directions (negative sign); convention ignores the sign.",
+   "a_zh": "需求量与价格反向变动（负号），惯例省略符号。"
+  },
+  {
+   "q_en": "Name 4 factors that make demand more elastic.",
+   "q_zh": "说出使需求更富弹性的 4 个因素。",
+   "a_en": "Many close substitutes, luxury good, large share of income, longer time period.",
+   "a_zh": "替代品多、奢侈品、占收入比重大、时间长。"
+  },
+  {
+   "q_en": "A firm's demand has PED = 0.8. Should it raise or cut price to increase revenue?",
+   "q_zh": "某企业 PED=0.8，应涨价还是降价增收？",
+   "a_en": "Raise price — demand is inelastic, so quantity falls proportionally less than price rises, raising total revenue.",
+   "a_zh": "涨价——需求缺乏弹性，需求量下降比例小于价格上升比例，总收入增加。"
+  },
+  {
+   "q_en": "What does XED = +2.5 between tea and coffee tell you?",
+   "q_zh": "茶与咖啡的 XED = +2.5 说明什么？",
+   "a_en": "They are close substitutes: a 1% rise in coffee's price raises tea demand by 2.5%.",
+   "a_zh": "它们是密切替代品：咖啡涨价 1%，茶的需求增加 2.5%。"
+  }
+ ],
+ "related_questions": [
+  "data/questions/elasticities-1-2-3-1-2-5.json"
+ ],
+ "source": {
+  "textbook": "教材/AS ECONOMICS STUDENT BOOK 1.pdf",
+  "handout": "1Economics-例题+笔记+讲义 2025/1.2 How Markets Work.pdf (44 页)",
+  "note": "AI 初稿，改写自教材/讲义；上线前须教师审校（术语与图表）。"
+ },
+ "status": "draft"
+}

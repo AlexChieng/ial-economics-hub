@@ -1,0 +1,273 @@
+{
+ "id": "1.3.4",
+ "unit": "Unit 1",
+ "paper_code": "WEC11/01",
+ "section_no": "1.3.4",
+ "title": {
+  "en": "Price determination",
+  "zh": "价格决定"
+ },
+ "shortest_way": {
+  "en": "Where demand meets supply, the market clears. Surpluses measure welfare; the price mechanism signals, incentivises and rations; taxes and subsidies shift the outcome — and elasticity decides who really pays.",
+  "zh": "需求与供给交汇之处市场出清。剩余度量福利；价格机制发出信号、提供激励并配给资源；税收与补贴改变结果——而弹性决定谁真正买单。"
+ },
+ "spec_checklist": [
+  {
+   "ref": "①",
+   "en": "Determination of equilibrium: excess demand and excess supply; market adjustments to equilibrium.",
+   "zh": "均衡的决定：超额需求与超额供给；市场向均衡的调整。"
+  },
+  {
+   "ref": "②",
+   "en": "Consumer and producer surplus: definition, diagram areas, effects of price changes.",
+   "zh": "消费者剩余与生产者剩余：定义、图示面积、价格变化的影响。"
+  },
+  {
+   "ref": "③",
+   "en": "Functions of the price mechanism: signalling, incentive, rationing.",
+   "zh": "价格机制的功能：信号、激励、配给。"
+  },
+  {
+   "ref": "④",
+   "en": "Indirect taxes and subsidies: effect on equilibrium, incidence on consumers/producers, role of elasticity.",
+   "zh": "间接税与补贴：对均衡的影响、消费者/生产者负担、弹性的作用。"
+  }
+ ],
+ "concepts": [
+  {
+   "title": {
+    "en": "Equilibrium price",
+    "zh": "均衡价格"
+   },
+   "ref": "①",
+   "body_en": "Equilibrium is where quantity demanded equals quantity supplied — the market clears, leaving no excess demand or supply. At a price above equilibrium, quantity supplied exceeds quantity demanded → excess supply puts downward pressure on price. Below equilibrium, excess demand pushes price up. Free markets move towards equilibrium automatically through price adjustments; shifts in demand or supply move the equilibrium to a new price and quantity.",
+   "body_zh": "均衡点是需求量等于供给量之处——市场出清，无超额需求或供给。价格高于均衡 → 超额供给，价格承压下行；低于均衡 → 超额需求，价格上行。自由市场通过价格调整自动趋向均衡；需求或供给移动则均衡移至新的价格与数量。",
+   "hook": "Above equilibrium: EXCESS SUPPLY → price falls. Below: EXCESS DEMAND → price rises."
+  },
+  {
+   "title": {
+    "en": "Consumer and producer surplus",
+    "zh": "消费者剩余与生产者剩余"
+   },
+   "ref": "②",
+   "body_en": "Consumer surplus = the difference between what consumers are willing to pay and what they actually pay (area between the demand curve and the price line). Producer surplus = the difference between the price firms receive and the minimum they would accept (area between the price line and the supply curve). At the free-market equilibrium, total welfare (CS + PS) is maximised — allocative efficiency. Price changes transfer surplus: a price fall raises consumer surplus; taxes reduce total surplus and create deadweight loss.",
+   "body_zh": "消费者剩余 = 消费者愿意支付的最高价与实际支付价之差（需求曲线与价格线之间的面积）。生产者剩余 = 厂商实际收到的价格与最低接受价之差（价格线与供给曲线之间的面积）。自由市场均衡处总福利（CS+PS）最大——配置效率。价格变化转移剩余：降价增加消费者剩余；税收减少总剩余并产生无谓损失。",
+   "hook": "CS = BELOW demand, ABOVE price. PS = ABOVE supply, BELOW price. Tax = deadweight loss."
+  },
+  {
+   "title": {
+    "en": "The price mechanism",
+    "zh": "价格机制"
+   },
+   "ref": "③",
+   "body_en": "Prices perform three functions in a market economy. SIGNALLING: price changes convey information — rising demand pushes prices up, telling firms to produce more and consumers to buy less. INCENTIVE: high prices reward producers to expand; low prices discourage production. RATIONING: scarce goods go to those willing and able to pay — when supply is limited, price rises until demand matches supply. Adam Smith called this the 'invisible hand'.",
+   "body_zh": "价格在市场经济的三大功能。信号：价格变化传递信息——需求上升推高价格，告诉厂商多产、消费者少买。激励：高价奖励生产者扩张，低价抑制生产。配给：稀缺品流向愿意且有能力支付者——供给有限时价格上升直至供需匹配。亚当·斯密称之为「看不见的手」。",
+   "hook": "Price mechanism = SIGNAL (information) + INCENTIVE (rewards) + RATIONING (allocation)."
+  },
+  {
+   "title": {
+    "en": "Indirect taxes and subsidies",
+    "zh": "间接税与补贴"
+   },
+   "ref": "④",
+   "body_en": "An indirect tax (e.g. VAT, excise duty) shifts supply left by the tax per unit; the new equilibrium price is higher and quantity lower. The INCIDENCE depends on relative elasticities: if demand is inelastic (cigarettes), consumers bear most of the tax; if demand is elastic, producers absorb more. A subsidy shifts supply right, lowering price and raising quantity; its benefit likewise splits according to elasticity. Taxes on goods with inelastic demand also raise more revenue.",
+   "body_zh": "间接税（增值税、消费税）使供给左移税额单位；新均衡价格更高、数量更低。税收归宿取决于相对弹性：需求缺乏弹性（香烟）→ 消费者承担大头；需求富有弹性 → 生产者吸收更多。补贴使供给右移、价格下降、数量上升；利益同样按弹性分配。对缺乏弹性商品征税还能带来更多财政收入。",
+   "hook": "INELASTIC side bears the burden: tax inelastic demand = consumers pay; elastic = firms pay."
+  }
+ ],
+ "key_tables": [
+  {
+   "title": {
+    "en": "Three functions of the price mechanism",
+    "zh": "价格机制三大功能表"
+   },
+   "headers": [
+    "功能 Function",
+    "含义 Meaning",
+    "例子 Example"
+   ],
+   "rows": [
+    [
+     "信号 Signalling",
+     "价格变化传递稀缺性信息",
+     "原油涨价 → 市场获知供给收紧"
+    ],
+    [
+     "激励 Incentive",
+     "价格影响生产者与消费者的行为",
+     "高价鼓励油田增产、鼓励节能"
+    ],
+    [
+     "配给 Rationing",
+     "价格把稀缺资源配置给愿意支付者",
+     "旺季机票贵 → 座位分给出价高者"
+    ]
+   ]
+  },
+  {
+   "title": {
+    "en": "Tax incidence by elasticity",
+    "zh": "税收归宿与弹性关系表"
+   },
+   "headers": [
+    "情形 Case",
+    "谁承担税负",
+    "政府税收收入"
+   ],
+   "rows": [
+    [
+     "需求缺乏弹性 Inelastic demand",
+     "消费者承担大部分（如香烟税）",
+     "高（量减少少）"
+    ],
+    [
+     "需求富有弹性 Elastic demand",
+     "生产者吸收大部分",
+     "低（量大幅减少）"
+    ],
+    [
+     "供给缺乏弹性 Inelastic supply",
+     "生产者承担大部分",
+     "较高（数量降幅小）"
+    ],
+    [
+     "供给富有弹性 Elastic supply",
+     "消费者承担大部分",
+     "较低（数量降幅大）"
+    ]
+   ]
+  }
+ ],
+ "diagram": {
+  "type": "equilibrium",
+  "states": [
+   "base",
+   "tax",
+   "subsidy"
+  ],
+  "caption": {
+   "en": "An indirect tax shifts supply left: price rises to P2, quantity falls to Q2, and the shaded rectangle is the tax paid by consumers.",
+   "zh": "间接税使供给左移：价格升至 P2、数量降至 Q2，阴影矩形为消费者承担的税负。"
+  }
+ },
+ "connections": [
+  {
+   "en": "Elasticity (1.3.2, 1.3.3) decides tax incidence and revenue.",
+   "zh": "弹性（1.3.2、1.3.3）决定税收归宿与财政收入。"
+  },
+  {
+   "en": "Government intervention (1.3.6) uses taxes, subsidies and price controls on this framework.",
+   "zh": "1.3.6 政府干预在此框架上使用税收、补贴与限价。"
+  },
+  {
+   "en": "Maximum welfare at equilibrium ↔ allocative efficiency (3.3.3).",
+   "zh": "均衡处福利最大 ↔ 配置效率（3.3.3）。"
+  },
+  {
+   "en": "Market failure (1.3.5) occurs when the free-market equilibrium is not socially optimal.",
+   "zh": "自由市场均衡非社会最优时即市场失灵（1.3.5）。"
+  }
+ ],
+ "key_terms": [
+  {
+   "en": "Equilibrium 均衡",
+   "zh": "均衡",
+   "def_en": "Where quantity demanded equals quantity supplied; no tendency for price to change.",
+   "def_zh": "需求量等于供给量之处；价格无变动趋势。"
+  },
+  {
+   "en": "Consumer surplus 消费者剩余",
+   "zh": "消费者剩余",
+   "def_en": "Willingness to pay minus actual price, summed over units bought.",
+   "def_zh": "愿意支付价减实际支付价，按购买单位累计。"
+  },
+  {
+   "en": "Producer surplus 生产者剩余",
+   "zh": "生产者剩余",
+   "def_en": "Price received minus minimum acceptable price, summed over units sold.",
+   "def_zh": "实收价格减最低接受价，按销售单位累计。"
+  },
+  {
+   "en": "Incidence 税收归宿",
+   "zh": "税收归宿",
+   "def_en": "The split of a tax burden between consumers and producers, determined by elasticity.",
+   "def_zh": "税负在消费者与生产者之间的分担，由弹性决定。"
+  },
+  {
+   "en": "Deadweight loss 无谓损失",
+   "zh": "无谓损失",
+   "def_en": "Welfare lost when output is not at the socially optimal level (e.g. under a tax).",
+   "def_zh": "产出偏离社会最优时损失的福利（如征税时）。"
+  }
+ ],
+ "exam_corner": [
+  {
+   "tier": "MCQ · Section A · 1 mark",
+   "marks": 1,
+   "question": {
+    "en": "A market is in equilibrium. A government now imposes an indirect tax on the good. Which combination is most likely?",
+    "zh": "市场处于均衡。政府对该商品征收间接税。最可能的结果组合是？"
+   },
+   "answer": {
+    "en": "Price rises, quantity falls — supply shifts left by the tax; the new equilibrium is at a higher price and lower output.",
+    "zh": "价格上升、数量下降——供给左移税额；新均衡价格更高、产出更低。"
+   }
+  },
+  {
+   "tier": "SAQ · Explain · 4 marks",
+   "marks": 4,
+   "question": {
+    "en": "Using a diagram, explain why consumers bear most of the burden of a tax on cigarettes.",
+    "zh": "结合图示解释为什么香烟税主要由消费者承担。"
+   },
+   "answer": {
+    "en": "Cigarette demand is price inelastic (addictive, few substitutes), so the demand curve is steep. A tax shifts supply left: price rises almost by the full tax while quantity falls little — the consumer share of the tax rectangle is large, the producer share small (diagram 2, explanation 2).",
+    "zh": "香烟需求缺乏价格弹性（成瘾、替代品少），需求曲线陡峭。税收使供给左移：价格几乎全额上涨而数量下降很少——税负矩形中消费者份额大、生产者份额小（图 2 分，解释 2 分）。"
+   }
+  },
+  {
+   "tier": "Essay · Discuss · 20 marks",
+   "marks": 20,
+   "question": {
+    "en": "📰 A government is considering a subsidy for electric cars. Discuss the likely effects of the subsidy on the market for electric cars.",
+    "zh": "📰 某政府考虑补贴电动汽车。讨论补贴对电动汽车市场的可能影响。"
+   },
+   "answer": {
+    "en": "AO level-marked (IAL 20-mark essay): subsidy shifts supply right; EV market features (PES growing as capacity expands, PED increasingly elastic); price falls, quantity rises, consumer+producer surplus rise, government cost; evaluation (2): magnitude depends on elasticity — if demand elastic, quantity response large; spillovers — positive externalities justify the cost; net welfare gain if externality benefit exceeds the subsidy cost and deadweight effects.",
+    "zh": "按 IAL 20 分论文 AO 等级评分：补贴使供给右移；电动车市场特征（产能扩张中 PES 上升、PED 渐富弹性）；价格降、数量升、消费者与生产者剩余增加、政府成本；幅度取决于弹性——需求富有弹性则数量反应大；正外部性使补贴有据；若外部收益大于补贴成本与无谓损失则净福利为正。"
+   }
+  }
+ ],
+ "quick_fire": [
+  {
+   "q_en": "What happens to price when demand rises?",
+   "q_zh": "需求上升时价格如何变化？",
+   "a_en": "Excess demand pushes price up to a new, higher equilibrium.",
+   "a_zh": "超额需求推动价格升至新的更高均衡。"
+  },
+  {
+   "q_en": "Which side bears most of a tax when demand is elastic?",
+   "q_zh": "需求富有弹性时谁承担大部分税负？",
+   "a_en": "Producers — consumers cut purchases sharply, forcing firms to absorb the tax.",
+   "a_zh": "生产者——消费者大幅减少购买，厂商被迫吸收税负。"
+  },
+  {
+   "q_en": "Name the three functions of the price mechanism.",
+   "q_zh": "说出价格机制的三大功能。",
+   "a_en": "Signalling, incentive, rationing.",
+   "a_zh": "信号、激励、配给。"
+  }
+ ],
+ "related_questions": [
+  "data/questions/supply-demand-1-2-2-1-2-4.json",
+  "data/questions/consumer-producer-surplus-1-2-8.json",
+  "data/questions/indirect-taxation-1-4-1.json",
+  "data/questions/subsidies-1-4-1.json"
+ ],
+ "source": {
+  "textbook": "教材/AS ECONOMICS STUDENT BOOK 1.pdf",
+  "handout": "1Economics-例题+笔记+讲义 2025/1.2 How Markets Work.pdf (44 页)",
+  "note": "AI 初稿，改写自教材/讲义；上线前须教师审校。"
+ },
+ "status": "draft"
+}
