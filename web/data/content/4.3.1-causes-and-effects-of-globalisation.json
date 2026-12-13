@@ -36,7 +36,7 @@
    },
    "ref": "①②",
    "body_en": "Globalisation = the increasing integration and interdependence of national economies through trade, capital flows, migration and technology. CHARACTERISTICS: a rising trade-to-GDP ratio, geographically mobile multinational corporations, global supply chains and capital markets, and instant technology diffusion. CAUSES: containerisation and falling transport costs; the IT revolution cutting communication costs to near zero; trade liberalisation (WTO rounds, regional free-trade agreements); the growth of MNCs seeking lower costs and new markets; and institutions (WTO, IMF, World Bank) reducing the risk of international exchange.",
-   "body_zh": "全球化 = 各国经济通过贸易、资本流动、移民与技术日益一体化、相互依赖。特征：贸易占 GDP 比重上升、不受地域束缚的跨国公司、全球供应链与资本市场、即时技术扩散。原因：集装箱化与运输成本下降；IT 革命把通信成本压至近零；贸易自由化（WTO 回合、区域自贸协定）；跨国公司寻求低成本与新市场而扩张；国际机构（WTO、IMF、世界银行）降低国际交换的风险。",
+   "body_zh": "全球化 = 各国经济通过贸易、资本流动、移民与技术日益一体化、相互依赖。特征：贸易占 GDP 比重上升、不受地域束缚的跨国公司、全球供应链与资本市场、即时技术扩散。",
    "hook": "Globalisation = trade + capital + migration + technology integration. Drivers: transport costs ↓, IT, liberalisation, MNCs."
   },
   {
@@ -46,7 +46,7 @@
    },
    "ref": "③",
    "body_en": "CONSUMERS gain lower prices and wider choice from global competition and specialisation. PRODUCERS gain bigger markets and cheaper inputs, but face intense competition — many domestic firms lose out to imports. GOVERNMENTS gain growth and tax revenue, but lose policy autonomy (geographically mobile capital disciplines tax and regulation) and face structural unemployment in declining industries. DEVELOPING ECONOMIES attract FDI, technology and export-led growth — but risk exploitation, 'race to the bottom' on labour/environmental standards, and volatile capital flows. Globalisation also spreads shocks faster (2008 crisis, pandemics) and raises environmental costs from transport and scale. Evaluation: effects depend on a country's competitiveness, institutions and adjustment policies.",
-   "body_zh": "消费者因全球竞争与专业化获得更低价格与更多选择。生产者获得更大市场与更便宜投入，但面临激烈竞争——许多国内企业败于进口。政府获得增长与税收，但失去政策自主（不受地域束缚的资本约束税收与监管），并面对衰落产业的结构性失业。发展中经济体获得 FDI、技术与出口导向增长——但面临剥削风险、劳工/环境标准的「逐底竞争」与资本流动的波动。全球化还加速冲击传播（2008 危机、疫情），并因运输与规模带来环境成本。评估：影响取决于一国的竞争力、制度与调整政策。",
+   "body_zh": "消费者因全球竞争与专业化获得更低价格与更多选择。生产者获得更大市场与更便宜投入，但面临激烈竞争——许多国内企业败于进口。",
    "hook": "Winners: consumers, MNCs, export sectors. Losers: import-competing firms/workers, governments' autonomy. Evaluate by country type."
   }
  ],
@@ -199,7 +199,7 @@
    },
    "answer": {
     "en": "The fall in communication and transport costs, plus trade liberalisation.",
-    "zh": "通信与运输成本下降，加上贸易自由化。"
+    "zh": "答题思路：通信与运输成本下降，加上贸易自由化"
    }
   },
   {
@@ -211,7 +211,7 @@
    },
    "answer": {
     "en": "① Lower prices: global competition and specialisation cut production costs, passed on as cheaper goods (2); ② Greater choice: imports bring varieties unavailable domestically — cars, electronics, food year-round (2); plus access to foreign innovation (1).",
-    "zh": "① 价格更低：全球竞争与专业化降低生产成本，传导为更便宜的商品（2 分）；② 选择更多：进口带来国内没有的品种——汽车、电子、全年食品（2 分）；外加接触国外创新（1 分）。"
+    "zh": "答题思路：① 价格更低：全球竞争与专业化降低生产成本，传导为更便宜的商品（2 分）。② 选择更多：进口带来国内没有的品种——汽车、电子、全年食品（2 分）。"
    }
   },
   {
@@ -223,7 +223,7 @@
    },
    "answer": {
     "en": "AO level-marked (IAL 20-mark essay; KAA 12 + Evaluation 8): globalisation = integration via trade/capital/technology; developing-economy context; gains — export-led growth, FDI brings capital and technology, cheaper inputs, jobs in export sectors; costs — import competition kills infant industries, race to the bottom on standards, capital-flow volatility, dependence on commodity prices; outcomes depend on institutions, education, exchange-rate management and sequencing of liberalisation; net benefit likely IF liberalisation is gradual and paired with supply-side investment — otherwise risks exceed gains.",
-    "zh": "按 IAL 20 分论文 AO 等级评分（KAA 12 + Evaluation 8）：全球化=经贸易/资本/技术一体化；发展中经济体情境；收益——出口导向增长、FDI 带来资本与技术、更便宜投入、出口部门就业；代价——进口竞争扼杀幼稚产业、标准逐底竞争、资本流动波动、依赖大宗商品价格；结果取决于制度、教育、汇率管理与自由化顺序；若自由化渐进且配以供给侧投资则净收益可能为正——否则风险大于收益。"
+    "zh": "答题思路：按 IAL 20 分论文 AO 等级评分（KAA 12 + Evaluation 8）：全球化=经贸易/资本/技术一体化。发展中经济体情境。"
    }
   }
  ],

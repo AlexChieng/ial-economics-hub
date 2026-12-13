@@ -41,7 +41,7 @@
    },
    "ref": "①",
    "body_en": "PRODUCTIVE efficiency: producing at the lowest point of the AC curve (minimum cost per unit). ALLOCATIVE efficiency: producing where P = MC — the mix consumers value most; no deadweight loss. DYNAMIC efficiency: innovation and improvement over time, financed by supernormal profit (hence linked to monopoly) and competition. X-EFFICIENCY: minimising costs for a GIVEN output — absent when monopoly insulates managers from competition (slack, waste). Perfect competition is productively and allocatively efficient in the long run but weak on dynamic efficiency; monopoly is the mirror image. Evaluation questions nearly always turn on these four concepts.",
-   "body_zh": "生产效率：在 AC 曲线最低点生产（单位成本最低）。配置效率：在 P=MC 处生产——消费者最珍视的产品组合；无无谓损失。动态效率：随时间创新改进，由超常利润融资（因此与垄断相关）也与竞争相关。X 效率：给定产量下成本最小化——当垄断使经理人免受竞争压力时缺失（懈怠、浪费）。完全竞争长期具有生产与配置效率但动态效率弱；垄断恰好相反。评估题几乎总围绕这四个概念展开。",
+   "body_zh": "生产效率：在 AC 曲线最低点生产（单位成本最低）。配置效率：在 P=MC 处生产——消费者最珍视的产品组合。",
    "hook": "Productive = lowest AC. Allocative = P = MC. Dynamic = innovation over time. X-efficiency = no slack."
   },
   {
@@ -51,7 +51,7 @@
    },
    "ref": "③④⑤⑥",
    "body_en": "PERFECT COMPETITION: many small firms, homogeneous products, no barriers, perfect information — firms are price takers; long-run equilibrium gives normal profit, productive and allocative efficiency (P = MC = AC). MONOPOLISTIC COMPETITION: many firms, differentiated products, low barriers — some price-making power, long-run normal profit but excess capacity (not productively efficient). OLIGOPOLY: few interdependent firms, high barriers — game theory (the kinked demand curve — rivals match price cuts but not rises — is a pre-2018 model; treat as extension), non-price competition, collusion risk. MONOPOLY: one firm, very high barriers, price maker — profit maximisation sets MC = MR with price above MC: supernormal profit, allocative inefficiency, potential dynamic efficiency and economies of scale. MONOPSONY: a single buyer exploits suppliers by pushing price below competitive levels.",
-   "body_zh": "完全竞争：众多小企业、同质产品、无壁垒、信息完全——企业是价格接受者；长期均衡获正常利润，生产与配置效率（P=MC=AC）。垄断竞争：企业众多、产品差异化、壁垒低——有一定定价权，长期正常利润但产能过剩（非生产有效）。寡头：少数相互依存的企业、高壁垒——博弈论（折弯需求曲线——对手跟进降价、不跟进涨价——为 2018 年前旧模型，作拓展了解）、非价格竞争、合谋风险。垄断：一家企业、极高壁垒、价格制定者——利润最大化使 MC=MR 且价格高于 MC：超常利润、配置无效率、潜在动态效率与规模经济。买方垄断：单一买方压低价格剥削供应商。",
+   "body_zh": "完全竞争：众多小企业、同质产品、无壁垒、信息完全——企业是价格接受者。长期均衡获正常利润，生产与配置效率（P=MC=AC）。",
    "hook": "Perfect comp = price TAKER, P=MC. Monopoly = price MAKER, P>MC. Oligopoly = interdependence + kinked demand. Monopsony = single BUYER."
   },
   {
@@ -61,7 +61,7 @@
    },
    "ref": "⑧",
    "body_en": "A market is CONTESTABLE when entry and exit are free — no sunk costs, no legal barriers. Even a monopoly or oligopoly then behaves competitively: the THREAT of hit-and-run entry (enter, undercut, exit before incumbents react) forces incumbents to keep prices near cost and avoid supernormal profit. Contestability therefore matters as much as the number of firms: an airline route with two carriers can be competitive if rivals can freely enter. Policies to raise contestability: reduce sunk costs, open access to networks, deregulate, and enforce competition law.",
-   "body_zh": "当进入与退出自由——无沉没成本、无法律壁垒——市场具有可竞争性。此时即使垄断或寡头也会按竞争方式行事：打了就跑的进入威胁（进入、降价、在在位者反应前退出）迫使在位者把价格压在成本附近、放弃超常利润。因此可竞争性与企业数量同样重要：只有两家承运人的航线，若竞争者能自由进入也可保持竞争。提高可竞争性的政策：降低沉没成本、开放网络接入、放松管制、执行竞争法。",
+   "body_zh": "当进入与退出自由——无沉没成本、无法律壁垒——市场具有可竞争性。此时即使垄断或寡头也会按竞争方式行事：打了就跑的进入威胁（进入、降价、在在位者反应前退出）迫使在位者把价格压在成本附近、放弃超常利润。",
    "hook": "Contestability = NO sunk costs + free entry → monopoly BEHAVES competitively. Threat of entry, not the number of firms."
   }
  ],
@@ -233,7 +233,7 @@
    },
    "answer": {
     "en": "Price equals marginal cost (P = MC) in long-run equilibrium.",
-    "zh": "长期均衡中价格等于边际成本（P=MC）。"
+    "zh": "答题思路：长期均衡中价格等于边际成本（P=MC）"
    }
   },
   {
@@ -245,7 +245,7 @@
    },
    "answer": {
     "en": "Productive inefficiency: insulated from competition, the monopolist need not produce at minimum AC — X-inefficiency (slack) (2). Allocative inefficiency: profit maximisation sets P > MC, so price exceeds the value of resources used; output is below the socially optimal level with deadweight loss (3).",
-    "zh": "生产无效率：免受竞争压力，垄断者无需在最低 AC 生产——X 无效率（懈怠）（2 分）。配置无效率：利润最大化使 P>MC，价格超过所用资源的价值；产量低于社会最优并有无谓损失（3 分）。"
+    "zh": "答题思路：生产无效率：免受竞争压力，垄断者无需在最低 AC 生产——X 无效率（懈怠）（2 分）。配置无效率：利润最大化使 P>MC，价格超过所用资源的价值。"
    }
   },
   {
@@ -257,7 +257,7 @@
    },
    "answer": {
     "en": "AO level-marked (IAL 20-mark essay; KAA 12 + Evaluation 8): oligopoly + contestability concepts; duopoly with low barriers context; few firms might collude or set high prices (kinked demand); but LOW BARRIERS make the market contestable — hit-and-run entry threat disciplines pricing near cost; consumers keep low prices and choice; depends on sunk costs, brand loyalty, incumbent retaliation, and whether regulation polices collusion; the NUMBER of firms matters less than CONTESTABILITY — with free entry, consumers are largely protected.",
-    "zh": "按 IAL 20 分论文 AO 等级评分（KAA 12 + Evaluation 8）：寡头 + 可竞争性概念；低壁垒双寡头情境；少数企业可能合谋或定高价（折弯需求）；但低壁垒使市场可竞争——打了就跑的进入威胁把价格约束在成本附近；消费者保有低价与选择；取决于沉没成本、品牌忠诚、在位者报复与监管是否打击合谋；企业数量不如可竞争性重要——进入自由时消费者基本受保护。"
+    "zh": "答题思路：按 IAL 20 分论文 AO 等级评分（KAA 12 + Evaluation 8）：寡头 + 可竞争性概念。低壁垒双寡头情境。"
    }
   }
  ],

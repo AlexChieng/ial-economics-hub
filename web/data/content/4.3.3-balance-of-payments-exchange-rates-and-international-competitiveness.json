@@ -36,7 +36,7 @@
    },
    "ref": "①",
    "body_en": "The CURRENT ACCOUNT records trade in goods, trade in services, income flows (interest, profits, dividends) and transfers. The CAPITAL AND FINANCIAL ACCOUNTS record capital flows: FDI, portfolio investment, and official reserves. The accounts balance by construction — a current-account deficit is matched by a capital/financial surplus (borrowing or selling assets). CAUSES of deficits: strong domestic growth sucking in imports, an overvalued currency, low competitiveness, high inflation relative to partners. MEASURES: expenditure-switching (depreciation, protection) and expenditure-reducing (contractionary policy) — both have costs, so evaluate.",
-   "body_zh": "经常账户记录货物贸易、服务贸易、收入流（利息、利润、股息）与转移支付。资本与金融账户记录资本流动：FDI、证券投资与官方储备。账户在构造上平衡——经常账户赤字由资本/金融账户盈余（借贷或出售资产）对应。赤字成因：国内强劲增长吸进进口、币值高估、竞争力低、通胀高于伙伴国。措施：支出转换（贬值、保护）与支出削减（紧缩政策）——两者都有代价，需评估。",
+   "body_zh": "经常账户记录货物贸易、服务贸易、收入流（利息、利润、股息）与转移支付。资本与金融账户记录资本流动：FDI、证券投资与官方储备。",
    "hook": "Current account = goods + services + income + transfers. A deficit MUST be financed — by borrowing or selling assets."
   },
   {
@@ -46,7 +46,7 @@
    },
    "ref": "②",
    "body_en": "A FLOATING rate is set by demand and supply of the currency: influenced by relative interest rates, relative inflation (PPP), the current account, growth prospects, speculation and capital flight. A FIXED rate is pegged by the central bank buying/selling reserves; MANAGED floating combines market rates with official intervention. A DEPRECIATION (fall in value) makes exports cheaper and imports dearer: the current account improves only if the MARSHALL-LERNER condition holds (|PED exports| + |PED imports| > 1), and with a lag — the J-CURVE (initially the account worsens as prices adjust before volumes respond). Effects also include imported inflation, higher debt-service costs on foreign-currency debt, and FDI inflows/outflows.",
-   "body_zh": "浮动汇率由货币的供求决定：受相对利率、相对通胀（购买力平价）、经常账户、增长前景、投机与资本外逃影响。固定汇率由央行买卖储备钉住；有管理浮动结合市场汇率与官方干预。贬值（币值下降）使出口更便宜、进口更贵：只有满足马歇尔-勒纳条件（出口需求弹性与进口需求弹性的绝对值之和>1）经常账户才改善，且存在时滞——J 曲线（价格先调整而数量反应滞后，账户先恶化）。其他影响：输入型通胀、外币债务的偿债成本上升、FDI 流入/流出变化。",
+   "body_zh": "浮动汇率由货币的供求决定：受相对利率、相对通胀（购买力平价）、经常账户、增长前景、投机与资本外逃影响。固定汇率由央行买卖储备钉住。",
    "hook": "Depreciation → X cheaper, M dearer → BoP improves ONLY if |PEDx| + |PEDm| > 1, and AFTER the J-curve dip."
   },
   {
@@ -56,7 +56,7 @@
    },
    "ref": "③",
    "body_en": "Competitiveness = the ability to sell goods and services in world markets at profitable prices. Official IAL measures: RELATIVE PRODUCTIVITY RATES, RELATIVE UNIT LABOUR COSTS (wage costs per unit of output, adjusted for productivity and compared across countries), and RELATIVE EXPORT PRICES. Note: the terms of trade (export prices ÷ import prices) are a trade-welfare indicator, NOT a competitiveness measure — a rising ToT can coexist with falling competitiveness. DETERMINANTS: productivity, wage growth, exchange rate, infrastructure, innovation, education, regulation and tax. POLICIES to improve it: supply-side measures (training, R&D incentives, competition policy, infrastructure), avoiding an overvalued currency, and cost discipline. Note: low competitiveness is not the same as a cheap currency — competitiveness reflects real productivity, which is why a weaker currency alone rarely sustains it.",
-   "body_zh": "竞争力 = 以可盈利价格在世界市场销售商品与服务的能力。IAL 官方度量：相对生产率、相对单位劳动成本（每单位产出的工资成本，经生产率调整并跨国比较）、相对出口价格。注意：贸易条件（出口价÷进口价）是贸易福利指标，不是竞争力度量——贸易条件上升可与竞争力下降并存。决定因素：生产率、工资增长、汇率、基础设施、创新、教育、监管与税收。改善政策：供给侧措施（培训、研发激励、竞争政策、基础设施）、避免币值高估、成本纪律。注意：低竞争力不等于货币便宜——竞争力反映真实生产率，因此单靠货币走弱难以维持。",
+   "body_zh": "竞争力 = 以可盈利价格在世界市场销售商品与服务的能力。IAL 官方度量：相对生产率、相对单位劳动成本（每单位产出的工资成本，经生产率调整并跨国比较）、相对出口价格。",
    "hook": "Competitiveness = productivity ÷ costs. ULC = RELATIVE wage cost per unit of output. ToT ≠ competitiveness. A weaker currency ≠ competitiveness."
   }
  ],
@@ -207,7 +207,7 @@
    },
    "answer": {
     "en": "The sum of the absolute values of export and import demand elasticities exceeds 1.",
-    "zh": "出口与进口需求弹性绝对值之和大于 1。"
+    "zh": "答题思路：出口与进口需求弹性绝对值之和大于 1"
    }
   },
   {
@@ -231,7 +231,7 @@
    },
    "answer": {
     "en": "AO level-marked (IAL 20-mark essay; KAA 12 + Evaluation 8): deficit = imports + income outflows exceed exports; deficit country context; expenditure-switching — depreciation (works if Marshall-Lerner, J-curve lag, inflation risk), tariffs (retaliation risk, WTO); expenditure-reducing — contractionary fiscal/monetary policy (cuts import demand but also growth and jobs); supply-side — raise productivity and competitiveness (slow but sustainable); deficit may be sustainable if financing productive investment; policies trade off growth vs external balance; a supply-side-led strategy plus a moderate exchange-rate adjustment is usually superior to protection or austerity alone.",
-    "zh": "按 IAL 20 分论文 AO 等级评分（KAA 12 + Evaluation 8）：赤字=进口+收入流出超过出口；赤字国情境；支出转换——贬值（需马歇尔-勒纳条件、J 曲线时滞、通胀风险）、关税（报复风险、WTO）；支出削减——紧缩财政/货币政策（削减进口需求但也牺牲增长与就业）；供给侧——提高生产率与竞争力（慢但可持续）；若赤字为生产性投资融资则可持续；政策在增长与外部平衡间取舍；供给侧主导战略加适度汇率调整通常优于单纯保护或紧缩。"
+    "zh": "答题思路：按 IAL 20 分论文 AO 等级评分（KAA 12 + Evaluation 8）：赤字=进口+收入流出超过出口。赤字国情境。"
    }
   }
  ],

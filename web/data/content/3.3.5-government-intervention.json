@@ -31,7 +31,7 @@
    },
    "ref": "①",
    "body_en": "Competition authorities (in the UK, the Competition and Markets Authority) investigate mergers that could substantially lessen competition. They may BLOCK a merger, require REMEDIES (selling off parts of the business — divestment — or behavioural conditions), or clear it. Grounds for intervention: the merger creates or strengthens dominance, raises concentration (CR ratios), removes a maverick competitor, or raises entry barriers. Evaluation: authorities face imperfect information, the risk of blocking efficient mergers (economies of scale), regulatory capture, and slow decisions that create uncertainty.",
-   "body_zh": "竞争监管机构（英国为竞争与市场管理局 CMA）调查可能实质性削弱竞争的并购。它们可以阻止并购、要求补救措施（出售部分业务——剥离——或行为性条件）、或批准。干预理由：并购制造或强化支配地位、提高集中度（CR 比率）、移除搅局竞争者、抬高进入壁垒。评估：监管机构面临信息不完全、误杀高效并购（规模经济）的风险、监管俘获，以及决策缓慢带来的不确定性。",
+   "body_zh": "竞争监管机构（英国为竞争与市场管理局 CMA）调查可能实质性削弱竞争的并购。它们可以阻止并购、要求补救措施（出售部分业务——剥离——或行为性条件）、或批准。",
    "hook": "CMA: block / remedy (divestment) / clear. Intervention justified by concentration and entry barriers — but imperfect information is a risk."
   },
   {
@@ -41,7 +41,7 @@
    },
    "ref": "②",
    "body_en": "SUPPLIERS can be squeezed by MONOPSONY power — dominant buyers (supermarkets, platforms) demanding lower prices or unfair terms. Intervention: codes of practice for supermarkets, competition-law enforcement against abuse of buyer power, and promoting countervailing power. EMPLOYEES are protected by a NATIONAL MINIMUM WAGE (a price floor in the labour market), maximum working hours, health and safety regulation, anti-discrimination law, and employment protection (notice, unfair dismissal rights). Evaluation: minimum wages may raise costs and reduce hiring in competitive labour markets (though not necessarily in monopsony); regulation imposes compliance costs on firms — the trade-off between protection and flexibility is a classic exam theme.",
-   "body_zh": "供应商可能被买方垄断势力压榨——强势买方（超市、平台）压低价格或强加不公平条款。干预：超市行为守则、针对买方势力滥用的竞争法执法、促进对抗性力量。员工受全国最低工资（劳动力市场价格下限）、最长工时、健康与安全监管、反歧视法与就业保护（通知期、不当解雇权利）的保护。评估：最低工资在竞争性劳动力市场可能提高成本、减少雇佣（买方垄断中未必）；监管给企业带来合规成本——保护与灵活性之间的权衡是经典考题。",
+   "body_zh": "供应商可能被买方垄断势力压榨——强势买方（超市、平台）压低价格或强加不公平条款。干预：超市行为守则、针对买方势力滥用的竞争法执法、促进对抗性力量。",
    "hook": "Monopsony squeeze → codes + competition law. Employees → minimum wage, safety, discrimination law. Trade-off: protection vs flexibility."
   }
  ],
@@ -175,7 +175,7 @@
    },
    "answer": {
     "en": "A divestment remedy — restoring competition by breaking up part of the merged entity.",
-    "zh": "剥离补救措施——通过拆分合并实体的一部分恢复竞争。"
+    "zh": "答题思路：剥离补救措施——通过拆分合并实体的一部分恢复竞争"
    }
   },
   {
@@ -187,7 +187,7 @@
    },
    "answer": {
     "en": "① Codes of practice: legally enforceable rules on prompt payment and fair terms for supermarkets' suppliers (2); ② Competition-law enforcement: the CMA investigates and fines abuse of buyer power, deterring exploitative practices (2); both need monitoring to work (1).",
-    "zh": "① 行为守则：对超市供应商的及时付款与公平条款的可执行规则（2 分）；② 竞争法执法：CMA 调查并处罚买方势力滥用，威慑剥削性做法（2 分）；两者都需监督才有效（1 分）。"
+    "zh": "答题思路：① 行为守则：对超市供应商的及时付款与公平条款的可执行规则（2 分）。② 竞争法执法：CMA 调查并处罚买方势力滥用，威慑剥削性做法（2 分）。"
    }
   },
   {
@@ -199,7 +199,7 @@
    },
    "answer": {
     "en": "AO level-marked (IAL 20-mark essay; KAA 12 + Evaluation 8): merger control criteria — SLC (substantial lessening of competition), concentration; 60% share, high barriers context; case FOR blocking — dominance raises prices, reduces choice, weakens innovation incentives, raises entry barriers; case AGAINST — economies of scale lower costs, investment in 5G needs scale, contestability may discipline the merged firm; depends on remaining competitors, entry conditions, remedies available (divestment of spectrum); risk of regulatory error both ways; block or clear with remedies depending on contestability — a structural presumption of harm at 60% can be rebutted by efficiency and entry evidence.",
-    "zh": "按 IAL 20 分论文 AO 等级评分（KAA 12 + Evaluation 8）：并购控制标准——实质性削弱竞争（SLC）、集中度；60% 份额、高壁垒情境；支持阻止——支配地位提价、减少选择、弱化创新激励、抬高进入壁垒；反对阻止——规模经济降成本、5G 投资需规模、可竞争性可约束合并后企业；取决于剩余竞争者、进入条件、可用补救（频谱剥离）；两个方向都有监管失误风险；依可竞争性决定阻止或附条件批准——60% 份额的结构性损害推定可被效率与进入证据推翻。"
+    "zh": "答题思路：按 IAL 20 分论文 AO 等级评分（KAA 12 + Evaluation 8）：并购控制标准——实质性削弱竞争（SLC）、集中度。60% 份额、高壁垒情境。"
    }
   }
  ],

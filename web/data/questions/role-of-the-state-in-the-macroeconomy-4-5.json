@@ -243,11 +243,11 @@
   {
    "question_no": 14,
    "paper_section": "B",
-   "stem": "14 The European Central Bank introduced a new round of quantitative easing (QE) in March 2020, purchasing up to €750 billion of assets. The objective of this QE was to reduce the serious risks to the effectiveness of monetary policy resulting from a ",
+   "stem": "14 The European Central Bank introduced a new round of quantitative easing (QE) in March 2020, purchasing up to €750 billion of assets. The objective of this QE was to reduce the serious risks to the effectiveness of monetary policy resulting from a",
    "parts": [
     {
      "letter": "",
-     "text": "14 The European Central Bank introduced a new round of quantitative easing (QE) in March 2020, purchasing up to €750 billion of assets. The objective of this QE was to reduce the serious risks to the effectiveness of monetary policy resulting from a ",
+     "text": "14 The European Central Bank introduced a new round of quantitative easing (QE) in March 2020, purchasing up to €750 billion of assets. The objective of this QE was to reduce the serious risks to the effectiveness of monetary policy resulting from a",
      "marks": null
     }
    ],
@@ -277,17 +277,18 @@
   {
    "question_no": 16,
    "paper_section": "B",
-   "stem": "16",
+   "stem": "",
    "parts": [
     {
      "letter": "",
-     "text": "16",
+     "text": "",
      "marks": null
     }
    ],
    "marks_total": 25,
    "years": [],
-   "year_label": null
+   "year_label": null,
+   "diagram": true
   },
   {
    "question_no": 17,
@@ -346,26 +347,27 @@
   {
    "question_no": 23,
    "paper_section": "B",
-   "stem": "23",
+   "stem": "",
    "parts": [
     {
      "letter": "",
-     "text": "23",
+     "text": "",
      "marks": null
     }
    ],
    "marks_total": null,
    "years": [],
-   "year_label": null
+   "year_label": null,
+   "diagram": true
   },
   {
    "question_no": 24,
    "paper_section": "B",
-   "stem": "24 Extract A Lessons from globalisation The past 25 years have seen a freeing up of trade. Capital has been free to move around the world. Formerly closed economies in Asia have been opened up and tariffs cut. In emerging economies, a billion people ",
+   "stem": "24 Extract A Lessons from globalisation The past 25 years have seen a freeing up of trade. Capital has been free to move around the world. Formerly closed economies in Asia have been opened up and tariffs cut. In emerging economies, a billion people",
    "parts": [
     {
      "letter": "",
-     "text": "24 Extract A Lessons from globalisation The past 25 years have seen a freeing up of trade. Capital has been free to move around the world. Formerly closed economies in Asia have been opened up and tariffs cut. In emerging economies, a billion people ",
+     "text": "24 Extract A Lessons from globalisation The past 25 years have seen a freeing up of trade. Capital has been free to move around the world. Formerly closed economies in Asia have been opened up and tariffs cut. In emerging economies, a billion people",
      "marks": null
     }
    ],
@@ -396,17 +398,18 @@
   {
    "question_no": 29,
    "paper_section": "B",
-   "stem": "29",
+   "stem": "",
    "parts": [
     {
      "letter": "",
-     "text": "29",
+     "text": "",
      "marks": null
     }
    ],
    "marks_total": null,
    "years": [],
-   "year_label": null
+   "year_label": null,
+   "diagram": true
   },
   {
    "question_no": 31,
@@ -505,11 +508,11 @@
   {
    "question_no": 46,
    "paper_section": "B",
-   "stem": "46 Figure 4 Exchange rate: US dollars per 1 Ghana cedi, July 2007 to September 2014 1.25 1.05 0.85 US$ 0.65 0.45 0.25 2008 2009 2010 2012 2011 2013 2014 Figure 5 Central Government expenditure, 2009-2014 (% of GDP) 2009 2010 2011 2012 2013 2014 24.8 ",
+   "stem": "46 Figure 4 Exchange rate: US dollars per 1 Ghana cedi, July 2007 to September 2014 1.25 1.05 0.85 US$ 0.65 0.45 0.25 2008 2009 2010 2012 2011 2013 2014 Figure 5 Central Government expenditure, 2009-2014 (% of GDP) 2009 2010 2011 2012 2013 2014 24.8",
    "parts": [
     {
      "letter": "",
-     "text": "46 Figure 4 Exchange rate: US dollars per 1 Ghana cedi, July 2007 to September 2014 1.25 1.05 0.85 US$ 0.65 0.45 0.25 2008 2009 2010 2012 2011 2013 2014 Figure 5 Central Government expenditure, 2009-2014 (% of GDP) 2009 2010 2011 2012 2013 2014 24.8 ",
+     "text": "46 Figure 4 Exchange rate: US dollars per 1 Ghana cedi, July 2007 to September 2014 1.25 1.05 0.85 US$ 0.65 0.45 0.25 2008 2009 2010 2012 2011 2013 2014 Figure 5 Central Government expenditure, 2009-2014 (% of GDP) 2009 2010 2011 2012 2013 2014 24.8",
      "marks": null
     }
    ],
@@ -669,11 +672,11 @@
   {
    "question_no": 83,
    "paper_section": "B",
-   "stem": "83 END OF SECTION B 84 /\u0012,9\u0015( ,3 \u000f< 49&,* 13 35 )\u00153'40 SECTION C Write your answers in the spaces provided.",
+   "stem": "83 END OF SECTION B 84 /,9( ,3 < 49&,* 13 35 )3'40 SECTION C Write your answers in the spaces provided.",
    "parts": [
     {
      "letter": "",
-     "text": "83 END OF SECTION B 84 /\u0012,9\u0015( ,3 \u000f< 49&,* 13 35 )\u00153'40 SECTION C Write your answers in the spaces provided.",
+     "text": "83 END OF SECTION B 84 /,9( ,3 < 49&,* 13 35 )3'40 SECTION C Write your answers in the spaces provided.",
      "marks": null
     }
    ],

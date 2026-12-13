@@ -59,7 +59,15 @@ function SectionView({ s }: { s: SectionContent }) {
               <span className="chip yr" style={{ fontSize: 10.5 }}>概念理解 · {c.ref}</span>
             </h5>
             <p className="text-sm"><b>EN:</b> {c.body_en}</p>
-            <p className="text-sm zh"><b>中文要点：</b>{c.body_zh}</p>
+            {c.body_zh && (
+              <div className="zh mt-1.5 rounded-lg border-l-2 bg-[#faf7ef] px-3 py-1.5 text-[13px]"
+                style={{ borderColor: "var(--harrow-gold)" }}>
+                <b style={{ color: "var(--harrow-gold)" }}>中文要点：</b>
+                {c.body_zh.split("。").filter(Boolean).map((s, k) => (
+                  <div key={k}>· {s}</div>
+                ))}
+              </div>
+            )}
             {c.hook && <span className="hook">🧠 记忆钩子 Memory hook: {c.hook}</span>}
           </div>
         ))}
@@ -131,7 +139,12 @@ function SectionView({ s }: { s: SectionContent }) {
               <Reveal>
                 <div className="ans">
                   <b>EN:</b> {e.answer.en}
-                  <Zh><div><b>中文：</b>{e.answer.zh}</div></Zh>
+                  {e.answer.zh && (
+                    <div className="zh mt-1.5">
+                      <b style={{ color: "var(--harrow-gold)" }}>{e.answer.zh.startsWith("答题思路") ? "" : "答题思路："}</b>
+                      {e.answer.zh}
+                    </div>
+                  )}
                 </div>
               </Reveal>
             </div>
@@ -217,8 +230,7 @@ export default function BookletClient({ units }: { units: Unit[] }) {
   const activeSec = sections.find((s) => s.id === active) || sections[0];
 
   return (
-    <div className="mx-auto max-w-[1060px] px-4 py-5">
-      <div className="grid grid-cols-1 gap-5 md:grid-cols-[300px_1fr]">
+    <div className="grid grid-cols-1 gap-5 lg:grid-cols-[280px_1fr]">
         <aside className="card sticky top-[70px] self-start" style={{ maxHeight: "calc(100vh - 90px)", overflow: "auto" }}>
           <h3 className="text-sm tracking-wide" style={{ color: "var(--harrow-gold)" }}>CONTENTS 目录</h3>
           <input
@@ -269,7 +281,6 @@ export default function BookletClient({ units }: { units: Unit[] }) {
             </>
           )}
         </div>
-      </div>
     </div>
   );
 }

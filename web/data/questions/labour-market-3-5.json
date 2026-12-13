@@ -7,11 +7,11 @@
   {
    "question_no": 1,
    "paper_section": "A",
-   "stem": "1 Statement 1: Since Poland joined the European Union (EU) in 2004, over one million of its workforce have migrated to other countries in the EU. Statement 2: Many engineers have left Poland for higher paid jobs in other countries in the EU. Explain ",
+   "stem": "1 Statement 1: Since Poland joined the European Union (EU) in 2004, over one million of its workforce have migrated to other countries in the EU. Statement 2: Many engineers have left Poland for higher paid jobs in other countries in the EU. Explain",
    "parts": [
     {
      "letter": "",
-     "text": "1 Statement 1: Since Poland joined the European Union (EU) in 2004, over one million of its workforce have migrated to other countries in the EU. Statement 2: Many engineers have left Poland for higher paid jobs in other countries in the EU. Explain ",
+     "text": "1 Statement 1: Since Poland joined the European Union (EU) in 2004, over one million of its workforce have migrated to other countries in the EU. Statement 2: Many engineers have left Poland for higher paid jobs in other countries in the EU. Explain",
      "marks": null
     }
    ],
@@ -271,17 +271,18 @@
   {
    "question_no": 14,
    "paper_section": "B",
-   "stem": "14",
+   "stem": "",
    "parts": [
     {
      "letter": "",
-     "text": "14",
+     "text": "",
      "marks": null
     }
    ],
    "marks_total": 14,
    "years": [],
-   "year_label": null
+   "year_label": null,
+   "diagram": true
   },
   {
    "question_no": 15,
@@ -358,11 +359,11 @@
   {
    "question_no": 19,
    "paper_section": "B",
-   "stem": "19 In July 2017 it was announced that only a third of the BBC’s 96 top earning presenters were women and that its seven highest-paid presenters were all men. According to the High Pay Centre, in 2018, UK chief executives can earn 120 times more than ",
+   "stem": "19 In July 2017 it was announced that only a third of the BBC’s 96 top earning presenters were women and that its seven highest-paid presenters were all men. According to the High Pay Centre, in 2018, UK chief executives can earn 120 times more than",
    "parts": [
     {
      "letter": "",
-     "text": "19 In July 2017 it was announced that only a third of the BBC’s 96 top earning presenters were women and that its seven highest-paid presenters were all men. According to the High Pay Centre, in 2018, UK chief executives can earn 120 times more than ",
+     "text": "19 In July 2017 it was announced that only a third of the BBC’s 96 top earning presenters were women and that its seven highest-paid presenters were all men. According to the High Pay Centre, in 2018, UK chief executives can earn 120 times more than",
      "marks": null
     }
    ],
@@ -376,17 +377,18 @@
   {
    "question_no": 20,
    "paper_section": "B",
-   "stem": "20",
+   "stem": "",
    "parts": [
     {
      "letter": "",
-     "text": "20",
+     "text": "",
      "marks": null
     }
    ],
    "marks_total": 25,
    "years": [],
-   "year_label": null
+   "year_label": null,
+   "diagram": true
   },
   {
    "question_no": 22,
@@ -408,17 +410,18 @@
   {
    "question_no": 26,
    "paper_section": "B",
-   "stem": "26",
+   "stem": "",
    "parts": [
     {
      "letter": "",
-     "text": "26",
+     "text": "",
      "marks": null
     }
    ],
    "marks_total": null,
    "years": [],
-   "year_label": null
+   "year_label": null,
+   "diagram": true
   },
   {
    "question_no": 27,

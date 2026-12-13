@@ -46,7 +46,7 @@
    },
    "ref": "①②",
    "body_en": "ABSOLUTE advantage: producing more output with the same inputs. COMPARATIVE advantage: producing a good at a LOWER OPPORTUNITY COST than another country. Even if one country is absolutely better at everything, both gain by specialising where their opportunity cost is lower and trading — total world output rises. ASSUMPTIONS of the theory: no transport costs, perfect knowledge, perfect factor mobility, constant returns, no trade barriers. World trade patterns reflect specialisation, and have shifted: manufactured exports from emerging Asia, services growing, global supply chains fragmenting production into tasks rather than whole products.",
-   "body_zh": "绝对优势：同样投入产出更多。比较优势：以比另一国更低的机会成本生产某种商品。即使一国样样绝对领先，双方仍可通过在各自机会成本更低处专业化并贸易而获益——世界总产出上升。理论假设：无运输成本、信息完全、要素完全流动、规模报酬不变、无贸易壁垒。世界贸易格局反映专业化并持续演变：亚洲新兴经济体的制成品出口、服务贸易增长、全球供应链把生产拆解为任务而非整件产品。",
+   "body_zh": "绝对优势：同样投入产出更多。比较优势：以比另一国更低的机会成本生产某种商品。",
    "hook": "Comparative advantage = LOWER OPPORTUNITY COST. Both countries gain from trade. Theory assumes no transport costs, no barriers."
   },
   {
@@ -56,7 +56,7 @@
    },
    "ref": "④",
    "body_en": "Trading blocs integrate groups of countries in steps: a FREE TRADE AREA removes tariffs between members (each keeps its own external tariffs — USMCA); a CUSTOMS UNION adds a common external tariff (Mercosur); a SINGLE MARKET adds free movement of factors (the EU); monetary union adds a single currency (the eurozone). Effects: TRADE CREATION (efficient members' goods replace less efficient domestic production — welfare gain) vs TRADE DIVERSION (efficient non-members replaced by less efficient members — welfare loss). The WTO oversees global rules: negotiating tariff reductions, settling disputes, and policing discrimination between members.",
-   "body_zh": "贸易集团分步整合国家：自由贸易区取消成员间关税（各自保留对外关税——USMCA）；关税同盟加上共同对外关税（南方共同市场）；单一市场加上要素自由流动（欧盟）；货币联盟加上统一货币（欧元区）。效应：贸易创造（高效成员的商品取代低效的国内生产——福利增）vs 贸易转移（高效非成员被低效成员取代——福利损）。WTO 监督全球规则：谈判减税、解决争端、约束成员间歧视。",
+   "body_zh": "贸易集团分步整合国家：自由贸易区取消成员间关税（各自保留对外关税——USMCA）。关税同盟加上共同对外关税（南方共同市场）。",
    "hook": "FTA → customs union → single market → monetary union. Trade creation = good; trade diversion = bad."
   },
   {
@@ -66,7 +66,7 @@
    },
    "ref": "⑤",
    "body_en": "Protectionist tools: TARIFFS (import taxes — raise price, cut imports, raise revenue), QUOTAS (physical import limits), NON-TARIFF BARRIERS (regulations, standards, red tape), and EXPORT SUBSIDIES (make domestic exports artificially cheap). ARGUMENTS FOR protection: protect infant industries, save jobs in declining industries, national security, prevent dumping, correct trade deficits, raise revenue, retaliate. ARGUMENTS AGAINST: higher prices for consumers and firms (a tariff is a tax on domestic buyers), less choice, X-inefficiency without competition, retaliation and trade wars, and distortion of comparative advantage. Diagrams show the welfare loss (deadweight triangles) plus revenue/rent transfers.",
-   "body_zh": "保护工具：关税（进口税——提价、减量、增收）、配额（进口数量限制）、非关税壁垒（法规、标准、行政程序）、出口补贴（人为压低本国出口价格）。支持保护的理由：保护幼稚产业、挽救衰退产业就业、国家安全、反倾销、修正贸易赤字、增加收入、报复。反对理由：消费者与企业支付更高价格（关税是对国内买家的税）、选择减少、无竞争下的 X 无效率、报复与贸易战、扭曲比较优势。图示展示福利损失（无谓损失三角）与收入/租金转移。",
+   "body_zh": "保护工具：关税（进口税——提价、减量、增收）、配额（进口数量限制）、非关税壁垒（法规、标准、行政程序）、出口补贴（人为压低本国出口价格）。支持保护的理由：保护幼稚产业、挽救衰退产业就业、国家安全、反倾销、修正贸易赤字、增加收入、报复。",
    "hook": "Tariff = tax on consumers + producer gain + deadweight loss. Quota = rent to importers. Evaluate with retaliation risk."
   }
  ],
@@ -214,7 +214,7 @@
    },
    "answer": {
     "en": "A comparative advantage in that good.",
-    "zh": "该商品的比较优势。"
+    "zh": "答题思路：该商品的比较优势"
    }
   },
   {
@@ -226,7 +226,7 @@
    },
    "answer": {
     "en": "The tariff raises the domestic price: consumers buy less steel at a higher price, losing consumer surplus (2); domestic producers expand output — they gain producer surplus and revenue as imports fall (2); government gains tariff revenue on remaining imports (1).",
-    "zh": "关税提高国内价格：消费者以更高价格购买更少钢铁，损失消费者剩余（2 分）；国内生产者扩大产出——进口下降使他们获得生产者剩余与收入（2 分）；政府对剩余进口获得关税收入（1 分）。"
+    "zh": "答题思路：关税提高国内价格：消费者以更高价格购买更少钢铁，损失消费者剩余（2 分）。国内生产者扩大产出——进口下降使他们获得生产者剩余与收入（2 分）。"
    }
   },
   {
@@ -238,7 +238,7 @@
    },
    "answer": {
     "en": "AO level-marked (IAL 20-mark essay; KAA 12 + Evaluation 8): tariff diagram effects — price, imports, revenue, welfare loss; EVs context — infant domestic industry, green goals; FOR — protect domestic EV jobs/firms, nurture infant industry, national security/supply chains, revenue, retaliation against foreign subsidies; AGAINST — higher prices and less choice for consumers, protected firms lose X-efficiency, input costs rise for downstream firms, retaliation risks a trade war, and the tariff distorts comparative advantage; depends on the industry's prospects, the deadweight loss vs job gains, and whether subsidies/competition policy would achieve the goal more efficiently; temporary, transparent protection tied to competitiveness benchmarks may be defensible — permanent tariffs generally reduce welfare.",
-    "zh": "按 IAL 20 分论文 AO 等级评分（KAA 12 + Evaluation 8）：关税图示效应——价格、进口、收入、福利损失；电动车情境——国内幼稚产业、绿色目标；支持——保护国内电动车岗位与企业、培育幼稚产业、国家安全/供应链、财政收入、反制外国补贴；反对——消费者价格更高选择更少、受保护企业失去 X 效率、下游企业投入成本上升、报复引发贸易战、扭曲比较优势；取决于产业前景、无谓损失 vs 岗位收益、补贴/竞争政策是否更高效地达成目标；与竞争力基准挂钩的临时透明保护或有道理——永久性关税通常降低福利。"
+    "zh": "答题思路：按 IAL 20 分论文 AO 等级评分（KAA 12 + Evaluation 8）：关税图示效应——价格、进口、收入、福利损失。电动车情境——国内幼稚产业、绿色目标。"
    }
   }
  ],

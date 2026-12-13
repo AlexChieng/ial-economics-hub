@@ -41,7 +41,7 @@
    },
    "ref": "①②",
    "body_en": "TOTAL REVENUE = price × quantity. AVERAGE revenue = TR ÷ Q = price (the demand curve). MARGINAL revenue = the extra revenue from one more unit — equal to price for price-takers, but below price for price-makers (selling more requires cutting price on all units). COSTS: fixed costs (FC — independent of output: rent, salaries) plus variable costs (VC — rise with output: materials, energy) give total cost. AVERAGE COST = TC ÷ Q; MARGINAL COST = the cost of one more unit. In the SHORT RUN at least one factor is fixed, so marginal returns diminish — MC eventually rises. In the LONG RUN all factors vary.",
-   "body_zh": "总收入 = 价格 × 数量。平均收入 = TR÷Q = 价格（即需求曲线）。边际收入 = 多卖一单位带来的额外收入——价格接受者等于价格，价格制定者低于价格（多卖需对全部单位降价）。成本：固定成本（FC——与产量无关：租金、工资）加可变成本（VC——随产量上升：材料、能源）构成总成本。平均成本 = TC÷Q；边际成本 = 多产一单位的成本。短期至少一种要素固定，边际收益递减——MC 最终上升。长期所有要素可变。",
+   "body_zh": "总收入 = 价格 × 数量。平均收入 = TR÷Q = 价格（即需求曲线）。",
    "hook": "MR = extra revenue per unit: price-taker MR = P; price-maker MR < P. Diminishing returns → MC rises."
   },
   {
@@ -51,7 +51,7 @@
    },
    "ref": "③",
    "body_en": "As output grows, AVERAGE costs fall with ECONOMIES OF SCALE: technical (larger, more efficient machinery), purchasing (bulk-buying discounts), managerial (specialist managers), financial (cheaper loans), risk-bearing (diversification), and marketing. Beyond the minimum efficient scale, DISECONOMIES set in and AC rises: communication breakdowns, coordination problems, low morale in huge workplaces, and principal-agent slack (X-inefficiency). The LRAC curve is therefore U-shaped (or L-shaped where diseconomies are absent).",
-   "body_zh": "随产量增长，平均成本因规模经济而下降：技术（更大更高效的设备）、采购（批量折扣）、管理（专业经理人）、融资（贷款更便宜）、风险分散（多元化）、营销。超过最小有效规模后，规模不经济出现、AC 上升：沟通失灵、协调困难、大职场士气低落、委托-代理懈怠（X 无效率）。因此 LRAC 曲线呈 U 形（无规模不经济时呈 L 形）。",
+   "body_zh": "随产量增长，平均成本因规模经济而下降：技术（更大更高效的设备）、采购（批量折扣）、管理（专业经理人）、融资（贷款更便宜）、风险分散（多元化）、营销。超过最小有效规模后，规模不经济出现、AC 上升：沟通失灵、协调困难、大职场士气低落、委托-代理懈怠（X 无效率）。",
    "hook": "Economies of scale = AC falls (technical, purchasing, managerial, financial, risk-bearing). Diseconomies = AC rises (communication, coordination, morale)."
   },
   {
@@ -61,7 +61,7 @@
    },
    "ref": "④",
    "body_en": "NORMAL profit is the minimum reward needed to keep resources in their current use — it is a COST, included in AC. SUPERNORMAL profit is anything above normal. Firms maximise profit where MC = MR: producing one more unit adds more to revenue than cost whenever MR > MC, so output expands until they are equal. In perfect competition, P = MC in the long run, so only normal profit persists; with market power, supernormal profit can persist. Alternative objectives: revenue or sales maximisation, satisficing, growth, corporate social responsibility — all explained by the divorce of ownership and control.",
-   "body_zh": "正常利润是资源留在当前用途所需的最低报酬——它是成本，包含在 AC 中。超常利润是超过正常利润的部分。企业利润最大化于 MC=MR：只要 MR>MC，多产一单位带来的收入增量大于成本增量，产量扩张直至两者相等。完全竞争中长期 P=MC，只余正常利润；有市场势力时超常利润可持续。其他目标：收入/销售最大化、满意化、成长、企业社会责任——均可由所有权与控制权分离解释。",
+   "body_zh": "正常利润是资源留在当前用途所需的最低报酬——它是成本，包含在 AC 中。超常利润是超过正常利润的部分。",
    "hook": "PROFIT MAX = MC = MR. Normal profit is a cost. Supernormal profit = above normal — the prize of market power."
   }
  ],
@@ -221,7 +221,7 @@
    },
    "answer": {
     "en": "Maximising profit — output expands while MR > MC and stops where they are equal.",
-    "zh": "最大化利润——MR>MC 时扩产，相等处停止。"
+    "zh": "答题思路：最大化利润——MR>MC 时扩产，相等处停止"
    }
   },
   {
@@ -233,7 +233,7 @@
    },
    "answer": {
     "en": "Economies of scale: average cost FALLS as output rises (technical, purchasing, managerial, financial sources) (2). Diseconomies: beyond a point average cost RISES with output — communication, coordination and morale problems (2). The LRAC is U-shaped as a result (1).",
-    "zh": "规模经济：产量上升平均成本下降（技术、采购、管理、融资来源）（2 分）。规模不经济：超过某点后平均成本随产量上升——沟通、协调与士气问题（2 分）。LRAC 因此呈 U 形（1 分）。"
+    "zh": "答题思路：规模经济：产量上升平均成本下降（技术、采购、管理、融资来源）（2 分）。规模不经济：超过某点后平均成本随产量上升——沟通、协调与士气问题（2 分）。"
    }
   },
   {
@@ -245,7 +245,7 @@
    },
    "answer": {
     "en": "AO level-marked (IAL 20-mark essay; KAA 12 + Evaluation 8): short-run diminishing returns; long-run economies/diseconomies of scale; expansion context; in the short run MC rises with fixed capacity; in the long run expansion may lower AC through technical/purchasing/managerial economies — but beyond MES, diseconomies raise AC; profit maximisation needs MR ≥ MC at the new output; depends on the market structure (can the extra output be sold without cutting price?), financing costs, and management capacity; expand if long-run AC falls and demand absorbs output — otherwise diseconomies and falling prices erode profit.",
-    "zh": "按 IAL 20 分论文 AO 等级评分（KAA 12 + Evaluation 8）：短期收益递减；长期规模经济/不经济；扩张情境；短期产能固定 MC 上升；长期扩张可经技术/采购/管理经济降低 AC——但超过 MES 后规模不经济抬升 AC；新产量处需 MR≥MC 才有利可图；取决于市场结构（增产能否不降价卖出？）、融资成本与管理能力；若长期 AC 下降且需求能吸收产出则应扩张——否则规模不经济与价格下跌侵蚀利润。"
+    "zh": "答题思路：按 IAL 20 分论文 AO 等级评分（KAA 12 + Evaluation 8）：短期收益递减。长期规模经济/不经济。"
    }
   }
  ],

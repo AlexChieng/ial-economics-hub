@@ -36,7 +36,7 @@
    },
    "ref": "①",
    "body_en": "DEVELOPMENT is broader than growth: it includes health, education, life expectancy and freedom. GDP per capita captures average income but hides distribution and non-market activity. The HUMAN DEVELOPMENT INDEX (HDI) combines life expectancy, education (years of schooling) and GNI per capita into a 0–1 score. Other indicators: infant mortality, access to clean water, gender equality, environmental sustainability. LIMITATIONS: HDI still misses inequality within countries (IHDI adjusts for it), political freedom, and sustainability — use multiple indicators together.",
-   "body_zh": "发展比增长更宽泛：包括健康、教育、预期寿命与自由。人均 GDP 反映平均收入但掩盖分配与非市场活动。人类发展指数（HDI）把预期寿命、教育（受教育年限）与人均 GNI 合成为 0–1 评分。其他指标：婴儿死亡率、清洁水可及性、性别平等、环境可持续性。局限：HDI 仍遗漏国内不平等（IHDI 对此调整）、政治自由与可持续性——应多指标并用。",
+   "body_zh": "发展比增长更宽泛：包括健康、教育、预期寿命与自由。人均 GDP 反映平均收入但掩盖分配与非市场活动。",
    "hook": "HDI = health + education + income. Growth ≠ development. Use multiple indicators."
   },
   {
@@ -46,7 +46,7 @@
    },
    "ref": "②",
    "body_en": "Why countries stay poor: low savings and investment (capital shortage), weak education and health (low human capital), poor INSTITUTIONS (corruption, weak property rights deter investment), PRIMARY-PRODUCT DEPENDENCE (volatile commodity prices, declining terms of trade, Dutch disease), rapid population growth diluting capital per worker, high debt and debt-service burdens, and protectionist barriers in rich-country markets. Geography, conflict and climate vulnerability compound these. Development economics increasingly stresses institutions and governance as the decisive constraint.",
-   "body_zh": "国家为何贫穷：储蓄与投资低（资本短缺）、教育与健康薄弱（人力资本低）、制度不佳（腐败、产权弱抑制投资）、初级产品依赖（大宗商品价格波动、贸易条件恶化、荷兰病）、人口快速增长稀释人均资本、高债务与偿债负担、富国市场的保护壁垒。地理、冲突与气候脆弱性加重约束。发展经济学日益强调制度与治理是决定性约束。",
+   "body_zh": "国家为何贫穷：储蓄与投资低（资本短缺）、教育与健康薄弱（人力资本低）、制度不佳（腐败、产权弱抑制投资）、初级产品依赖（大宗商品价格波动、贸易条件恶化、荷兰病）、人口快速增长稀释人均资本、高债务与偿债负担、富国市场的保护壁垒。地理、冲突与气候脆弱性加重约束。",
    "hook": "Constraints: capital, human capital, institutions, primary-product dependence, debt, population. Institutions are decisive."
   },
   {
@@ -56,7 +56,7 @@
    },
    "ref": "③",
    "body_en": "MARKET-ORIENTED (Washington consensus): trade liberalisation, promotion of FDI, privatisation, deregulation, floating exchange rates, microfinance — the state retreats and markets allocate. Success: East Asian export-led growth. Risks: inequality, volatile capital flows, infant industries crushed. INTERVENTIONIST: developing human capital (education/health), protecting infant industries, managed exchange rates, infrastructure investment, land reform — the state leads. Success: China, the Asian tigers' early stages. Risks: government failure, corruption, inefficient state firms. Modern consensus: market mechanisms where they work, state action for public goods, human capital and institutions — the debate is about the MIX, and evidence shows no single formula fits all.",
-   "body_zh": "市场导向（华盛顿共识）：贸易自由化、促进 FDI、私有化、放松管制、浮动汇率、小额信贷——国家后退、市场配置。成功案例：东亚出口导向增长。风险：不平等、资本流动波动、幼稚产业被扼杀。干预主义：发展人力资本（教育/健康）、保护幼稚产业、有管理汇率、基础设施投资、土地改革——国家主导。成功案例：中国、亚洲四小龙早期。风险：政府失灵、腐败、低效国企。现代共识：市场机制在其有效处发挥作用，国家对公共品、人力资本与制度发挥作用——争论在于组合，证据表明没有放之四海而皆准的公式。",
+   "body_zh": "市场导向（华盛顿共识）：贸易自由化、促进 FDI、私有化、放松管制、浮动汇率、小额信贷——国家后退、市场配置。成功案例：东亚出口导向增长。",
    "hook": "Market-oriented = liberalise, privatise, attract FDI. Interventionist = human capital, protection, infrastructure. Modern answer: the right MIX."
   }
  ],
@@ -208,7 +208,7 @@
    },
    "answer": {
     "en": "Life expectancy, education and income per capita combined.",
-    "zh": "预期寿命、教育与人均收入的合成。"
+    "zh": "答题思路：预期寿命、教育与人均收入的合成"
    }
   },
   {
@@ -220,7 +220,7 @@
    },
    "answer": {
     "en": "① Price volatility: commodity prices swing with world demand, making export revenue and government budgets unstable (2); ② Declining terms of trade and Dutch disease: commodity booms appreciate the currency, harming manufacturing and diversification (2); plus low value-added and limited job creation (1).",
-    "zh": "① 价格波动：大宗商品价格随世界需求剧烈波动，出口收入与政府预算不稳定（2 分）；② 贸易条件恶化与荷兰病：商品繁荣使本币升值，损害制造业与多元化（2 分）；外加附加值低、就业创造有限（1 分）。"
+    "zh": "答题思路：① 价格波动：大宗商品价格随世界需求剧烈波动，出口收入与政府预算不稳定（2 分）。② 贸易条件恶化与荷兰病：商品繁荣使本币升值，损害制造业与多元化（2 分）。"
    }
   },
   {
@@ -232,7 +232,7 @@
    },
    "answer": {
     "en": "AO level-marked (IAL 20-mark essay; KAA 12 + Evaluation 8): the two strategies and their tools; low-income country context; market-oriented — liberalisation and FDI bring capital, technology and export growth (East Asia), but risks inequality, infant-industry destruction and capital volatility; interventionist — human capital, infrastructure and selective protection build foundations (China), but risks government failure, corruption and inefficiency; success depends on institutions, sequencing, and country conditions — no single formula; the most successful cases combined openness with strong state investment in education and infrastructure; a mixed strategy — market mechanisms plus state provision of human capital, infrastructure and institutions — is most likely to raise living standards sustainably.",
-    "zh": "按 IAL 20 分论文 AO 等级评分（KAA 12 + Evaluation 8）：两种战略及其工具；低收入国家情境；市场导向——自由化与 FDI 带来资本、技术与出口增长（东亚），但有不平等、幼稚产业被毁与资本波动风险；干预主义——人力资本、基础设施与选择性保护打基础（中国），但有政府失灵、腐败与低效风险；成败取决于制度、顺序与国情——没有单一公式；最成功的案例结合了开放与国家对教育基础设施的强力投入；混合战略——市场机制加上国家提供人力资本、基础设施与制度——最可能可持续地提高生活水平。"
+    "zh": "答题思路：按 IAL 20 分论文 AO 等级评分（KAA 12 + Evaluation 8）：两种战略及其工具。低收入国家情境。"
    }
   }
  ],

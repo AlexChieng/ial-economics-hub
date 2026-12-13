@@ -84,16 +84,16 @@
   {
    "question_no": 6,
    "paper_section": "A",
-   "stem": "6 Q Quantity of diesel vehicles (2) (b) A ban on diesel vehicles in city centres will reduce the demand for diesel fuel. This is because: (1) A consumers are irrational B consumers expect the price of diesel to rise C the goods are complements D the ",
+   "stem": "6 Q Quantity of diesel vehicles (2) (b) A ban on diesel vehicles in city centres will reduce the demand for diesel fuel. This is because: (1) A consumers are irrational B consumers expect the price of diesel to rise C the goods are complements D the",
    "parts": [
     {
      "letter": "(b)",
-     "text": "> >> > >> >> > >> > >> >> > >> > >> >> > >> > >> >> > >> >> > >> > >> >> > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > >> > > > > > > > > > >",
+     "text": "",
      "marks": null
     },
     {
      "letter": "(c)",
-     "text": "> > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > >> > > >>>>>>>>>>>>>>>>>>>>> > > > > >> > > > > > > > >> >> >> >> >> >> >>> >> >> >> >> >> >> >> >> >> >> >> > >> >> > >> > >> >> > >> > >> >> > >> > >> >> > >> > >> >> > >> > >> >> > >> > >> >> > >> >> > >> > >> >> > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > >> > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > >> > > >>>>>>>>>>>>>>>>>>>>> > > > > >> > > > > > > > >> >> >> >> >> >> >>> >> >> >> >> >> >> >> >> >> >> >> > >> >> > >> > >> >> > >> > >> >> > >> > >> >> > >> > >> >> > >> > >> >> > >> > >> >> > >> >> > >> > >> >> > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > >",
+     "text": "",
      "marks": null
     }
    ],
@@ -243,11 +243,11 @@
   {
    "question_no": 12,
    "paper_section": "B",
-   "stem": "Question 12 Energy markets Figure 1: Annual surplus or shortage of uranium, measured in millions of kilograms 25 Kg millions Surplus 15 5 0 -5 -15 19 30 29 Figures from 2016 are forecast 20 28 20 27 20 26 20 25 20 24 20 23 20 22 20 21 20 20 20 19 20 ",
+   "stem": "Question 12 Energy markets Figure 1: Annual surplus or shortage of uranium, measured in millions of kilograms 25 Kg millions Surplus 15 5 0 -5 -15 19 30 29 Figures from 2016 are forecast 20 28 20 27 20 26 20 25 20 24 20 23 20 22 20 21 20 20 20 19 20",
    "parts": [
     {
      "letter": "",
-     "text": "Question 12 Energy markets Figure 1: Annual surplus or shortage of uranium, measured in millions of kilograms 25 Kg millions Surplus 15 5 0 -5 -15 19 30 29 Figures from 2016 are forecast 20 28 20 27 20 26 20 25 20 24 20 23 20 22 20 21 20 20 20 19 20 ",
+     "text": "Question 12 Energy markets Figure 1: Annual surplus or shortage of uranium, measured in millions of kilograms 25 Kg millions Surplus 15 5 0 -5 -15 19 30 29 Figures from 2016 are forecast 20 28 20 27 20 26 20 25 20 24 20 23 20 22 20 21 20 20 20 19 20",
      "marks": null
     }
    ],
@@ -262,11 +262,11 @@
   {
    "question_no": 13,
    "paper_section": "B",
-   "stem": "Question 13 The market for cigarettes Figure 1: Price elasticity of demand - a comparison between tobacco and e-cigarettes Price of packet of 20 tobacco cigarettes Price of e-cigarette kit £7.70–£9.50 £9.99–£19.99 Average price per tobacco cigarette ",
+   "stem": "Question 13 The market for cigarettes Figure 1: Price elasticity of demand - a comparison between tobacco and e-cigarettes Price of packet of 20 tobacco cigarettes Price of e-cigarette kit £7.70–£9.50 £9.99–£19.99 Average price per tobacco cigarette",
    "parts": [
     {
      "letter": "",
-     "text": "Question 13 The market for cigarettes Figure 1: Price elasticity of demand - a comparison between tobacco and e-cigarettes Price of packet of 20 tobacco cigarettes Price of e-cigarette kit £7.70–£9.50 £9.99–£19.99 Average price per tobacco cigarette ",
+     "text": "Question 13 The market for cigarettes Figure 1: Price elasticity of demand - a comparison between tobacco and e-cigarettes Price of packet of 20 tobacco cigarettes Price of e-cigarette kit £7.70–£9.50 £9.99–£19.99 Average price per tobacco cigarette",
      "marks": null
     }
    ],
@@ -335,17 +335,18 @@
   {
    "question_no": 18,
    "paper_section": "B",
-   "stem": "18",
+   "stem": "",
    "parts": [
     {
      "letter": "",
-     "text": "18",
+     "text": "",
      "marks": null
     }
    ],
    "marks_total": null,
    "years": [],
-   "year_label": null
+   "year_label": null,
+   "diagram": true
   },
   {
    "question_no": 21,
@@ -365,17 +366,18 @@
   {
    "question_no": 22,
    "paper_section": "B",
-   "stem": "22",
+   "stem": "",
    "parts": [
     {
      "letter": "",
-     "text": "22",
+     "text": "",
      "marks": null
     }
    ],
    "marks_total": null,
    "years": [],
-   "year_label": null
+   "year_label": null,
+   "diagram": true
   },
   {
    "question_no": 23,
@@ -435,11 +437,11 @@
   {
    "question_no": 26,
    "paper_section": "B",
-   "stem": "26 The Price of Sugar Figure 1: World price of sugar US cents per kilo 50 40 30 20 10 0 2007 2008 2009 Extract 1 Soaring price of sugar Sugar prices around the world more than doubled over the last few years, reaching 50.8 US cents per kilo in 2009, ",
+   "stem": "26 The Price of Sugar Figure 1: World price of sugar US cents per kilo 50 40 30 20 10 0 2007 2008 2009 Extract 1 Soaring price of sugar Sugar prices around the world more than doubled over the last few years, reaching 50.8 US cents per kilo in 2009,",
    "parts": [
     {
      "letter": "",
-     "text": "26 The Price of Sugar Figure 1: World price of sugar US cents per kilo 50 40 30 20 10 0 2007 2008 2009 Extract 1 Soaring price of sugar Sugar prices around the world more than doubled over the last few years, reaching 50.8 US cents per kilo in 2009, ",
+     "text": "26 The Price of Sugar Figure 1: World price of sugar US cents per kilo 50 40 30 20 10 0 2007 2008 2009 Extract 1 Soaring price of sugar Sugar prices around the world more than doubled over the last few years, reaching 50.8 US cents per kilo in 2009,",
      "marks": null
     }
    ],
@@ -454,11 +456,11 @@
   {
    "question_no": 27,
    "paper_section": "B",
-   "stem": "27 Rising Food Prices 8 2 2 \u0007 Figure 1 Food and Agricultural Organisation (FAO) Food Price Indices, 000– 00 250 Nominal 200 Real 150 8 7 2 2 2 2 2 2 2 2 2 000 001 00 003 004 005 006 00 00 100 Source: ftp://ftp.fao.org/docrep/fao/meeting/013/k2414e.pd",
+   "stem": "27 Rising Food Prices 8 2 2  Figure 1 Food and Agricultural Organisation (FAO) Food Price Indices, 000– 00 250 Nominal 200 Real 150 8 7 2 2 2 2 2 2 2 2 2 000 001 00 003 004 005 006 00 00 100 Source: ftp://ftp.fao.org/docrep/fao/meeting/013/k2414e.pd",
    "parts": [
     {
      "letter": "",
-     "text": "27 Rising Food Prices 8 2 2 \u0007 Figure 1 Food and Agricultural Organisation (FAO) Food Price Indices, 000– 00 250 Nominal 200 Real 150 8 7 2 2 2 2 2 2 2 2 2 000 001 00 003 004 005 006 00 00 100 Source: ftp://ftp.fao.org/docrep/fao/meeting/013/k2414e.pd",
+     "text": "27 Rising Food Prices 8 2 2  Figure 1 Food and Agricultural Organisation (FAO) Food Price Indices, 000– 00 250 Nominal 200 Real 150 8 7 2 2 2 2 2 2 2 2 2 000 001 00 003 004 005 006 00 00 100 Source: ftp://ftp.fao.org/docrep/fao/meeting/013/k2414e.pd",
      "marks": null
     }
    ],
@@ -499,11 +501,11 @@
   {
    "question_no": 41,
    "paper_section": "B",
-   "stem": "41 (b) With reference to Extract 1, explain the likely effect on the market for steel, following a fall in the price of iron ore. Use a supply and demand diagram in your answer. (6) (Total for Question 17 = 16 marks) 42 \u0012\u0005\u0003\u0013 \u000e \u0002 18 \u0013& \u0014 \b.@8',% \u00187) =",
+   "stem": "41 (b) With reference to Extract 1, explain the likely effect on the market for steel, following a fall in the price of iron ore. Use a supply and demand diagram in your answer. (6) (Total for Question 17 = 16 marks) 42\n18 &  .@8',% 7) =",
    "parts": [
     {
      "letter": "(b)",
-     "text": ">> > >> >> > >> > >> >> > >> > >> >> > >> > >> >> > >> > >> >> > >> > >> >> > >> > >> >> > >> >> > >> > >> >> > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > >> > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > >> > > >>>>>>>>>>>>>>>>>>>>> > > > > >> > > > > > > > >> >> >> >> >> >> >>> >> >> >> >> >> >> >> >> >> >> >> > >> >> > >> > >> >> > >> > >> >> > >> > >> >> > >> > >> >> > >> > >> >> > >> > >> >> > >> >> > >> > >> >> > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > >> > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > >> > > >>>>>>>>>>>>>>>>>>>>> (Total ",
+     "text": "",
      "marks": null
     }
    ],
@@ -514,11 +516,11 @@
   {
    "question_no": 63,
    "paper_section": "B",
-   "stem": "63 Figure 3 Affordability of UK property for first-time buyers Mortgage payments as a % of average take home pay for first-time buyers 60 50 40 % 30 20 10 0 2007 2008 2009 2010 Extract 1 Falling house prices There are fears of a housing market crash ",
+   "stem": "63 Figure 3 Affordability of UK property for first-time buyers Mortgage payments as a % of average take home pay for first-time buyers 60 50 40 % 30 20 10 0 2007 2008 2009 2010 Extract 1 Falling house prices There are fears of a housing market crash",
    "parts": [
     {
      "letter": "",
-     "text": "63 Figure 3 Affordability of UK property for first-time buyers Mortgage payments as a % of average take home pay for first-time buyers 60 50 40 % 30 20 10 0 2007 2008 2009 2010 Extract 1 Falling house prices There are fears of a housing market crash ",
+     "text": "63 Figure 3 Affordability of UK property for first-time buyers Mortgage payments as a % of average take home pay for first-time buyers 60 50 40 % 30 20 10 0 2007 2008 2009 2010 Extract 1 Falling house prices There are fears of a housing market crash",
      "marks": null
     }
    ],

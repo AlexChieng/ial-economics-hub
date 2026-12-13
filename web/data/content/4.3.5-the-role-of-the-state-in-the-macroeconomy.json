@@ -41,7 +41,7 @@
    },
    "ref": "①",
    "body_en": "Public spending divides into CAPITAL expenditure (investment in infrastructure, schools, hospitals — builds future capacity), CURRENT expenditure (running costs: salaries, supplies), and TRANSFER payments (benefits, pensions — redistribution without production). The size and pattern shift with incomes (Wagner's law: richer societies demand more public goods), ageing populations (more health and pension spending), and changing expectations. Significance: productive spending (infrastructure, education) raises productivity and growth; but high spending requires taxation (distorting incentives) and borrowing can CROWD OUT private investment by raising interest rates. Evaluation: the composition of spending matters as much as its size.",
-   "body_zh": "公共支出分为资本性支出（基础设施、学校、医院投资——建设未来产能）、经常性支出（运行成本：工资、耗材）与转移支付（福利、养老金——无生产伴随的再分配）。规模与结构随收入（瓦格纳法则：更富的社会需求更多公共品）、人口老龄化（更多医疗与养老支出）与期望变化而改变。意义：生产性支出（基础设施、教育）提高生产率与增长；但高支出要求税收（扭曲激励），借贷可能因推高利率而挤出私人投资。评估：支出的构成与其规模同样重要。",
+   "body_zh": "公共支出分为资本性支出（基础设施、学校、医院投资——建设未来产能）、经常性支出（运行成本：工资、耗材）与转移支付（福利、养老金——无生产伴随的再分配）。规模与结构随收入（瓦格纳法则：更富的社会需求更多公共品）、人口老龄化（更多医疗与养老支出）与期望变化而改变。",
    "hook": "Capital spending builds capacity; current spending runs things; transfers redistribute. High borrowing → crowding out."
   },
   {
@@ -51,7 +51,7 @@
    },
    "ref": "②",
    "body_en": "DIRECT taxes are levied on income and wealth (income tax, corporation tax); INDIRECT taxes on spending (VAT, excise duties). PROGRESSIVE taxes take a rising share as income rises (income tax bands); PROPORTIONAL taxes a constant share; REGRESSIVE taxes a falling share (VAT hits the poor harder relative to income). Effects of tax changes: on INCENTIVES to work and invest (higher marginal rates may cut effort — the LAFFER curve suggests beyond a point higher rates REDUCE revenue); on INCOME DISTRIBUTION (progressive taxes redistribute); on output, prices (indirect taxes raise prices), the trade balance and FDI (corporation tax rates influence location decisions).",
-   "body_zh": "直接税对收入与财富征收（所得税、公司税）；间接税对支出征收（增值税、消费税）。累进税随收入上升征收比例提高（所得税级距）；比例税比例不变；累退税比例下降（增值税相对收入对穷人打击更大）。税收变化的影响：工作与投资激励（更高的边际税率可能减少努力——拉弗曲线表明超过某点后提高税率反而减少收入）；收入分配（累进税再分配）；产出、物价（间接税提价）、贸易平衡与 FDI（公司税率影响选址）。",
+   "body_zh": "直接税对收入与财富征收（所得税、公司税）。间接税对支出征收（增值税、消费税）。",
    "hook": "Direct = income/wealth. Indirect = spending. Progressive = share rises with income. Laffer: beyond a point, higher rates cut revenue."
   },
   {
@@ -61,7 +61,7 @@
    },
    "ref": "③④",
    "body_en": "A fiscal DEFICIT (spending > revenue) is financed by borrowing; persistent deficits accumulate into the NATIONAL DEBT. Distinguish the CYCLICAL deficit (recession-driven: tax falls, benefits rise — self-correcting) from the STRUCTURAL deficit (present even at full employment — needs policy action). Risks of high debt: rising interest payments crowd out other spending, higher interest rates crowd out investment, and default risk raises borrowing costs. In a global context, economies are interdependent: fiscal stimulus leaks into imports, capital is footloose (tax competition constrains rates), and coordinated action (G20 in 2009) is often needed. The FINANCIAL SECTOR underpins it all: banks channel saving to investment; central banks ensure stability — and its failures (2008) show why the state's macro role extends to regulation.",
-   "body_zh": "财政赤字（支出>收入）由借贷融资；持续赤字累积为国债。区分周期性赤字（衰退驱动：税收下降、福利上升——自行修正）与结构性赤字（充分就业时依然存在——需要政策行动）。高债务风险：利息支出上升挤占其他支出、利率上升挤出投资、违约风险推高借贷成本。在全球背景下，经济体相互依存：财政刺激漏入进口、资本无根脚（税收竞争约束税率）、常常需要协调行动（2009 年 G20）。金融部门是这一切的基础：银行把储蓄转化为投资；央行维护稳定——其失灵（2008）表明国家的宏观角色延伸到监管。",
+   "body_zh": "财政赤字（支出>收入）由借贷融资。持续赤字累积为国债。",
    "hook": "Cyclical deficit = recession-driven, self-correcting. Structural = persists at full employment. Debt → interest burden + crowding out."
   }
  ],
@@ -208,7 +208,7 @@
    },
    "answer": {
     "en": "VAT — lower-income households spend a larger share of income, so they pay a higher effective rate.",
-    "zh": "增值税——低收入家庭支出占收入比重大，实际税率更高。"
+    "zh": "答题思路：增值税——低收入家庭支出占收入比重大，实际税率更高"
    }
   },
   {
@@ -220,7 +220,7 @@
    },
    "answer": {
     "en": "A cyclical deficit is caused by the economic cycle: recession cuts tax revenue and raises benefit spending automatically (2); it disappears as the economy recovers. A structural deficit would exist even at full employment — the underlying gap between spending and revenue (2); it requires discretionary tax or spending changes (1).",
-    "zh": "周期性赤字由经济周期造成：衰退自动减少税收、增加福利支出（2 分）；随复苏消失。结构性赤字在充分就业时依然存在——支出与收入的潜在缺口（2 分）；需要相机抉择的税收或支出调整（1 分）。"
+    "zh": "答题思路：周期性赤字由经济周期造成：衰退自动减少税收、增加福利支出（2 分）。随复苏消失。"
    }
   },
   {
@@ -232,7 +232,7 @@
    },
    "answer": {
     "en": "AO level-marked (IAL 20-mark essay; KAA 12 + Evaluation 8): fiscal expansion, multiplier, borrowing → debt; large borrowing-financed programme context; short run — AD rises via the multiplier, output and jobs grow (if spare capacity); interest rates may rise as the government borrows, crowding out private investment; debt interest burden grows, constraining future spending; inflation risk if near full employment; depends on the output gap, the composition of spending (capital vs current), confidence effects on bond markets, and whether the spending raises productive capacity; borrowing for productive capital spending in a recession is justified — borrowing for current spending at full employment risks inflation and crowding out.",
-    "zh": "按 IAL 20 分论文 AO 等级评分（KAA 12 + Evaluation 8）：财政扩张、乘数、借贷→债务；大规模借贷融资情境；短期——经乘数 AD 上升，产出与就业增长（若有闲置产能）；政府借贷可能推高利率、挤出私人投资；债务利息负担增长、约束未来支出；接近充分就业时有通胀风险；取决于产出缺口、支出构成（资本性 vs 经常性）、债券市场信心效应、支出是否提高生产性产能；衰退中为生产性资本支出借贷是合理的——充分就业时为经常性支出借贷有通胀与挤出风险。"
+    "zh": "答题思路：按 IAL 20 分论文 AO 等级评分（KAA 12 + Evaluation 8）：财政扩张、乘数、借贷→债务。大规模借贷融资情境。"
    }
   }
  ],

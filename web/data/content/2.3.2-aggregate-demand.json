@@ -31,7 +31,7 @@
    },
    "ref": "①",
    "body_en": "Aggregate demand = total planned spending on domestic output at each price level: AD = C + I + G + (X − M). The curve slopes DOWN because of three effects: the real balance effect (a lower price level raises the real value of money and wealth, boosting consumption); the interest rate effect (lower prices → lower interest rates → more borrowing and investment); and the international trade effect (lower domestic prices → exports more competitive, imports less attractive). A change in the price level moves ALONG the curve; any change in the components shifts the whole curve.",
-   "body_zh": "总需求 = 每个物价水平下对国内产出的计划支出总额：AD = C+I+G+(X−M)。曲线向下倾斜源于三大效应：实际余额效应（物价下降提高货币与实际财富价值，刺激消费）；利率效应（物价降 → 利率降 → 借贷与投资增加）；国际贸易效应（国内物价降 → 出口更有竞争力、进口更不划算）。物价水平变化 → 沿曲线移动；任何组成部分变化 → 整条曲线移动。",
+   "body_zh": "总需求 = 每个物价水平下对国内产出的计划支出总额：AD = C+I+G+(X−M)。曲线向下倾斜源于三大效应：实际余额效应（物价下降提高货币与实际财富价值，刺激消费）。",
    "hook": "AD slopes down: REAL BALANCE + INTEREST RATE + TRADE effects. Movement = price level; shift = C, I, G, X, M."
   },
   {
@@ -41,7 +41,7 @@
    },
    "ref": "②③",
    "body_en": "CONSUMPTION (~60% of AD) rises with real disposable income (the marginal propensity to consume), wealth (house prices), consumer confidence, and low interest rates; it falls with higher taxes and debt. INVESTMENT (~15%, the most volatile component) is spending on capital goods. It rises with business confidence, falling interest rates, improving technology, lower corporation tax, and accelerator effects (rising demand → more capacity needed); it falls in recessions and uncertainty. Government spending (G) reflects fiscal policy choices; net exports (X−M) depend on foreign incomes, exchange rates and competitiveness.",
-   "body_zh": "消费（约占 AD 六成）随实际可支配收入（边际消费倾向）、财富（房价）、消费者信心上升而增加，随低利率增加；增税与债务使其下降。投资（约 15%，最易波动的部分）是资本品支出。它随商业信心、利率下降、技术进步、公司税下降与加速效应（需求上升 → 需要更多产能）而增加；衰退与不确定性使其下降。政府支出（G）反映财政政策选择；净出口（X−M）取决于国外收入、汇率与竞争力。",
+   "body_zh": "消费（约占 AD 六成）随实际可支配收入（边际消费倾向）、财富（房价）、消费者信心上升而增加，随低利率增加。增税与债务使其下降。",
    "hook": "C = income + wealth + confidence. I = confidence + interest + accelerator. Investment is the MOST volatile component."
   }
  ],
@@ -171,7 +171,7 @@
    },
    "answer": {
     "en": "A rise in interest rates — cutting borrowing, consumption and investment.",
-    "zh": "利率上升——抑制借贷、消费与投资。"
+    "zh": "答题思路：利率上升——抑制借贷、消费与投资"
    }
   },
   {
@@ -183,7 +183,7 @@
    },
    "answer": {
     "en": "① Investment depends heavily on business confidence ('animal spirits') which swings with the cycle — firms delay capital spending when uncertain; ② The accelerator effect: investment responds to CHANGES in demand, so small demand swings cause disproportionately large investment swings (2+2 developed points + 1 structure).",
-    "zh": "① 投资高度依赖随周期波动的商业信心（「动物精神」）——不确定时企业推迟资本开支；② 加速效应：投资对需求的「变化」作出反应，小需求波动引发大投资波动（两个展开要点各 2 分）。"
+    "zh": "答题思路：① 投资高度依赖随周期波动的商业信心（「动物精神」）——不确定时企业推迟资本开支。② 加速效应：投资对需求的「变化」作出反应，小需求波动引发大投资波动（两个展开要点各 2 分）。"
    }
   },
   {
@@ -195,7 +195,7 @@
    },
    "answer": {
     "en": "AO level-marked (IAL 20-mark essay): C is ~60% of AD; AD=C+I+G+(X−M); confidence fall → saving up, spending down; AD shifts left → output falls, unemployment rises (cyclical), price pressure eases; multiplier magnifies the fall; investment may follow via accelerator; magnitude depends on confidence depth, policy offset (rate cuts), openness; likely recession risk unless policy responds — demand-side stimulus appropriate.",
-    "zh": "按 IAL 20 分论文 AO 等级评分：C 占 AD 约六成；AD=C+I+G+(X−M)；信心下降 → 储蓄上升、支出下降；AD 左移 → 产出下降、失业上升（周期性）、价格压力缓和；乘数放大下滑；投资经加速效应跟跌；幅度取决于信心深度、政策对冲（降息）、开放度；除非政策响应，否则有衰退风险——需求侧刺激适用。"
+    "zh": "答题思路：按 IAL 20 分论文 AO 等级评分：C 占 AD 约六成。AD=C+I+G+(X−M)。"
    }
   }
  ],

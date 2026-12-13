@@ -31,7 +31,7 @@
    },
    "ref": "①",
    "body_en": "The law of supply: ceteris paribus, quantity supplied rises as price rises — a higher price increases profit margins and covers the rising marginal cost of producing extra units. A change in the good's own price causes a MOVEMENT ALONG the curve; changes in production costs, technology, indirect taxes/subsidies, weather, the number of firms, or prices of related goods SHIFT the whole curve. Lower costs → supply shifts right (more supplied at every price); higher costs or new taxes → supply shifts left.",
-   "body_zh": "供给定律：其他条件不变，价格上涨供给量上升——涨价扩大利润空间并覆盖增产的边际成本。商品自身价格变化 → 沿曲线移动；生产成本、技术、间接税/补贴、天气、厂商数量、相关品价格变化 → 整条曲线移动。成本下降 → 右移（每个价格下供给更多）；成本上升或加税 → 左移。",
+   "body_zh": "供给定律：其他条件不变，价格上涨供给量上升——涨价扩大利润空间并覆盖增产的边际成本。商品自身价格变化 → 沿曲线移动。",
    "hook": "MOVE = own price. SHIFT = costs & conditions. 'Price does not shift the supply curve.'"
   },
   {
@@ -41,7 +41,7 @@
    },
    "ref": "②",
    "body_en": "PES = %Δ quantity supplied ÷ %Δ price (always positive). PES > 1 elastic; PES < 1 inelastic; PES = 0 perfectly inelastic (e.g. stadium seats tonight); PES = ∞ perfectly elastic. Supply is more elastic when: the time period is long (firms can build capacity), there is spare capacity, stocks/inventories exist, and factors of production switch easily between uses. Agricultural goods have low PES in the short run (long growing cycles); manufactured goods have higher PES.",
-   "body_zh": "PES = 供给量变化% ÷ 价格变化%（恒为正）。PES>1 富有弹性；<1 缺乏弹性；=0 完全无弹性（如当晚的球场座位）；=∞ 完全弹性。供给越富弹性：时间越长（可扩产能）、有闲置产能、有库存、要素易转产。农产品短期 PES 低（生长周期长）；制成品 PES 较高。",
+   "body_zh": "PES = 供给量变化% ÷ 价格变化%（恒为正）。PES>1 富有弹性。",
    "hook": "PES: how FAST firms respond — time, spare capacity, stocks, factor mobility."
   }
  ],
@@ -212,7 +212,7 @@
    },
    "answer": {
     "en": "A longer time period for production (e.g. a year rather than a week) — firms can expand capacity and switch resources.",
-    "zh": "更长的生产时间（如一年而非一周）——厂商可扩产能、转换资源。"
+    "zh": "答题思路：更长的生产时间（如一年而非一周）——厂商可扩产能、转换资源"
    }
   },
   {
@@ -224,7 +224,7 @@
    },
    "answer": {
     "en": "① Long growing cycles: output cannot be increased until the next harvest, so quantity supplied barely responds to price rises; ② Perishability: produce cannot be stored as inventory to smooth supply, so firms cannot release stocks when prices rise (two developed points, 2×2).",
-    "zh": "① 生长周期长：下个收获季前无法增产，供给量几乎不随涨价变化；② 易腐坏：无法以库存平滑供给，涨价时没有存货可投放（两个展开要点各 2 分）。"
+    "zh": "答题思路：① 生长周期长：下个收获季前无法增产，供给量几乎不随涨价变化。② 易腐坏：无法以库存平滑供给，涨价时没有存货可投放（两个展开要点各 2 分）。"
    }
   }
  ],

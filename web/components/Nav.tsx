@@ -5,8 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 
 const LINKS = [
-  { href: "/", label: "首页", en: "Home" },
-  { href: "/booklet/", label: "复习手册", en: "Booklet" },
+  { href: "/", label: "复习手册", en: "Booklet" },
   { href: "/papers/", label: "真题题库", en: "Papers" },
   { href: "/news/", label: "财经新闻", en: "News" },
   { href: "/competitions/", label: "竞赛中心", en: "Competitions" },
@@ -19,7 +18,7 @@ export default function Nav() {
 
   useEffect(() => {
     const saved = localStorage.getItem("ialLang");
-    const v = saved === null ? true : saved === "both";
+    const v = saved === null ? false : saved === "both"; // 默认英文为主，中文为辅
     setBoth(v);
     document.body.classList.toggle("lang-en", !v);
     setProg(JSON.parse(localStorage.getItem("ialBookProg") || "[]").length);

@@ -7,11 +7,11 @@
   {
    "question_no": 1,
    "paper_section": "A",
-   "stem": "1 In 2014 the UK Government announced that there would be a change in the price cap on regulated rail fare increases. The price cap changed from RPI + 1% to RPI + zero. Assuming RPI changes are positive, regulated rail fares will (1) A rise by 1% in ",
+   "stem": "1 In 2014 the UK Government announced that there would be a change in the price cap on regulated rail fare increases. The price cap changed from RPI + 1% to RPI + zero. Assuming RPI changes are positive, regulated rail fares will (1) A rise by 1% in",
    "parts": [
     {
      "letter": "",
-     "text": "1 In 2014 the UK Government announced that there would be a change in the price cap on regulated rail fare increases. The price cap changed from RPI + 1% to RPI + zero. Assuming RPI changes are positive, regulated rail fares will (1) A rise by 1% in ",
+     "text": "1 In 2014 the UK Government announced that there would be a change in the price cap on regulated rail fare increases. The price cap changed from RPI + 1% to RPI + zero. Assuming RPI changes are positive, regulated rail fares will (1) A rise by 1% in",
      "marks": null
     }
    ],
@@ -75,11 +75,11 @@
   {
    "question_no": 10,
    "paper_section": "A",
-   "stem": "10 In August 2009 the Competition Commission published a Groceries Supply Code of Practice. Large supermarket chains were paying very low prices to some suppliers. Which type of market power does this suggest the large supermarket chains have? (1) A ",
+   "stem": "10 In August 2009 the Competition Commission published a Groceries Supply Code of Practice. Large supermarket chains were paying very low prices to some suppliers. Which type of market power does this suggest the large supermarket chains have? (1) A",
    "parts": [
     {
      "letter": "",
-     "text": "10 In August 2009 the Competition Commission published a Groceries Supply Code of Practice. Large supermarket chains were paying very low prices to some suppliers. Which type of market power does this suggest the large supermarket chains have? (1) A ",
+     "text": "10 In August 2009 the Competition Commission published a Groceries Supply Code of Practice. Large supermarket chains were paying very low prices to some suppliers. Which type of market power does this suggest the large supermarket chains have? (1) A",
      "marks": null
     }
    ],
@@ -547,11 +547,11 @@
   {
    "question_no": 31,
    "paper_section": "B",
-   "stem": "31",
+   "stem": "",
    "parts": [
     {
      "letter": "",
-     "text": "31",
+     "text": "",
      "marks": null
     }
    ],
@@ -559,7 +559,8 @@
    "years": [
     2008
    ],
-   "year_label": "2008"
+   "year_label": "2008",
+   "diagram": true
   },
   {
    "question_no": 32,
@@ -654,32 +655,34 @@
   {
    "question_no": 39,
    "paper_section": "B",
-   "stem": "39",
+   "stem": "",
    "parts": [
     {
      "letter": "",
-     "text": "39",
+     "text": "",
      "marks": null
     }
    ],
    "marks_total": null,
    "years": [],
-   "year_label": null
+   "year_label": null,
+   "diagram": true
   },
   {
    "question_no": 43,
    "paper_section": "B",
-   "stem": "43",
+   "stem": "",
    "parts": [
     {
      "letter": "",
-     "text": "43",
+     "text": "",
      "marks": null
     }
    ],
    "marks_total": null,
    "years": [],
-   "year_label": null
+   "year_label": null,
+   "diagram": true
   },
   {
    "question_no": 51,

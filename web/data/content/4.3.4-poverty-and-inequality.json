@@ -41,7 +41,7 @@
    },
    "ref": "①②",
    "body_en": "ABSOLUTE poverty: income below the level needed for basic subsistence (e.g. $2.15/day, World Bank) — falling globally with growth. RELATIVE poverty: income below a fraction (e.g. 60%) of median income — can rise even in growing economies. INCOME is a flow; WEALTH is a stock (assets) — wealth inequality is typically much larger. The LORENZ CURVE plots cumulative income share against cumulative population; the GINI COEFFICIENT = area between the Lorenz curve and the 45° line ÷ the whole triangle (0 = perfect equality, 1 = all income to one person). Causes of inequality: market wages/skills gaps, capital ownership, globalisation and technology, tax and benefit systems, discrimination, inheritance.",
-   "body_zh": "绝对贫困：收入低于基本生存水平（如世界银行 2.15 美元/天）——随增长在全球下降。相对贫困：收入低于中位收入的某一比例（如 60%）——即使经济增长也可能上升。收入是流量；财富是存量（资产）——财富不平等通常大得多。洛伦兹曲线按人口累计百分比绘出收入累计份额；基尼系数 = 洛伦兹曲线与 45° 线之间面积 ÷ 整个三角形（0=完全平等，1=全部收入归一人）。不平等成因：市场工资/技能差距、资本所有权、全球化与技术、税收与福利制度、歧视、遗产继承。",
+   "body_zh": "绝对贫困：收入低于基本生存水平（如世界银行 2.15 美元/天）——随增长在全球下降。相对贫困：收入低于中位收入的某一比例（如 60%）——即使经济增长也可能上升。",
    "hook": "Absolute = subsistence line. Relative = % of median. Gini 0 = equal, 1 = total concentration. Wealth inequality > income inequality."
   },
   {
@@ -51,7 +51,7 @@
    },
    "ref": "①③",
    "body_en": "CAUSES of poverty: unemployment and low wages, low skills and education, ill health and disability, discrimination, geographic disadvantage, and the POVERTY TRAP (extension concept) — low income prevents the investment (in education, health, capital) needed to escape poverty, so poverty self-perpetuates; benefit withdrawal can reinforce the trap. POLICIES: progressive taxation and cash transfers; the national minimum wage; free education and healthcare (breaking the trap via human capital); universal benefits vs means-testing (means-testing targets the poor but creates disincentives and stigma); supply-side measures raising productivity of low earners. The EQUITY-EFFICIENCY TRADE-OFF: heavy redistribution can blunt work, saving and investment incentives — evaluation requires balancing fairness against growth.",
-   "body_zh": "贫困成因：失业与低工资、低技能与教育、疾病与残障、歧视、地理劣势，以及贫困陷阱（拓展概念）——低收入使人无法进行摆脱贫困所需的投资（教育、健康、资本），贫困因此自我延续；福利随收入退出会强化陷阱。政策：累进税与现金转移；全国最低工资；免费教育与医疗（以人力资本打破陷阱）；普惠福利 vs 家计调查（家计调查瞄准穷人但制造负激励与耻辱感）；提高低收入者生产率的供给侧措施。公平-效率权衡：重度再分配会钝化工作、储蓄与投资激励——评估需在公平与增长间平衡。",
+   "body_zh": "贫困成因：失业与低工资、低技能与教育、疾病与残障、歧视、地理劣势，以及贫困陷阱（拓展概念）——低收入使人无法进行摆脱贫困所需的投资（教育、健康、资本），贫困因此自我延续。福利随收入退出会强化陷阱。",
    "hook": "Poverty trap = can't afford the investment to escape poverty. Policies: progressive tax, transfers, minimum wage, education. Beware the equity-efficiency trade-off."
   }
  ],
@@ -199,7 +199,7 @@
    },
    "answer": {
     "en": "Perfect income equality — the Lorenz curve coincides with the 45° line.",
-    "zh": "收入完全平等——洛伦兹曲线与 45° 线重合。"
+    "zh": "答题思路：收入完全平等——洛伦兹曲线与 45° 线重合"
    }
   },
   {
@@ -211,7 +211,7 @@
    },
    "answer": {
     "en": "Low income leaves nothing to invest in education, health or capital — the very inputs that raise future income (2); children inherit low skills, and benefit withdrawal as income rises penalises work (2); poverty therefore reproduces itself across generations without intervention (1).",
-    "zh": "低收入使人无力投资教育、健康或资本——正是提高未来收入的要素（2 分）；子女继承低技能，且收入上升时福利退出惩罚工作（2 分）；因此贫困在没有干预时代际自我复制（1 分）。"
+    "zh": "答题思路：低收入使人无力投资教育、健康或资本——正是提高未来收入的要素（2 分）。子女继承低技能，且收入上升时福利退出惩罚工作（2 分）。"
    }
   },
   {
@@ -223,7 +223,7 @@
    },
    "answer": {
     "en": "AO level-marked (IAL 20-mark essay; KAA 12 + Evaluation 8): inequality measures (Gini), causes (skills, capital, tax system); policy menu — progressive taxation, transfers, minimum wage, education; progressive taxes and transfers redistribute directly but risk blunting incentives and encouraging avoidance; minimum wage helps the low-paid but may cut employment in competitive markets; education and training attack the ROOT cause (skill gaps) with long lags; the equity-efficiency trade-off — the best mix depends on the source of inequality and the economy's flexibility; prioritise human-capital policies plus a moderate redistributive floor — extreme redistribution damages the growth that ultimately funds the safety net.",
-    "zh": "按 IAL 20 分论文 AO 等级评分（KAA 12 + Evaluation 8）：不平等度量（基尼）、成因（技能、资本、税制）；政策菜单——累进税、转移支付、最低工资、教育；累进税与转移直接再分配但可能钝化激励并诱发避税；最低工资帮助低收入者但可能在竞争市场减少就业；教育与培训攻击根源（技能差距）但时滞长；公平-效率权衡——最佳组合取决于不平等来源与经济弹性；优先人力资本政策加适度再分配托底——极端再分配会损害最终为安全网提供资金的增长。"
+    "zh": "答题思路：按 IAL 20 分论文 AO 等级评分（KAA 12 + Evaluation 8）：不平等度量（基尼）、成因（技能、资本、税制）。政策菜单——累进税、转移支付、最低工资、教育。"
    }
   }
  ],

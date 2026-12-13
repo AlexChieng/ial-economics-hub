@@ -234,17 +234,18 @@
   {
    "question_no": 11,
    "paper_section": "B",
-   "stem": "11",
+   "stem": "",
    "parts": [
     {
      "letter": "",
-     "text": "11",
+     "text": "",
      "marks": null
     }
    ],
    "marks_total": null,
    "years": [],
-   "year_label": null
+   "year_label": null,
+   "diagram": true
   },
   {
    "question_no": 12,
@@ -321,11 +322,11 @@
   {
    "question_no": 19,
    "paper_section": "B",
-   "stem": "19 Figure 4 Exchange rate: US dollars per 1 Ghana cedi, July 2007 to September 2014 1.25 1.05 0.85 US$ 0.65 0.45 0.25 2008 2009 2010 2012 2011 2013 2014 Figure 5 Central Government expenditure, 2009-2014 (% of GDP) 2009 2010 2011 2012 2013 2014 24.8 ",
+   "stem": "19 Figure 4 Exchange rate: US dollars per 1 Ghana cedi, July 2007 to September 2014 1.25 1.05 0.85 US$ 0.65 0.45 0.25 2008 2009 2010 2012 2011 2013 2014 Figure 5 Central Government expenditure, 2009-2014 (% of GDP) 2009 2010 2011 2012 2013 2014 24.8",
    "parts": [
     {
      "letter": "",
-     "text": "19 Figure 4 Exchange rate: US dollars per 1 Ghana cedi, July 2007 to September 2014 1.25 1.05 0.85 US$ 0.65 0.45 0.25 2008 2009 2010 2012 2011 2013 2014 Figure 5 Central Government expenditure, 2009-2014 (% of GDP) 2009 2010 2011 2012 2013 2014 24.8 ",
+     "text": "19 Figure 4 Exchange rate: US dollars per 1 Ghana cedi, July 2007 to September 2014 1.25 1.05 0.85 US$ 0.65 0.45 0.25 2008 2009 2010 2012 2011 2013 2014 Figure 5 Central Government expenditure, 2009-2014 (% of GDP) 2009 2010 2011 2012 2013 2014 24.8",
      "marks": null
     }
    ],
@@ -350,7 +351,7 @@
    "parts": [
     {
      "letter": "(a)",
-     "text": "8888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 ",
+     "text": "8888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8",
      "marks": null
     }
    ],
@@ -381,11 +382,11 @@
   {
    "question_no": 41,
    "paper_section": "B",
-   "stem": "41 (b) Examine the likely effects of the appreciation of the real, Brazil’s currency, on its Balance of Payments accounts. (10) 42 (Total for Question 9 = 18 marks) 43 10 \u00033&4&4 &* 9% \u0005<3,A,* \u0006&$<3 -\u0019 \u0002<\u001b$ 9 \u001b",
+   "stem": "41 (b) Examine the likely effects of the appreciation of the real, Brazil’s currency, on its Balance of Payments accounts. (10) 42 (Total for Question 9 = 18 marks) 43 10 3&4&4 &* 9% <3,A,* &$<3 - <$ 9",
    "parts": [
     {
      "letter": "(b)",
-     "text": "41 (b) Examine the likely effects of the appreciation of the real, Brazil’s currency, on its Balance of Payments accounts. (10) 42 (Total for Question 9 = 18 marks) 43 10 \u00033&4&4 &* 9% \u0005<3,A,* \u0006&$<3 -\u0019 \u0002<\u001b$ 9 \u001b !\u0018&94 \u00154 \u0015 . 3\u0018 *9\u0015$ , \u0007\u0004\u000e , 4 ( \u00189 \u001b \u0005<3,A,* \u0018,<*93& 4 /;B-B0 \u0015\u0017 \u0002\u0018\u0005\u000e \u0010\u0015\u0012 \u0003\u0011\u0016\u0018\u001b \u0005\u000e \u0010\u0015\u0017 \u0004\u0013\u0005 \u000f \u0012 \u0015 \u0001\u0016\b\b\u0006\b \u0019\u001a\u0015 \u0019 \u0014 \u0002\u0016\b\u000e\u0005\u000f\u0007 \u0019 \u0014 \u001a \u0014 \u001a \u0014 \u0012 \u0014 \u0012 \u0014 \u0014 \u0014 \u0006&$<3 ;\u0019 \u00159&,*\u0015( \u001b \u001794 \u00154 \u0015 . 3\u0018 *9\u0015$ , \u0007\u0004\u000e , 4 ( \u00189 \u001b \u0005<3,A,* \u0018,<*93& 4 /;B-B0 \u0004\u0013\u0005 \u000f \u0017 \u0015\u0012 \u0003\u0011\u0016\u0018\u001b \u0005\u000e \u0010\u0019\u0015 \u0002\u0018\u0005\u000e \u0010\u0017\u0015\u001a \u0012\u0012\u0010\u0015 \u0002\u0016\b\u000e\u0005\u000f\u0007 \u0001\u0016\b\b\u0006\b \u0012 \u001a\u0015 \u0014 \u0014 \u0012 \u0014 \u0012 \u0014 6\u00133I@ ! %3@ \u0006+(I@!A 4 \u001a H \u0005I@3AF\u0019F \u0005I@35!\u00190 \u00150+30 )FF5 DD!559!I@3AF\u0019F9! 9!I@35\u00199!ID \u0019 )!D \u0014\u0018J\u0010\u0015\u0002 \u0003DH* HCP'HP44*\u0001\u0010D\u0005\u000eDH*HCP'HP44*\u0001\u0010*\u0005\u000e9\u0010\u0004\u00067 44 \u0006&$<3 :\u0019 \u0013* ).(,@) *9 &* 4 ( \u00189 \u001b \u0005<3,A,* \u0018,<*93& 4\u001a . 3 \u0018 *9 /;B-B0 \u0019 \u0019 \u0013\u0011 \u0019 \u0011 \u0011\u0018\u0013\u0015 \u0011\u0019\u0013\u0016 \u0011\u0011\u0013 \u0011 \u0013 \u0001 \u0004\u0012\u0005 \u000f \u0002\u0014\b\u000e\u0005\u000f\u0007 \u0001\u0014\b\b\u0006\b \u0003\u0010\u0014\u0017\u001a \u0005\u000e \u0002\u0017\u0005\u000e\u001b 6\u00133I@ ! \u0005I@3AF\u0019F \u0005I@35!\u00190 \u00150+30 )FF5 DD!559!I@3AF\u0019F9! 9!I@35\u00199!IDAF\u0019F+AF+ AJ!M5.\u0019+0! D+0 !M95)5D \u00150!/5.3N/!0FJAF\u0019F+A",
+     "text": "41 (b) Examine the likely effects of the appreciation of the real, Brazil’s currency, on its Balance of Payments accounts. (10) 42 (Total for Question 9 = 18 marks) 43 10 3&4&4 &* 9% <3,A,* &$<3 - <$ 9  !&94 4  . 3 *9$ ,  , 4 ( 9  <3,A,* ,<*93& 4 /;B-B0\n&$<3 ; 9&,*(  94 4  . 3 *9$ ,  , 4 ( 9  <3,A,* ,<*93& 4 /;B-B0\n63I@ ! %3@ +(I@!A 4  H I@3AFF I@35!0 0+30 )FF5 DD!559!I@3AFF9! 9!I@359!ID  )!D J DH* HCP'HP44*DDH*HCP'HP44**97 44 &$<3 : * ).(,@) *9 &* 4 ( 9  <3,A,* ,<*93& 4 . 3  *9 /;B-B0\n63I@ ! I@3AFF I@35!0 0+30 )FF5 DD!559!I@3AFF9! 9!I@359!IDAFF+AF+ AJ!M5.+0! D+0 !M95)5D 0!/5.3N/!0FJAFF+A",
      "marks": 10
     }
    ],
@@ -458,11 +459,11 @@
   {
    "question_no": 56,
    "paper_section": "B",
-   "stem": "56 N36990A_paper_GCE_Economics_Pape25 25 16/11/2009 11:30:01 Figure 3: \u0007UK Public Sector Net Debt (the National Debt) as a percentage of GDP: 2002–2014 80 70 79% 60 % of GDP 50 40 FORECAST 30 20 13 /1 4 2 /1 11 0 20 /1 20 09 /0 8 6 20 07 /0 05 4 20 0",
+   "stem": "56 N36990A_paper_GCE_Economics_Pape25 25 16/11/2009 11:30:01 Figure 3: UK Public Sector Net Debt (the National Debt) as a percentage of GDP: 2002–2014 80 70 79% 60 % of GDP 50 40 FORECAST 30 20 13 /1 4 2 /1 11 0 20 /1 20 09 /0 8 6 20 07 /0 05 4 20 0",
    "parts": [
     {
      "letter": "",
-     "text": "56 N36990A_paper_GCE_Economics_Pape25 25 16/11/2009 11:30:01 Figure 3: \u0007UK Public Sector Net Debt (the National Debt) as a percentage of GDP: 2002–2014 80 70 79% 60 % of GDP 50 40 FORECAST 30 20 13 /1 4 2 /1 11 0 20 /1 20 09 /0 8 6 20 07 /0 05 4 20 0",
+     "text": "56 N36990A_paper_GCE_Economics_Pape25 25 16/11/2009 11:30:01 Figure 3: UK Public Sector Net Debt (the National Debt) as a percentage of GDP: 2002–2014 80 70 79% 60 % of GDP 50 40 FORECAST 30 20 13 /1 4 2 /1 11 0 20 /1 20 09 /0 8 6 20 07 /0 05 4 20 0",
      "marks": null
     }
    ],

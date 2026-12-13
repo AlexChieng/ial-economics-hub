@@ -41,7 +41,7 @@
    },
    "ref": "②",
    "body_en": "An externality is a cost or benefit imposed on a third party not involved in the transaction. NEGATIVE externalities (pollution, congestion): MSC > MPC, so the free market overproduces — the socially optimal output is where MSC = MSB, lower than the market output; the shaded welfare-loss triangle shows the excess cost. POSITIVE externalities (education, vaccinations): MSB > MPB, so the free market underproduces — a welfare gain is available by expanding output to where MSC = MSB.",
-   "body_zh": "外部性是施加给交易外第三方的成本或收益。负外部性（污染、拥堵）：MSC>MPC，市场过度生产——社会最优产量在 MSC=MSB 处，低于市场产量；阴影三角为福利损失。正外部性（教育、疫苗）：MSB>MPB，市场生产不足——把产量扩至 MSC=MSB 处可获得福利增益。",
+   "body_zh": "外部性是施加给交易外第三方的成本或收益。负外部性（污染、拥堵）：MSC>MPC，市场过度生产——社会最优产量在 MSC=MSB 处，低于市场产量。",
    "hook": "Negative externality = MSC ABOVE MPC → overproduction. Positive = MSB ABOVE MPB → underproduction."
   },
   {
@@ -51,7 +51,7 @@
    },
    "ref": "③",
    "body_en": "Public goods are NON-RIVAL (one person's use does not reduce availability for others) and NON-EXCLUDABLE (once provided, no one can be prevented from using them). Because no one can be excluded, no one will pay voluntarily — everyone free-rides, hoping others pay. Private firms cannot charge, so profit-driven markets underprovide or never provide them (street lighting, flood defences, national defence). Government must provide them, funded by taxation. Quasi-public goods (roads, parks) are partly rival or excludable.",
-   "body_zh": "公共品具有非竞争性（一人使用不减少他人可用量）与非排他性（一旦提供无法阻止任何人使用）。由于无法排他，没人愿意自愿付费——人人搭便车，指望别人买单。私企无法收费，逐利市场供给不足或完全不供给（路灯、防洪、国防）。必须由政府用税收提供。准公共品（道路、公园）部分具有竞争性或排他性。",
+   "body_zh": "公共品具有非竞争性（一人使用不减少他人可用量）与非排他性（一旦提供无法阻止任何人使用）。由于无法排他，没人愿意自愿付费——人人搭便车，指望别人买单。",
    "hook": "Public good = NON-RIVAL + NON-EXCLUDABLE → free rider → government provision."
   },
   {
@@ -61,7 +61,7 @@
    },
    "ref": "④⑤",
    "body_en": "Markets need perfect information to reach efficient outcomes. IMPERFECT INFORMATION means consumers and producers misjudge costs and benefits: merit goods (education, health checks) are under-consumed because people undervalue their private benefits; demerit goods (junk food, gambling) are over-consumed because harms are underestimated. Asymmetric information — where one side knows more than the other — creates MORAL HAZARD: an agent takes more risk because someone else bears the cost (e.g. insured drivers, banks bailed out by taxpayers). Speculation and bubbles: asset prices driven by expectations of future price rises detach from fundamentals, then collapse — a source of market instability.",
-   "body_zh": "市场需要完全信息才能达到有效结果。信息不完全使消费者与生产者误判成本收益：有益品（教育、体检）因私人收益被低估而消费不足；有害品（垃圾食品、赌博）因危害被低估而过度消费。信息不对称——一方比另一方知道更多——产生道德风险：由于别人承担成本，行为者冒更大风险（如投保司机、获纳税人救助的银行）。投机与泡沫：资产价格被对未来涨价的预期推离基本面，随后崩盘——市场不稳定的来源。",
+   "body_zh": "市场需要完全信息才能达到有效结果。信息不完全使消费者与生产者误判成本收益：有益品（教育、体检）因私人收益被低估而消费不足。",
    "hook": "Merit good: under-consumed (benefits under-estimated). Demerit: over-consumed. Moral hazard = risk-taking because SOMEONE ELSE pays."
   }
  ],
@@ -226,7 +226,7 @@
    },
    "answer": {
     "en": "National defence — non-rival and non-excludable; the others (toll road, park, satellite TV) are excludable or rival.",
-    "zh": "国防——非竞争且非排他；其余（收费公路、公园、卫星电视）具有排他性或竞争性。"
+    "zh": "答题思路：国防——非竞争且非排他。其余（收费公路、公园、卫星电视）具有排他性或竞争性。"
    }
   },
   {
@@ -238,7 +238,7 @@
    },
    "answer": {
     "en": "Draw demand=MPB=MSB and supply=MPC; MSC lies above MPC by the external cost per unit (diagram 2). Free-market output Q1 exceeds social optimum Q* because the firm ignores the cost imposed on others; the triangle between MSC and demand over Q*→Q1 is welfare loss (explanation 3).",
-    "zh": "画出需求=MPB=MSB 与供给=MPC；MSC 高于 MPC 一个单位外部成本（图 2 分）。市场产量 Q1 超过社会最优 Q*，因为厂商无视转嫁给他人成本；MSC 与需求曲线之间 Q*→Q1 的三角为福利损失（解释 3 分）。"
+    "zh": "答题思路：画出需求=MPB=MSB 与供给=MPC。MSC 高于 MPC 一个单位外部成本（图 2 分）。"
    }
   },
   {
@@ -250,7 +250,7 @@
    },
    "answer": {
     "en": "AO level-marked (IAL 20-mark essay): congestion = negative externality (MSC>MPC), overuse of roads; policies — congestion charge, fuel tax, public transport subsidy, cycle lanes; charging internalises the externality (price = marginal external cost), reduces peak demand; taxes hit lower-income drivers harder (regressive); subsidies shift demand to substitutes; effectiveness depends on PED (inelastic commuters pay and still drive), admin costs, pollution displacement; a congestion charge + reinvestment in public transport is the most effective long-run package.",
-    "zh": "按 IAL 20 分论文 AO 等级评分：拥堵=负外部性（MSC>MPC），道路过度使用；政策——拥堵费、燃油税、公交补贴、自行车道；收费使外部性内部化（价格=边际外部成本）、削减高峰需求；税收对低收入司机打击更大（累退性）；补贴使需求转向替代品；有效性取决于 PED（缺乏弹性的通勤者照付照开）、管理成本、污染转移；拥堵费+公交再投资是最有效的长期组合。"
+    "zh": "答题思路：按 IAL 20 分论文 AO 等级评分：拥堵=负外部性（MSC>MPC），道路过度使用。政策——拥堵费、燃油税、公交补贴、自行车道。"
    }
   }
  ],

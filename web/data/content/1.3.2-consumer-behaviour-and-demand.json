@@ -46,7 +46,7 @@
    },
    "ref": "①",
    "body_en": "Classical theory assumes economic agents weigh the net benefits of each choice and pick the option with the highest payoff: consumers maximise utility, producers maximise profit, workers weigh pay against conditions, governments maximise social welfare. In reality choices are bounded by imperfect information and behavioural biases — impulse buying, habit, herd behaviour — so the assumption is a simplification, not a description. Examiners reward you for challenging it.",
-   "body_zh": "古典理论假设经济主体权衡每个选择的净收益并选出收益最大者：消费者最大化效用、生产者最大化利润、劳动者在工资与条件间权衡、政府最大化社会福利。现实中选择受信息不完全与行为偏差约束——冲动消费、习惯、从众——因此该假设是简化而非事实描述。考试中主动质疑这个假设是拿高分的手法。",
+   "body_zh": "古典理论假设经济主体权衡每个选择的净收益并选出收益最大者：消费者最大化效用、生产者最大化利润、劳动者在工资与条件间权衡、政府最大化社会福利。现实中选择受信息不完全与行为偏差约束——冲动消费、习惯、从众——因此该假设是简化而非事实描述。",
    "hook": "RATIONAL = choose the option with the highest NET benefit; examiners love 'rationality is bounded' as an evaluation point."
   },
   {
@@ -56,7 +56,7 @@
    },
    "ref": "②",
    "body_en": "The law of demand: ceteris paribus, as price falls quantity demanded rises — the income effect (a lower price raises real purchasing power) and the substitution effect (the good becomes relatively cheaper than substitutes). A change in the good's own price causes a MOVEMENT ALONG the curve (a change in quantity demanded); any other influence (income, tastes, price of substitutes/complements, expectations, population) SHIFTS the whole curve (a change in demand). Shifts right = demand rises at every price; shifts left = demand falls.",
-   "body_zh": "需求定律：其他条件不变，价格下降需求量上升——收入效应（降价提高实际购买力）+ 替代效应（该商品相对替代品变便宜）。商品自身价格变化 → 沿曲线移动（需求量变）；其他因素（收入、偏好、替代/互补品价格、预期、人口）→ 整条曲线移动（需求变）。右移=每个价格下需求增加；左移=需求减少。",
+   "body_zh": "需求定律：其他条件不变，价格下降需求量上升——收入效应（降价提高实际购买力）+ 替代效应（该商品相对替代品变便宜）。商品自身价格变化 → 沿曲线移动（需求量变）。",
    "hook": "MOVE along = OWN price changed; SHIFT = anything else changed. 'Price does not shift the demand curve.'"
   },
   {
@@ -66,7 +66,7 @@
    },
    "ref": "③",
    "body_en": "PED = %Δ quantity demanded ÷ %Δ price (always negative — quote the absolute value). |PED| > 1 elastic (luxuries, many substitutes, large budget share, long time period); |PED| < 1 inelastic (necessities, addictive goods, few substitutes). Elasticity drives revenue: for inelastic goods a price rise raises total revenue; for elastic goods a price cut raises it. YED = %Δ demand ÷ %Δ income: positive for normal goods (>1 luxury, 0–1 necessity), negative for inferior goods. XED = %Δ demand for good A ÷ %Δ price of good B: positive for substitutes, negative for complements, ~0 for unrelated goods. Governments use PED to predict indirect tax revenue and firms use it for pricing strategy.",
-   "body_zh": "PED = 需求量变化% ÷ 价格变化%（恒为负，答题引用绝对值）。|PED|>1 富有弹性（奢侈品、替代品多、占预算比重大、时间长）；|PED|<1 缺乏弹性（必需品、成瘾品、替代品少）。弹性决定收入：缺乏弹性的商品涨价增收；富有弹性的商品降价增收。YED = 需求量变化% ÷ 收入变化%：正为正常品（>1 奢侈品，0–1 必需品），负为低档品。XED = A 商品需求量变化% ÷ B 商品价格变化%：正为替代品，负为互补品，约 0 为无关品。政府用 PED 预测间接税收入，企业用于定价。",
+   "body_zh": "PED = 需求量变化% ÷ 价格变化%（恒为负，答题引用绝对值）。|PED|>1 富有弹性（奢侈品、替代品多、占预算比重大、时间长）。",
    "hook": "PED: Elastic = price cut RAISES revenue (think airline sales). Inelastic = price rise raises revenue (think cigarettes)."
   }
  ],
@@ -256,7 +256,7 @@
    },
    "answer": {
     "en": "D — bus travel is an inferior good: negative YED means demand falls as income rises.",
-    "zh": "D——公交出行是低档品：YED 为负表示收入上升需求下降。"
+    "zh": "答题思路：D——公交出行是低档品：YED 为负表示收入上升需求下降"
    }
   },
   {
@@ -268,7 +268,7 @@
    },
    "answer": {
     "en": "PED = %ΔQD ÷ %ΔP = −18% ÷ +12% = −1.5, so |PED| = 1.5 → price elastic (formula 1, calculation 2, interpretation 1).",
-    "zh": "PED = %ΔQD ÷ %ΔP = −18% ÷ +12% = −1.5，|PED|=1.5 → 富有价格弹性（公式 1 分、计算 2 分、解读 1 分）。"
+    "zh": "答题思路：PED = %ΔQD ÷ %ΔP = −18% ÷ +12% = −1.5，|PED|=1.5 → 富有价格弹性（公式 1 分、计算 2 分、解读 1 分）"
    }
   },
   {
@@ -280,7 +280,7 @@
    },
    "answer": {
     "en": "Lower PED makes demand less responsive to price: ① the firm can raise price without losing many sales, raising total revenue (analysis via revenue rule); ② price competition from rivals hurts less, strengthening market power; ③ demand becomes more stable, easing planning and capacity decisions.",
-    "zh": "PED 降低使需求对价格更不敏感：① 涨价不会失去大量销量，总收入上升（用收入规则分析）；② 对手的价格竞争伤害变小，增强市场势力；③ 需求更稳定，便于产能与规划决策。"
+    "zh": "答题思路：PED 降低使需求对价格更不敏感：① 涨价不会失去大量销量，总收入上升（用收入规则分析）。② 对手的价格竞争伤害变小，增强市场势力。"
    }
   }
  ],

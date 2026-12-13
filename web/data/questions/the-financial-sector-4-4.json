@@ -111,17 +111,18 @@
   {
    "question_no": 9,
    "paper_section": "B",
-   "stem": "9",
+   "stem": "",
    "parts": [
     {
      "letter": "",
-     "text": "9",
+     "text": "",
      "marks": null
     }
    ],
    "marks_total": null,
    "years": [],
-   "year_label": null
+   "year_label": null,
+   "diagram": true
   },
   {
    "question_no": 10,
@@ -160,11 +161,11 @@
   {
    "question_no": 17,
    "paper_section": "B",
-   "stem": "17 Extract 1: Globalisation in retreat? Between 2000 and 2008 the value of world trade in goods and services rose by 12% a year. Free trade has made the biggest contribution to more than 60 years of global prosperity. However, a golden age of global ",
+   "stem": "17 Extract 1: Globalisation in retreat? Between 2000 and 2008 the value of world trade in goods and services rose by 12% a year. Free trade has made the biggest contribution to more than 60 years of global prosperity. However, a golden age of global",
    "parts": [
     {
      "letter": "",
-     "text": "17 Extract 1: Globalisation in retreat? Between 2000 and 2008 the value of world trade in goods and services rose by 12% a year. Free trade has made the biggest contribution to more than 60 years of global prosperity. However, a golden age of global ",
+     "text": "17 Extract 1: Globalisation in retreat? Between 2000 and 2008 the value of world trade in goods and services rose by 12% a year. Free trade has made the biggest contribution to more than 60 years of global prosperity. However, a golden age of global",
      "marks": null
     }
    ],

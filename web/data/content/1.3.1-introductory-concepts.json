@@ -61,7 +61,7 @@
    },
    "ref": "③",
    "body_en": "Wants are unlimited but resources are finite, so consumers, producers and governments must all make choices. The cost of any choice is the value of the NEXT best alternative forgone — its opportunity cost. It is not the money price; it is what you gave up. Consumers: a phone instead of a holiday. Producers: wheat instead of rice. Government: defence instead of hospitals.",
-   "body_zh": "欲望无限而资源有限，消费者、生产者与政府都必须做选择。任何选择的代价是所放弃的次优选择的价值——机会成本。它不是花的钱，而是放弃的东西。消费者：买手机=放弃旅行；生产者：种小麦=放弃种水稻；政府：国防=放弃医院。",
+   "body_zh": "欲望无限而资源有限，消费者、生产者与政府都必须做选择。任何选择的代价是所放弃的次优选择的价值——机会成本。",
    "hook": "Opportunity cost = NEXT best alternative forgone (not ALL alternatives, not the money price)."
   },
   {
@@ -71,7 +71,7 @@
    },
    "ref": "④",
    "body_en": "The PPF shows the maximum combinations of two goods producible with current resources and technology. ON the curve = full employment and productive efficiency; INSIDE = unemployed resources (recession); OUTSIDE = currently unattainable. Moving ALONG the curve shows opportunity cost. The curve SHIFTING OUT = economic growth (more/better resources, technology, training, migration); SHIFTING IN = a fall in productive potential (disasters, war, capital destruction).",
-   "body_zh": "PPF 表示现有资源与技术下两种产品的最大组合。曲线上=充分就业与生产效率；曲线内=资源闲置（衰退）；曲线外=目前不可得。沿曲线移动=机会成本。曲线外移=经济增长（资源更多更好、技术、培训、移民）；内移=生产潜力下降（灾害、战争、资本破坏）。",
+   "body_zh": "PPF 表示现有资源与技术下两种产品的最大组合。曲线上=充分就业与生产效率。",
    "hook": "The 5 PPF jobs: Max potential, Opportunity cost, Out-of-work resources, Growth shifts, Possible vs unobtainable. (Inward shift = lost POTENTIAL, not 'negative growth'.) (Inward shift = lost POTENTIAL, not 'negative growth'.)"
   },
   {
@@ -219,7 +219,7 @@
    },
    "answer": {
     "en": "'The government should reduce income tax' — 'should' signals a value judgement; the others are testable positive statements.",
-    "zh": "「政府应当减税」——「应当」表示价值判断；其余为可检验的实证陈述。"
+    "zh": "答题思路：「政府应当减税」——「应当」表示价值判断。其余为可检验的实证陈述。"
    }
   },
   {
@@ -231,7 +231,7 @@
    },
    "answer": {
     "en": "Draw and label the PPF (1); an OUTWARD shift shows more of both goods producible (1); causes: more resources, better quality (education/training), technology (any two, 2); hence maximum potential output rises (1).",
-    "zh": "画出并标注 PPF（1）；曲线外移表示两种产品最大产出增加（1）；原因：资源增加、质量提升（教育培训）、技术进步（任二，2）；因此最大产出潜力上升（1）。"
+    "zh": "答题思路：画出并标注 PPF（1）。曲线外移表示两种产品最大产出增加（1）。"
    }
   },
   {
@@ -243,7 +243,7 @@
    },
    "answer": {
     "en": "AO level-marked (IAL 20-mark essay): PPF definition; X human capital↑, Y capital destroyed; X outward-shift chain (productivity → potential output); Y inward-shift chain (resources destroyed → forced trade-offs); which change is more durable/larger; X long-run gain vs Y long-run loss.",
-    "zh": "按 IAL 20 分论文 AO 等级评分：PPF 定义；X 人力资本↑，Y 资本被毁；X 外移链条（生产率→产出潜能），Y 内移链条（资源破坏→被迫取舍）；谁的变化更持久/更大；X 长期受益 vs Y 长期受损。"
+    "zh": "答题思路：按 IAL 20 分论文 AO 等级评分：PPF 定义。X 人力资本↑，Y 资本被毁。"
    }
   }
  ],

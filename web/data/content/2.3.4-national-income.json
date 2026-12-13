@@ -41,7 +41,7 @@
    },
    "ref": "①②",
    "body_en": "Households supply factors to firms and receive income; they spend it on goods and services, returning money to firms — a circular flow where national income = national output = national expenditure. The flow is changed by INJECTIONS (investment I, government spending G, exports X — spending from outside the basic flow) and WITHDRAWALS (savings S, taxes T, imports M — money leaving the flow). The economy is in equilibrium when injections equal withdrawals (I + G + X = S + T + M); if injections exceed withdrawals, income and output expand — and vice versa.",
-   "body_zh": "家庭向企业提供要素并获得收入；再把收入用于购买商品与服务，货币流回企业——构成收入循环流，其中国民收入=国民产出=国民支出。流量因注入（投资 I、政府支出 G、出口 X——来自基本流量之外的支出）与漏出（储蓄 S、税收 T、进口 M——离开流量的货币）而改变。注入等于漏出（I+G+X = S+T+M）时经济均衡；注入大于漏出则收入与产出扩张，反之收缩。",
+   "body_zh": "家庭向企业提供要素并获得收入。再把收入用于购买商品与服务，货币流回企业——构成收入循环流，其中国民收入=国民产出=国民支出。",
    "hook": "Equilibrium: INJECTIONS = WITHDRAWALS (I+G+X = S+T+M). Inject > withdraw → income grows."
   },
   {
@@ -51,7 +51,7 @@
    },
    "ref": "④",
    "body_en": "An initial change in spending (say, new government investment) becomes someone's income; that person spends a fraction (the MPC) which becomes the next person's income, and so on. The final change in national income = the initial injection × the MULTIPLIER = 1 ÷ (1 − MPC). If MPC = 0.8, the multiplier is 5: a £1bn injection raises GDP by £5bn. A higher MPC (lower MPS, tax and import leakages) means a larger multiplier. In reverse, cuts in spending contract income by a multiple — recessions spread through the same mechanism.",
-   "body_zh": "一笔初始支出（如新的政府投资）成为某人的收入；此人按 MPC 花掉一部分，成为下一人的收入，如此循环。国民收入的最终变化 = 初始注入 × 乘数 = 1÷(1−MPC)。MPC=0.8 时乘数为 5：10 亿英镑注入使 GDP 增加 50 亿。MPC 越高（MPS、税收、进口漏出越低）乘数越大。反向亦然：支出削减使收入成倍收缩——衰退正是通过同一机制扩散。",
+   "body_zh": "一笔初始支出（如新的政府投资）成为某人的收入。此人按 MPC 花掉一部分，成为下一人的收入，如此循环。",
    "hook": "Multiplier = 1 ÷ (1 − MPC). MPC 0.8 → multiplier 5. Leakages (savings, tax, imports) shrink it."
   }
  ],
@@ -196,7 +196,7 @@
    },
    "answer": {
     "en": "Taxes and imports are WITHDRAWALS: each round of spending leaks more out of the circular flow, so less is re-spent domestically; the effective MPC on domestic output falls, reducing 1/(1−MPC) (2 developed reasons ×2 + 1 structure).",
-    "zh": "税收与进口是漏出：每一轮支出从循环流漏出更多，国内再支出减少；对国内产出的有效 MPC 下降，使 1/(1−MPC) 变小（两个展开原因各 2 分）。"
+    "zh": "答题思路：税收与进口是漏出：每一轮支出从循环流漏出更多，国内再支出减少。对国内产出的有效 MPC 下降，使 1/(1−MPC) 变小（两个展开原因各 2 分）。"
    }
   },
   {
@@ -208,7 +208,7 @@
    },
    "answer": {
     "en": "AO level-marked (IAL 20-mark essay): investment is an injection; multiplier process; infrastructure context — jobs, supply chains; initial injection raises income; workers spend (MPC), successive rounds amplify; ΔY = ΔJ × 1/(1−MPC); size depends on leakages (savings, taxes, imports), spare capacity (if near full employment → crowding out and inflation instead of output), and confidence; national income rises by a multiple in a recession with spare capacity; less, or purely prices, at full employment.",
-    "zh": "按 IAL 20 分论文 AO 等级评分：投资是注入；乘数过程；基建情境——就业、供应链；初始注入提高收入；工人按 MPC 消费，逐轮放大；ΔY = ΔJ × 1/(1−MPC)；规模取决于漏出（储蓄、税收、进口）、闲置产能（若接近充分就业则挤出与通胀而非产出）与信心；有闲置产能的衰退中国民收入成倍增长；充分就业时增长有限甚至只有物价。"
+    "zh": "答题思路：按 IAL 20 分论文 AO 等级评分：投资是注入。乘数过程。"
    }
   }
  ],

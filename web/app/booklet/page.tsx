@@ -1,7 +1,5 @@
-import { loadUnits } from "@/lib/loadData";
-import BookletClient from "@/components/BookletClient";
+import { redirect } from "next/navigation";
 
-export default function BookletPage() {
-  const units = loadUnits();
-  return <BookletClient units={units} />;
+export default function BookletAlias() {
+  redirect("/");
 }

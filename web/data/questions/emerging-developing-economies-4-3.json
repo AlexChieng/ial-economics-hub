@@ -322,17 +322,18 @@
   {
    "question_no": 17,
    "paper_section": "B",
-   "stem": "17",
+   "stem": "",
    "parts": [
     {
      "letter": "",
-     "text": "17",
+     "text": "",
      "marks": null
     }
    ],
    "marks_total": null,
    "years": [],
-   "year_label": null
+   "year_label": null,
+   "diagram": true
   },
   {
    "question_no": 18,
@@ -399,17 +400,18 @@
   {
    "question_no": 29,
    "paper_section": "B",
-   "stem": "29",
+   "stem": "",
    "parts": [
     {
      "letter": "",
-     "text": "29",
+     "text": "",
      "marks": null
     }
    ],
    "marks_total": null,
    "years": [],
-   "year_label": null
+   "year_label": null,
+   "diagram": true
   },
   {
    "question_no": 41,
@@ -498,7 +500,7 @@
   {
    "question_no": 55,
    "paper_section": "B",
-   "stem": "55 Figure 4 Exchange rate: US dollars per 1 Ghana cedi, July 2007 to September 2014 1.25 1.05 0.85 US$ 0.65 0.45 0.25 2008 2009 2010 2011 2013 2012 2014 Figure 5 Central Government expenditure, 2009-2014 (% of GDP) 2009 2010 2011 2012 2013 2014 24.8 ",
+   "stem": "55 Figure 4 Exchange rate: US dollars per 1 Ghana cedi, July 2007 to September 2014 1.25 1.05 0.85 US$ 0.65 0.45 0.25 2008 2009 2010 2011 2013 2012 2014 Figure 5 Central Government expenditure, 2009-2014 (% of GDP) 2009 2010 2011 2012 2013 2014 24.8",
    "parts": [
     {
      "letter": "(a)",

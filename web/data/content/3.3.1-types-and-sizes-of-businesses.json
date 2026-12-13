@@ -36,7 +36,7 @@
    },
    "ref": "①",
    "body_en": "A SOLE TRADER owns and runs the business alone: easy to set up, full control, keep all profits — but unlimited liability and limited finance. PARTNERSHIPS share ownership and skills but partners have unlimited liability (unless LLP). PRIVATE LIMITED COMPANIES (Ltd) have limited liability — shareholders lose only their investment — and can raise finance by selling shares privately, but shares cannot be sold to the public. PUBLIC LIMITED COMPANIES (PLC) sell shares on the stock exchange: access to vast capital, but face regulation, disclosure, and the DIVORCE OF OWNERSHIP FROM CONTROL (managers may not maximise owners' interests — the principal-agent problem). Co-operatives are owned by workers or consumers.",
-   "body_zh": "个体经营者独自拥有并经营：设立简单、完全控制、独享利润——但无限责任、融资有限。合伙企业共享所有权与技能，但合伙人承担无限责任（LLP 除外）。私人有限公司（Ltd）承担有限责任——股东最多损失出资——并可私下售股融资，但股份不能向公众发售。公众有限公司（PLC）在证交所售股：可获得巨额资本，但面临监管、信息披露，以及所有权与控制权分离（经理人未必最大化股东利益——委托-代理问题）。合作社由工人或消费者共同拥有。",
+   "body_zh": "个体经营者独自拥有并经营：设立简单、完全控制、独享利润——但无限责任、融资有限。合伙企业共享所有权与技能，但合伙人承担无限责任（LLP 除外）。",
    "hook": "Limited liability = shareholders lose only their stake. PLC = stock market capital + divorce of ownership and control."
   },
   {
@@ -46,7 +46,7 @@
    },
    "ref": "③",
    "body_en": "MOTIVES for growth: higher profits, economies of scale, market power, diversification (spreading risk), managerial empire-building. ORGANIC (internal) growth expands capacity — slower but controllable and financeable from retained profits. EXTERNAL growth happens through MERGERS and takeovers: HORIZONTAL (same industry, same stage — e.g. two banks: gains market share, may reduce competition), VERTICAL (different stages of production — backward to suppliers or forward to distribution: secures supply, cuts costs), CONGLOMERATE (unrelated industries: diversifies risk). Growth can bring diseconomies of scale, culture clashes, and regulatory scrutiny.",
-   "body_zh": "成长动机：更高利润、规模经济、市场势力、多元化（分散风险）、管理者扩张帝国。内生（内部）成长扩张产能——较慢但可控、可用留存利润融资。外部成长通过并购实现：横向（同行业同阶段——如两家银行：获取市场份额、可能削弱竞争）、纵向（不同生产阶段——向后整合供应商或向前整合分销：保障供给、降低成本）、混合（无关行业：分散风险）。成长也可能带来规模不经济、文化冲突与监管审查。",
+   "body_zh": "成长动机：更高利润、规模经济、市场势力、多元化（分散风险）、管理者扩张帝国。内生（内部）成长扩张产能——较慢但可控、可用留存利润融资。",
    "hook": "HORIZONTAL = same stage (market share). VERTICAL = supply chain. CONGLOMERATE = diversification."
   }
  ],
@@ -201,7 +201,7 @@
    },
    "answer": {
     "en": "Vertical integration (backward) — merging with a supplier at an earlier stage of production.",
-    "zh": "纵向整合（向后）——与上游供应商合并。"
+    "zh": "答题思路：纵向整合（向后）——与上游供应商合并"
    }
   },
   {
@@ -213,7 +213,7 @@
    },
    "answer": {
     "en": "① Limited liability: shareholders risk only their investment, encouraging capital raising; ② Access to finance: shares sold on the stock exchange raise far larger funds for expansion (two developed points ×2 + 1 structure).",
-    "zh": "① 有限责任：股东只冒出资风险，鼓励筹资；② 融资渠道：证交所售股可筹集远大于个体经营的扩张资金（两个展开要点各 2 分）。"
+    "zh": "答题思路：① 有限责任：股东只冒出资风险，鼓励筹资。② 融资渠道：证交所售股可筹集远大于个体经营的扩张资金（两个展开要点各 2 分）。"
    }
   },
   {
@@ -225,7 +225,7 @@
    },
    "answer": {
     "en": "AO level-marked (IAL 20-mark essay; KAA 12 + Evaluation 8): horizontal merger = same market, same stage; supermarkets context; economies of scale → lower costs and possibly lower prices; but market concentration rises → less competition, potential price rises, less choice and lower quality/service; outcome depends on remaining competition, entry barriers, and whether the competition authority blocks/imposes remedies; consumers may gain from efficiency or lose from market power — the CMA's assessment is decisive.",
-    "zh": "按 IAL 20 分论文 AO 等级评分（KAA 12 + Evaluation 8）：横向合并 = 同一市场同一阶段；超市情境；规模经济 → 成本下降、价格可能下降；但市场集中度上升 → 竞争减少、潜在涨价、选择与质量/服务下降；结果取决于剩余竞争、进入壁垒、以及竞争监管机构是否阻止或附加补救措施；消费者可能因效率受益或因市场势力受损——CMA 的评估是关键。"
+    "zh": "答题思路：按 IAL 20 分论文 AO 等级评分（KAA 12 + Evaluation 8）：横向合并 = 同一市场同一阶段。超市情境。"
    }
   }
  ],

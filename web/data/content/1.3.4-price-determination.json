@@ -41,7 +41,7 @@
    },
    "ref": "①",
    "body_en": "Equilibrium is where quantity demanded equals quantity supplied — the market clears, leaving no excess demand or supply. At a price above equilibrium, quantity supplied exceeds quantity demanded → excess supply puts downward pressure on price. Below equilibrium, excess demand pushes price up. Free markets move towards equilibrium automatically through price adjustments; shifts in demand or supply move the equilibrium to a new price and quantity.",
-   "body_zh": "均衡点是需求量等于供给量之处——市场出清，无超额需求或供给。价格高于均衡 → 超额供给，价格承压下行；低于均衡 → 超额需求，价格上行。自由市场通过价格调整自动趋向均衡；需求或供给移动则均衡移至新的价格与数量。",
+   "body_zh": "均衡点是需求量等于供给量之处——市场出清，无超额需求或供给。价格高于均衡 → 超额供给，价格承压下行。",
    "hook": "Above equilibrium: EXCESS SUPPLY → price falls. Below: EXCESS DEMAND → price rises."
   },
   {
@@ -51,7 +51,7 @@
    },
    "ref": "②",
    "body_en": "Consumer surplus = the difference between what consumers are willing to pay and what they actually pay (area between the demand curve and the price line). Producer surplus = the difference between the price firms receive and the minimum they would accept (area between the price line and the supply curve). At the free-market equilibrium, total welfare (CS + PS) is maximised — allocative efficiency. Price changes transfer surplus: a price fall raises consumer surplus; taxes reduce total surplus and create deadweight loss.",
-   "body_zh": "消费者剩余 = 消费者愿意支付的最高价与实际支付价之差（需求曲线与价格线之间的面积）。生产者剩余 = 厂商实际收到的价格与最低接受价之差（价格线与供给曲线之间的面积）。自由市场均衡处总福利（CS+PS）最大——配置效率。价格变化转移剩余：降价增加消费者剩余；税收减少总剩余并产生无谓损失。",
+   "body_zh": "消费者剩余 = 消费者愿意支付的最高价与实际支付价之差（需求曲线与价格线之间的面积）。生产者剩余 = 厂商实际收到的价格与最低接受价之差（价格线与供给曲线之间的面积）。",
    "hook": "CS = BELOW demand, ABOVE price. PS = ABOVE supply, BELOW price. Tax = deadweight loss."
   },
   {
@@ -61,7 +61,7 @@
    },
    "ref": "③",
    "body_en": "Prices perform three functions in a market economy. SIGNALLING: price changes convey information — rising demand pushes prices up, telling firms to produce more and consumers to buy less. INCENTIVE: high prices reward producers to expand; low prices discourage production. RATIONING: scarce goods go to those willing and able to pay — when supply is limited, price rises until demand matches supply. Adam Smith called this the 'invisible hand'.",
-   "body_zh": "价格在市场经济的三大功能。信号：价格变化传递信息——需求上升推高价格，告诉厂商多产、消费者少买。激励：高价奖励生产者扩张，低价抑制生产。配给：稀缺品流向愿意且有能力支付者——供给有限时价格上升直至供需匹配。亚当·斯密称之为「看不见的手」。",
+   "body_zh": "价格在市场经济的三大功能。信号：价格变化传递信息——需求上升推高价格，告诉厂商多产、消费者少买。",
    "hook": "Price mechanism = SIGNAL (information) + INCENTIVE (rewards) + RATIONING (allocation)."
   },
   {
@@ -71,7 +71,7 @@
    },
    "ref": "④",
    "body_en": "An indirect tax (e.g. VAT, excise duty) shifts supply left by the tax per unit; the new equilibrium price is higher and quantity lower. The INCIDENCE depends on relative elasticities: if demand is inelastic (cigarettes), consumers bear most of the tax; if demand is elastic, producers absorb more. A subsidy shifts supply right, lowering price and raising quantity; its benefit likewise splits according to elasticity. Taxes on goods with inelastic demand also raise more revenue.",
-   "body_zh": "间接税（增值税、消费税）使供给左移税额单位；新均衡价格更高、数量更低。税收归宿取决于相对弹性：需求缺乏弹性（香烟）→ 消费者承担大头；需求富有弹性 → 生产者吸收更多。补贴使供给右移、价格下降、数量上升；利益同样按弹性分配。对缺乏弹性商品征税还能带来更多财政收入。",
+   "body_zh": "间接税（增值税、消费税）使供给左移税额单位。新均衡价格更高、数量更低。",
    "hook": "INELASTIC side bears the burden: tax inelastic demand = consumers pay; elastic = firms pay."
   }
  ],
@@ -210,7 +210,7 @@
    },
    "answer": {
     "en": "Price rises, quantity falls — supply shifts left by the tax; the new equilibrium is at a higher price and lower output.",
-    "zh": "价格上升、数量下降——供给左移税额；新均衡价格更高、产出更低。"
+    "zh": "答题思路：价格上升、数量下降——供给左移税额。新均衡价格更高、产出更低。"
    }
   },
   {
@@ -234,7 +234,7 @@
    },
    "answer": {
     "en": "AO level-marked (IAL 20-mark essay): subsidy shifts supply right; EV market features (PES growing as capacity expands, PED increasingly elastic); price falls, quantity rises, consumer+producer surplus rise, government cost; evaluation (2): magnitude depends on elasticity — if demand elastic, quantity response large; spillovers — positive externalities justify the cost; net welfare gain if externality benefit exceeds the subsidy cost and deadweight effects.",
-    "zh": "按 IAL 20 分论文 AO 等级评分：补贴使供给右移；电动车市场特征（产能扩张中 PES 上升、PED 渐富弹性）；价格降、数量升、消费者与生产者剩余增加、政府成本；幅度取决于弹性——需求富有弹性则数量反应大；正外部性使补贴有据；若外部收益大于补贴成本与无谓损失则净福利为正。"
+    "zh": "答题思路：按 IAL 20 分论文 AO 等级评分：补贴使供给右移。电动车市场特征（产能扩张中 PES 上升、PED 渐富弹性）。"
    }
   }
  ],

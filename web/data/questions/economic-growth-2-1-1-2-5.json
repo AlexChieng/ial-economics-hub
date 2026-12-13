@@ -7,7 +7,7 @@
   {
    "question_no": 1,
    "paper_section": "A",
-   "stem": "1 GDP at Purchasing Power Parities, Germany and France (nominal, trillions of US dollars) 2010–2017. 4.50 4.00 3.50 3.00 US$ trillions 3.76 3.41 3.75 3.54 3.38 2.86 2.68 2.64 3.90 2.81 3.50 3.69 2.85 2.50 2.43 2.47 2.58 2015 2016 2017 2.00 1.50 1.00 ",
+   "stem": "1 GDP at Purchasing Power Parities, Germany and France (nominal, trillions of US dollars) 2010–2017. 4.50 4.00 3.50 3.00 US$ trillions 3.76 3.41 3.75 3.54 3.38 2.86 2.68 2.64 3.90 2.81 3.50 3.69 2.85 2.50 2.43 2.47 2.58 2015 2016 2017 2.00 1.50 1.00",
    "parts": [
     {
      "letter": "(a)",
@@ -61,7 +61,7 @@
   {
    "question_no": 3,
    "paper_section": "A",
-   "stem": "3 (b) Explain the term ‘real gross domestic product’. (2) (c) With reference to the chart on page 2, which one of the following is correct over the period shown? (1) A GDP per capita was highest in 2014 B Inflation rose in 2015 C The UK economy grew ",
+   "stem": "3 (b) Explain the term ‘real gross domestic product’. (2) (c) With reference to the chart on page 2, which one of the following is correct over the period shown? (1) A GDP per capita was highest in 2014 B Inflation rose in 2015 C The UK economy grew",
    "parts": [
     {
      "letter": "(b)",
@@ -541,11 +541,11 @@
   {
    "question_no": 19,
    "paper_section": "B",
-   "stem": "19 Inflation and the Standard of Living Figure 1 UK rate of inflation (annual percentage change as measured by the CPI) 6 5 4 % 3 2 1 0 2008 2009 2010 2011 Extract 1 The UK rate of inflation falls A supermarket price war, cheaper air fares and lower ",
+   "stem": "19 Inflation and the Standard of Living Figure 1 UK rate of inflation (annual percentage change as measured by the CPI) 6 5 4 % 3 2 1 0 2008 2009 2010 2011 Extract 1 The UK rate of inflation falls A supermarket price war, cheaper air fares and lower",
    "parts": [
     {
      "letter": "",
-     "text": "19 Inflation and the Standard of Living Figure 1 UK rate of inflation (annual percentage change as measured by the CPI) 6 5 4 % 3 2 1 0 2008 2009 2010 2011 Extract 1 The UK rate of inflation falls A supermarket price war, cheaper air fares and lower ",
+     "text": "19 Inflation and the Standard of Living Figure 1 UK rate of inflation (annual percentage change as measured by the CPI) 6 5 4 % 3 2 1 0 2008 2009 2010 2011 Extract 1 The UK rate of inflation falls A supermarket price war, cheaper air fares and lower",
      "marks": null
     }
    ],
@@ -630,11 +630,11 @@
   {
    "question_no": 23,
    "paper_section": "B",
-   "stem": "23",
+   "stem": "",
    "parts": [
     {
      "letter": "",
-     "text": "23",
+     "text": "",
      "marks": null
     }
    ],
@@ -645,7 +645,8 @@
     2009,
     2010
    ],
-   "year_label": "2007–2010"
+   "year_label": "2007–2010",
+   "diagram": true
   },
   {
    "question_no": 24,
@@ -722,17 +723,18 @@
   {
    "question_no": 29,
    "paper_section": "B",
-   "stem": "29",
+   "stem": "",
    "parts": [
     {
      "letter": "",
-     "text": "29",
+     "text": "",
      "marks": null
     }
    ],
    "marks_total": null,
    "years": [],
-   "year_label": null
+   "year_label": null,
+   "diagram": true
   },
   {
    "question_no": 30,
@@ -769,41 +771,43 @@
   {
    "question_no": 37,
    "paper_section": "B",
-   "stem": "37",
+   "stem": "",
    "parts": [
     {
      "letter": "",
-     "text": "37",
+     "text": "",
      "marks": null
     }
    ],
    "marks_total": null,
    "years": [],
-   "year_label": null
+   "year_label": null,
+   "diagram": true
   },
   {
    "question_no": 42,
    "paper_section": "B",
-   "stem": "42",
+   "stem": "",
    "parts": [
     {
      "letter": "",
-     "text": "42",
+     "text": "",
      "marks": null
     }
    ],
    "marks_total": null,
    "years": [],
-   "year_label": null
+   "year_label": null,
+   "diagram": true
   },
   {
    "question_no": 43,
    "paper_section": "B",
-   "stem": "43 Extract A The UK economy – a strange recovery At the Autumn Statement in November 2015, the Chancellor of the Exchequer had good reason to cheer his economic record. The UK economy appeared to have returned towards its long-term trend in the rate ",
+   "stem": "43 Extract A The UK economy – a strange recovery At the Autumn Statement in November 2015, the Chancellor of the Exchequer had good reason to cheer his economic record. The UK economy appeared to have returned towards its long-term trend in the rate",
    "parts": [
     {
      "letter": "",
-     "text": "43 Extract A The UK economy – a strange recovery At the Autumn Statement in November 2015, the Chancellor of the Exchequer had good reason to cheer his economic record. The UK economy appeared to have returned towards its long-term trend in the rate ",
+     "text": "43 Extract A The UK economy – a strange recovery At the Autumn Statement in November 2015, the Chancellor of the Exchequer had good reason to cheer his economic record. The UK economy appeared to have returned towards its long-term trend in the rate",
      "marks": null
     }
    ],
@@ -944,11 +948,11 @@
   {
    "question_no": 87,
    "paper_section": "B",
-   "stem": "87 Extract 1 Recession to cause permanent damage The effects of the 2008-09 financial crisis and recession (at least two consecutive quarters of negative growth) has similarities to the recessions of the 1920s, 1980s and 1990s: global output is on a ",
+   "stem": "87 Extract 1 Recession to cause permanent damage The effects of the 2008-09 financial crisis and recession (at least two consecutive quarters of negative growth) has similarities to the recessions of the 1920s, 1980s and 1990s: global output is on a",
    "parts": [
     {
      "letter": "",
-     "text": "87 Extract 1 Recession to cause permanent damage The effects of the 2008-09 financial crisis and recession (at least two consecutive quarters of negative growth) has similarities to the recessions of the 1920s, 1980s and 1990s: global output is on a ",
+     "text": "87 Extract 1 Recession to cause permanent damage The effects of the 2008-09 financial crisis and recession (at least two consecutive quarters of negative growth) has similarities to the recessions of the 1920s, 1980s and 1990s: global output is on a",
      "marks": null
     }
    ],

@@ -7,7 +7,7 @@
   {
    "question_no": 1,
    "paper_section": "A",
-   "stem": "1 Number of unemployed persons, UK, as measured by the claimant count, thousands 960 943 940 920 924 900 Thousands 894 880 910 866 860 840 820 891 900 836 823 850 833 812 800 0 Oct Nov Dec Jan Feb Mar Apr May Jun Jul Aug Sep 2017 2017 2017 2018 2018 ",
+   "stem": "1 Number of unemployed persons, UK, as measured by the claimant count, thousands 960 943 940 920 924 900 Thousands 894 880 910 866 860 840 820 891 900 836 823 850 833 812 800 0 Oct Nov Dec Jan Feb Mar Apr May Jun Jul Aug Sep 2017 2017 2017 2018 2018",
    "parts": [
     {
      "letter": "(a)",
@@ -467,7 +467,7 @@
   {
    "question_no": 30,
    "paper_section": "B",
-   "stem": "30 (b) Explain two possible problems for the UK economy of 35% of the unemployed being “out of work for more than 12 months” (Extract 2, lines 5 – 6). (8) (Total for Question 9 = 12 marks) 31 -0 \u0011 \u0016( *\u0019,) \u0016* \u0014* ).(,C) *< \u0005B<5\u0016\u0019< - \u0014 $,?6 $,( 64 5 \u0016( ",
+   "stem": "30 (b) Explain two possible problems for the UK economy of 35% of the unemployed being “out of work for more than 12 months” (Extract 2, lines 5 – 6). (8) (Total for Question 9 = 12 marks) 31 -0  ( *,) * * ).(,C) *< B<5< -  $,?6 $,( 64 5 (",
    "parts": [
     {
      "letter": "(b)",
@@ -517,17 +517,18 @@
   {
    "question_no": 44,
    "paper_section": "B",
-   "stem": "44",
+   "stem": "",
    "parts": [
     {
      "letter": "",
-     "text": "44",
+     "text": "",
      "marks": null
     }
    ],
    "marks_total": null,
    "years": [],
-   "year_label": null
+   "year_label": null,
+   "diagram": true
   },
   {
    "question_no": 98,

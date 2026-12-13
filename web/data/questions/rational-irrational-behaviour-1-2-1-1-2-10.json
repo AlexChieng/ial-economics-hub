@@ -7,11 +7,11 @@
   {
    "question_no": 1,
    "paper_section": "B",
-   "stem": "Question 1 Energy and telecommunication markets in the UK Figure 1: Average annual household bill from the Big Six UK energy suppliers, 2017 1250 1000 * Average annual bill £ 750 500 250 po w er En Po w er RW F h N E.O E SS ED tis Sc ot Br iti sh Ga ",
+   "stem": "Question 1 Energy and telecommunication markets in the UK Figure 1: Average annual household bill from the Big Six UK energy suppliers, 2017 1250 1000 * Average annual bill £ 750 500 250 po w er En Po w er RW F h N E.O E SS ED tis Sc ot Br iti sh Ga",
    "parts": [
     {
      "letter": "",
-     "text": "Question 1 Energy and telecommunication markets in the UK Figure 1: Average annual household bill from the Big Six UK energy suppliers, 2017 1250 1000 * Average annual bill £ 750 500 250 po w er En Po w er RW F h N E.O E SS ED tis Sc ot Br iti sh Ga ",
+     "text": "Question 1 Energy and telecommunication markets in the UK Figure 1: Average annual household bill from the Big Six UK energy suppliers, 2017 1250 1000 * Average annual bill £ 750 500 250 po w er En Po w er RW F h N E.O E SS ED tis Sc ot Br iti sh Ga",
      "marks": null
     }
    ],
@@ -91,17 +91,18 @@
   {
    "question_no": 9,
    "paper_section": "B",
-   "stem": "9",
+   "stem": "",
    "parts": [
     {
      "letter": "",
-     "text": "9",
+     "text": "",
      "marks": null
     }
    ],
    "marks_total": null,
    "years": [],
-   "year_label": null
+   "year_label": null,
+   "diagram": true
   },
   {
    "question_no": 10,
@@ -138,17 +139,18 @@
   {
    "question_no": 14,
    "paper_section": "B",
-   "stem": "14",
+   "stem": "",
    "parts": [
     {
      "letter": "",
-     "text": "14",
+     "text": "",
      "marks": null
     }
    ],
    "marks_total": null,
    "years": [],
-   "year_label": null
+   "year_label": null,
+   "diagram": true
   }
  ]
 }

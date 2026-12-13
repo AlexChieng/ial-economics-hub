@@ -36,7 +36,7 @@
    },
    "ref": "①②",
    "body_en": "SRAS slopes UP: with fixed factor prices in the short run, a higher price level raises profit margins, so firms produce more. SRAS SHIFTS when production costs change: wages, raw-material and energy prices, indirect taxes, import costs (exchange rate), and productivity. Rising costs shift SRAS left — the same output now requires a higher price level (cost-push inflation). Falling costs (productivity gains, cheaper oil, a stronger currency) shift SRAS right.",
-   "body_zh": "SRAS 向上倾斜：短期要素价格固定，物价上涨扩大利润率，厂商增产。当生产成本变化时 SRAS 移动：工资、原材料与能源价格、间接税、进口成本（汇率）、生产率。成本上升使 SRAS 左移——同样产出需要更高物价（成本推动型通胀）。成本下降（生产率提高、油价下跌、货币走强）使 SRAS 右移。",
+   "body_zh": "SRAS 向上倾斜：短期要素价格固定，物价上涨扩大利润率，厂商增产。当生产成本变化时 SRAS 移动：工资、原材料与能源价格、间接税、进口成本（汇率）、生产率。",
    "hook": "SRAS: UPWARD slope, fixed input prices. Costs shift it — left = cost-push inflation."
   },
   {
@@ -46,7 +46,7 @@
    },
    "ref": "③",
    "body_en": "In the long run, all factor prices adjust. CLASSICAL LRAS is VERTICAL at the full-employment level of output: the economy's capacity is fixed by the quantity and quality of resources and technology, so only supply-side improvements shift it right — demand management only changes prices. KEYNESIAN LRAS is L-shaped: at low output (deep recession) supply is perfectly elastic — AD can rise without inflation; but once capacity is reached, further AD growth is purely inflationary. This disagreement drives every macro policy debate.",
-   "body_zh": "长期中所有要素价格都会调整。古典 LRAS 在充分就业产出处垂直：经济产能由资源数量/质量与技术决定，只有供给侧改进能使其右移——需求管理只会改变物价。凯恩斯 LRAS 呈 L 形：低产出（深度衰退）时供给完全弹性——AD 上升不引起通胀；但一旦达到产能，AD 继续增长纯属通胀。这一分歧驱动了所有宏观政策之争。",
+   "body_zh": "长期中所有要素价格都会调整。古典 LRAS 在充分就业产出处垂直：经济产能由资源数量/质量与技术决定，只有供给侧改进能使其右移——需求管理只会改变物价。",
    "hook": "Classical LRAS = VERTICAL → demand policy only moves prices. Keynesian = L-shaped → spare capacity means demand policy works."
   },
   {
@@ -56,7 +56,7 @@
    },
    "ref": "③",
    "body_en": "LRAS shifts right when POTENTIAL output rises: more resources (capital investment, immigration, new energy sources), better resources (education and training raising human capital), and technological progress. These are the supply-side improvements of 2.3.6 — raising the quantity or quality of factors or the efficiency with which they are combined. Depreciation of capital, natural disasters, emigration of skilled workers or long-term underinvestment shift LRAS left.",
-   "body_zh": "潜在产出上升时 LRAS 右移：更多资源（资本投资、移民、新能源）、更好资源（教育培训提升人力资本）、技术进步。这些正是 2.3.6 的供给侧改进——提高要素数量、质量或组合效率。资本折旧、自然灾害、技能人才外流或长期投资不足使 LRAS 左移。",
+   "body_zh": "潜在产出上升时 LRAS 右移：更多资源（资本投资、移民、新能源）、更好资源（教育培训提升人力资本）、技术进步。这些正是 2.3.6 的供给侧改进——提高要素数量、质量或组合效率。",
    "hook": "LRAS right = Q·Q·T: Quantity of resources, Quality of resources, Technology."
   }
  ],
@@ -193,7 +193,7 @@
    },
    "answer": {
     "en": "A rise in labour productivity through better education and technology.",
-    "zh": "教育与技术进步带来的劳动生产率提升。"
+    "zh": "答题思路：教育与技术进步带来的劳动生产率提升"
    }
   },
   {
@@ -205,7 +205,7 @@
    },
    "answer": {
     "en": "Oil is a key input across industries; higher energy costs raise production costs, so SRAS shifts left (diagram 2). At the old price level firms supply less; the equilibrium price level rises and output falls — cost-push inflation (explanation 3).",
-    "zh": "石油是各行业关键投入；能源成本上升推高生产成本，SRAS 左移（图 2 分）。原物价水平下厂商供给减少；均衡物价上升、产出下降——成本推动型通胀（解释 3 分）。"
+    "zh": "答题思路：石油是各行业关键投入。能源成本上升推高生产成本，SRAS 左移（图 2 分）。"
    }
   },
   {
@@ -217,7 +217,7 @@
    },
    "answer": {
     "en": "AO level-marked (IAL 20-mark essay): SRAS/LRAS distinction; classical vs Keynesian LRAS; demand policy shifts AD along SRAS; in the short run with spare capacity, demand policy raises output (Keynesian view); but LRAS is fixed by resources/technology — in the long run AD growth only raises prices (classical); sustained demand stimulus may raise investment (accelerator) and thus LRAS indirectly; risk: inflation and crowding out; demand policy alone cannot deliver long-run growth — supply-side policies are required to shift LRAS.",
-    "zh": "按 IAL 20 分论文 AO 等级评分：SRAS/LRAS 区分；古典与凯恩斯 LRAS；需求政策沿 SRAS 移动 AD；短期有闲置产能时需求政策提高产出（凯恩斯观点）；但 LRAS 由资源/技术决定——长期 AD 增长只推高物价（古典）；持续需求刺激可能经投资（加速效应）间接提升 LRAS；风险：通胀与挤出；仅靠需求政策无法带来长期增长——需供给侧政策移动 LRAS。"
+    "zh": "答题思路：按 IAL 20 分论文 AO 等级评分：SRAS/LRAS 区分。古典与凯恩斯 LRAS。"
    }
   }
  ],

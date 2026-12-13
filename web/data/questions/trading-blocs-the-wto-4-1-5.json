@@ -97,17 +97,18 @@
   {
    "question_no": 7,
    "paper_section": "B",
-   "stem": "7",
+   "stem": "",
    "parts": [
     {
      "letter": "",
-     "text": "7",
+     "text": "",
      "marks": null
     }
    ],
    "marks_total": null,
    "years": [],
-   "year_label": null
+   "year_label": null,
+   "diagram": true
   },
   {
    "question_no": 10,

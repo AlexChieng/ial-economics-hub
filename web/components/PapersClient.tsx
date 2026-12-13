@@ -12,6 +12,17 @@ function qtype(q: QuestionBank["questions"][0]): "MCQ" | "SAQ" {
   return opts.length >= 4 ? "MCQ" : "SAQ";
 }
 
+/** 用户向文字呈现：MCQ 选项拆行；表格数据按行呈现 */
+function fmt(text: string): string {
+  if (!text) return "";
+  const opts = ["A", "B", "C", "D"].filter((o) => new RegExp(`[\\n]${o}[\\s\\-–—]|[\\n]${o}\\.`).test("\n" + text));
+  if (opts.length >= 4) {
+    const parts = text.split(/(?=[A-D](?:[.\s\-–—]))/g).map((s) => s.trim()).filter(Boolean);
+    return parts.join("\n");
+  }
+  return text;
+}
+
 export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
   const [topic, setTopic] = useState("");
   const [unit, setUnit] = useState("");
@@ -120,14 +131,14 @@ export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
                 {q.year_label ? <span className="chip yr">📅 {q.year_label}</span> : <span className="chip">年份未标</span>}
               </span>
             </div>
-            <div className="text-sm whitespace-pre-line">{q.stem}</div>
+            <div className="text-sm whitespace-pre-line">{fmt(q.stem) || <span className="italic" style={{ color: "var(--harrow-muted)" }}>（本题含图表 · 文字部分未提取）</span>}</div>
             {(q.parts.length ? q.parts : [{ letter: "", text: "", marks: null }]).map((p, j) => (
               <div key={j} className="mt-2.5 rounded-xl border p-3" style={{ borderColor: "var(--harrow-line)", background: "#faf7ef" }}>
                 <div className="text-[13px] font-semibold">
                   {p.letter ? `(${p.letter}) ` : ""}
                   <span className="chip yr">{p.marks != null ? `${p.marks} 分` : "分值待核"}</span>
                 </div>
-                <div className="mt-1 text-sm whitespace-pre-line">{p.text || q.stem}</div>
+                <div className="mt-1 text-sm whitespace-pre-line">{fmt(p.text || q.stem)}</div>
               </div>
             ))}
           </div>

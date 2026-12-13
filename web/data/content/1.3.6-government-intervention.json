@@ -31,7 +31,7 @@
    },
    "ref": "①",
    "body_en": "The toolkit matches the failure. INDIRECT TAXES raise price and cut quantity — right for demerit goods and negative externalities (sugar tax, fuel duty). SUBSIDIES lower price and expand quantity — right for merit goods and positive externalities (renewable energy, education). MAXIMUM PRICES (price ceilings) below equilibrium create shortages and queues (rent controls); MINIMUM PRICES (floors) above equilibrium create surpluses (minimum wage, agricultural floors — surpluses may be bought up by government). REGULATION bans or limits harmful activity (pollution limits, safety standards). TRADABLE PERMITS cap total pollution and let firms trade the right to pollute, achieving the target at lowest cost. STATE PROVISION supplies public goods directly; INFORMATION PROVISION corrects merit/demerit misjudgements.",
-   "body_zh": "工具箱与失灵一一对应。间接税提价减量——针对有害品与负外部性（糖税、燃油税）。补贴降价增量——针对有益品与正外部性（可再生能源、教育）。最高限价低于均衡 → 短缺与排队（租金管制）；最低限价高于均衡 → 过剩（最低工资、农产品保护价——过剩部分可由政府收购）。监管禁止或限制有害活动（排污限额、安全标准）。可交易许可为总污染量设上限并允许企业交易排污权，以最低成本达标。国家提供直接供给公共品；信息提供修正对有益/有害品的误判。",
+   "body_zh": "工具箱与失灵一一对应。间接税提价减量——针对有害品与负外部性（糖税、燃油税）。",
    "hook": "Tax = demerit/negative externality. Subsidy = merit/positive externality. Cap = pollution. State = public goods."
   },
   {
@@ -41,7 +41,7 @@
    },
    "ref": "①",
    "body_en": "A MAXIMUM PRICE set below equilibrium makes the good affordable but creates EXCESS DEMAND: shortages, queues, black markets, and quality deterioration as suppliers cut corners. A MINIMUM PRICE set above equilibrium protects producers or workers but creates EXCESS SUPPLY: unsold surpluses, unemployment above the equilibrium wage, and the cost of buying up surplus. Both distort the price mechanism's rationing and signalling functions — evaluate carefully: who gains, who loses, and what the unintended costs are.",
-   "body_zh": "低于均衡的最高限价让商品可负担，但制造超额需求：短缺、排队、黑市，以及供应商偷工减料导致的品质下降。高于均衡的最低限价保护生产者或工人，但制造超额供给：滞销过剩、高于均衡工资的失业、以及收购过剩的成本。两者都扭曲价格机制的配给与信号功能——评估时要分析谁获益、谁受损、意外成本是什么。",
+   "body_zh": "低于均衡的最高限价让商品可负担，但制造超额需求：短缺、排队、黑市，以及供应商偷工减料导致的品质下降。高于均衡的最低限价保护生产者或工人，但制造超额供给：滞销过剩、高于均衡工资的失业、以及收购过剩的成本。",
    "hook": "Max price BELOW equilibrium → shortage. Min price ABOVE equilibrium → surplus."
   },
   {
@@ -51,7 +51,7 @@
    },
    "ref": "②",
    "body_en": "Intervention can make things worse. Official IAL causes of government failure: INFORMATION GAPS — governments cannot know every firm's costs or consumers' preferences, so taxes/ceilings are set at wrong levels; A LACK OF INCENTIVES — public provision faces no profit motive, so efficiency suffers (state firms with soft budget constraints); UNINTENDED CONSEQUENCES — rent caps reduce landlord maintenance and housing supply, high taxes drive activity underground (smuggling, illicit production); EXCESSIVE ADMINISTRATIVE COSTS — enforcement and bureaucracy may exceed the welfare gain; MORAL HAZARD — if the state guarantees bailouts, firms take excessive risks. (Related ideas from Unit 3: regulatory capture, political self-interest — treat as extension.) Exam tip: every intervention essay needs a government-failure paragraph to reach top marks.",
-   "body_zh": "干预可能适得其反。IAL 官方政府失灵成因：信息缺口——政府无法知晓每家企业的成本与消费者偏好，税收/限价定错水平；缺乏激励——公共供给没有利润动机，效率受损（国企软预算约束）；意外后果——租金管制减少房东维护与住房供给，高税收把活动逼入地下（走私、非法生产）；行政成本过高——执法与官僚开支可能超过福利收益；道德风险——国家兜底救助使企业冒过度风险。（相关概念：监管俘获、政治私利——属 Unit 3 拓展。）应试提示：每篇干预类大题都要有一段政府失灵分析才能拿高分。",
+   "body_zh": "干预可能适得其反。IAL 官方政府失灵成因：信息缺口——政府无法知晓每家企业的成本与消费者偏好，税收/限价定错水平。",
    "hook": "Government failure = wrong info + unintended consequences + admin cost + politics + regulatory capture."
   }
  ],
@@ -227,7 +227,7 @@
    },
    "answer": {
     "en": "Excess demand — at the capped price, quantity demanded exceeds quantity supplied, causing shortages and queues.",
-    "zh": "超额需求——在封顶价格下需求量超过供给量，造成短缺与排队。"
+    "zh": "答题思路：超额需求——在封顶价格下需求量超过供给量，造成短缺与排队"
    }
   },
   {
@@ -239,7 +239,7 @@
    },
    "answer": {
     "en": "The government caps total permits below current pollution (1). Firms that can cut pollution cheaply sell surplus permits to firms facing high abatement costs (2); total pollution equals the cap, and cuts happen where they are cheapest, minimising the aggregate cost of hitting the target (2).",
-    "zh": "政府把许可总量封顶在当前污染水平之下（1）；减排成本低的企业把多余许可卖给减排成本高的企业（2）；总污染等于封顶量，减排发生在成本最低处，使达标的总成本最小（2）。"
+    "zh": "答题思路：政府把许可总量封顶在当前污染水平之下（1）。减排成本低的企业把多余许可卖给减排成本高的企业（2）。"
    }
   },
   {
@@ -251,7 +251,7 @@
    },
    "answer": {
     "en": "AO level-marked (IAL 20-mark essay): minimum price above equilibrium → excess supply, price floor mechanism; alcohol demand is relatively inelastic (habitual drinkers), so quantity falls modestly; consumption falls among price-sensitive young/heavy drinkers; producers of cheap alcohol lose sales; supermarkets' revenue rises on remaining units; government cost of surplus management; effectiveness limited by inelastic demand; unintended consequences — black market, cross-border purchases, regressive impact on moderate low-income drinkers; alternative: targeted taxation with hypothecated health spending (government failure paragraph); a minimum price helps but should be paired with information and health policies.",
-    "zh": "按 IAL 20 分论文 AO 等级评分：高于均衡的最低限价 → 超额供给、价格托底机制；酒精需求相对缺乏弹性（习惯性饮酒者），数量下降温和；价格敏感的年轻/重度饮酒者消费下降；廉价酒厂商销量受损；超市在剩余销量上收入上升；政府管理过剩的成本；缺乏弹性的需求限制有效性；意外后果——黑市、跨境购买、对低收入适度饮酒者的累退影响；替代方案：定向征税+专款健康支出（政府失灵段落）；最低限价有帮助，但应与信息与健康政策组合使用。"
+    "zh": "答题思路：按 IAL 20 分论文 AO 等级评分：高于均衡的最低限价 → 超额供给、价格托底机制。酒精需求相对缺乏弹性（习惯性饮酒者），数量下降温和。"
    }
   }
  ],

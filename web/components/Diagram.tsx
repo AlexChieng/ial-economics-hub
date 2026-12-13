@@ -7,6 +7,27 @@ const CURVE = { stroke: "#1c2e3f", strokeWidth: 2.6, fill: "none" };
 const CURVE2 = { stroke: "#2b5f8a", strokeWidth: 2.2, fill: "none" };
 const DASH = { stroke: "#7d2333", strokeWidth: 1.8, strokeDasharray: "5 4", fill: "none" };
 
+function Grid() {
+  const lines = [];
+  for (let x = 60; x <= 340; x += 40) lines.push(<line key={`gx${x}`} x1={x} y1={12} x2={x} y2={210} stroke="#e8e0cc" strokeWidth={0.7} />);
+  for (let y = 40; y <= 200; y += 40) lines.push(<line key={`gy${y}`} x1={40} y1={y} x2={340} y2={y} stroke="#e8e0cc" strokeWidth={0.7} />);
+  return <g>{lines}</g>;
+}
+
+function Axis() {
+  return (
+    <g>
+      <line x1="40" y1="210" x2="342" y2="210" {...AXIS} markerEnd="url(#axisArr)" />
+      <line x1="40" y1="210" x2="40" y2="10" {...AXIS} markerEnd="url(#axisArr)" />
+      <defs>
+        <marker id="axisArr" markerWidth="7" markerHeight="7" refX="5.5" refY="3" orient="auto">
+          <path d="M0,0 L6.5,3 L0,6 Z" fill="#a99d84" />
+        </marker>
+      </defs>
+    </g>
+  );
+}
+
 function Lbl({ x, y, children, size = 11, fill = "#4a4438" }: any) {
   return <text x={x} y={y} fontSize={size} fill={fill} fontFamily="Geist Sans, sans-serif">{children}</text>;
 }
@@ -35,8 +56,7 @@ function PPF({ state }: any) {
     : "M40,190 Q180,60 300,30";
   return (
     <svg viewBox="0 0 360 235">
-      <line x1="40" y1="210" x2="340" y2="210" {...AXIS} />
-      <line x1="40" y1="210" x2="40" y2="12" {...AXIS} />
+      <Grid /><Axis />
       <path d={d} {...CURVE} />
       {state === "out" && <path d="M40,190 Q180,60 300,30" {...DASH} opacity=".5" />}
       {state === "in" && <path d="M40,190 Q180,60 300,30" {...DASH} opacity=".5" />}
@@ -55,8 +75,7 @@ function ADAS({ state }: any) {
   const as = "M70,20 Q180,80 320,178";
   return (
     <svg viewBox="0 0 360 235">
-      <line x1="40" y1="210" x2="340" y2="210" {...AXIS} />
-      <line x1="40" y1="210" x2="40" y2="12" {...AXIS} />
+      <Grid /><Axis />
       <path d={as} {...CURVE2} />
       <path d={ad1} {...CURVE} />
       {state === "ad_right" && <><path d={ad2} {...DASH} /><Arrow x1={210} y1={120} x2={245} y2={96} color="#7d2333" /></>}
@@ -140,8 +159,7 @@ function Laffer() {
 function Lorenz() {
   return (
     <svg viewBox="0 0 360 235">
-      <line x1="40" y1="210" x2="340" y2="210" {...AXIS} />
-      <line x1="40" y1="210" x2="40" y2="12" {...AXIS} />
+      <Grid /><Axis />
       <line x1="40" y1="210" x2="340" y2="12" stroke="#2b5f8a" strokeWidth={1.6} strokeDasharray="6 5" />
       <path d="M40,210 Q200,190 340,12" {...CURVE} />
       <path d="M40,210 Q200,190 340,12 L340,210 Z" fill="#b4893c" opacity=".14" />
@@ -162,8 +180,7 @@ function Market({ kind, state }: any) {
   const sx = kind === "supply" ? s1 : s1;
   return (
     <svg viewBox="0 0 360 235">
-      <line x1="40" y1="210" x2="340" y2="210" {...AXIS} />
-      <line x1="40" y1="210" x2="40" y2="12" {...AXIS} />
+      <Grid /><Axis />
       {(kind === "demand" || kind === "equilibrium") && <path d={d1} {...CURVE} />}
       {(kind === "supply" || kind === "equilibrium") && <path d={sx} {...CURVE2} />}
       {kind === "equilibrium" && (
@@ -236,8 +253,7 @@ function PriceControl({ state }: any) {
   const pcY = state === "min_price" ? 90 : 160;
   return (
     <svg viewBox="0 0 360 235">
-      <line x1="40" y1="210" x2="340" y2="210" {...AXIS} />
-      <line x1="40" y1="210" x2="40" y2="12" {...AXIS} />
+      <Grid /><Axis />
       <path d={d} {...CURVE} />
       <path d={s} {...CURVE2} />
       <line x1="40" y1={pcY} x2="340" y2={pcY} stroke="#7d2333" strokeWidth={2} strokeDasharray="6 4" />

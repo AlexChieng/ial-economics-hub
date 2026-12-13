@@ -245,11 +245,11 @@
   {
    "question_no": 8,
    "paper_section": "B",
-   "stem": "8 Extract A UK household consumption Despite the slow growth in real household disposable incomes, consumer spending rose in 2017. Annual spending per person increased by £589, when compared with 2016. This may have reflected UK households’ delay in ",
+   "stem": "8 Extract A UK household consumption Despite the slow growth in real household disposable incomes, consumer spending rose in 2017. Annual spending per person increased by £589, when compared with 2016. This may have reflected UK households’ delay in",
    "parts": [
     {
      "letter": "",
-     "text": "8 Extract A UK household consumption Despite the slow growth in real household disposable incomes, consumer spending rose in 2017. Annual spending per person increased by £589, when compared with 2016. This may have reflected UK households’ delay in ",
+     "text": "8 Extract A UK household consumption Despite the slow growth in real household disposable incomes, consumer spending rose in 2017. Annual spending per person increased by £589, when compared with 2016. This may have reflected UK households’ delay in",
      "marks": null
     }
    ],
@@ -345,11 +345,11 @@
   {
    "question_no": 13,
    "paper_section": "B",
-   "stem": "13 UK wages, employment, migration and the trade deficit Figure 1 Real wage growth, per cent change on the same month a year ago 6 4 2 0 % -2 -4 -6 -8 2007 Jan 2007 May 2007 Sep 2008 Jan 2008 May 2008 Sep 2009 Jan 2009 May 2009 Sep 2010 Jan 2010 May ",
+   "stem": "13 UK wages, employment, migration and the trade deficit Figure 1 Real wage growth, per cent change on the same month a year ago 6 4 2 0 % -2 -4 -6 -8 2007 Jan 2007 May 2007 Sep 2008 Jan 2008 May 2008 Sep 2009 Jan 2009 May 2009 Sep 2010 Jan 2010 May",
    "parts": [
     {
      "letter": "",
-     "text": "13 UK wages, employment, migration and the trade deficit Figure 1 Real wage growth, per cent change on the same month a year ago 6 4 2 0 % -2 -4 -6 -8 2007 Jan 2007 May 2007 Sep 2008 Jan 2008 May 2008 Sep 2009 Jan 2009 May 2009 Sep 2010 Jan 2010 May ",
+     "text": "13 UK wages, employment, migration and the trade deficit Figure 1 Real wage growth, per cent change on the same month a year ago 6 4 2 0 % -2 -4 -6 -8 2007 Jan 2007 May 2007 Sep 2008 Jan 2008 May 2008 Sep 2009 Jan 2009 May 2009 Sep 2010 Jan 2010 May",
      "marks": null
     }
    ],
@@ -369,11 +369,11 @@
   {
    "question_no": 14,
    "paper_section": "B",
-   "stem": "14",
+   "stem": "",
    "parts": [
     {
      "letter": "",
-     "text": "14",
+     "text": "",
      "marks": null
     }
    ],
@@ -381,7 +381,8 @@
    "years": [
     2012
    ],
-   "year_label": "2012"
+   "year_label": "2012",
+   "diagram": true
   },
   {
    "question_no": 16,
@@ -526,11 +527,11 @@
   {
    "question_no": 23,
    "paper_section": "B",
-   "stem": "23",
+   "stem": "",
    "parts": [
     {
      "letter": "",
-     "text": "23",
+     "text": "",
      "marks": null
     }
    ],
@@ -539,7 +540,8 @@
     2007,
     2008
    ],
-   "year_label": "2007–2008"
+   "year_label": "2007–2008",
+   "diagram": true
   },
   {
    "question_no": 24,
@@ -598,11 +600,11 @@
   {
    "question_no": 28,
    "paper_section": "B",
-   "stem": "28 The European Central Bank introduced a new round of quantitative easing (QE) in March 2020, purchasing up to €750 billion of assets. The objective of this QE was to reduce the serious risks to the effectiveness of monetary policy resulting from a ",
+   "stem": "28 The European Central Bank introduced a new round of quantitative easing (QE) in March 2020, purchasing up to €750 billion of assets. The objective of this QE was to reduce the serious risks to the effectiveness of monetary policy resulting from a",
    "parts": [
     {
      "letter": "",
-     "text": "28 The European Central Bank introduced a new round of quantitative easing (QE) in March 2020, purchasing up to €750 billion of assets. The objective of this QE was to reduce the serious risks to the effectiveness of monetary policy resulting from a ",
+     "text": "28 The European Central Bank introduced a new round of quantitative easing (QE) in March 2020, purchasing up to €750 billion of assets. The objective of this QE was to reduce the serious risks to the effectiveness of monetary policy resulting from a",
      "marks": null
     }
    ],
@@ -637,7 +639,7 @@
    "parts": [
     {
      "letter": "(a)",
-     "text": "30 (a) Using an aggregate demand and aggregate supply diagram, evaluate the effect on output of the half a million public sector job cuts (Extract 1, Line 12). (12) 143 144 *(b) In light of the information provided, assess the case for an increase in the base interest rate set by the Monetary Policy Committee. (12) 145 /\u0013,<\u0016( ,5 \u0010? 6<&,* 22 = 24 )\u00165'60 146",
+     "text": "30 (a) Using an aggregate demand and aggregate supply diagram, evaluate the effect on output of the half a million public sector job cuts (Extract 1, Line 12). (12) 143 144 *(b) In light of the information provided, assess the case for an increase in the base interest rate set by the Monetary Policy Committee. (12) 145 /,<( ,5 ? 6<&,* 22 = 24 )5'60 146",
      "marks": 12
     }
    ],
@@ -707,7 +709,7 @@
    "parts": [
     {
      "letter": "(a)",
-     "text": "41 Gross Domestic 39 Product 37 35 33 0 1990_91 1994_95 1998_99 2002_03 Government tax receipts 2006_07 2010_11 Government spending 2014_15 (Source for Figures 1–3: © Crown Copyright Office of Budget Responsibility Economic and Fiscal Outlook, November 2011) 119 (a) With reference to Figure 3, identify the change in the UK budget deficit between 2002–03 and 2010–11. (4) 120 *(b) Evaluate the macroeconomic effects of the UK government trying to reduce its budget deficit, assuming economic growth remains weak. (30) 121 122 123 (Total for Question 19 = 34 marks) 124 20 Inflation and the Standard of Living Figure 1 UK rate of inflation (annual percentage change as measured by the CPI) 6 5 4 % 3 2 1 0 2008 2009 2010 2011 Extract 1 The UK rate of inflation falls A supermarket price war, cheaper air fares and lower petrol prices caused inflation to slow to 5% in October 2011, ending its recent ",
+     "text": "41 Gross Domestic 39 Product 37 35 33 0 1990_91 1994_95 1998_99 2002_03 Government tax receipts 2006_07 2010_11 Government spending 2014_15 (Source for Figures 1–3: © Crown Copyright Office of Budget Responsibility Economic and Fiscal Outlook, November 2011) 119 (a) With reference to Figure 3, identify the change in the UK budget deficit between 2002–03 and 2010–11. (4) 120 *(b) Evaluate the macroeconomic effects of the UK government trying to reduce its budget deficit, assuming economic growth remains weak. (30) 121 122 123 (Total for Question 19 = 34 marks) 124 20 Inflation and the Standard of Living Figure 1 UK rate of inflation (annual percentage change as measured by the CPI) 6 5 4 % 3 2 1 0 2008 2009 2010 2011 Extract 1 The UK rate of inflation falls A supermarket price war, cheaper air fares and lower petrol prices caused inflation to slow to 5% in October 2011, ending its recent",
      "marks": 4
     }
    ],
@@ -729,11 +731,11 @@
   {
    "question_no": 42,
    "paper_section": "B",
-   "stem": "42 Extract A The UK economy – a strange recovery At the Autumn Statement in November 2015, the Chancellor of the Exchequer had good reason to cheer his economic record. The UK economy appeared to have returned towards its long-term trend in the rate ",
+   "stem": "42 Extract A The UK economy – a strange recovery At the Autumn Statement in November 2015, the Chancellor of the Exchequer had good reason to cheer his economic record. The UK economy appeared to have returned towards its long-term trend in the rate",
    "parts": [
     {
      "letter": "",
-     "text": "42 Extract A The UK economy – a strange recovery At the Autumn Statement in November 2015, the Chancellor of the Exchequer had good reason to cheer his economic record. The UK economy appeared to have returned towards its long-term trend in the rate ",
+     "text": "42 Extract A The UK economy – a strange recovery At the Autumn Statement in November 2015, the Chancellor of the Exchequer had good reason to cheer his economic record. The UK economy appeared to have returned towards its long-term trend in the rate",
      "marks": null
     }
    ],
@@ -776,17 +778,18 @@
   {
    "question_no": 47,
    "paper_section": "B",
-   "stem": "47",
+   "stem": "",
    "parts": [
     {
      "letter": "",
-     "text": "47",
+     "text": "",
      "marks": null
     }
    ],
    "marks_total": null,
    "years": [],
-   "year_label": null
+   "year_label": null,
+   "diagram": true
   },
   {
    "question_no": 48,
@@ -891,11 +894,11 @@
   {
    "question_no": 70,
    "paper_section": "B",
-   "stem": "70 Mr Esterson proposed encouraging small businesses, looking to export for the first time, to work together with other firms who are already successfully exporting. “I think that that would be really helpful because I think… having to deal with all ",
+   "stem": "70 Mr Esterson proposed encouraging small businesses, looking to export for the first time, to work together with other firms who are already successfully exporting. “I think that that would be really helpful because I think… having to deal with all",
    "parts": [
     {
      "letter": "",
-     "text": "70 Mr Esterson proposed encouraging small businesses, looking to export for the first time, to work together with other firms who are already successfully exporting. “I think that that would be really helpful because I think… having to deal with all ",
+     "text": "70 Mr Esterson proposed encouraging small businesses, looking to export for the first time, to work together with other firms who are already successfully exporting. “I think that that would be really helpful because I think… having to deal with all",
      "marks": null
     }
    ],

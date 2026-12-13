@@ -102,11 +102,11 @@
   {
    "question_no": 6,
    "paper_section": "B",
-   "stem": "6",
+   "stem": "",
    "parts": [
     {
      "letter": "",
-     "text": "6",
+     "text": "",
      "marks": null
     }
    ],
@@ -115,7 +115,8 @@
     2007,
     2008
    ],
-   "year_label": "2007–2008"
+   "year_label": "2007–2008",
+   "diagram": true
   },
   {
    "question_no": 7,
@@ -272,17 +273,18 @@
   {
    "question_no": 46,
    "paper_section": "B",
-   "stem": "46",
+   "stem": "",
    "parts": [
     {
      "letter": "",
-     "text": "46",
+     "text": "",
      "marks": null
     }
    ],
    "marks_total": null,
    "years": [],
-   "year_label": null
+   "year_label": null,
+   "diagram": true
   },
   {
    "question_no": 52,
