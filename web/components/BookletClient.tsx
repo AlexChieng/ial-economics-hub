@@ -206,7 +206,10 @@ export default function BookletClient({ units }: { units: Unit[] }) {
   useEffect(() => {
     setProg(JSON.parse(localStorage.getItem("ialBookProg") || "[]"));
     const h = window.location.hash.replace("#", "");
-    if (h && sections.some((s) => s.id === h)) setActive(h);
+    if (h && sections.some((s) => s.id === h)) {
+      setActive(h);
+      scrollToContent(h);
+    }
     loaded.current = true;
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
@@ -215,6 +218,13 @@ export default function BookletClient({ units }: { units: Unit[] }) {
     if (!loaded.current) return;
     localStorage.setItem("ialBookProg", JSON.stringify(prog));
   }, [prog]);
+
+  const scrollToContent = (id: string) => {
+    setTimeout(() => {
+      const el = document.getElementById(`sec-${id}`);
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+    }, 60);
+  };
 
   const mark = (id: string) => {
     setProg((p) => {
@@ -256,7 +266,7 @@ export default function BookletClient({ units }: { units: Unit[] }) {
                   key={s.id}
                   className={"sec-link" + (s.id === active ? " on" : "")}
                   href={`#${s.id}`}
-                  onClick={() => setActive(s.id)}
+                  onClick={(e) => { e.preventDefault(); setActive(s.id); scrollToContent(s.id); }}
                 >
                   {s.section_no} {s.title.en} <Zh>{s.title.zh}</Zh>
                   {prog.includes(s.id) && <span style={{ color: "var(--harrow-green)" }}> ✓</span>}

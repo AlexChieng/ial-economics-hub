@@ -33,9 +33,8 @@ export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
   useEffect(() => {
     const p = new URLSearchParams(window.location.search).get("topic");
     if (!p) return;
-    const match =
-      banks.find((b) => b.que_pdf.replace(/\.pdf$/, "") === p) ||
-      banks.find((b) => b.que_pdf.replace(/\.pdf$/, "").replace(/[.-]/g, "") === p.replace(/[.-]/g, ""));
+    const norm = (x: string) => x.toLowerCase().replace(/\.pdf$/, "").replace(/[^a-z0-9]/g, "");
+    const match = banks.find((b) => norm(b.que_pdf) === norm(p));
     if (match) setTopic(match.que_pdf.replace(/\.pdf$/, ""));
   }, [banks]);
 
@@ -87,7 +86,7 @@ export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
       {/* 筛选栏 */}
       <div className="sticky top-[66px] z-40 -mx-1 mb-5 mt-3 flex flex-wrap gap-2 rounded-2xl border p-2.5"
         style={{ borderColor: "var(--harrow-line)", background: "rgba(253,251,245,.95)", backdropFilter: "blur(8px)", boxShadow: "var(--shadow-sm)" }}>
-        <select className="rounded-lg border bg-white px-2.5 py-2 text-[13px]" style={{ borderColor: "var(--harrow-line)" }}
+        <select className="max-w-full min-w-0 rounded-lg border bg-white px-2.5 py-2 text-[13px]" style={{ borderColor: "var(--harrow-line)" }}
           value={topic} onChange={(e) => setTopic(e.target.value)}>
           <option value="">全部主题（按节）</option>
           {banks.map((b) => (
@@ -96,19 +95,19 @@ export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
             </option>
           ))}
         </select>
-        <select className="rounded-lg border bg-white px-2.5 py-2 text-[13px]" style={{ borderColor: "var(--harrow-line)" }}
+        <select className="max-w-full min-w-0 rounded-lg border bg-white px-2.5 py-2 text-[13px]" style={{ borderColor: "var(--harrow-line)" }}
           value={unit} onChange={(e) => setUnit(e.target.value)}>
           <option value="">全部单元</option>
           <option>Unit 1</option><option>Unit 2</option><option>Unit 3</option><option>Unit 4</option>
         </select>
-        <select className="rounded-lg border bg-white px-2.5 py-2 text-[13px]" style={{ borderColor: "var(--harrow-line)" }}
+        <select className="max-w-full min-w-0 rounded-lg border bg-white px-2.5 py-2 text-[13px]" style={{ borderColor: "var(--harrow-line)" }}
           value={type} onChange={(e) => setType(e.target.value)}>
           <option value="">全部题型</option>
           <option value="MCQ">选择题为主</option>
           <option value="SAQ">简答为主</option>
         </select>
         <input
-          className="min-w-[180px] flex-1 rounded-lg border bg-white px-3 py-2 text-[13px] outline-none"
+          className="min-w-0 flex-1 basis-[180px] rounded-lg border bg-white px-3 py-2 text-[13px] outline-none"
           style={{ borderColor: "var(--harrow-line)" }}
           placeholder="🔍 搜索题干关键词"
           value={kw}
@@ -131,14 +130,14 @@ export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
                 {q.year_label ? <span className="chip yr">📅 {q.year_label}</span> : <span className="chip">年份未标</span>}
               </span>
             </div>
-            <div className="text-sm whitespace-pre-line">{fmt(q.stem) || <span className="italic" style={{ color: "var(--harrow-muted)" }}>（本题含图表 · 文字部分未提取）</span>}</div>
+            <div className="break-words text-sm whitespace-pre-line">{fmt(q.stem) || <span className="italic" style={{ color: "var(--harrow-muted)" }}>（本题含图表 · 文字部分未提取）</span>}</div>
             {(q.parts.length ? q.parts : [{ letter: "", text: "", marks: null }]).map((p, j) => (
               <div key={j} className="mt-2.5 rounded-xl border p-3" style={{ borderColor: "var(--harrow-line)", background: "#faf7ef" }}>
                 <div className="text-[13px] font-semibold">
                   {p.letter ? `(${p.letter}) ` : ""}
                   <span className="chip yr">{p.marks != null ? `${p.marks} 分` : "分值待核"}</span>
                 </div>
-                <div className="mt-1 text-sm whitespace-pre-line">{fmt(p.text || q.stem)}</div>
+                <div className="mt-1 break-words text-sm whitespace-pre-line">{fmt(p.text || q.stem)}</div>
               </div>
             ))}
           </div>
