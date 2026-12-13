@@ -27,7 +27,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <span className="zh"> · 与参考站同技术栈：Next.js + Tailwind + Geist + harrow 主题</span>
             </span>
             <span className="flex gap-3">
-              <Link href="/booklet/">复习手册</Link>
+              <Link href="/">复习手册</Link>
               <Link href="/papers/">真题库</Link>
               <Link href="/news/">新闻</Link>
               <Link href="/competitions/">竞赛</Link>

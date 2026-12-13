@@ -8,7 +8,7 @@ const ICONS: Record<string, string> = {
 
 function secLink(sec: string) {
   return (
-    <Link key={sec} className="chip green" href={`/booklet/#${sec}`}>
+    <Link key={sec} className="chip green" href={`/#${sec}`}>
       📖 {sec}
     </Link>
   );

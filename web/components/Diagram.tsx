@@ -31,6 +31,10 @@ function Axis() {
 function Lbl({ x, y, children, size = 11, fill = "#4a4438" }: any) {
   return <text x={x} y={y} fontSize={size} fill={fill} fontFamily="Geist Sans, sans-serif">{children}</text>;
 }
+
+function Shade({ points, color = "#b4893c", opacity = 0.15 }: any) {
+  return <polygon points={points} fill={color} opacity={opacity} />;
+}
 function Dot({ x, y, color, r = 5 }: any) {
   return <circle cx={x} cy={y} r={r} fill={color} stroke="#fff" strokeWidth={1.5} />;
 }
@@ -57,6 +61,7 @@ function PPF({ state }: any) {
   return (
     <svg viewBox="0 0 360 235">
       <Grid /><Axis />
+      <Shade points="60,55 342,12 342,210 60,210" color="#b4893c" opacity={0.05} />
       <path d={d} {...CURVE} />
       {state === "out" && <path d="M40,190 Q180,60 300,30" {...DASH} opacity=".5" />}
       {state === "in" && <path d="M40,190 Q180,60 300,30" {...DASH} opacity=".5" />}
@@ -210,10 +215,14 @@ function Externality({ state }: any) {
       <line x1="40" y1="210" x2="40" y2="12" {...AXIS} />
       {neg ? (
         <>
-          <path d={d} {...CURVE} />
+          <path d="M60,170 L300,40" {...CURVE} stroke="#8a6a1f" />
+          <path d={d} {...CURVE2} />
           <path d="M60,95 L300,225" {...DASH} />
+          <Shade points="120,105 165,95 170,135 125,145" color="#7d2333" opacity={0.14} />
           <Lbl x={215} y={105} fill="#7d2333">MSC 社会成本</Lbl>
           <Lbl x={250} y={205} fill="#2b5f8a">MPC 私人成本</Lbl>
+          <Lbl x={60} y={55} fill="#8a6a1f">D=MSB 需求</Lbl>
+          <Lbl x={105} y={125} fill="#7d2333" size={10}>福利损失</Lbl>
         </>
       ) : (
         <>
@@ -242,6 +251,8 @@ function Tariff() {
       <Lbl x={345} y={158} fill="#8a6a1f">世界价+关税</Lbl>
       <Lbl x={160} y={228}>数量 Q</Lbl>
       <Lbl x={4} y={14}>价格 P</Lbl>
+      <Shade points="118,120 228,120 228,155 118,155" color="#b4893c" opacity={0.18} />
+      <Lbl x={140} y={142} fill="#8a6a1f" size={10}>关税收入</Lbl>
       <Lbl x={80} y={100} fill="#7d2333">进口减少</Lbl>
     </svg>
   );
@@ -257,7 +268,10 @@ function PriceControl({ state }: any) {
       <path d={d} {...CURVE} />
       <path d={s} {...CURVE2} />
       <line x1="40" y1={pcY} x2="340" y2={pcY} stroke="#7d2333" strokeWidth={2} strokeDasharray="6 4" />
+      {state === "min_price" && <Shade points="170,90 235,90 225,115 180,115" color="#2e7d4f" opacity={0.12} />}
+      {state === "max_price" && <Shade points="118,160 248,160 243,175 123,175" color="#2b5f8a" opacity={0.12} />}
       <Lbl x={246} y={pcY - 6} fill="#7d2333">{state === "min_price" ? "最低限价" : "最高限价"}</Lbl>
+      <Lbl x={195} y={pcY + 22} fill="#2e7d4f" size={10}>{state === "min_price" ? "过剩 surplus" : "短缺 shortage"}</Lbl>
       <Lbl x={120} y={228}>数量 Q</Lbl>
       <Lbl x={4} y={14}>价格 P</Lbl>
     </svg>

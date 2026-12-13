@@ -240,11 +240,16 @@ export default function BookletClient({ units }: { units: Unit[] }) {
             value={kw}
             onChange={(e) => setKw(e.target.value)}
           />
-          {units.map((u) => (
+          {units.map((u) => {
+            const unitDone = u.secs.filter((s) => prog.includes(s.id)).length;
+            return (
             <div key={u.no}>
-              <div className="mt-2.5 text-sm font-bold">
-                {u.no} · {u.en} <Zh>{u.zh}</Zh>{" "}
-                <span className="text-[11px]" style={{ color: "var(--harrow-gold)" }}>{u.code}</span>
+              <div className="mt-2.5 flex items-center justify-between text-sm font-bold">
+                <span>
+                  {u.no} · {u.en} <Zh>{u.zh}</Zh>{" "}
+                  <span className="text-[11px] font-normal" style={{ color: "var(--harrow-gold)" }}>{u.code}</span>
+                </span>
+                <span className="text-[11px] font-semibold" style={{ color: "var(--harrow-green)" }}>{unitDone}/{u.secs.length}</span>
               </div>
               {u.secs.filter((s) => filtered.includes(s)).map((s) => (
                 <a
@@ -258,7 +263,7 @@ export default function BookletClient({ units }: { units: Unit[] }) {
                 </a>
               ))}
             </div>
-          ))}
+          )})}
           <div className="mt-3 border-t pt-2 text-xs" style={{ borderColor: "var(--harrow-line)", color: "var(--harrow-muted)" }}>
             Revision progress 复习进度<br />
             <b style={{ color: "var(--harrow-green)" }}>{prog.length}</b> / {sections.length} 节

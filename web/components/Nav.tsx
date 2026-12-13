@@ -6,14 +6,17 @@ import { useEffect, useState } from "react";
 
 const LINKS = [
   { href: "/", label: "复习手册", en: "Booklet" },
+  { href: "/flashcards/", label: "闪卡", en: "Flashcards" },
   { href: "/papers/", label: "真题题库", en: "Papers" },
-  { href: "/news/", label: "财经新闻", en: "News" },
-  { href: "/competitions/", label: "竞赛中心", en: "Competitions" },
+  { href: "/strategies/", label: "复习策略", en: "Strategies" },
+  { href: "/exam-skills/", label: "考试技法", en: "Exam Skills" },
+  { href: "/news/", label: "新闻", en: "News" },
+  { href: "/competitions/", label: "竞赛", en: "Competitions" },
 ];
 
 export default function Nav() {
   const pathname = usePathname();
-  const [both, setBoth] = useState(true);
+  const [both, setBoth] = useState(false);
   const [prog, setProg] = useState(0);
 
   useEffect(() => {
@@ -27,8 +30,7 @@ export default function Nav() {
     return () => window.removeEventListener("ialProgress", onProg);
   }, []);
 
-  const toggle = () => {
-    const v = !both;
+  const setLang = (v: boolean) => {
     setBoth(v);
     localStorage.setItem("ialLang", v ? "both" : "en");
     document.body.classList.toggle("lang-en", !v);
@@ -47,25 +49,31 @@ export default function Nav() {
               A-Level Economics Hub
             </span>
             <span className="block text-[11px] leading-tight" style={{ color: "var(--harrow-muted)" }}>
-              Edexcel IAL · 中英双语 · 四大模块
+              Edexcel IAL · 中英双语 · 学习工具
             </span>
           </span>
         </Link>
-        <nav className="flex flex-wrap gap-1">
+        <nav className="flex flex-wrap gap-0.5">
           {LINKS.map((l) => (
             <Link key={l.href} href={l.href} className={"nav-link" + (pathname === l.href ? " on" : "")}>
-              {l.label} <span className="zh">{l.en}</span>
+              {l.label}
             </Link>
           ))}
         </nav>
         <span className="hidden items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold lg:inline-flex"
           style={{ borderColor: "var(--harrow-line)", background: "#fff" }}>
-          <span style={{ color: "var(--harrow-muted)" }}>复习进度</span>
+          <span style={{ color: "var(--harrow-muted)" }}>进度</span>
           <span style={{ color: "var(--harrow-green)" }}>{prog}/23</span>
         </span>
-        <button className="btn ghost" onClick={toggle}>
-          {both ? "EN+中文" : "EN only"}
-        </button>
+        {/* 参考站式分段语言切换 */}
+        <span className="inline-flex overflow-hidden rounded-full border text-xs" style={{ borderColor: "var(--harrow-line)" }}>
+          <button onClick={() => setLang(false)}
+            className="px-2.5 py-1 font-semibold"
+            style={!both ? { background: "var(--harrow-navy)", color: "#fff" } : { color: "var(--harrow-muted)" }}>EN</button>
+          <button onClick={() => setLang(true)}
+            className="px-2.5 py-1 font-semibold"
+            style={both ? { background: "var(--harrow-navy)", color: "#fff" } : { color: "var(--harrow-muted)" }}>EN+中文</button>
+        </span>
       </div>
     </header>
   );

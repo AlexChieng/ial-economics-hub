@@ -13,7 +13,7 @@ const SRC_COLORS: Record<string, string> = {
 function tagLink(tag: string) {
   const m = tag.match(/(\d\.\d\.\d)/);
   const color = tag.includes("Unit 4") || /^4\./.test(tag) ? "gold" : tag.includes("2.") ? "blue" : "green";
-  if (m) return <Link className={"chip " + color} href={`/booklet/#${m[1]}`}>📖 {tag}</Link>;
+  if (m) return <Link className={"chip " + color} href={`/#${m[1]}`}>📖 {tag}</Link>;
   return <span className="chip">{tag}</span>;
 }
 

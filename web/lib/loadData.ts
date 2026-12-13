@@ -113,3 +113,57 @@ export function loadStats() {
     competitions: comps.competitions.length,
   };
 }
+
+export interface Flashcard {
+  q: string;
+  a: string;
+  zh: string;
+  kind: string;
+}
+export interface FlashcardTheme {
+  id: string;
+  unit: string;
+  title: string;
+  titleZh: string;
+  cards: Flashcard[];
+}
+export function loadFlashcards(): { total: number; themes: FlashcardTheme[] } {
+  return readJson("flashcards.json");
+}
+
+export interface StrategyRow {
+  section: string;
+  topic: string;
+  questions: number;
+  marks: number;
+  withYear: number;
+  tier: 1 | 2 | 3;
+  share: number; // 占全部已知分值比例
+}
+export function loadStrategies(): { totalMarks: number; totalQuestions: number; tiers: StrategyRow[] } {
+  const banks = loadBanks();
+  const bySection = new Map<string, StrategyRow>();
+  for (const b of banks) {
+    const marks = b.questions.reduce((s, q) => s + (q.marks_total || 0), 0);
+    const wy = b.questions.filter((q) => q.year_label).length;
+    const cur = bySection.get(b.section);
+    if (cur) {
+      cur.questions += b.count;
+      cur.marks += marks;
+      cur.withYear += wy;
+      cur.topic += "; " + b.topic;
+    } else {
+      bySection.set(b.section, { section: b.section, topic: b.topic, questions: b.count, marks, withYear: wy, tier: 3, share: 0 });
+    }
+  }
+  const rows = [...bySection.values()].sort((a, b) => b.marks - a.marks);
+  const totalMarks = rows.reduce((s, r) => s + r.marks, 0);
+  let cum = 0;
+  for (const r of rows) {
+    cum += r.marks;
+    const share = totalMarks ? cum / totalMarks : 1;
+    r.tier = share <= 0.5 ? 1 : share <= 0.8 ? 2 : 3;
+    r.share = totalMarks ? r.marks / totalMarks : 0;
+  }
+  return { totalMarks, totalQuestions: rows.reduce((s, r) => s + r.questions, 0), tiers: rows };
+}
