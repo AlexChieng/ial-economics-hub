@@ -31,11 +31,11 @@ export default function Nav() {
   };
 
   return (
-    <header className="sticky top-0 z-50 border-b backdrop-blur bg-[rgba(253,251,245,0.93)]" style={{ borderColor: "var(--line)" }}>
+    <header className="sticky top-0 z-50 border-b backdrop-blur bg-[rgba(253,251,245,0.93)]" style={{ borderColor: "var(--harrow-line)" }}>
       <div className="mx-auto flex max-w-[1060px] flex-wrap items-center justify-between gap-2 px-4 py-2.5">
-        <Link href="/" className="text-lg font-bold no-underline" style={{ color: "var(--navy)" }}>
+        <Link href="/" className="text-lg font-bold no-underline" style={{ color: "var(--harrow-navy)" }}>
           🎓 A-Level Economics Hub
-          <small className="block text-[11px] font-normal" style={{ color: "var(--muted)" }}>
+          <small className="block text-[11px] font-normal" style={{ color: "var(--harrow-muted)" }}>
             Edexcel IAL Economics · 中英双语 · 四大模块
           </small>
         </Link>

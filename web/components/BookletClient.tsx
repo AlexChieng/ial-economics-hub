@@ -22,7 +22,7 @@ function Reveal({ children, label = "展开满分答案" }: { children: React.Re
 function SectionView({ s }: { s: SectionContent }) {
   return (
     <div className="card" id={`sec-${s.id}`}>
-      <div className="text-xs" style={{ color: "var(--muted)" }}>
+      <div className="text-xs" style={{ color: "var(--harrow-muted)" }}>
         {s.unit} · {s.paper_code} &gt; {s.section_no}
       </div>
       <h2 className="text-2xl font-bold">
@@ -52,7 +52,7 @@ function SectionView({ s }: { s: SectionContent }) {
         <h4>📖 概念精讲 <span className="tag">Concepts</span></h4>
         {s.concepts.map((c, i) => (
           <div key={i} className="my-3.5">
-            <h5 className="text-[15px]" style={{ color: "var(--wine)" }}>
+            <h5 className="text-[15px]" style={{ color: "var(--harrow-wine)" }}>
               {c.title.en} <Zh>{c.title.zh}</Zh> <span className="tag">{c.ref}</span>
             </h5>
             <p className="text-sm"><b>EN:</b> {c.body_en}</p>
@@ -85,7 +85,7 @@ function SectionView({ s }: { s: SectionContent }) {
           <div className="chk">
             {s.diagram.caption?.en} <Zh>{s.diagram.caption?.zh}</Zh>
             <br />
-            <span className="text-xs" style={{ color: "var(--muted)" }}>
+            <span className="text-xs" style={{ color: "var(--harrow-muted)" }}>
               （正式版为互动 SVG：状态 {s.diagram.states?.join(" / ")}）
             </span>
           </div>
@@ -202,10 +202,10 @@ export default function BookletClient({ units }: { units: Unit[] }) {
     <div className="mx-auto max-w-[1060px] px-4 py-5">
       <div className="grid grid-cols-1 gap-5 md:grid-cols-[300px_1fr]">
         <aside className="card sticky top-[70px] self-start" style={{ maxHeight: "calc(100vh - 90px)", overflow: "auto" }}>
-          <h3 className="text-sm tracking-wide" style={{ color: "var(--gold)" }}>CONTENTS 目录</h3>
+          <h3 className="text-sm tracking-wide" style={{ color: "var(--harrow-gold)" }}>CONTENTS 目录</h3>
           <input
             className="my-2 w-full rounded-md border px-2 py-1 text-xs"
-            style={{ borderColor: "var(--line)" }}
+            style={{ borderColor: "var(--harrow-line)" }}
             placeholder="🔍 搜索章节/知识点"
             value={kw}
             onChange={(e) => setKw(e.target.value)}
@@ -214,7 +214,7 @@ export default function BookletClient({ units }: { units: Unit[] }) {
             <div key={u.no}>
               <div className="mt-2.5 text-sm font-bold">
                 {u.no} · {u.en} <Zh>{u.zh}</Zh>{" "}
-                <span className="text-[11px]" style={{ color: "var(--gold)" }}>{u.code}</span>
+                <span className="text-[11px]" style={{ color: "var(--harrow-gold)" }}>{u.code}</span>
               </div>
               {u.secs.filter((s) => filtered.includes(s)).map((s) => (
                 <a
@@ -224,14 +224,14 @@ export default function BookletClient({ units }: { units: Unit[] }) {
                   onClick={() => setActive(s.id)}
                 >
                   {s.section_no} {s.title.en} <Zh>{s.title.zh}</Zh>
-                  {prog.includes(s.id) && <span style={{ color: "var(--green)" }}> ✓</span>}
+                  {prog.includes(s.id) && <span style={{ color: "var(--harrow-green)" }}> ✓</span>}
                 </a>
               ))}
             </div>
           ))}
-          <div className="mt-3 border-t pt-2 text-xs" style={{ borderColor: "var(--line)", color: "var(--muted)" }}>
+          <div className="mt-3 border-t pt-2 text-xs" style={{ borderColor: "var(--harrow-line)", color: "var(--harrow-muted)" }}>
             Revision progress 复习进度<br />
-            <b style={{ color: "var(--green)" }}>{prog.length}</b> / {sections.length} 节
+            <b style={{ color: "var(--harrow-green)" }}>{prog.length}</b> / {sections.length} 节
             <button className="btn" style={{ marginTop: 6 }} onClick={() => setProg([])}>Reset 重置</button>
           </div>
         </aside>
@@ -243,7 +243,7 @@ export default function BookletClient({ units }: { units: Unit[] }) {
                 <button className="btn ghost" onClick={() => mark(activeSec.id)}>
                   {prog.includes(activeSec.id) ? "已复习 ✓ Revised" : "标记已复习 Mark as revised"}
                 </button>
-                <span className="text-xs" style={{ color: "var(--muted)" }}>
+                <span className="text-xs" style={{ color: "var(--harrow-muted)" }}>
                   {sections.indexOf(activeSec) + 1} / {sections.length} 节
                 </span>
               </div>

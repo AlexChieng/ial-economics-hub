@@ -1,4 +1,9 @@
 import type { Metadata } from "next";
+import "@fontsource/geist-sans/400.css";
+import "@fontsource/geist-sans/500.css";
+import "@fontsource/geist-sans/600.css";
+import "@fontsource/geist-sans/700.css";
+import "@fontsource/geist-mono/400.css";
 import Nav from "@/components/Nav";
 import "./globals.css";
 
@@ -14,7 +19,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <Nav />
         <main>{children}</main>
-        <footer className="mx-auto max-w-[1060px] px-4 pb-10 pt-5 text-center text-xs" style={{ color: "var(--muted)", borderTop: "1px solid var(--line)" }}>
+        <footer className="mx-auto max-w-[1060px] px-4 pb-10 pt-5 text-center text-xs" style={{ color: "var(--harrow-muted)", borderTop: "1px solid var(--harrow-line)" }}>
           A-Level Economics Hub · Next.js + Tailwind（与参考站同技术栈）· 内容版权归 Pearson Edexcel，仅供在线学习，禁止下载
         </footer>
       </body>

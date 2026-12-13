@@ -42,7 +42,7 @@ export default function HomePage() {
     <div className="mx-auto max-w-[1060px] px-4">
       <div className="py-9 text-center">
         <h1 className="text-3xl font-bold">按章节学 · 按章节练 · 看世界 · 打比赛</h1>
-        <p className="mx-auto mt-3 max-w-2xl" style={{ color: "var(--muted)" }}>
+        <p className="mx-auto mt-3 max-w-2xl" style={{ color: "var(--harrow-muted)" }}>
           仿照 IGCSE 双语复习站模式，为 Edexcel IAL Economics 打造的一站式备考平台。
           <Zh>四个模块互相打通：每一则新闻、每一道真题，都指向一个知识点。</Zh>
         </p>
@@ -50,18 +50,18 @@ export default function HomePage() {
           <span className="chip">① 章节复习手册</span>
           <span className="chip">② 章节真题库</span>
           <span className="chip yr">③ 财经新闻室</span>
-          <span className="chip" style={{ background: "var(--wine)", color: "#fff", borderColor: "var(--wine)" }}>④ 竞赛中心</span>
+          <span className="chip" style={{ background: "var(--harrow-wine)", color: "#fff", borderColor: "var(--harrow-wine)" }}>④ 竞赛中心</span>
         </div>
       </div>
       <div className="mb-9 grid grid-cols-1 gap-4 sm:grid-cols-2">
         {modules.map((m) => (
-          <Link key={m.href} href={m.href} className="card no-underline" style={{ color: "var(--navy)" }}>
-            <div className="text-[11px] tracking-wide" style={{ color: "var(--gold)" }}>{m.num}</div>
+          <Link key={m.href} href={m.href} className="card no-underline" style={{ color: "var(--harrow-navy)" }}>
+            <div className="text-[11px] tracking-wide" style={{ color: "var(--harrow-gold)" }}>{m.num}</div>
             <h3 className="my-1 text-lg font-bold">{m.title}</h3>
-            <p className="text-[13px]" style={{ color: "var(--muted)" }}>
+            <p className="text-[13px]" style={{ color: "var(--harrow-muted)" }}>
               {m.desc} <Zh>{m.zh}</Zh>
             </p>
-            <div className="mt-2 text-xs font-bold" style={{ color: "var(--green)" }}>{m.stat}</div>
+            <div className="mt-2 text-xs font-bold" style={{ color: "var(--harrow-green)" }}>{m.stat}</div>
           </Link>
         ))}
       </div>
