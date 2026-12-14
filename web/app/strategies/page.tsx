@@ -12,8 +12,8 @@ const TIER = {
 export default function StrategiesPage() {
   const { totalMarks, totalQuestions, tiers } = loadStrategies();
   const tierRows = [1, 2, 3].map((t) => tiers.filter((r) => r.tier === t));
-  const micro = tiers.filter((r) => ["1.", "3."].includes(r.section[0]));
-  const macro = tiers.filter((r) => ["2.", "4."].includes(r.section[0]));
+  const micro = tiers.filter((r) => ["1", "3"].includes(r.section[0]));
+  const macro = tiers.filter((r) => ["2", "4"].includes(r.section[0]));
   const part = (rows: typeof tiers, n: number) => rows.slice(0, n);
 
   return (
@@ -60,8 +60,8 @@ export default function StrategiesPage() {
       </div>
 
       <div className="note mb-5">
-        💡 方法：统计题库中每节题目已知分值的合计（1,113 题中已标注分值者），按累计占比分三档。分值缺失的题目未计入，排名仅供参考。
-        <Zh>绿 = 最先攻 · 琥珀 = 次优先 · 红 = 最后收尾。</Zh>
+        <b>Method 方法：</b>已知分值按节合计（1,113 题中已标注分值者），按累计占比分三档；缺失分值未计入，排名仅供参考。绿 = 最先攻 · 琥珀 = 次优先 · 红 = 先最后收尾。
+        <span className="zh">（Tier 1 约占 45% 已知考分——先拿下它们。）</span>
       </div>
 
       {/* 微/宏观分栏 top 得分引擎 */}

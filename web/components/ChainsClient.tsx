@@ -88,8 +88,8 @@ export default function ChainsClient({ themes }: { themes: Theme[] }) {
               className="rounded-xl border p-3 text-left transition-transform hover:-translate-y-0.5"
               style={sec === t.section ? { borderColor: "var(--harrow-gold)", background: "#fdf9ee" } : { borderColor: "var(--harrow-line)", background: "#fff" }}
             >
-              <div className="text-[13px] font-bold" style={{ color: "var(--harrow-navy)" }}>
-                {t.section} · {t.title.en.slice(0, 26)}
+              <div className="truncate text-[13px] font-bold" style={{ color: "var(--harrow-navy)" }} title={`${t.section} · ${t.title.en}`}>
+                {t.section} · {t.title.en}
               </div>
               <div className="mt-1 flex items-center justify-between text-[11.5px]" style={{ color: "var(--harrow-muted)" }}>
                 <span>{t.chains.length} 条链</span>

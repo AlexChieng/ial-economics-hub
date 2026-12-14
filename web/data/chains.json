@@ -12,7 +12,7 @@
     {
      "id": "ppc-move",
      "title": {
-      "en": "PPC",
+      "en": "Movement along the PPC",
       "zh": "沿着 PPC 移动"
      },
      "tags": [
@@ -56,7 +56,7 @@
     {
      "id": "ppc-shift",
      "title": {
-      "en": "PPC",
+      "en": "An outward shift of the PPC",
       "zh": "PPC 向外平移"
      },
      "tags": [
@@ -110,7 +110,7 @@
     {
      "id": "demand-rise",
      "title": {
-      "en": "demand curve",
+      "en": "A rise in demand",
       "zh": "需求上升"
      },
      "tags": [
@@ -154,7 +154,7 @@
     {
      "id": "supply-fall",
      "title": {
-      "en": "Supply",
+      "en": "A fall in supply",
       "zh": "供给下降"
      },
      "tags": [
@@ -208,7 +208,7 @@
     {
      "id": "ped-revenue",
      "title": {
-      "en": "Price elasticity of demand",
+      "en": "PED and total revenue",
       "zh": "价格弹性与收入"
      },
      "tags": [
@@ -262,7 +262,7 @@
     {
      "id": "indirect-tax",
      "title": {
-      "en": "indirect tax",
+      "en": "An indirect tax",
       "zh": "间接税转移供给"
      },
      "tags": [
@@ -316,7 +316,7 @@
     {
      "id": "negative-externality",
      "title": {
-      "en": "negative externality",
+      "en": "A negative production externality",
       "zh": "负外部性"
      },
      "tags": [
@@ -375,7 +375,7 @@
     {
      "id": "max-price-shortage",
      "title": {
-      "en": "maximum price",
+      "en": "A maximum price",
       "zh": "最高限价与短缺"
      },
      "tags": [
@@ -429,7 +429,7 @@
     {
      "id": "ad-rise",
      "title": {
-      "en": "Aggregate demand",
+      "en": "A rise in aggregate demand",
       "zh": "总需求上升"
      },
      "tags": [
@@ -483,7 +483,7 @@
     {
      "id": "multiplier",
      "title": {
-      "en": "Multiplier",
+      "en": "The multiplier process",
       "zh": "乘数过程"
      },
      "tags": [
@@ -542,7 +542,7 @@
     {
      "id": "monetary-transmission",
      "title": {
-      "en": "interest rate",
+      "en": "Monetary policy transmission",
       "zh": "货币政策传导"
      },
      "tags": [
@@ -596,7 +596,7 @@
     {
      "id": "cost-push",
      "title": {
-      "en": "Cost Push",
+      "en": "Cost-push inflation",
       "zh": "成本推动型通胀"
      },
      "tags": [
@@ -650,7 +650,7 @@
     {
      "id": "economies-of-scale",
      "title": {
-      "en": "technical economies of scale",
+      "en": "Economies of scale",
       "zh": "规模经济"
      },
      "tags": [
@@ -704,7 +704,7 @@
     {
      "id": "diminishing-returns",
      "title": {
-      "en": "short run",
+      "en": "Diminishing marginal returns",
       "zh": "边际报酬递减"
      },
      "tags": [
@@ -758,7 +758,7 @@
     {
      "id": "monopoly-welfare",
      "title": {
-      "en": "monopoly",
+      "en": "Monopoly and welfare",
       "zh": "垄断与福利损失"
      },
      "tags": [
@@ -812,7 +812,7 @@
     {
      "id": "minimum-wage",
      "title": {
-      "en": "minimum wage",
+      "en": "A minimum wage",
       "zh": "最低工资"
      },
      "tags": [
@@ -866,7 +866,7 @@
     {
      "id": "specialisation-trade",
      "title": {
-      "en": "comparative advantage",
+      "en": "Specialisation and trade",
       "zh": "专业化与贸易"
      },
      "tags": [
@@ -920,7 +920,7 @@
     {
      "id": "tariff",
      "title": {
-      "en": "tariff",
+      "en": "A tariff on imports",
       "zh": "进口关税"
      },
      "tags": [
@@ -974,7 +974,7 @@
     {
      "id": "jcurve",
      "title": {
-      "en": "depreciation",
+      "en": "The J-curve",
       "zh": "J 曲线与贬值"
      },
      "tags": [
@@ -1027,7 +1027,7 @@
     {
      "id": "lorenz",
      "title": {
-      "en": "Lorenz curve",
+      "en": "The Lorenz curve",
       "zh": "收入不平等"
      },
      "tags": [
@@ -1081,7 +1081,7 @@
     {
      "id": "growth-vs-development",
      "title": {
-      "en": "Economic growth",
+      "en": "Growth versus development",
       "zh": "增长与发展"
      },
      "tags": [

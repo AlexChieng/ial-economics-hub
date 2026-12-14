@@ -110,7 +110,7 @@ function SectionHero({ s, reviewed, onMark }: { s: SectionContent; reviewed: boo
         <div className="flex items-start gap-2">
           <Zap size={16} style={{ color: "#f0d9a3", marginTop: 2, flexShrink: 0 }} />
           <p className="text-[13.5px] leading-relaxed" style={{ color: "rgba(255,255,255,0.95)" }}>
-            <b style={{ color: "#f0d9a3" }}>Shortest way 最短理解路径：</b>
+            <b style={{ color: "#f0d9a3" }}>Shortest way 最短理解路径：</b>{" "}
             {s.shortest_way.en}
             <Zh><br /><span className="text-[12.5px]" style={{ color: "rgba(255,255,255,0.75)" }}>{s.shortest_way.zh}</span></Zh>
           </p>
@@ -301,9 +301,12 @@ export default function BookletClient({ units }: { units: Unit[] }) {
   useEffect(() => {
     setProg(JSON.parse(localStorage.getItem("ialBookProg") || "[]"));
     const h = window.location.hash.replace("#", "");
+    const saved = localStorage.getItem("ialActiveSec") || "";
     if (h && sections.some((s) => s.id === h)) {
       setActive(h);
       scrollToContent(h);
+    } else if (saved && sections.some((s) => s.id === saved)) {
+      setActive(saved);
     }
     loaded.current = true;
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -313,6 +316,10 @@ export default function BookletClient({ units }: { units: Unit[] }) {
     if (!loaded.current) return;
     localStorage.setItem("ialBookProg", JSON.stringify(prog));
   }, [prog]);
+
+  useEffect(() => {
+    if (active) localStorage.setItem("ialActiveSec", active);
+  }, [active]);
 
   const scrollToContent = (id: string) => {
     setTimeout(() => {
@@ -346,6 +353,18 @@ export default function BookletClient({ units }: { units: Unit[] }) {
       <div className="grid grid-cols-1 gap-5 lg:grid-cols-[280px_1fr]">
         <aside className={"card sticky top-[74px] self-start " + (tocOpen ? "" : "hidden lg:block")}
           style={{ maxHeight: "calc(100vh - 96px)", overflow: "auto" }}>
+          <div className="mb-2 rounded-xl border px-3 py-2 text-xs" style={{ borderColor: "var(--harrow-line)", background: "#fdf9ee", color: "var(--harrow-muted)" }}>
+            <div className="flex items-center justify-between">
+              <b>Revision progress 复习进度</b>
+              <b style={{ color: "var(--harrow-green)" }}>{prog.length} / {sections.length}</b>
+            </div>
+            <div className="mt-1 h-1.5 overflow-hidden rounded-full" style={{ background: "#efe8d8" }}>
+              <div className="h-full rounded-full" style={{ width: `${(prog.length / Math.max(1, sections.length)) * 100}%`, background: "var(--harrow-green)" }} />
+            </div>
+            <button className="btn ghost" style={{ marginTop: 6, padding: "3px 10px", fontSize: 12 }} onClick={() => setProg([])}>
+              <RotateCcw size={12} /> Reset 重置
+            </button>
+          </div>
           <h3 className="flex items-center gap-1.5 text-sm tracking-wide" style={{ color: "var(--harrow-gold)" }}>
             <BookMarked size={15} /> CONTENTS 目录
           </h3>
@@ -381,13 +400,7 @@ export default function BookletClient({ units }: { units: Unit[] }) {
               </div>
             );
           })}
-          <div className="mt-3 border-t pt-2 text-xs" style={{ borderColor: "var(--harrow-line)", color: "var(--harrow-muted)" }}>
-            Revision progress 复习进度<br />
-            <b style={{ color: "var(--harrow-green)" }}>{prog.length}</b> / {sections.length} 节
-            <button className="btn ghost" style={{ marginTop: 6 }} onClick={() => setProg([])}>
-              <RotateCcw size={12} /> Reset 重置
-            </button>
-          </div>
+
         </aside>
 
         <div className="min-w-0">
