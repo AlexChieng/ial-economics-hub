@@ -7,7 +7,7 @@
   {
    "question_no": 1,
    "paper_section": "A",
-   "stem": "Which one of the following is an example of a market-based supply-side policy? (1) A A reduction in unemployment benefits B Construction of new transportation links C Government-funded apprenticeship schemes D Increased government spending on healthcare (Total for Question 1 = 1 mark) 1",
+   "stem": "Which one of the following is an example of a market-based supply-side policy? (1) A A reduction in unemployment benefits B Construction of new transportation links C Government-funded apprenticeship schemes D Increased government spending on healthcare ( ) 1",
    "parts": [],
    "marks_total": 1,
    "years": [],
@@ -16,9 +16,9 @@
   {
    "question_no": 2,
    "paper_section": "A",
-   "stem": "The International Monetary Fund has called on the G20 group of large industrialised countries to boost government spending on infrastructure.\nWhich one of the following would be an example of government spending on infrastructure? (1) An increase in: A construction work on new railway lines B interest payments on the national debt C salaries for teachers D unemployment benefit payments (Total for Question 2 = 1 mark) 2",
+   "stem": "The International Monetary Fund has called on the G20 group of large industrialised countries to boost government spending on infrastructure.\nWhich one of the following would be an example of government spending on infrastructure? (1) An increase in: A construction work on new railway lines B interest payments on the national debt C salaries for teachers D unemployment benefit payments ( ) 2",
    "parts": [],
-   "marks_total": 0,
+   "marks_total": 1,
    "years": [],
    "year_label": null
   },
@@ -28,12 +28,12 @@
    "stem": "3 The UK Government is planning to cut the rate of corporation tax on all pre-tax profits of companies to 17% by 2020. (Source: adapted from https://www.ft.com/content/ 7579f124-5742-11e7-9fed-c19e2700005f ) (a) This would be an example of: (1) A a c",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "",
      "marks": null
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "3 The UK Government is planning to cut the rate of corporation tax on all pre-tax profits of companies to 17% by 2020. (Source: adapted from https://www.ft.com/content/ 7579f124-5742-11e7-9fed-c19e2700005f ) (a) This would be an example of: (1) A a contractionary monetary policy B an exchange rate policy C an expansionary monetary policy D a supply-side policy (b) If a company makes £500 000 pre-tax profit in 2020, calculate how much corporation tax it will pay. Assume that the government cuts the rate of corporation tax as planned. (2) (Total for Question 3 = 3 marks) 3",
      "marks": 1
     }
@@ -50,12 +50,12 @@
    "stem": "4 The diagram below shows the aggregate demand (AD) and a possible long-run aggregate supply (LRAS) for the UK. Price level LRAS AD 0 Real output (a) Annotate the diagram above to show the likely impact of government policy to promote business compet",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "",
      "marks": 2
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "4 The diagram below shows the aggregate demand (AD) and a possible long-run aggregate supply (LRAS) for the UK. Price level LRAS AD 0 Real output (a) Annotate the diagram above to show the likely impact of government policy to promote business competition on the equilibrium level of real output and price level. (2) (b) Which one of the following is an interventionist supply-side policy? (1) A An improvement in infrastructure B An increase in indirect taxation C An increase in interest rates D An increase in the regulation of markets (Total for Question 4 = 3 marks) 4",
      "marks": 2
     }
@@ -67,16 +67,16 @@
   {
    "question_no": 5,
    "paper_section": "A",
-   "stem": "Which one of the following factors is most likely to cause an increase in the long-run aggregate supply? (1) A Decrease in investment B Increase in relative productivity C Increase in the level of unemployment benefits D Reduced access to credit for consumers and businesses (Total for Question 5 = 1 mark) 5",
+   "stem": "Which one of the following factors is most likely to cause an increase in the long-run aggregate supply? (1) A Decrease in investment B Increase in relative productivity C Increase in the level of unemployment benefits D Reduced access to credit for consumers and businesses ( ) 5",
    "parts": [],
-   "marks_total": 0,
+   "marks_total": 1,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 6,
    "paper_section": "A",
-   "stem": "Which one of the following is most likely to cause a rightward shift in the aggregate supply curve? (1) A A decrease in real output B A rise in price level C A fall in price level D An increase in productivity (Total for Question 6 = 1 mark) END OF SECTION A",
+   "stem": "Which one of the following is most likely to cause a rightward shift in the aggregate supply curve? (1) A A decrease in real output B A rise in price level C A fall in price level D An increase in productivity ( ) END OF SECTION A",
    "parts": [],
    "marks_total": 1,
    "years": [],
@@ -90,6 +90,7 @@
    "marks_total": 0,
    "years": [
     1997,
+    2005,
     2006,
     2007,
     2008,
@@ -103,7 +104,7 @@
     2017,
     2018
    ],
-   "year_label": "2006–2018"
+   "year_label": "2005–2018"
   },
   {
    "question_no": 5,
@@ -113,6 +114,7 @@
    "marks_total": 0,
    "years": [
     2012,
+    2014,
     2015,
     2020
    ],
@@ -140,9 +142,10 @@
    "marks_total": 20,
    "years": [
     2010,
+    2016,
     2017
    ],
-   "year_label": "2010、2017"
+   "year_label": "2010–2017"
   },
   {
    "question_no": 9,
@@ -151,9 +154,18 @@
    "parts": [],
    "marks_total": 15,
    "years": [
-    2011
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016
    ],
-   "year_label": "2011"
+   "year_label": "2007–2016"
   },
   {
    "question_no": 10,
@@ -161,8 +173,10 @@
    "stem": "UK economic recovery Figure 1: Components of aggregate demand in selected countries 2014 Consumption Investment Government spending Exports Imports UK 66% 14% 21% –2% Germany 57% 17% 19% 6% France 57% 20% 25% –2% China 34% 49% 14% 3% Country NB: Figures may not add up to 100% due to rounding calculations.",
    "parts": [],
    "marks_total": 15,
-   "years": [],
-   "year_label": null
+   "years": [
+    2014
+   ],
+   "year_label": "2014"
   },
   {
    "question_no": 11,
@@ -189,6 +203,7 @@
    "years": [
     2005,
     2008,
+    2014,
     2015
    ],
    "year_label": "2005–2015"
@@ -299,6 +314,7 @@
    "parts": [],
    "marks_total": 30,
    "years": [
+    1999,
     2008,
     2009
    ],
@@ -397,8 +413,11 @@
    "stem": "Figure 3 UK savings ratio (percentage of disposable income saved by households) 8 7.5 7 6.5 6 % 5.5 5 4.5 4 3.5 0 Apr 2014 Jul 2014 Oct 2014 Jan 2015 Apr 2015 Jul 2015",
    "parts": [],
    "marks_total": 0,
-   "years": [],
-   "year_label": null
+   "years": [
+    2014,
+    2015
+   ],
+   "year_label": "2014–2015"
   },
   {
    "question_no": 37,
@@ -419,9 +438,11 @@
    "marks_total": 0,
    "years": [
     2013,
-    2014
+    2014,
+    2015,
+    2020
    ],
-   "year_label": "2013–2014"
+   "year_label": "2013–2020"
   },
   {
    "question_no": 46,
@@ -442,9 +463,10 @@
     2010,
     2012,
     2013,
-    2014
+    2014,
+    2020
    ],
-   "year_label": "2010–2014"
+   "year_label": "2010–2020"
   },
   {
    "question_no": 74,
@@ -454,9 +476,11 @@
    "marks_total": 0,
    "years": [
     1997,
-    2009
+    2007,
+    2009,
+    2012
    ],
-   "year_label": "2009"
+   "year_label": "2007–2012"
   },
   {
    "question_no": 75,
@@ -467,9 +491,11 @@
    "years": [
     2000,
     2008,
-    2011
+    2011,
+    2013,
+    2014
    ],
-   "year_label": "2000–2011"
+   "year_label": "2000–2014"
   }
  ]
 }

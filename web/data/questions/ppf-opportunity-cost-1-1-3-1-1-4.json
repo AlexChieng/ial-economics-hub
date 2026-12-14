@@ -16,7 +16,7 @@
   {
    "question_no": 2,
    "paper_section": "A",
-   "stem": "In August 2017 Hurricane Harvey caused the closure of nearly a quarter of the oil production capacity in the United States. Quantity MR The diagrams show movements from position X to Y on production possibility frontiers. In which one of the diagrams does the movement from X to Y illustrate the most likely impact on the US economy of a natural disaster such as Hurricane Harvey? (1) A B Output of consumer goods Output of consumer goods X Y Y 0 X Output of capital goods 0 C D Output of consumer goods Output of consumer goods Y Output of capital goods Y X X 0 Output of capital goods 0 Output of capital goods (Total for Question 2 = 1 mark) 2",
+   "stem": "In August 2017 Hurricane Harvey caused the closure of nearly a quarter of the oil production capacity in the United States. Quantity MR The diagrams show movements from position X to Y on production possibility frontiers. In which one of the diagrams does the movement from X to Y illustrate the most likely impact on the US economy of a natural disaster such as Hurricane Harvey? (1) A B Output of consumer goods Output of consumer goods X Y Y 0 X Output of capital goods 0 C D Output of consumer goods Output of consumer goods Y Output of capital goods Y X X 0 Output of capital goods 0 Output of capital goods ( ) 2",
    "parts": [],
    "marks_total": 1,
    "years": [
@@ -30,12 +30,12 @@
    "stem": "The diagram refers to production possibility frontiers for a country that produces capital goods and consumer goods. 100 Output of capital goods",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "",
      "marks": 1
     },
     {
-     "letter": "(c)",
+     "letter": "c",
      "text": "3 (b) Which one of the following was the most likely cause of the movement in the production possibility frontier from XY to XZ? (1) A A reduction in unemployment in consumer goods industries B A rise in the cost of producing consumer goods C An increase in demand for consumer goods D A technological improvement in the production of consumer goods (c) Explain one characteristic of the economy at position W. (2) (Total for Question 3 = 5 marks) 4",
      "marks": 1
     }
@@ -50,7 +50,7 @@
    "stem": "4 The production possibility frontier for an economy is shown in the table below. Capital goods output (million units) Consumer goods output (million units) Opportunity cost 0 42 – 10 40 20 36 30 30 40 22 50 12 60 0 (a) Explain, using marginal analys",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "4 The production possibility frontier for an economy is shown in the table below. Capital goods output (million units) Consumer goods output (million units) Opportunity cost 0 42 – 10 40 20 36 30 30 40 22 50 12 60 0 (a) Explain, using marginal analysis from the table above, the concept of opportunity cost. (You may use the last column in answering the question.) (3)",
      "marks": 3
     }
@@ -65,7 +65,7 @@
    "stem": "Which one of the following is most likely to cause an outward shift in a country’s production possibility frontier? (1) A A decrease in unemployed resources B An increase in demand for consumer goods C An increase in unemployment benefits D An increase in immigration Answer Explanation (3) ( ) 7",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "5 (b) Which one of the following is the most likely effect of an economy producing more capital goods? (1) A Reduced specialisation of labour B A shift in the production possibility frontier C A reduction in marginal utility D A shift in demand for consumer goods (Total for Question 4 = 4 marks) 6",
      "marks": 1
     }
@@ -175,9 +175,10 @@
    "marks_total": 14,
    "years": [
     1997,
-    2008
+    2008,
+    2011
    ],
-   "year_label": "2008"
+   "year_label": "2008、2011"
   },
   {
    "question_no": 20,
@@ -196,9 +197,10 @@
     2004,
     2005,
     2006,
-    2007
+    2007,
+    2009
    ],
-   "year_label": "2000–2007"
+   "year_label": "2000–2009"
   },
   {
    "question_no": 22,
@@ -206,8 +208,10 @@
    "stem": "M35967A_GCE_AS_Economics_Jan_2013 3",
    "parts": [],
    "marks_total": 0,
-   "years": [],
-   "year_label": null
+   "years": [
+    2013
+   ],
+   "year_label": "2013"
   },
   {
    "question_no": 23,
@@ -215,8 +219,10 @@
    "stem": "M34479RRA_Paper_GCE_AS_Economics2 2 12/02/2009 10:35:11 Section B Read all figures before answering. Write your answers in the spaces provided.",
    "parts": [],
    "marks_total": 0,
-   "years": [],
-   "year_label": null
+   "years": [
+    2009
+   ],
+   "year_label": "2009"
   },
   {
    "question_no": 24,
@@ -224,8 +230,10 @@
    "stem": "Extract 1 Benefits and costs of the tidal barrage Plans for an 11 mile tidal power barrage across the Severn Estuary have been proposed by private consortium Corlan Hafren. The scheme would generate around 5% of the UK’s electricity needs and be funded by overseas investors. No UK government subsidy would be involved in funding the huge £34 billion cost of the scheme. However, consumers will be expected to pay higher prices for the electricity generated from this renewable energy source (to cover increased production costs) compared to non-renewable energy supplies such as gas and coal. The Severn Estuary has the world’s second largest tidal range of almost 14 metres. Harnessing this energy would make a significant contribution to the government’s target of generating 20% of the nation’s energy from renewable sources by 2020. A tidal barrage, once complete, is carbon neutral. It would help diversify the UK’s energy supply and operate for at least 120 years. This compares favourably with the lifespan of nuclear power plants (35 years) and wind turbines (25 years). These forms of renewable energy receive substantial government subsidies and planning restrictions are relaxed to promote their development. 5 10",
    "parts": [],
    "marks_total": 0,
-   "years": [],
-   "year_label": null
+   "years": [
+    2020
+   ],
+   "year_label": "2020"
   },
   {
    "question_no": 33,
@@ -233,7 +241,7 @@
    "stem": "33 (a) Using examples, explain the significance of opportunity cost to the increase in government spending on the NHS referred to in Extract 1. (4)",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "33 (a) Using examples, explain the significance of opportunity cost to the increase in government spending on the NHS referred to in Extract 1. (4)",
      "marks": 4
     }
@@ -248,7 +256,7 @@
    "stem": "34 (b) Examine the possible impact on the production possibility frontier for the economy of the increase in government spending on the NHS referred to in Extract 1. Illustrate your answer with an appropriate diagram. (10) 35 (Total for Question 19 =",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "34 (b) Examine the possible impact on the production possibility frontier for the economy of the increase in government spending on the NHS referred to in Extract 1. Illustrate your answer with an appropriate diagram. (10) 35 (Total for Question 19 = 14 marks) END OF SECTION B 36",
      "marks": 10
     }
@@ -263,7 +271,7 @@
    "stem": "50 X W V U Y 0 80 100 120 Z 140 170 Output of consumer goods Originally, the economy has a production possibility frontier shown by the line XY, operating at point V. The production possibility frontier then moves to XZ, operating at point U. (a) Cal",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "50 X W V U Y 0 80 100 120 Z 140 170 Output of consumer goods Originally, the economy has a production possibility frontier shown by the line XY, operating at point V. The production possibility frontier then moves to XZ, operating at point U. (a) Calculate the original and the new opportunity cost of producing 50 capital goods. You are advised to show your working. (2)",
      "marks": 2
     }

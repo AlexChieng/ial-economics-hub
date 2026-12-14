@@ -51,14 +51,16 @@
    "stem": "New quantity demanded per month (000) New quantity supplied per month (000) As a result of a successful advertising campaign, demand increased by 3 000 e-cigarette kits at all prices. At the same time production costs fell leading to an increase in supply of 1 000 e-cigarette kits at all prices. Calculate the new equilibrium price and quantity following the successful advertising campaign and the fall in production costs. Use the last two columns for your working. (4) ( ) 2",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "5 The consensus that diesel emissions are bad for health has led to many cities planning to ban diesel vehicles from their centres. The mayors of Paris, Mexico City, Madrid and Athens have said they intend to ban these vehicles by 2025. (Source: adapted from http://www.autoexpress.co.uk/car-news/consumer-news/98747/ diesel-ban-clean-air-zone-expansion-could-see-diesel-cars-charged-to) (a) Annotate the diagram to show the change in consumer surplus in the market for diesel vehicles, following the change in demand caused by the proposed 2025 ban in some city centres. Price of diesel vehicles S P D 0",
      "marks": 2
     }
    ],
    "marks_total": 7,
-   "years": [],
-   "year_label": null
+   "years": [
+    2025
+   ],
+   "year_label": "2025"
   },
   {
    "question_no": 6,
@@ -66,12 +68,12 @@
    "stem": "6 Q Quantity of diesel vehicles (2) (b) A ban on diesel vehicles in city centres will reduce the demand for diesel fuel. This is because: (1) A consumers are irrational B consumers expect the price of diesel to rise C the goods are complements D the",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "",
      "marks": null
     },
     {
-     "letter": "(c)",
+     "letter": "c",
      "text": "",
      "marks": null
     }
@@ -127,7 +129,7 @@
    "stem": "Speculative demand has also forced up sugar prices. Eugene Weinberg, an analyst at Commerzbank, pointed out that cash-rich speculators have purchased sugar stocks in anticipation of its price rising to even higher levels next year. For much of the last decade, sugar has not been a very profitable crop compared to other types of farming. Recent high prices cannot result in an immediate increase in sugar production, as it may take up to two years for supply to respond. Destroying rainforests as a means to increase sugar production has a negative environmental and social impact.\n70 10 Extract 2 US faces sugar shortage America’s obesity problems may soon shrink amid fears that the makers of treats, such as Oreo cookies, Krispy Kreme doughnuts and Hershey bars, could run out of sugar. Leading food companies, including Kraft, Mars and Hershey, have warned the government that there may be a serious sugar shortage unless it allows more imports of the commodity into the country. The food companies blame the shortage on the government’s policy of restricting imports of sugar in order to protect the incomes of US sugar farmers in the Midwest. Rising sugar prices have affected the production costs of chocolate and other confectionery companies. However, there are many other costs to consider. At Mars, for example, sugar is third on its list of ingredient costs behind cocoa and milk. Moreover, the price of milk has been falling over recent years, helping to offset the increase in sugar costs. Chocolate and other confectionery companies have experienced increased sales during the recession as people attempt to cheer themselves up by consuming more sugary treats.\n71 5 10 15",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "5 (a) With reference to the first paragraph of Extract 1, explain the causes of the increase in cocoa prices between November 2014 and December 2015. Illustrate your answer with a supply and demand diagram. (6)",
      "marks": 6
     }
@@ -157,7 +159,7 @@
    "stem": "Some energy analysts have warned the Government against taking a highly interventionist approach that could undermine the energy market and leave customers paying higher prices in the future.\nExtract C The economics of climate change Rising carbon dioxide emissions result from the increase in the use of coal, gas and oil in transport and for energy production. In addition, deforestation, food production and processing methods make the problem worse. These carbon emissions are causing a rise in global average temperatures, known as climate change. Climate change could cause hundreds of millions of people to suffer hunger, water shortages and coastal flooding. Three elements of policy are required for an effective global response to reduce carbon emissions. The first is the pricing of carbon, implemented through tax, trading pollution permits or regulation. The second policy is to support innovation and the deployment of low-carbon technologies. And the third is action to remove barriers to energy efficiency, and to inform, educate and persuade individuals about what they can do to respond to climate change. 21 5 10",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "10 (a) With reference to Figures 1 and 2 and Extract 1, assess the possible economic effects of a fall in the price of iron ore on the producers of iron ore. (10) 40",
      "marks": 10
     }
@@ -337,7 +339,7 @@
    "stem": "32 (b) With reference to Extract 2, examine the likely impact of the rise in the price of cocoa on the producers of chocolate products such as Godiva, Lindt, Mars and Cadbury. (10) (Total for Question 15 = 16 marks) 33",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "32 (b) With reference to Extract 2, examine the likely impact of the rise in the price of cocoa on the producers of chocolate products such as Godiva, Lindt, Mars and Cadbury. (10) (Total for Question 15 = 16 marks) 33",
      "marks": 10
     }
@@ -353,9 +355,12 @@
    "parts": [],
    "marks_total": 0,
    "years": [
-    2013
+    2013,
+    2014,
+    2015,
+    2017
    ],
-   "year_label": "2013"
+   "year_label": "2013–2017"
   },
   {
    "question_no": 41,
@@ -363,7 +368,7 @@
    "stem": "41 (b) With reference to Extract 1, explain the likely effect on the market for steel, following a fall in the price of iron ore. Use a supply and demand diagram in your answer. (6) (Total for Question 17 = 16 marks) 42 \u0012\u0005\u0003\u0013 \u000e \u0002 18 \u0013& \u0014 \b.@8',% \u00187) =",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "",
      "marks": null
     }

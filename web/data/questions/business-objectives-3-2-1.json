@@ -10,7 +10,7 @@
    "stem": "Emily owns and operates a nail ink salon. The diagram shows the cost and revenue curves for treatments at her nail ink salon. Initially, Emily sets her price to maximise profits. Costs, Revenue per treatment (£) MC AC 17 12 9",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "1 (b) Emily now decides to change her objective from revenue maximisation to sales maximisation. This change will lead to: (1) A a decrease in the number of customers B a decrease in the price of treatments C an increase in productive efficiency D an increase in the level of profit (Total for Question 1 = 5 marks) 2",
      "marks": 1
     }
@@ -22,11 +22,13 @@
   {
    "question_no": 2,
    "paper_section": "A",
-   "stem": "Blackberry made a loss of $4.4 billion in quarter 3, 2013 but continued to operate. If Blackberry is currently a profit-maximising firm but changes its objective to sales maximisation, it can be deduced that Blackberry will move from setting prices at which: (1) A marginal revenue equals zero to where marginal revenue equals marginal costs B marginal revenue equals marginal costs to where marginal revenue equals zero C marginal revenue equals marginal costs to where average revenue equals average costs D average revenue equals average costs to where marginal revenue equals marginal costs Answer (Total for Question 2 = 1 mark) 3",
+   "stem": "Blackberry made a loss of $4.4 billion in quarter 3, 2013 but continued to operate. If Blackberry is currently a profit-maximising firm but changes its objective to sales maximisation, it can be deduced that Blackberry will move from setting prices at which: (1) A marginal revenue equals zero to where marginal revenue equals marginal costs B marginal revenue equals marginal costs to where marginal revenue equals zero C marginal revenue equals marginal costs to where average revenue equals average costs D average revenue equals average costs to where marginal revenue equals marginal costs Answer ( ) 3",
    "parts": [],
    "marks_total": 1,
-   "years": [],
-   "year_label": null
+   "years": [
+    2013
+   ],
+   "year_label": "2013"
   },
   {
    "question_no": 3,
@@ -106,8 +108,11 @@
    "stem": "A profit maximising monopolist operates at the output level where: (1) A average revenue equals average cost B total revenue is at a maximum C the price is equal to the marginal cost D the price is equal to the marginal revenue E the marginal profit is zero. Answer Explanation (3) ( ) 16 38819A_GCE_Economics_June_2011.i7 7 17/11/2010 14:30:33",
    "parts": [],
    "marks_total": 4,
-   "years": [],
-   "year_label": null
+   "years": [
+    2010,
+    2011
+   ],
+   "year_label": "2010–2011"
   },
   {
    "question_no": 12,
@@ -142,8 +147,10 @@
    "stem": "M36989A_paper_GCE_Economics_June5 5 11/12/2009 09:35:19",
    "parts": [],
    "marks_total": 0,
-   "years": [],
-   "year_label": null
+   "years": [
+    2009
+   ],
+   "year_label": "2009"
   },
   {
    "question_no": 19,
@@ -151,8 +158,10 @@
    "stem": "M36989A_paper_GCE_Economics_June6 6 11/12/2009 09:35:19 SECTION B Read all extracts/figures before answering. Write your answers in the spaces provided.",
    "parts": [],
    "marks_total": 0,
-   "years": [],
-   "year_label": null
+   "years": [
+    2009
+   ],
+   "year_label": "2009"
   },
   {
    "question_no": 36,
@@ -160,7 +169,7 @@
    "stem": "36 MR Quantity of treatments per day (a) Calculate the change in total supernormal profit if Emily changes her objective from profit maximisation to revenue maximisation. You are advised to show your working. (4)",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "36 MR Quantity of treatments per day (a) Calculate the change in total supernormal profit if Emily changes her objective from profit maximisation to revenue maximisation. You are advised to show your working. (4)",
      "marks": 4
     }

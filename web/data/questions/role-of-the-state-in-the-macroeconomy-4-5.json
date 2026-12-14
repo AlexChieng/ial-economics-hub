@@ -10,8 +10,11 @@
    "stem": "After the Global Financial Crisis of 2008, the US President introduced expansionary fiscal policies of $800 billion. The International Monetary Fund estimated that the multiplier at the time was approximately 1.5. (Source adapted from: https://www.economist.com/the-economist-explains/2016/09/07/ what-is-the-keynesian-multiplier) Explain the impact of annual fiscal deficits on the US national debt. (2) ( ) 1",
    "parts": [],
    "marks_total": 2,
-   "years": [],
-   "year_label": null
+   "years": [
+    2008,
+    2016
+   ],
+   "year_label": "2008、2016"
   },
   {
    "question_no": 2,
@@ -19,8 +22,10 @@
    "stem": "The UK Government is planning to cut the rate of corporation tax on all pre-tax profits of companies to 17% by 2020.\nExplain one possible reason why the revenue from corporation tax could increase if the government cuts the rate of tax. (2) ( ) END OF SECTION A",
    "parts": [],
    "marks_total": 2,
-   "years": [],
-   "year_label": null
+   "years": [
+    2020
+   ],
+   "year_label": "2020"
   },
   {
    "question_no": 3,
@@ -62,8 +67,10 @@
    "stem": "The UK economy since the financial crisis Figure 1: Pound sterling to US$ exchange rate, 2016-17 1.50 $ per £ UK votes to leave the EU 1.40 UK general election announced 1.30 Price of £1 in US dollars 1.20 1.10",
    "parts": [],
    "marks_total": 15,
-   "years": [],
-   "year_label": null
+   "years": [
+    2016
+   ],
+   "year_label": "2016"
   },
   {
    "question_no": 6,
@@ -71,8 +78,22 @@
    "stem": "Globalisation and Inequality Figure 1: Proportion of population in absolute poverty (US$1.90-a-day 2011 PPP) 70 60 50 % 40 30 20 10 0 1990 1992 1994 1996 1998 2000 2002 2004 2006 2008 2010 2012 Year Key: Sub-Saharan Africa East Asia",
    "parts": [],
    "marks_total": 12,
-   "years": [],
-   "year_label": null
+   "years": [
+    1990,
+    1992,
+    1994,
+    1996,
+    1998,
+    2000,
+    2002,
+    2004,
+    2006,
+    2008,
+    2010,
+    2011,
+    2012
+   ],
+   "year_label": "2000–2012"
   },
   {
    "question_no": 7,
@@ -81,13 +102,18 @@
    "parts": [],
    "marks_total": 10,
    "years": [
+    2007,
+    2008,
+    2009,
+    2010,
     2011,
     2012,
     2013,
     2014,
-    2015
+    2015,
+    2016
    ],
-   "year_label": "2011–2015"
+   "year_label": "2007–2016"
   },
   {
    "question_no": 8,
@@ -96,12 +122,23 @@
    "parts": [],
    "marks_total": 15,
    "years": [
+    1990,
+    1992,
+    1994,
     1995,
+    1996,
+    1998,
     2000,
+    2002,
+    2004,
     2005,
-    2010
+    2006,
+    2008,
+    2010,
+    2012,
+    2014
    ],
-   "year_label": "2000–2010"
+   "year_label": "2000–2014"
   },
   {
    "question_no": 9,
@@ -111,6 +148,8 @@
    "marks_total": 23,
    "years": [
     2004,
+    2005,
+    2006,
     2007,
     2008,
     2009,
@@ -140,9 +179,11 @@
    "parts": [],
    "marks_total": 0,
    "years": [
-    2017
+    2016,
+    2017,
+    2018
    ],
-   "year_label": "2017"
+   "year_label": "2016–2018"
   },
   {
    "question_no": 12,
@@ -161,8 +202,11 @@
    "stem": "Public Finance Figure 1: The UK’s fiscal deficits 2001/02–2013/14 (% of GDP) 14 12.4%",
    "parts": [],
    "marks_total": 30,
-   "years": [],
-   "year_label": null
+   "years": [
+    2001,
+    2013
+   ],
+   "year_label": "2001、2013"
   },
   {
    "question_no": 14,
@@ -192,8 +236,11 @@
    "stem": "Japan’s budget deficit for 2017/18 is expected to be 4.6% of GDP. Its national debt is forecast to increase to above 250% of GDP by 2019. Evaluate the impact of a large fiscal deficit and national debt on a country’s economy. (25) 97 98 99 100 ( ) 101",
    "parts": [],
    "marks_total": 25,
-   "years": [],
-   "year_label": null
+   "years": [
+    2017,
+    2019
+   ],
+   "year_label": "2017、2019"
   },
   {
    "question_no": 17,
@@ -202,10 +249,11 @@
    "parts": [],
    "marks_total": 25,
    "years": [
+    2008,
     2016,
     2017
    ],
-   "year_label": "2016–2017"
+   "year_label": "2008–2017"
   },
   {
    "question_no": 18,
@@ -213,7 +261,7 @@
    "stem": "18 In 2012, it was estimated that Japan’s national debt was equal to 214.3% of its GDP, and Greece’s national debt was equal to 161.3% of its GDP. Evaluate the likely impact of measures which a government could take to reduce the economy’s national d",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "125 126 127 128 129 130 131 (Total for Question 20 = 50 marks) 132 * 21 In 2012, EU agricultural subsidies amounted to €76 billion ($94 billion) and US agricultural subsidies were €138 billion ($172 billion). Evaluate the economic effects of such agricultural subsidies on the global economy. (30) 133 134 135 136 137 (Total for Question 21 = 30 marks) 138 *22 To what extent is monetary policy the most effective way of stimulating economic growth? Refer to at least one example of a developed economy in your answer. (30) 139 140 141 142 143 (Total for Question 22 = 30 marks) 144 *23 (a) Many countries have experienced a substantial rise in their fiscal deficits since 2008. Assess the factors which might explain this trend in the public finances of a country of your choice. (20) (b) Evaluate the case for cutting public expenditure rather than raising taxes as a means of reducing fiscal deficits. (30) 145 146 147",
      "marks": 20
     }
@@ -234,7 +282,7 @@
    "stem": "20 (a) Discuss the likely success of the ECB’s quantitative easing programme in moving Eurozone inflation closer to ‘the central bank’s ceiling of 2%’ (Extract A, line 17). (12) 33",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "20 (a) Discuss the likely success of the ECB’s quantitative easing programme in moving Eurozone inflation closer to ‘the central bank’s ceiling of 2%’ (Extract A, line 17). (12) 33",
      "marks": 12
     }
@@ -269,7 +317,7 @@
    "stem": "25 (a) With reference to Figure 1, how might the expected change in the UK’s fiscal deficit between 2007–08 and 2009–10 be explained? (5)",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "25 (a) With reference to Figure 1, how might the expected change in the UK’s fiscal deficit between 2007–08 and 2009–10 be explained? (5)",
      "marks": 5
     }
@@ -309,7 +357,7 @@
    "stem": "34 (b) Discuss ‘looser fiscal policy’ and ‘supply-side reforms’ (Extract A, lines 20 and 21) that may be used by governments of Eurozone countries to increase economic growth. (15) 35",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "34 (b) Discuss ‘looser fiscal policy’ and ‘supply-side reforms’ (Extract A, lines 20 and 21) that may be used by governments of Eurozone countries to increase economic growth. (15) 35 36 37 (Total for Question 7 = 27 marks) 38",
      "marks": 15
     }
@@ -352,6 +400,7 @@
    "marks_total": 0,
    "years": [
     2004,
+    2005,
     2006,
     2008,
     2010,
@@ -398,7 +447,7 @@
    "stem": "49 (a) With reference to the fourth paragraph of Extract 1, explain two measures which the Government could take to reduce Ghana’s deficit on the current account of the balance of payments. (8) 50 51 *(b) With reference to the information provide",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "49 (a) With reference to the fourth paragraph of Extract 1, explain two measures which the Government could take to reduce Ghana’s deficit on the current account of the balance of payments. (8) 50 51 *(b) With reference to the information provided, evaluate measures by which Ghana’s Government could reduce its fiscal deficit. (15) 52 53 54 (Total for Question 9 = 23 marks) 55 10 Eurozone: Italy and Ireland Figure 1 GDP growth rate in Italy and Ireland (annual % change in GDP) 7.5 5.0 2.5 % 0 –2.5 –5.0 –7.5 2004 2005 Italy 2006 2007 Ireland 2008 2009 2010 2011 2012 2013 2014 (Sources: http://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG/countries/IT?display=graph and http://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG/countries/IE?display=graph) Figure 2 Italy and Ireland: ILO unemployment rates (%) 16 14 12 10 % 8 6 4 0 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 Italy Ireland (Sources: http://www.tradingeconomics.com/italy/unemployment-rate and http://www.tradingeconomics.com/ireland/unemployment-rate)",
      "marks": 8
     }
@@ -407,13 +456,18 @@
    "years": [
     2004,
     2005,
+    2006,
+    2007,
     2008,
     2009,
     2010,
     2011,
-    2012
+    2012,
+    2013,
+    2014,
+    2015
    ],
-   "year_label": "2004–2012"
+   "year_label": "2004–2015"
   },
   {
    "question_no": 56,
@@ -437,8 +491,10 @@
    "stem": "Country Source: http://www.imf.org/external/pubs/ weo 77 1975 80 85 90 95 2000 05",
    "parts": [],
    "marks_total": 0,
-   "years": [],
-   "year_label": null
+   "years": [
+    2000
+   ],
+   "year_label": "2000"
   },
   {
    "question_no": 70,
@@ -456,9 +512,13 @@
    "parts": [],
    "marks_total": 0,
    "years": [
-    2009
+    2002,
+    2005,
+    2008,
+    2009,
+    2014
    ],
-   "year_label": "2009"
+   "year_label": "2002–2014"
   },
   {
    "question_no": 79,
@@ -466,7 +526,7 @@
    "stem": "79 (b) With reference to the information provided, explain the problems resulting from the deterioration in the public finances for the UK or any country of your choice. (8)",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "79 (b) With reference to the information provided, explain the problems resulting from the deterioration in the public finances for the UK or any country of your choice. (8)",
      "marks": 8
     }
@@ -481,14 +541,16 @@
    "stem": "80 France 67",
    "parts": [
     {
-     "letter": "(c)",
+     "letter": "c",
      "text": "80 (c) Evaluate the reasons why the UK economy was in a weak state following the financial crisis in autumn 2007. (10) 81 82 *(d) Evaluate the likely effectiveness of monetary policy in the management of the economy in the light of the information provided. (12)",
      "marks": 10
     }
    ],
    "marks_total": 10,
-   "years": [],
-   "year_label": null
+   "years": [
+    2007
+   ],
+   "year_label": "2007"
   },
   {
    "question_no": 83,

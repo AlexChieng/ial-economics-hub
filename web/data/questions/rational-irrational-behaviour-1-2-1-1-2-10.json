@@ -10,8 +10,10 @@
    "stem": "Energy and telecommunication markets in the UK Figure 1: Average annual household bill from the Big Six UK energy suppliers, 2017 1250 1000 * Average annual bill £ 750 500 250 po w er En Po w er RW F h N E.O E SS ED tis Sc ot Br iti sh Ga s 0 Average annual bill on standard variable tariff Supplier’s cheapest annual average tariff *market cheapest annual tariff",
    "parts": [],
    "marks_total": 10,
-   "years": [],
-   "year_label": null
+   "years": [
+    2017
+   ],
+   "year_label": "2017"
   },
   {
    "question_no": 2,
@@ -20,9 +22,10 @@
    "parts": [],
    "marks_total": 6,
    "years": [
-    2016
+    2016,
+    2017
    ],
-   "year_label": "2016"
+   "year_label": "2016–2017"
   },
   {
    "question_no": 3,

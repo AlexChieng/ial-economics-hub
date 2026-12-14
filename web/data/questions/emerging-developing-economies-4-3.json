@@ -10,12 +10,12 @@
    "stem": "1 In 2018, the International Monetary Fund (IMF) lent Argentina $57 billion as part of a bailout package to help prevent the country’s government defaulting on its debts. This financial crisis also caused significant capital flight out of Argentina’s",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "",
      "marks": null
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "rgentina $57 billion as part of a bailout package to help prevent the country’s government defaulting on its debts. This financial crisis also caused significant capital flight out of Argentina’s economy. (Source adapted from: https://www.ft.com/content/737b48bc‑c1c9‑11e8‑95b1‑d36dfef1b89a) (a) Explain the role of the IMF in providing financial assistance to countries such as Argentina. (4) (b) Which one of the following is most likely to happen to Argentina’s currency value as a result of capital flight, assuming it is operating with a floating exchange rate system? (1) A Appreciation B Depreciation C Devaluation D Revaluation (Total for Question 1 = 5 marks) 1",
      "marks": 4
     }
@@ -32,21 +32,22 @@
    "stem": "2 The table shows the selected economic data in 2014 for Vietnam and India. Gross National Income per capita (2011 PPPs) Human Development Index (HDI) value Vietnam 5 092 0.666 India 5 497 0.609 (a) Which one of the following statements can be deduce",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "2 The table shows the selected economic data in 2014 for Vietnam and India. Gross National Income per capita (2011 PPPs) Human Development Index (HDI) value Vietna",
      "marks": 1
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "m 5 092 0.666 India 5 497 0.609 (a) Which one of the following statements can be deduced from the data in the table? A Average incomes are higher in India than in Vietnam. B Levels of absolute poverty are higher in Vietnam. C Life expectancy is higher in India than in Vietnam. D Provision of healthcare and education is less effective in Vietnam than in India. 2 (1) (b) With reference to the data provided, explain two limitations of using the HDI to compare levels of development between countries and over time. (4) (Total for Question 2 = 5 marks) END OF SECTION A",
      "marks": 1
     }
    ],
    "marks_total": 5,
    "years": [
+    2011,
     2014
    ],
-   "year_label": "2014"
+   "year_label": "2011、2014"
   },
   {
    "question_no": 3,
@@ -64,11 +65,12 @@
    "parts": [],
    "marks_total": 5,
    "years": [
+    2000,
     2008,
     2009,
     2010
    ],
-   "year_label": "2008–2010"
+   "year_label": "2000–2010"
   },
   {
    "question_no": 3,
@@ -111,9 +113,21 @@
    "parts": [],
    "marks_total": 15,
    "years": [
-    2008
+    1990,
+    1992,
+    1994,
+    1996,
+    1998,
+    2000,
+    2002,
+    2004,
+    2006,
+    2008,
+    2010,
+    2011,
+    2012
    ],
-   "year_label": "2008"
+   "year_label": "2000–2012"
   },
   {
    "question_no": 6,
@@ -131,9 +145,11 @@
     2008,
     2010,
     2011,
-    2013
+    2012,
+    2013,
+    2024
    ],
-   "year_label": "2000–2013"
+   "year_label": "2000–2024"
   },
   {
    "question_no": 7,
@@ -157,12 +173,12 @@
    "stem": "China’s economy Figure 1 China’s human development index (HDI), 1990–2014 1.0 0.9 0.8 0.7 0.6 0.5 0.4 0.3 0.2 0.1 0.0 1990 1992 1994 1996 1998 2000 2002 2004 2006 2008 2010 2012 2014 Figure 2 China’s industry and services sectors, as a proportion of GDP, 1992–2014 50 45 40 % 35 30 0 1995 2000 2005 2010 Industry value added (% of GDP) Services value added (% of GDP)",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "",
      "marks": null
     },
     {
-     "letter": "(c)",
+     "letter": "c",
      "text": "8 (b) With reference to the information provided, examine two likely benefits for the Rwandan economy of the growth in the country’s population. (8) 9 10 (c) With reference to the information provided, assess the likely impact on the Rwandan economy of the change in aid received between 2017 and 2018. (10) 11 12",
      "marks": 8
     }
@@ -170,10 +186,19 @@
    "marks_total": 5,
    "years": [
     1990,
+    1992,
+    1994,
     1995,
+    1996,
+    1998,
     2000,
+    2002,
+    2004,
     2005,
+    2006,
+    2008,
     2010,
+    2012,
     2014,
     2017,
     2018
@@ -188,8 +213,12 @@
    "marks_total": 5,
    "years": [
     2004,
+    2005,
+    2006,
     2007,
     2008,
+    2009,
+    2010,
     2011,
     2012,
     2013
@@ -215,6 +244,7 @@
    "parts": [],
    "marks_total": 0,
    "years": [
+    1998,
     1999,
     2000,
     2001,
@@ -227,9 +257,10 @@
     2008,
     2009,
     2010,
-    2011
+    2011,
+    2012
    ],
-   "year_label": "2000–2011"
+   "year_label": "2000–2012"
   },
   {
    "question_no": 13,
@@ -237,14 +268,31 @@
    "stem": "The Lion Kings Figure 1 External debt of selected African countries as a % of Gross Domestic Product (GDP), 1995-2009 150 125 % of GDP 100 75 50 25 0 1995 1996 1997 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 Burkina Faso Uganda Ghana Ethiopia Figure 2 The World’s Fastest-Growing Economies 2001-2010: Annual Average GDP Growth (%) Angola 11.1 China 9.5 China 10.5 India 8.2 Myanmar 10.3 Ethiopia 8.1 Nigeria 8.9 Mozambique 7.7 Ethiopia 8.4 Tanzania 7.2 Kazakhstan 8.2 Vietnam 7.2 Chad 7.9 Congo 7.0 Mozambique 7.9 Ghana 7.0 Cambodia 7.7 Zambia 6.9 Rwanda 7.6 Nigeria 6.8 (African countries in bold italics)",
    "parts": [
     {
-     "letter": "(d)",
+     "letter": "d",
      "text": "13 (d) Discuss policies, other than import tariffs, that the Rwandan government could use to develop its manufacturing industries. (15) 14 15 16 (Total for Question 3 = 38 marks)",
      "marks": 15
     }
    ],
    "marks_total": 15,
-   "years": [],
-   "year_label": null
+   "years": [
+    1995,
+    1996,
+    1997,
+    1998,
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010
+   ],
+   "year_label": "2000–2010"
   },
   {
    "question_no": 14,
@@ -271,9 +319,11 @@
    "parts": [],
    "marks_total": 0,
    "years": [
-    2017
+    2016,
+    2017,
+    2018
    ],
-   "year_label": "2017"
+   "year_label": "2016–2018"
   },
   {
    "question_no": 21,
@@ -281,7 +331,7 @@
    "stem": "21 (b) Examine two ways, apart from Fairtrade schemes, in which cocoa farmers could boost their incomes despite the falling price of cocoa. (8) 22",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "21 (b) Examine two ways, apart from Fairtrade schemes, in which cocoa farmers could boost their incomes despite the falling price of cocoa. (8) 22",
      "marks": 8
     }
@@ -296,7 +346,7 @@
    "stem": "23 (c) Discuss the problems for the Ivory Coast of dependency on cocoa for a large proportion of their exports. Refer to Figure 2 in your answer. (12) 24 25",
    "parts": [
     {
-     "letter": "(c)",
+     "letter": "c",
      "text": "23 (c) Discuss the problems for the Ivory Coast of dependency on cocoa for a large proportion of their exports. Refer to Figure 2 in your answer. (12) 24 25",
      "marks": 12
     }
@@ -311,7 +361,7 @@
    "stem": "26 (d) Nigeria is considering joining the African Continental Free Trade Agreement. Assess policies the Nigerian government could use in response to the concerns of the country’s ‘manufacturers and trade unions’ (Extract B paragraph 3) if they join t",
    "parts": [
     {
-     "letter": "(d)",
+     "letter": "d",
      "text": "26 (d) Nigeria is considering joining the African Continental Free Trade Agreement. Assess policies the Nigerian government could use in response to the concerns of the country’s ‘manufacturers and trade unions’ (Extract B paragraph 3) if they join this trading bloc. (10) 27 28 (Total for Question 4 = 35 marks)",
      "marks": 10
     }
@@ -381,6 +431,7 @@
    "marks_total": 0,
    "years": [
     2004,
+    2005,
     2006,
     2008,
     2010,
@@ -395,7 +446,7 @@
    "stem": "Figure 4 Exchange rate: US dollars per 1 Ghana cedi, July 2007 to September 2014 1.25 1.05 0.85 US$ 0.65 0.45 0.25 2008 2009 2010 2011 2013 2012 2014 Figure 5 Central Government expenditure, 2009-2014 (% of GDP) 2009 2010 2011 2012 2013 2014 24.8 25.7 25.1 33.1 31.8 31.1 Wages and salaries 6.8 8.7 7.5 10.0 10.4 9.7 Interest payments 2.7 3.0 2.7 3.4 4.7 6.8 Transfers to other Government units 3.5 4.2 4.2 6.0 4.9 4.6 Capital expenditure 6.8 6.7 6.2 6.6 5.1 4.8 Other 5.0 3.1 4.5 7.1 6.7 5.2 Total Government expenditure of which:",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "55 (a) With reference to the fifth paragraph of Extract 1 (lines 29-44), analyse two benefits of improved technology for Africa. (8) 82 *(b) Apart from technology and debt relief, assess reasons why Africa is ‘suddenly shaking off decades of decline’ (Extract 1, line 20). (12) 83 84 *(c) With reference to Extract 1, evaluate factors which continue to limit economic development in many African countries. (15) 85 86 (Total for Question 13 = 35 marks) 87",
      "marks": 8
     }
@@ -442,9 +493,10 @@
     2010,
     2011,
     2012,
-    2013
+    2013,
+    2015
    ],
-   "year_label": "2000–2013"
+   "year_label": "2000–2015"
   },
   {
    "question_no": 79,
@@ -456,9 +508,11 @@
     2000,
     2001,
     2008,
-    2011
+    2010,
+    2011,
+    2015
    ],
-   "year_label": "2000–2011"
+   "year_label": "2000–2015"
   },
   {
    "question_no": 88,
@@ -467,6 +521,7 @@
    "parts": [],
    "marks_total": 0,
    "years": [
+    1990,
     2002,
     2004,
     2009,
@@ -480,7 +535,7 @@
    "stem": "97 (a) With reference to lines 18–19 of Extract 1, explain why many development economists consider that a growth rate of 6% is the minimum desirable in most African economies. (5)",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "97 (a) With reference to lines 18–19 of Extract 1, explain why many development economists consider that a growth rate of 6% is the minimum desirable in most African economies. (5)",
      "marks": 5
     }
@@ -495,7 +550,7 @@
    "stem": "98 (b) With reference to Figure 1 and Extract 1, analyse why the growth rate of the Sub-Saharan African economies was higher than that of Advanced Economies between 2000 and 2010. (8)",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "98 (b) With reference to Figure 1 and Extract 1, analyse why the growth rate of the Sub-Saharan African economies was higher than that of Advanced Economies between 2000 and 2010. (8)",
      "marks": 8
     }
@@ -513,17 +568,17 @@
    "stem": "99 (c) With reference to Figure 2 and Extract 2, assess the benefits of foreign direct investment in primary sector industries of countries in Sub-Saharan Africa. (10) 100 101 *(d) With reference to Extract 2, t",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "8888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 125 8 8 8 8 8 8 8 8 8",
      "marks": null
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888",
      "marks": 20
     },
     {
-     "letter": "(c)",
+     "letter": "c",
      "text": "8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888",
      "marks": null
     }

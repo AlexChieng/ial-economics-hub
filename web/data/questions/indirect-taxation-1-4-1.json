@@ -19,12 +19,12 @@
    "stem": "2 The UK Government uses a range of indirect taxes to affect the market prices and quantities of many goods and services. (a) In the diagram below, the government imposes a specific tax on a product. This shifts the supply curve from Supply1 to Suppl",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "es. (a) In the diagram below, the government imposes a specific tax on a product. This shifts the supply curve from Supply1 to Supply2. Price Supply2 H P1 P2 P3 O Supply1 J K Demand Q1 Q2 The government’s tax revenue is shown by the area: A OP1HQ1 B P2P1HJ C P3P1HK D P3P2JK",
      "marks": null
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "2 Quantity (1) (b) Using an example, explain why the government imposes specific taxes on many goods and services. (3) (Total for Question 2 = 4 marks) 3",
      "marks": 1
     }
@@ -39,12 +39,12 @@
    "stem": "3 In 2016 the average energy bill per household was £1 070 per year, excluding VAT, an indirect tax charged at 5%. (Source: adapted from ©Crown Copyright https://www.ofgem.gov.uk/ publications-and-updates/infographic-bills-prices-and-profits) (a) The",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "",
      "marks": null
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "3 In 2016 the average energy bill per household was £1 070 per year, excluding VAT, an indirect tax charged at 5%. (Source: adapted from ©Crown Copyright https://www.ofgem.gov.uk/ publications-and-updates/infographic-bills-prices-and-profits) (a) The amount of VAT paid per year from energy bills by an average household in 2016 was: (1) A £53.50 B £214.00 C £1 019.00 D £1 123.50 (b) On the diagram below annotate the effect of a rise in VAT on the market for household energy use. (2) Average annual household bill (£) S P1 D 0 Q1",
      "marks": 1
     }
@@ -61,7 +61,7 @@
    "stem": "Hawaii has a tax on packets of cigarettes. The diagram below shows the effect of this tax. S1 Price of cigarettes ($) S $7.39 $5.10 $3.58 D 10",
    "parts": [
     {
-     "letter": "(c)",
+     "letter": "c",
      "text": "4 Quantity of energy per household (c) Define the term ‘indirect tax’. (1) (Total for Question 3 = 4 marks) 5",
      "marks": 1
     }
@@ -114,17 +114,17 @@
    "stem": "14 Quantity of cigarettes (thousands) (a) The tax imposed on a packet of cigarettes in the diagram above is an example of: A an income tax B a subsidy C a specific tax D an ad valorem tax Answer 6 (1) (b) Calculate the total incidence of the tax on c",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "",
      "marks": null
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "",
      "marks": null
     },
     {
-     "letter": "(c)",
+     "letter": "c",
      "text": "14 Quantity of cigarettes (thousands) (a) The tax imposed on a packet of cigarettes in the diagram above is an example of: A an income tax B a subsidy C a specific tax D an ad valorem tax Answer 6 (1) (b) Calculate the total incidence of the tax on consumers. You are advised to show your working. (2) (c) Calculate the total tax revenue. You are advised to show your working. (2) (Total for Question 4 = 5 marks) 7",
      "marks": 1
     }
@@ -168,8 +168,10 @@
    "stem": "08 Source: Society of Motor Manufacturers and Traders fact sheet 2009; www.smmt.co.uk",
    "parts": [],
    "marks_total": 4,
-   "years": [],
-   "year_label": null
+   "years": [
+    2009
+   ],
+   "year_label": "2009"
   },
   {
    "question_no": 9,
@@ -209,9 +211,10 @@
     2005,
     2006,
     2007,
-    2008
+    2008,
+    2009
    ],
-   "year_label": "2003–2008"
+   "year_label": "2003–2009"
   },
   {
    "question_no": 13,
@@ -243,6 +246,7 @@
     2004,
     2005,
     2006,
+    2007,
     2015
    ],
    "year_label": "2000–2015"
@@ -254,9 +258,12 @@
    "parts": [],
    "marks_total": 0,
    "years": [
-    2013
+    2013,
+    2014,
+    2015,
+    2017
    ],
-   "year_label": "2013"
+   "year_label": "2013–2017"
   },
   {
    "question_no": 22,
@@ -275,8 +282,10 @@
    "stem": "Extract 1 Impact of the economic downturn on the UK car market The purchase of a car is the second largest expenditure item for consumers after buying a house. Not surprisingly, the economic downturn has caused a drastic fall in demand for new cars. New car sales fell by 21.8% in the first three months of 2009 in response to a 1% fall in real income over the same period. Thousands of UK motor vehicle manufacturing jobs are likely to be lost this year. Nissan announced 1,200 redundancies in January and Toyota halved the number of shifts on its production lines. Several car companies have reduced wages, for example, Honda has reduced wage rates by 10%. Other companies have frozen pay to avoid compulsory redundancies. BMW and Ford closed their motor vehicle factories temporarily to reduce stockpiles of cars. General Motors, the owner of Vauxhall, may close its two UK plants in Luton and Ellesmere Port unless significant government grants or loans are provided. These factories are in areas of relatively high unemployment. 5 10 Extract",
    "parts": [],
    "marks_total": 0,
-   "years": [],
-   "year_label": null
+   "years": [
+    2009
+   ],
+   "year_label": "2009"
   },
   {
    "question_no": 38,

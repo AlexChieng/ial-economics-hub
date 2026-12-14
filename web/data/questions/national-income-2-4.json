@@ -10,19 +10,22 @@
    "stem": "After the Global Financial Crisis of 2008, the US President introduced expansionary fiscal policies of $800 billion. The International Monetary Fund estimated that the multiplier at the time was approximately 1.5. (Source",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "adapted from: https://www.economist.com/the-economist-explains/2016/09/07/ what-is-the-keynesian-multiplier) (a) Which one of the following is",
      "marks": 1
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "a withdrawal from the circular flow of income? (1) A Exports B Government spending C Investment D Taxation (b) Calculate the total final increase in US aggregate demand as a result of the President’s ‘expansionary fiscal policies’, assuming no other changes. (2) (Total for Question 1 = 3 marks) 1",
      "marks": 1
     }
    ],
    "marks_total": 3,
-   "years": [],
-   "year_label": null
+   "years": [
+    2008,
+    2016
+   ],
+   "year_label": "2008、2016"
   },
   {
    "question_no": 2,
@@ -30,12 +33,12 @@
    "stem": "2 The planned investment in the redevelopment of Dover Port will cost £115 million. The Chief Executive said it will lead to many ‘new job opportunities for local people and a transformed waterfront experience’ with new cafés, bars, and shops. (Sourc",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "‑ redevelopment‑work‑to‑start‑118581/) (a) If the value of the multiplier is 1.8, which one of the following will be the total increase in GDP from the redevelopment, assuming other things are equal? (1) A £64 million B £115",
      "marks": 1
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "million C £207 million D £230 million (b) Using the example above, explain how the multiplier process leads to an increase in aggregate demand. (4) (Total for Question 2 = 5 marks) 2",
      "marks": 4
     }
@@ -50,17 +53,17 @@
    "stem": "3 It is estimated that building a second runway at Gatwick airport will require an investment of £9.3 billion. The total increase in UK GDP as a result of this injection is expected to be around £44.1 billion. (Source: adapted from www.gov.uk/governm",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "",
      "marks": null
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "",
      "marks": 1
     },
     {
-     "letter": "(c)",
+     "letter": "c",
      "text": "3 It is estimated that building a second runway at Gatwick airport will require an investment of £9.3 billion. The total increase in UK GDP as a result of this injection is expected to be around £44.1 billion. (Source: adapted from www.gov.uk/government/uploads/system/uploads/attachment_ data/file/ 452267/AC01_tagged_amend_25_11.pdf © Crown Copyright) (a) Define the term ‘injection’ in this context. (1) (b) Calculate the value of the multiplier based on the data given. You are advised to show your working. (2) (c) Which one of the following is a likely cause of a decrease in the value of the UK’s multiplier? (1) A A decrease in the marginal propensity to save B A decrease in the marginal propensity to tax C An increase in the marginal propensity to consume D An increase in the marginal propensity to import (Total for Question 3 = 4 marks) 3",
      "marks": 1
     }
@@ -93,17 +96,17 @@
    "stem": "5 The table below shows marginal propensity to save data for an economy. Year Marginal propensity to save (mps) 2010 0.11 2011 0.09 2012 0.07 2013 0.05 2014 0.05 2015 0.04 (a) Explain one possible reason for the changes in the marginal propensity to",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "",
      "marks": null
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "5 The table below shows marginal propensity to save data for an economy. Year Marginal propensity to save (mps) 2010 0.11 2011 0.09 2012 0.07 2013 0.05 2014 0.05 2015 0.04 (a) Explain one possible reason for the changes in the marginal propensity to save as shown in the table. (2) (b) Explain the likely effect of a fall in the marginal propensity to save on the value of the multiplier if other things remain equal. (2)",
      "marks": 2
     },
     {
-     "letter": "(c)",
+     "letter": "c",
      "text": "5 An economy has marginal propensity to save of 0.1, marginal propensity to tax of 0.2 and marginal propensity to import of 0.1. (c) Which one of the following is the correct size of the multiplier? (1) A 0.4 B 0.6 C 1.7 D 2.5 (Total for Question 5 = 5 marks) 6",
      "marks": 1
     }
@@ -122,7 +125,7 @@
   {
    "question_no": 6,
    "paper_section": "A",
-   "stem": "The chart below shows the results from a survey of UK consumers’ confidence in their financial situation. A negative balance means that, on average, consumers reported their financial situation got worse, a positive balance means they reported it improved and a zero balance indicates no change. This is recorded on a scale from –100 to +100. UK consumer confidence 20 15 10 5 0 –5 –10 –15 –20 –25 –30 2008 2009 2010 2011 2012 2013 2014 2015 Which one of the following is most likely to result from an improvement in UK consumer confidence? A decrease in the marginal propensity to: (1) A consume B tax C import D save (Total for Question 6 = 1 mark) 7",
+   "stem": "The chart below shows the results from a survey of UK consumers’ confidence in their financial situation. A negative balance means that, on average, consumers reported their financial situation got worse, a positive balance means they reported it improved and a zero balance indicates no change. This is recorded on a scale from –100 to +100. UK consumer confidence 20 15 10 5 0 –5 –10 –15 –20 –25 –30 2008 2009 2010 2011 2012 2013 2014 2015 Which one of the following is most likely to result from an improvement in UK consumer confidence? A decrease in the marginal propensity to: (1) A consume B tax C import D save ( ) 7",
    "parts": [],
    "marks_total": 1,
    "years": [
@@ -143,12 +146,12 @@
    "stem": "7 (a) Define the term ‘national income’. (1) (b) Which one of the following is an injection into the circular flow of income? (1) A Taxation B Imports C Investment D Saving (c) Define the term ‘circular flow of income’. (2) (Total for Question 7 = 4",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "",
      "marks": null
     },
     {
-     "letter": "(c)",
+     "letter": "c",
      "text": "7 (a) Define the term ‘national income’. (1) (b) Which one of the following is an injection into the circular flow of income? (1) A Taxation B Imports C Investment D Saving (c) Define the term ‘circular flow of income’. (2) (Total for Question 7 = 4 marks) 8",
      "marks": 1
     }
@@ -185,6 +188,7 @@
    "marks_total": 5,
    "years": [
     1997,
+    2005,
     2006,
     2007,
     2008,
@@ -198,7 +202,7 @@
     2017,
     2018
    ],
-   "year_label": "2006–2018"
+   "year_label": "2005–2018"
   },
   {
    "question_no": 9,
@@ -206,8 +210,11 @@
    "stem": "The UK economy Figure 1: Unemployment – International Labour Organisation (ILO) and the claimant count, millions, 2010-2016 3 2.5",
    "parts": [],
    "marks_total": 6,
-   "years": [],
-   "year_label": null
+   "years": [
+    2010,
+    2016
+   ],
+   "year_label": "2010、2016"
   },
   {
    "question_no": 10,
@@ -215,7 +222,7 @@
    "stem": "UK incomes, inflation and monetary policy Figure 1 – UK average weekly household real income 700 680 660 £ 640 620 600 580 2006 2007 2008 2009 2010 2011 2012 2013\nFigure 2 – UK inflation rate as measured by percentage changes in the Consumer Price Index (CPI) 6.0 5.0 4.0 % 3.0 2.0 1.0 Oct 2014 Jul 2014 Apr 2014 Jan 2014 Oct 2013 Jul 2013 Apr 2013 Jan 2013 Oct 2012 Jul 2012 Apr 2012 Jan 2012 Oct 2011 Jul 2011 Apr 2011 Jan 2011 0.0",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "10 (a) With reference to Figure 1, explain the term ‘real income’. (4)",
      "marks": 4
     }
@@ -229,9 +236,10 @@
     2010,
     2011,
     2012,
-    2013
+    2013,
+    2014
    ],
-   "year_label": "2006–2013"
+   "year_label": "2006–2014"
   },
   {
    "question_no": 12,
@@ -240,9 +248,10 @@
    "parts": [],
    "marks_total": 12,
    "years": [
+    2006,
     2008
    ],
-   "year_label": "2008"
+   "year_label": "2006、2008"
   },
   {
    "question_no": 13,
@@ -251,6 +260,7 @@
    "parts": [],
    "marks_total": 20,
    "years": [
+    2000,
     2008,
     2009,
     2010,
@@ -262,7 +272,7 @@
     2016,
     2017
    ],
-   "year_label": "2008–2017"
+   "year_label": "2000–2017"
   },
   {
    "question_no": 14,
@@ -273,7 +283,9 @@
    "years": [
     1999,
     2008,
+    2012,
     2013,
+    2014,
     2015
    ],
    "year_label": "2008–2015"
@@ -284,7 +296,7 @@
    "stem": "Public Sector cuts, unemployment and inflation targets Extract 1 Cutting back the state The Chancellor of the Exchequer, George Osborne, insisted that harsh medicine was vital to cut Britain’s huge budget deficit, expected to be 10% of GDP in 2010–11. Total cuts in public sector spending of £81 billion are to be made by 2014–15. Nevertheless, total spending is planned to be 6% higher in cash terms in 2014–15 than 2010–11, but in real terms to be 3% lower. Some spending is beyond the Chancellor’s control: debt interest is likely to rise from £43 billion this year to £63 billion by 2014–15 as a result of the surge in government borrowing. As well as efficiency savings, one obvious way to reduce costs is to keep pay down. The government has already announced a two-year pay freeze for public-sector staff. State employers could carry on in this spirit after that, pointing out that the more pay can be kept down, the fewer the job losses. But job losses there will be, amounting to probably about half a million (out of a public sector workforce of about 6 million) by the end of 2014. Figure 1 Planned real percentage changes in UK public expenditure by government department between the fiscal years 2010–11 and 2014–15 International Development NHS Defence Education Transport Home Office Justice Local government grants Business, Innovation and Skills Environment, food and rural affairs Communities 80% 60% 40% 20% 0% 20% 40% Decrease Increase (Source for figure 1 and extract 1: © The Economist Newspaper, Oct 21st 2010) 39 5 10 Extract 2 The inflation overshoot continues For the fourth time this year, the Governor of the Bank of England, Mervyn King, has had to write to the Chancellor of the Exchequer explaining why inflation is above 3%. According to the Bank’s own forecast published in its Inflation Report on November 10th 2010, Mr King is likely to be writing yet more letters in 2011 to George Osborne at the Treasury. Figures out today from the Office for National Statistics",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "16 (b) Assess the likely impact of falling real incomes on UK consumers. (10) 17 18 (Total for Question 10 = 14 marks) 19 -1 @&*#6  $,?6&*# )5' < * ),* <5C .,(&C &#?5 -  $,?6 $,( 6@&*#6 5<&,\nL,1)B B  6\"A \"1G)\" 4& *4JB\"*4/! !,B64B /\" ,1 40\" 74JA \" *GG6 EEMMM:41B:)4L:J.E41BE6J /, G,41BEA\"+A\"&\"A\"1 \"G /\"B:*G0/<\"!,G,41%G 09HCC+HI(###8 &#?5 >\n*  #5,A<$ /3?5< 5 ,* 3?5< 50\n74JA \" *GG6 EEMMM:41B:)4L:J.E41BEA\"B4JA \"BE&,)JA\"HKG 0CC+HHI#2':61)8 20 &#?5 =  5 *<# **?( $*# &*  $,?6 .5& 6\n!\n\"\n\"  \"\n!\n74JA \" /,&N8 B<5< - ,?6 .5& 6 * <$ #,@ 5*) *<46  (.%<,%?C $ ) *\"  *4JB\" 6A, \" ,1!\"N &A40 G*\" 4O/ 1BG,GJG\" 4& *AG\"A\"! JAL\"O4AB B*4M\"! G*G ,1 \"6G\"0 \"A IQ5H A,G,B* *4JB\" 6A, \"B A4B\" G G*\",A &BG\"BG 041G*/O AG\" ,1 55 O\"AB 1! B/\"B *,G  &4JA+O\"A *,)*: 4G* 0\"BJA\"B 64,1G\"! G4  BJBG,1\"! A\" 4L\"AO ,1 G*\" 6A46\"AGO 0A.\"G: A, \"B A4B\" ,1 // A\"),41B \"N \"6G G*\" 14AG*+\"BG 4& 1)/1! 1! A\"B641!\"1GB 14M \"N6\" G 6A, \"B G4 )A4M O I:D9 ,1 G*\" 1\"NG 5I 041G*B: 41 \"A1B *L\" \"\"1 \"N6A\"BB\"! G*G  *4JB,1) 6A, \" J /\" 4J/! G*A\"G\"1 &,11 ,/ BG ,/,GO: 74JA \"B !6G\"! &A40 *GG6 EEJ.:A\"JG\"AB: 40EAG, /\"EIQ5HE5QEQCEJ.+*4JB\"+6A, \"B ,! 22DQ IQ5H5QQC 1! *GG6 EEMMM:/B\": 4:J.E//\"MB:B6< 4!\"%..-D0PC!*\"!/,1\"%  K K K4JB\"KA, \"BK 41G,1J\"K4K,B\"KBKK4L\"A10\"1GK\"0,1BK*JG8 21 ' B<5< >  ),* <5C .,(&C ,1 \" 522C G*\" &4 JB 4& G*\" 1. 4& 1)/1!@B 41\"GAO 4/, O 400,GG\"\" *! \"\"1 G4 0,1G,1  /4M 1! BG /\" ,1&/G,41 AG\": 4M\"L\"A G*\" &,11 ,/ A,B,B &4A \"!  *1)\" ,1 6A,4A,G,\"B: *\" 4L\"A14A 4& G*\" 1. 4& 1)/1! ,A \"ALO1 ,1) BG44! !4M1 &G\"A *4/!,1) G*\" 64BG &4A 5Q O\"AB \"GM\"\"1 IQQH$IQ5H: 041)BG 4G*\"A G*,1)B *,B )4L\"A14AB*,6 MB 0A.\"! O GM4 0-4A 64/, O !\" ,B,41B: ,ABG/O *\" \"1 4JA)",
      "marks": 10
     }
@@ -315,8 +327,12 @@
    "stem": "Measures of economic performance Figure 1 Measures of economic performance, selected developed countries Economic growth % (2006) France Germany Spain United Kingdom 2.0 2.0 2.7 2.3 Current account Inflation Human of the Balance of (% increase in Development Payments Index (HDI) value CPI) (% of GDP) (2006) (2005) (2006) 1.8 =-1.8 0.952 1.8 =5.1 0.935 2.8 -10.2 0.949 2.0 =-3.6 0.946 Source: www.imf.org (2007 report) and www.undp.org (2007 report of HDI based on 2005 values) Figure 2 School enrolment figures and HDI ranks, selected developed and developing economies (2005) Economy France Spain United Kingdom Pakistan Kenya Ethiopia Niger Combined enrolment ratio for primary and secondary education (%) 99.5 98.5 97.5 44.5 60.5 44.5 24.5 HDI Rank 110 113 116 136 148 169 174 Source: http://hdr.undp.org/en/statistics (2007 report based on 2005 figures) 46",
    "parts": [],
    "marks_total": 4,
-   "years": [],
-   "year_label": null
+   "years": [
+    2005,
+    2006,
+    2007
+   ],
+   "year_label": "2005–2007"
   },
   {
    "question_no": 19,
@@ -348,7 +364,7 @@
    "stem": "28 (a) With reference to Figure 1, explain how the forecast change in the savings ratio from 2010 might affect the value of the multiplier. (8) 29 *(b) With reference to Figure 2, discuss two likely consequences of the output gap from 2009. (12) 30",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "28 (a) With reference to Figure 1, explain how the forecast change in the savings ratio from 2010 might affect the value of the multiplier. (8) 29 *(b) With reference to Figure 2, discuss two likely consequences of the output gap from 2009. (12) 30 (Total for Question 13 = 20 marks) 31 -4  ( *,) * * ).(,C) *< B<5< -  $,?6 $,( 64 5 ( &6.,6( &*,) 6  I  #+(G= > >)2I = . )2G> )2. +>42>. +02/ > #..+0( K L8!7 +0 FL3L8 )+> +> D) #+=>D D+/ D) / >G= )> #.. 0 >+0 31!38 2/+0. I( (=2ID) ( G4 I+D) H =( =0+0(> =+>+0( F8E7 +0 D) K = D2 0G=K FL338 )+> 00G. (=2ID) =D #2= I2=- =>< 4K I> /+0.K =+H 0 K 20G> 4K/ 0D> +0 D) #+00 0 G>+0 >> > =H+ > > D2=8 0I)+.  +0#.D+20 I> '8L7 +0 0G=K FL338 & 52G=  4D #=2/ 0 =D+. K =+0 =22/ #=2/ D) +00+. +/ > 20 3@ =) FL33 ) +00+. +/ > +/+D FL336 &#?5 -  ?* ).(,C) *< < -7%C 5 $&#$ )&((&,*6\n52G= #2= +(G= 3  4D #=2/ D) +00+. +/ > 20 3@ =) FL33 ) +00+. +/ > +/+D FL336 B<5< > * ).(,C) *< ) 6?5 ) *<6 &@ 5# ) G0 /4.2K/ 0D =D > / >G= K D) 0D =0D+20. 2G= =(0+>D+20 5 6 #2= D) D)= /20D)> D2 0G=K FL33 I> !8L7 2# D) 202/+..K D+H 424G.D+208 ) D2D. 0G/ = 2# G0 /4.2K 4 24. G>+0( D)  / >G= +0= > K L837 5F? LLL6 2H = D) D)= /20D)> D2 0G=K FL33 D2 = ) F8&E /+..+20 D) )+() >D #+(G= >+0 311'8 ) 0G/ = 2# 4 24. .+/+0( 2> - =<> ..2I0 5D) .+/0D 2G0D6 # .. K 3L FLL  DI 0 0G=K 0  =G=K FL33 D2 = ) 38'& /+..+208 52G= #2= JD=D F  4D #=2/ D) ##+ 2# D+20. DD+>D+> 3@ =) FL33 =2I0 24K=+()D6 &#?5 >  6?5@ C , C,?<$ /# -8%>\"0 ?* ).(,C) *< )&((&,*6\n52G=  4D #=2/ D) +00+. +/ > 20 3@ =) FL33 ) +00+. +/ > +/+D FL336 32 & B<5< = ,?<$ ?* ).(,C) *< )  G0 /4.2K/ 0D . H . #2= D)2> ( #=2/ 3@ D2 F' = ) 1?' LLL +0 D) D)= /20D)> D2 0G=K FL33 D) )+() >D #+(G= +0 4 = 0D( 0 >2.GD D =/> >+0 2/4=. = 2= >  (0 +0 311F8 )=+> =K.+0( D) /4.2K/ 0D /+0+>D = )> 9G >D+20 D) G=K 2# D)  #+(G= 0 D) >G=H K / D)2 G> 8 =K.+0( .+/ D)D K2GD) G0 /4.2K/ 0D ) #.. 0 +# K2G0( 4",
      "marks": 8
     }
@@ -367,9 +383,16 @@
    "parts": [],
    "marks_total": 0,
    "years": [
-    2011
+    1990,
+    1994,
+    1998,
+    2002,
+    2006,
+    2010,
+    2011,
+    2014
    ],
-   "year_label": "2011"
+   "year_label": "2002–2014"
   },
   {
    "question_no": 43,

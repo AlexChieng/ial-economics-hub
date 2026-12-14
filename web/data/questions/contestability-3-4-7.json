@@ -29,8 +29,10 @@
    "stem": "Extract 2 Apple: the only way is down? If Apple’s revenue was compared to a country’s GDP, it would be only slightly smaller than that of Denmark. Impressive though this may be, Apple’s record-breaking profits are under threat if Chinese growth slows down. To date, Apple has sold more iPhones in China than in the US. This quarter’s recent profits – $18 billion for the first quarter of 2015 – reflect Apple’s ability to maintain profit margins even while selling phones in China at reduced prices in order to enter that market. The iPhone and iPad are superb devices, but they are not so radically different from those made by rivals. It is economies of scale that preserve Apple’s position, while others struggle to innovate, design and produce in such numbers. Competitors envy those profit margins, and talk about ‘democratising’ technology, which means bringing prices down to make equally beautiful devices attainable for all. It is, for now at least, a very optimistic view. That’s largely because the iPhone combines the ‘cool’ factor with superior design and, unless Apple’s image is ruined, it will continue to be more attractive to millions of consumers than any other phone. No other manufacturer, whether South Korea’s Samsung or China’s Xiaomi, has managed to break into the high-cost, high-margin market in the same way as Apple. The same is true with the iPad, and the same is likely to go for the Apple Watch. What, however, happens next? No company has ever sustained such world-beating performance for years on end, and when it comes to technology new trends come and go from various companies all the time. Statistics suggest Apple’s sales and profits are likely to be affected by the global slowdown in growth, most particularly that of China, and turbulence in world markets. But there are two key things to consider: first, there is a new technology landscape that makes monopolies more likely than ever. We are all likely to use one search engine online. We are similarly loy",
    "parts": [],
    "marks_total": 0,
-   "years": [],
-   "year_label": null
+   "years": [
+    2015
+   ],
+   "year_label": "2015"
   },
   {
    "question_no": 3,
@@ -48,10 +50,13 @@
    "parts": [],
    "marks_total": 16,
    "years": [
+    1999,
     2004,
-    2008
+    2007,
+    2008,
+    2016
    ],
-   "year_label": "2004、2008"
+   "year_label": "2004–2016"
   },
   {
    "question_no": 5,
@@ -70,6 +75,8 @@
    "marks_total": 12,
    "years": [
     2001,
+    2002,
+    2004,
     2005,
     2007,
     2009
@@ -82,8 +89,10 @@
    "stem": "The market for instant coffee Figure 1: UK Instant coffee market shares, 2007–8 Coffee brand Market share (%) Nescafé 51 of which Nescafé original 25 Nescafé Gold Blend 13 other Nescafé",
    "parts": [],
    "marks_total": 8,
-   "years": [],
-   "year_label": null
+   "years": [
+    2007
+   ],
+   "year_label": "2007"
   },
   {
    "question_no": 10,

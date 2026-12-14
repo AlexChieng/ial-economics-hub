@@ -56,6 +56,7 @@
    "parts": [],
    "marks_total": 0,
    "years": [
+    1990,
     2004,
     2012
    ],
@@ -67,7 +68,7 @@
    "stem": "9 (b) Evaluate the likely effects of supermarkets’ monopsony power on banana distributors. (8) 10 (Total for Question 3 = 12 marks) 11",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "9 (b) Evaluate the likely effects of supermarkets’ monopsony power on banana distributors. (8) 10 (Total for Question 3 = 12 marks) 11",
      "marks": 8
     }
@@ -91,7 +92,7 @@
    "stem": "35 (a) With reference to Extract 1, explain one condition necessary for the existence of monopsony power. (4)",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "35 (a) With reference to Extract 1, explain one condition necessary for the existence of monopsony power. (4)",
      "marks": 4
     }

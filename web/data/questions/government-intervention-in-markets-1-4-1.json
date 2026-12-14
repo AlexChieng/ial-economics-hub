@@ -10,12 +10,12 @@
    "stem": "1 The area around Lake Naivasha in Kenya supplies 70% of the UK cut-rose flower market. Much of the water which the flower farms are dependent on is extracted from the lake. This has resulted in damage to fish stocks and increasing competition for wa",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "",
      "marks": 1
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "t on is extracted from the lake. This has resulted in damage to fish stocks and increasing competition for water. (Source: adapted from ‘Flower Struggles’, Matthew Wilson, House and Home, Financial Times, 28 February/1 March 2015) (a) The impact of the flower industry on workers in the fishing industry is an example of: (1) A private benefits B private costs C external costs D external benefits (b) Explain one measure the Kenyan government could use to reduce the impact of water extraction from Lake Naivasha. (3) (Total for Question 1 = 4 marks) 1",
      "marks": 1
     }
@@ -81,9 +81,10 @@
    "marks_total": 4,
    "years": [
     1998,
-    2018
+    2018,
+    2023
    ],
-   "year_label": "2018"
+   "year_label": "2018、2023"
   },
   {
    "question_no": 7,
@@ -132,16 +133,17 @@
    "stem": "The latest figures show that 9% of disadvantaged undergraduates do not continue in higher education beyond their first year. In comparison, the average drop-out rate among students from the high-income backgrounds was less than 5%. The gap continues to widen. A report, published by the Office for Fair Access, concluded that: ‘The significance of this for students is huge. Higher education can be a transformational experience that opens doors to rewarding careers and social mobility, but this is only the case if students achieve successful outcomes.’ 10 15",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "10 Some energy analysts have warned the Government against taking a highly interventionist approach that could undermine the energy market and leave customers paying higher prices in the future. (Source: adapted from http://www.telegraph.co.uk/business/2017/03/22/ governments-pledge-cut-energy-prices-risks-leaving-consumers/) Extract C The economics of climate change Rising carbon dioxide emissions result from the increase in the use of coal, gas and oil in transport and for energy production. In addition, deforestation, food production and processing methods make the problem worse. These carbon emissions are causing a rise in global average temperatures, known as climate change. Climate change could cause hundreds of millions of people to suffer hunger, water shortages and coastal flooding. Three elements of policy are required for an effective global response to reduce carbon emissions. The first is the pricing of carbon, implemented through tax, trading pollution permits or regulation. The second policy is to support innovation and the deployment of low-carbon technologies. And the third is action to remove barriers to energy efficiency, and to inform, educate and persuade individuals about what they can do to respond to climate change. 27 5 10 The UK Government is considering introducing a maximum price for energy. (a) Discuss the likely microeconomic effects of this decision on energy producers and consumers. Include a supply and demand diagram in your answer. (15) 28 29 30",
      "marks": 15
     }
    ],
    "marks_total": 20,
    "years": [
-    2016
+    2016,
+    2017
    ],
-   "year_label": "2016"
+   "year_label": "2016–2017"
   },
   {
    "question_no": 11,
@@ -149,8 +151,19 @@
    "stem": "The market for housing Figure 1 – Estimates of the price elasticity of supply of new housing, selected countries 2.5 2.0 1.5 Price elasticity of supply 1.0 0.5 USA Finland Great Britain Netherlands 0.0 , “The Price Responsiveness of Housing Supply in OECD Countries”, Figure 3, OECD Economics Department Working Papers, No. 837, OECD Publishing. http://dx.doi.org/10.1787/5kgk9qhrnn33-en) Figure 2 – Index of UK house prices (1993 = 100) 400 Index 375 350 325 300 275 250 225 200 Q3 Q1 Q3 Q1 Q3 Q1 Q3 Q1 Q3 Q1 Q3 Q1 Q3 Q1 Q3 Q1 2007 2008 2008 2009 2009 2010 2010 2011 2011 2012 2012 2013 2013 2014 2014 2015",
    "parts": [],
    "marks_total": 12,
-   "years": [],
-   "year_label": null
+   "years": [
+    1993,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015
+   ],
+   "year_label": "2007–2015"
   },
   {
    "question_no": 12,
@@ -192,6 +205,10 @@
    "marks_total": 12,
    "years": [
     2010,
+    2013,
+    2014,
+    2015,
+    2016,
     2017,
     2018
    ],
@@ -244,7 +261,7 @@
    "stem": "31 (b) Evaluate ways in which government intervention could be used to reduce carbon emissions. Use at least one appropriate diagram in your answer. (20) 32 33",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "31 (b) Evaluate ways in which government intervention could be used to reduce carbon emissions. Use at least one appropriate diagram in your answer. (20) 32 33 34 35 (Total for Question 9 = 35 marks)",
      "marks": 20
     }
@@ -286,8 +303,11 @@
    "stem": "Extract A Problems facing UK first time buyers Over a third of aspiring first time buyers in the UK have given up hope of ever being able to save for a deposit to buy a property, new research has found. A deposit is the minimum amount that must be paid upfront when buying a property, which is a proportion of the price of the property. The UK Government has a Help to Buy scheme designed to help people buy a home. The government subsidises the mortgage (loan) needed to buy a property, so buyers require a smaller amount saved as a deposit. Under this scheme, first time buyers need as little as a 5% deposit to qualify for a mortgage. This is due to end in the first few months of 2017. The research from mortgage insurer Genworth says this will mean a return to 20% deposits, which would see the average time needed to save for a deposit rise from three years to over 10 years. “Trying to buy your first home in the current climate is like chasing a runaway train. Even with good salaries that could comfortably support a mortgage, thousands of aspiring first time buyers can only save modest sums, especially those who are already paying rent. This deposit trap is why many feel they are left with the all or nothing choice of borrowing from family or waving goodbye to ever owning a home,” said Simon Crone, a vice president at Genworth. “Help to Buy has significantly improved access to mortgages with deposits that are actually realistic to save. The numbers using the scheme may be modest, but it has made significant inroads in the short-term to boost access at the lower end of the property market,” he pointed out. 5 10 15 20\nExtract B Housing and flood defences A radical new approach to housing and a £2.3 billion of investment in flood defences were announced as part of the UK Government’s new National Infrastructure Plan 2014. One key proposal is for the government to plan, build and sell homes. An initial programme on a government-owned former airfield near Cambridge will see",
    "parts": [],
    "marks_total": 0,
-   "years": [],
-   "year_label": null
+   "years": [
+    2014,
+    2017
+   ],
+   "year_label": "2014、2017"
   },
   {
    "question_no": 48,
@@ -295,7 +315,7 @@
    "stem": "48 (b) Evaluate the case for government provision of goods and services such as flood defence schemes or housing. (20) 49 50",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "48 (b) Evaluate the case for government provision of goods and services such as flood defence schemes or housing. (20) 49 50 51 (Total for Question 11 = 40 marks) 52",
      "marks": 20
     }
@@ -311,9 +331,12 @@
    "parts": [],
    "marks_total": 0,
    "years": [
-    2013
+    2013,
+    2014,
+    2015,
+    2017
    ],
-   "year_label": "2013"
+   "year_label": "2013–2017"
   },
   {
    "question_no": 59,
@@ -322,9 +345,10 @@
    "parts": [],
    "marks_total": 0,
    "years": [
-    2007
+    2007,
+    2020
    ],
-   "year_label": "2007"
+   "year_label": "2007、2020"
   },
   {
    "question_no": 80,

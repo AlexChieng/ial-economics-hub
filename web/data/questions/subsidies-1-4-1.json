@@ -7,7 +7,7 @@
   {
    "question_no": 1,
    "paper_section": "A",
-   "stem": "The ‘Energy Company Obligation’ is the government’s term for its programme to make houses in the UK more energy efficient. In the diagram below, the government grants a subsidy to energy suppliers to install loft insulation. This shifts the market supply curve for loft insulation from Supply1 to Supply2. Price of loft insulation Supply1 P1 K P2 L P3 P4 O Supply2 J M Demand Q1 Q2 Quantity of loft insulation The total amount spent by the government on subsidies is represented by the area: (1) A OP1JQ2 B OP3LQ2 C P3P1JL D P4P2KM (Total for Question 1 = 1 mark) 1",
+   "stem": "The ‘Energy Company Obligation’ is the government’s term for its programme to make houses in the UK more energy efficient. In the diagram below, the government grants a subsidy to energy suppliers to install loft insulation. This shifts the market supply curve for loft insulation from Supply1 to Supply2. Price of loft insulation Supply1 P1 K P2 L P3 P4 O Supply2 J M Demand Q1 Q2 Quantity of loft insulation The total amount spent by the government on subsidies is represented by the area: (1) A OP1JQ2 B OP3LQ2 C P3P1JL D P4P2KM ( ) 1",
    "parts": [],
    "marks_total": 1,
    "years": [],
@@ -19,17 +19,17 @@
    "stem": "2 In 2015 the UK government cut subsidies for the installation of solar energy panels. (a) Define the term ‘subsidies’. (1) (b) The most likely effect of cutting subsidies for the installation of solar panels is to: (1) A increase producer surplus B",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "",
      "marks": 1
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "2 In 2015 the UK government cut subsidies for the installation of solar",
      "marks": null
     },
     {
-     "letter": "(c)",
+     "letter": "c",
      "text": "energy panels. (a) Define the term ‘subsidies’. (1) (b) The most likely effect of cutting subsidies for the installation of solar panels is to: (1) A increase producer surplus B decrease the provision of public goods C decrease consumer surplus D increase government expenditure (c) Annotate the diagram below to show the effect of removing the solar panel installation subsidy on the equilibrium price and quantity. (2) Solar panel installation market diagram Price of solar panels supply Pe demand 0 Qe Quantity of solar panels (Total for Question 2 = 4 marks) 2",
      "marks": 1
     }
@@ -111,6 +111,7 @@
    "parts": [],
    "marks_total": 14,
    "years": [
+    1995,
     2009,
     2010
    ],
@@ -160,8 +161,11 @@
    "stem": "Extract 1 Case for a national road pricing scheme A national road pricing scheme could reduce congestion on Britain’s roads by fifty per cent according to a government report on ‘The future of Britain’s transport system’ published today. The Chair of the report, Sir Rod Eddington, said charging motorists could reduce carbon emissions and save the economy up to £28 billion in wasted time delays by 2025. 5 It recommended that motorists pay more at peak times and in congested areas, up to £1.30 per mile. The funds raised could then be re-invested into improving the nation’s road and rail network, particularly in heavily congested areas. A national scheme would operate by installing satellite boxes in each car, with varying rates set at a ‘per mile’ basis for all roads depending on congestion and time of day. Sir Rod Eddington commented: ‘‘I am in no doubt that by setting prices to reflect both the congestion and environmental costs of travel, the transport system can be used more efficiently; it will support UK competitiveness and will contribute to reduced emissions. I believe there is no attractive alternative to road pricing. Without a widespread scheme by 2015, Britain will require very significantly more road transport infrastructure’’. 10 15 Extract 2\nCase against road pricing The government has postponed plans for a national road pricing scheme following an online petition with 1.8 million signatures objecting to it. The Minister for Transport, Ruth Kelly, stated that such a scheme raised concerns over privacy and fairness. Road pricing would affect motorists in different ways according to their income. There is also a huge cost involved and some uncertainty over the effectiveness of implementing a nationwide road pricing programme. Currently, more than a million motorists evade paying road tax. Instead, the government favours car-sharing lanes, a tax on workplace parking and converting hard shoulders on motorways into extra lanes. According to the Department",
    "parts": [],
    "marks_total": 0,
-   "years": [],
-   "year_label": null
+   "years": [
+    2015,
+    2025
+   ],
+   "year_label": "2015、2025"
   },
   {
    "question_no": 99,
@@ -169,7 +173,9 @@
    "stem": "Index 1996 = 100 Motoring (cars) Bus fares Rail fares Retail Price Index Average gross weekly household income (£ current prices) Bus travel (billion vehicle km travelled) 5.0 001 £541 5.2 2 99 1 6 £397",
    "parts": [],
    "marks_total": 0,
-   "years": [],
+   "years": [
+    1996
+   ],
    "year_label": null
   }
  ]

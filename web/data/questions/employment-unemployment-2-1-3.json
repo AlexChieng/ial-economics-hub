@@ -10,17 +10,17 @@
    "stem": "1 Number of unemployed persons, UK, as measured by the claimant count, thousands 960 943 940 920 924 900 Thousands 894 880 910 866 860 840 820 891 900 836 823 850 833 812 800 0 Oct Nov Dec Jan Feb Mar Apr May Jun Jul Aug Sep 2017 2017 2017 2018 2018",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "between April and July 2018. You are advised to show your working. (2)",
      "marks": 2
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "",
      "marks": 1
     },
     {
-     "letter": "(c)",
+     "letter": "c",
      "text": "1 (b) Explain one likely reason for the increase in the number of people unemployed in the UK over the time period shown. (2) (c) Which one of the following types of unemployment is most likely to be caused by a technological change in an industry? (1) A Cyclical B Real wage C Seasonal D Structural (Total for Question 1 = 5 marks) 2",
      "marks": 2
     }
@@ -37,7 +37,7 @@
    "stem": "2 UK unemployment rate as a % of all those economically active, seasonally adjusted, from 2008 to 2018 9 8 % unemployed 7 6 5 4 0 2008 2010 2012 2014 2016 2018 (Source: adapted from https://www.ons.gov.uk/employmentandlabourmarket/ peoplenotinwork/ u",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "2 UK unemployment rate as a % of all those economically active, seasonally adjusted, from 2008 to 2018 9 8 % unemployed 7 6 5 4 0 2008 2010 2012 2014 2016 2018 (Source: adapted from https://www.ons.gov.uk/employmentandlabourmarket/ peoplenotinwork/ unemployment/timeseries/mgsx Crown Copyright) (a) With reference to the chart above, explain one likely economic effect of the change in the UK unemployment rate between 2012 and 2018. (3)",
      "marks": 3
     }
@@ -56,10 +56,10 @@
   {
    "question_no": 3,
    "paper_section": "A",
-   "stem": "The chart below shows the UK unemployment rate, seasonally adjusted, from 2008 to 2015 2015 2014 2013 2012 2011 2010 2009 2008 9.0 8.0 7.0 6.0 % of all 5.0 economically 4.0 active 3.0 2.0 1.0 0.0 Year\nWhich one of the following types of unemployment best explains the change in the data between 2008 and 2010? (1) A Cyclical B Frictional C Seasonal D Voluntary (Total for Question 3 = 1 mark) 5",
+   "stem": "The chart below shows the UK unemployment rate, seasonally adjusted, from 2008 to 2015 2015 2014 2013 2012 2011 2010 2009 2008 9.0 8.0 7.0 6.0 % of all 5.0 economically 4.0 active 3.0 2.0 1.0 0.0 Year\nWhich one of the following types of unemployment best explains the change in the data between 2008 and 2010? (1) A Cyclical B Frictional C Seasonal D Voluntary ( ) 5",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "3 (b) Which one of the following policies is most likely to reduce the unemployment rate in the UK? (1) A A decrease in direct taxes on company profits B A decrease in quantitative easing C An increase in government payments to the unemployed D An increase in the UK base interest rate (Total for Question 2 = 4 marks) 4",
      "marks": 1
     }
@@ -83,12 +83,12 @@
    "stem": "4 Between 2008 and 2014 the number of people in the UK looking to work longer hours and therefore receive more total pay increased from 76 482 to 142 788. Over the same period the unemployment rate fell to 5.7%. (Sources: https://www.gov.uk/governmen",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "",
      "marks": 1
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "4 Between 2008 and 2014 the number of people in the UK looking to work longer hours and therefore receive more total pay increased from 76 482 to 142 788. Over the same period the unemployment rate fell to 5.7%. (Sources: https://www.gov.uk/government/statistics/numbers-of-part-timersseeking-full-time-employment and http://www.ons.gov.uk/ons/ taxonomy/index.html?nscl=Unemployment+Rates#tab-data-tables) (a) With reference to the statement above, explain the term ‘under-employment’. (3) (b) Which one of the following is the most likely reason for a fall in the unemployment rate? (1) A Increasing unemployment benefit payments B Decreasing real GDP C Decreasing funding for apprenticeships D Increasing consumer spending (Total for Question 4 = 4 marks) 6",
      "marks": 3
     }
@@ -106,17 +106,17 @@
    "stem": "5 The table below shows claimant count data for the UK. Number of Claimants August 2014 961 149 September 2014 923 240 October 2014 887 771 November 2014 848 085 December 2014 823 880 January 2015 852 934 February 2015 858 344 (a) Define the term ‘cl",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "",
      "marks": null
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "",
      "marks": 1
     },
     {
-     "letter": "(c)",
+     "letter": "c",
      "text": "5 The table below shows claimant count data for the UK. Number of Claimants August 2014 961 149 September 2014 923 240 October 2014 887 771 November 2014 848 085 December 2014 823 880 January 2015 852 934 February 2015 858 344 (a) Define the term ‘claimant count’. (1) (b) Calculate the percentage change in the claimant count from August 2014 to February 2015. (2) (c) Which one of the following is likely to cause a reduction in the claimant count? (1) A An increase in the weekly payment for claimants B A compulsory weekly interview for every claimant C An increase in the size of the workforce D A fall in employment (Total for Question 5 = 4 marks) 7",
      "marks": 1
     }
@@ -145,12 +145,12 @@
    "stem": "8 South West (a) Which one of the following can be inferred from the chart? (1) A The North East had the lowest number of unemployed people according to both measures of unemployment B According to the Claimant Count measure, there were more than twi",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "",
      "marks": 12
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "8 South West (a) Which one of the following can be inferred from the chart? (1) A The North East had the lowest number of unemployed people according to both measures of unemployment B According to the Claimant Count measure, there were more than twice as many people unemployed in London as in the South East C London had the highest number of unemployed people according to both measures of unemployment D According to the ILO measure of unemployment, there were more than twice as many people unemployed in the North West as in the East Midlands Answer (b) With reference to the chart, explain why the ILO measure of unemployment is different to the Claimant Count for all regions. (4) (Total for Question 6 = 5 marks) END OF SECTION A",
      "marks": 1
     }
@@ -185,6 +185,7 @@
    "marks_total": 2,
    "years": [
     1997,
+    2005,
     2006,
     2007,
     2008,
@@ -198,7 +199,7 @@
     2017,
     2018
    ],
-   "year_label": "2006–2018"
+   "year_label": "2005–2018"
   },
   {
    "question_no": 3,
@@ -242,8 +243,11 @@
    "stem": "The UK economy Figure 1: Unemployment – International Labour Organisation (ILO) and the claimant count, millions, 2010-2016 3 2.5",
    "parts": [],
    "marks_total": 10,
-   "years": [],
-   "year_label": null
+   "years": [
+    2010,
+    2016
+   ],
+   "year_label": "2010、2016"
   },
   {
    "question_no": 8,
@@ -272,8 +276,10 @@
    "stem": "Growth, Productivity and Unemployment Figure 1 UK Growth, percentage change in real GDP from previous quarter 1.0 0.5 0 –0.5 –1.0 –1.5 –2.0 –2.5 2006 07 08 09 10 11",
    "parts": [],
    "marks_total": 0,
-   "years": [],
-   "year_label": null
+   "years": [
+    2006
+   ],
+   "year_label": "2006"
   },
   {
    "question_no": 10,
@@ -281,16 +287,17 @@
    "stem": "Extract 2 Government budget deficit Provisional estimates show that for the calendar year 2007 the UK recorded a government budget deficit of £39.4 billion, which was equivalent to 2.8 per cent of gross domestic product (GDP). Source: www.statistics.gov.uk 7 April 2008 Figure 3 Unemployment in the UK Million people 2.00 1.75 1.50 1.25 1.00 Jan",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "10 (a) With reference to Figure 1, explain one reason why the claimant count and the ILO measure of unemployment differ. (4)",
      "marks": 4
     }
    ],
    "marks_total": 4,
    "years": [
+    2007,
     2008
    ],
-   "year_label": "2008"
+   "year_label": "2007–2008"
   },
   {
    "question_no": 11,
@@ -311,9 +318,11 @@
    "marks_total": 10,
    "years": [
     2007,
-    2008
+    2008,
+    2012,
+    2013
    ],
-   "year_label": "2007–2008"
+   "year_label": "2007–2013"
   },
   {
    "question_no": 13,
@@ -321,7 +330,7 @@
    "stem": "13 (b) With reference to Extract B and Figure 1, discuss the likely impact of migration on employment and unemployment in the UK. (15) 14 15",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "13 (b) With reference to Extract B and Figure 1, discuss the likely impact of migration on employment and unemployment in the UK. (15) 14 15 16 (Total for Question 7 = 19 marks) 17",
      "marks": 15
     }
@@ -336,7 +345,7 @@
    "stem": "15 (a) With reference to Figure 3 and Extract 1, assess the likely effects of rising immigration for employment and unemployment in the UK. (12) 21 22 23 *(b) Eval",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "15 (a) With reference to Figure 3 and Extract 1, assess the likely effects of rising immigration for employment and unemployment in the UK. (12) 21 22 23 *(b) Evaluate government policies that could be used to increase the employment rate in the UK. (30) 24 25 26 27 (Total for Question 8 = 42 marks) 28",
      "marks": 12
     }
@@ -355,9 +364,10 @@
     2010,
     2012,
     2013,
-    2014
+    2014,
+    2020
    ],
-   "year_label": "2010–2014"
+   "year_label": "2010–2020"
   },
   {
    "question_no": 19,
@@ -389,7 +399,7 @@
    "stem": "30 (b) Explain two possible problems for the UK economy of 35% of the unemployed being “out of work for more than 12 months” (Extract 2, lines 5 – 6). (8) (Total for Question 9 = 12 marks) 31 -0 \u0011 \u0016( *\u0019,) \u0016* \u0014* ).(,C) *< \u0005B<5\u0016\u0019< - \u0014 $,?6 $,( 64 5 \u0016(",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "88888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8888888888888888888888888",
      "marks": null
     }
@@ -404,12 +414,12 @@
    "stem": "40 (a) Explain the methods used to obtain measures of ILO unemployment and the claimant count. (4) (b) Explain why ILO unemployment is still expected to rise above 3 million even though ‘the worst of the economic downturn is over’ (Extract 1, line 1)",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "",
      "marks": null
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "40 (a) Explain the methods used to obtain measures of ILO unemployment and the claimant count. (4) (b) Explain why ILO unemployment is still expected to rise above 3 million even though ‘the worst of the economic downturn is over’ (Extract 1, line 1). (6)",
      "marks": 4
     }
@@ -424,7 +434,7 @@
    "stem": "41 (c) With reference to Figure 3 and Figure 4, assess the significance of immigration for employment and unemployment. (14) 42 43 (Total for Question 11 = 24 m",
    "parts": [
     {
-     "letter": "(c)",
+     "letter": "c",
      "text": "41 (c) With reference to Figure 3 and Figure 4, assess the significance of immigration for employment and unemployment. (14) 42 43 (Total for Question 11 = 24 marks)",
      "marks": 14
     }

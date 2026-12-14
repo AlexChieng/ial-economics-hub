@@ -48,12 +48,12 @@
    "stem": "8 Which of the following statements about public goods is true? A They are only provided by the price mechanism. B They involve no opportunity cost in their provision. C They are also known as ‘free goods’. D They are characterised by the free rider",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "",
      "marks": null
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "8 Which of the following statements about public goods is true? A They are only provided by the price mechanism. B They involve no opportunity cost in their provision. C They are also known as ‘free goods’. D They are characterised by the free rider problem. (a) Answer (1) (b) Explanation (3) (Total for Question 8 = 4 marks) 8",
      "marks": 1
     }
@@ -68,12 +68,12 @@
    "stem": "Section B Read all extracts/figures before answering. Write your answers in the spaces provided.",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "",
      "marks": null
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "9 Dentists working in a market economy may undertake non-essential dental work on patients. A likely explanation for this is: A dental care is a public good B the existence of asymmetric information C significant external benefits result from dental care D there is a shortage of dentists (a) Answer (1) (b) Explanation (3) (Total for Question 9 = 4 marks) End of Section A",
      "marks": 1
     }
@@ -88,7 +88,7 @@
    "stem": "Health provision Figure 1: National Health Service (NHS) in England: Government spending and projected funding gap, £ billions, 2015 to 2020 140 130 Government spending required to meet forecast demand 120 £ billions 110 100 Government spending on the NHS 90 0 2015 2016 2017 2018 2019 2020",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "10 (a) Explain how ‘asymmetric information’ (Extract B, line 30) can lead to market failure in health provision. (6)",
      "marks": 6
     }
@@ -117,9 +117,10 @@
     2003,
     2004,
     2005,
-    2006
+    2006,
+    2007
    ],
-   "year_label": "2000–2006"
+   "year_label": "2000–2007"
   },
   {
    "question_no": 14,
@@ -127,7 +128,7 @@
    "stem": "14 (b) ‘Public parks are a public good’ (Extract C, line 1). Assess this statement. (10) 15 (Total for Question 10 = 16 marks) 16",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "14 (b) ‘Public parks are a public good’ (Extract C, line 1). Assess this statement. (10) 15 (Total for Question 10 = 16 marks) 16",
      "marks": 10
     }

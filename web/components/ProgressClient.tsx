@@ -1,0 +1,144 @@
+"use client";
+
+import Link from "next/link";
+import { useEffect, useMemo, useState } from "react";
+import { BookOpen, Layers, GitBranch, FileText, RotateCcw } from "lucide-react";
+import { Zh } from "@/components/Zh";
+
+type Sec = { id: string; section_no: string; title: { en: string; zh: string }; unit: string };
+
+export default function ProgressClient({
+  sections,
+  totalCards,
+  totalChains,
+  totalQuestions,
+}: {
+  sections: Sec[];
+  totalCards: number;
+  totalChains: number;
+  totalQuestions: number;
+}) {
+  const [revised, setRevised] = useState<string[]>([]);
+  const [cards, setCards] = useState<Record<string, boolean>>({});
+  const [chains, setChains] = useState<Record<string, boolean>>({});
+  const [attempted, setAttempted] = useState<Record<string, boolean>>({});
+  const [chk, setChk] = useState(0);
+
+  useEffect(() => {
+    setRevised(JSON.parse(localStorage.getItem("ialBookProg") || "[]"));
+    setCards(JSON.parse(localStorage.getItem("ialCardMastered") || "{}"));
+    setChains(JSON.parse(localStorage.getItem("ialChains") || "{}"));
+    setAttempted(JSON.parse(localStorage.getItem("ialAttempted") || "{}"));
+    let n = 0;
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i) || "";
+      if (k.startsWith("ialChk|") && localStorage.getItem(k) === "1") n++;
+    }
+    setChk(n);
+  }, []);
+
+  const stats = useMemo(() => {
+    const cardDone = Object.values(cards).filter(Boolean).length;
+    const chainDone = Object.values(chains).filter(Boolean).length;
+    const qDone = Object.values(attempted).filter(Boolean).length;
+    const revisedN = revised.length;
+    const overall = Math.round(
+      ((revisedN / Math.max(1, sections.length)) +
+        (cardDone / Math.max(1, totalCards)) +
+        (chainDone / Math.max(1, totalChains)) +
+        (qDone / Math.max(1, totalQuestions))) / 4 * 100
+    );
+    return { revisedN, cardDone, chainDone, qDone, overall };
+  }, [revised, cards, chains, attempted, sections.length, totalCards, totalChains, totalQuestions]);
+
+  const next = sections.filter((s) => !revised.includes(s.id)).slice(0, 4);
+
+  const reset = () => {
+    if (!confirm("重置全部学习进度？此操作不可恢复。")) return;
+    const keys: string[] = [];
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i) || "";
+      if (k.startsWith("ial")) keys.push(k);
+    }
+    keys.forEach((k) => localStorage.removeItem(k));
+    setRevised([]); setCards({}); setChains({}); setAttempted({}); setChk(0);
+    window.dispatchEvent(new CustomEvent("ialProgress", { detail: 0 }));
+  };
+
+  const tiles = [
+    { icon: BookOpen, label: "复习手册 Booklet", done: stats.revisedN, total: sections.length, unit: "节", href: "/" },
+    { icon: Layers, label: "闪卡 Flashcards", done: stats.cardDone, total: totalCards, unit: "张", href: "/flashcards/" },
+    { icon: GitBranch, label: "因果链 Chains", done: stats.chainDone, total: totalChains, unit: "条", href: "/chains/" },
+    { icon: FileText, label: "真题题库 Papers", done: stats.qDone, total: totalQuestions, unit: "题", href: "/papers/" },
+  ];
+
+  return (
+    <div className="container-x py-6">
+      {/* 总体进度 */}
+      <div className="card mb-4">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <b className="text-[16px]">Your revision at a glance <span className="zh" style={{ color: "var(--harrow-gold)" }}>学习总览</span></b>
+            <p className="mt-0.5 text-[12.5px]" style={{ color: "var(--harrow-muted)" }}>
+              进度保存在本机浏览器 · 换设备不会同步
+              <Zh>（本机 localStorage）</Zh>
+            </p>
+          </div>
+          <div className="text-right">
+            <div className="text-[30px] font-extrabold leading-none" style={{ color: "var(--harrow-green)" }}>{stats.overall}%</div>
+            <div className="text-[11.5px]" style={{ color: "var(--harrow-muted)" }}>overall 总进度</div>
+          </div>
+        </div>
+        <div className="mt-3 h-2.5 overflow-hidden rounded-full" style={{ background: "#efe8d8" }}>
+          <div className="h-full rounded-full transition-all" style={{ width: `${stats.overall}%`, background: "var(--harrow-green)" }} />
+        </div>
+      </div>
+
+      {/* 4 个统计块 */}
+      <div className="mb-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        {tiles.map((t) => (
+          <Link key={t.label} href={t.href} className="card no-underline" style={{ color: "var(--harrow-navy)", padding: "16px 18px" }}>
+            <div className="flex items-center gap-2 text-[13px] font-bold">
+              <t.icon size={15} style={{ color: "var(--harrow-gold)" }} /> {t.label}
+            </div>
+            <div className="mt-2 text-2xl font-extrabold">
+              {t.done}<span className="text-[14px] font-normal" style={{ color: "var(--harrow-muted)" }}> / {t.total} {t.unit}</span>
+            </div>
+            <div className="mt-1.5 h-1.5 overflow-hidden rounded-full" style={{ background: "#efe8d8" }}>
+              <div className="h-full rounded-full" style={{ width: `${(t.done / Math.max(1, t.total)) * 100}%`, background: "var(--harrow-green)" }} />
+            </div>
+          </Link>
+        ))}
+      </div>
+
+      {/* What to work on next */}
+      <div className="card mb-4">
+        <div className="mb-2 flex items-center justify-between">
+          <b className="text-[15px]">What to work on next <span className="zh" style={{ color: "var(--harrow-gold)" }}>下一步学什么</span></b>
+          <span className="text-[11.5px]" style={{ color: "var(--harrow-muted)" }}>清单已勾 {chk} 项</span>
+        </div>
+        {next.length === 0 ? (
+          <div className="note">23 节全部已复习 —— 去做真题或闪卡巩固吧。<Zh>23 节全部标记已复习。</Zh></div>
+        ) : (
+          <div className="grid grid-cols-1 gap-2 md:grid-cols-2">
+            {next.map((s) => (
+              <Link key={s.id} href={`/#${s.id}`} className="no-underline">
+                <div className="rounded-xl border px-3 py-2.5 text-[13px] transition-colors hover:bg-[#fdf9ee]"
+                  style={{ borderColor: "var(--harrow-line)", color: "var(--harrow-navy)" }}>
+                  <b>{s.section_no} · {s.title.en}</b>
+                  <div className="text-[11.5px]" style={{ color: "var(--harrow-muted)" }}>{s.unit} · 去复习 →</div>
+                </div>
+              </Link>
+            ))}
+          </div>
+        )}
+      </div>
+
+      <div className="text-center">
+        <button className="btn ghost" onClick={reset}>
+          <RotateCcw size={13} /> Reset all progress 重置全部进度
+        </button>
+      </div>
+    </div>
+  );
+}

@@ -35,8 +35,30 @@
    "stem": "Trade Imbalances Figure 1: Value of Chinese renminbi against the US Dollar Aug 2004 Jan 2005 Jan 2006 Jan 2007 Jan 2008 Jan 2009 Aug 2009 Chinese renminbi/US Dollar 8.75 8.50 8.25 China re-pegs the renminbi to the dollar 8.00 7.75 7.50 7.25 7.00 6.75 Source: http://www.marketskeptics.com/2010/04/cracks-appearing-in-us-financial-system.html Figure 2: US trade deficits with China since 1990 90 91 92 93 94 95 96 97 98 99 00 01 02 03 04 05 06 07 08 09 1990: $10 billion. 1991: $13 billion. 1992: $18 billion. 1993: $23 billion. 1994: $30 billion. 1995: $34 billion. 1996: $40 billion. 1997: $50 billion. 1998: $57 billion. 1999: $69 billion. 2000: $84 billion. 2001: $83 billion. 2002: $103 billion. 2003: $124 billion. 2004: $162 billion. 2005: $202 billion. 2006: $234 billion. 2007: $259 billion. 2008: $268 billion. 2009 (until August): $144 billion. TOTAL: $2,009 billion Source: http://www.census.gov/foreign-trade/balance/c5700.html",
    "parts": [],
    "marks_total": 0,
-   "years": [],
-   "year_label": null
+   "years": [
+    1990,
+    1991,
+    1992,
+    1993,
+    1994,
+    1995,
+    1996,
+    1997,
+    1998,
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010
+   ],
+   "year_label": "2000–2010"
   },
   {
    "question_no": 3,
@@ -54,6 +76,7 @@
    "parts": [],
    "marks_total": 25,
    "years": [
+    2000,
     2007,
     2008,
     2009,
@@ -61,7 +84,7 @@
     2012,
     2014
    ],
-   "year_label": "2007–2014"
+   "year_label": "2000–2014"
   },
   {
    "question_no": 8,
@@ -70,10 +93,11 @@
    "parts": [],
    "marks_total": 0,
    "years": [
+    2008,
     2009,
     2010
    ],
-   "year_label": "2009–2010"
+   "year_label": "2008–2010"
   },
   {
    "question_no": 10,
@@ -126,9 +150,10 @@
    "parts": [],
    "marks_total": 0,
    "years": [
+    2008,
     2009
    ],
-   "year_label": "2009"
+   "year_label": "2008–2009"
   }
  ]
 }

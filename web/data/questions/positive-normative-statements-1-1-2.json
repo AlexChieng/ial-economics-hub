@@ -7,7 +7,7 @@
   {
    "question_no": 1,
    "paper_section": "A",
-   "stem": "Statement 1: Since Poland joined the European Union (EU) in 2004, over one million of its workforce have migrated to other countries in the EU. Statement 2: Many engineers have left Poland for higher paid jobs in other countries in the EU. Which one of the following best describes the two statements above? Statement 1 Statement 2 A Normative Normative B Normative Positive C Positive Normative D Positive Positive (1) (Total for Question 1 = 1 mark) 1",
+   "stem": "Statement 1: Since Poland joined the European Union (EU) in 2004, over one million of its workforce have migrated to other countries in the EU. Statement 2: Many engineers have left Poland for higher paid jobs in other countries in the EU. Which one of the following best describes the two statements above?\nStatement 1 | Statement 2\nA: Normative | Normative\nB: Normative | Positive\nC: Positive | Normative\nD: Positive | Positive",
    "parts": [],
    "marks_total": 1,
    "years": [
@@ -18,9 +18,9 @@
   {
    "question_no": 2,
    "paper_section": "A",
-   "stem": "Statement 1: Cuba has a healthcare system with a patient to doctor ratio of 155:1. Statement 2: Other countries ought to adopt a similar healthcare system to that which exists in Cuba. Which one of the following best describes the two statements above? (1) Statement 1 Statement 2 A Normative Normative B Normative Positive C Positive Normative D Positive Positive (Total for Question 2 = 1 mark) 2",
+   "stem": "Statement 1: Cuba has a healthcare system with a patient to doctor ratio of 155:1. Statement 2: Other countries ought to adopt a similar healthcare system to that which exists in Cuba. Which one of the following best describes the two statements above? (1) Statement 1 Statement 2 A Normative Normative B Normative Positive C Positive Normative D Positive Positive ( ) 2",
    "parts": [],
-   "marks_total": 4,
+   "marks_total": 1,
    "years": [],
    "year_label": null
   },
@@ -61,12 +61,12 @@
    "stem": "SECTION B Read all figures and extracts before answering the questions. Write your answers in the spaces provided.",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "",
      "marks": null
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "6 Statement 1: The London Congestion Charge on motor vehicles has reduced air pollution in the city. Statement 2: The plan to introduce a higher congestion charge for motor vehicles with a large engine is unfair. Which of the following best describes the two statements above? A Statement 1 is positive and statement 2 is normative. B Both statements are normative. C Statement 1 is normative and statement 2 is positive. D Both statements are positive. (a) Answer (1) (b) Explanation (3) (Total for Question 6 = 4 marks) END OF SECTION A",
      "marks": 1
     }
@@ -81,8 +81,10 @@
    "stem": "Energy and telecommunication markets in the UK Figure 1: Average annual household bill from the Big Six UK energy suppliers, 2017 1250 1000 * Average annual bill £ 750 500 250 Sc ED ot F tis h Po w RW er En po w er E SS E.O N Br iti sh Ga s 0 Average annual bill on standard variable tari˜ Supplier’s cheapest annual average tari˜ *market cheapest annual tari˜",
    "parts": [],
    "marks_total": 5,
-   "years": [],
-   "year_label": null
+   "years": [
+    2017
+   ],
+   "year_label": "2017"
   }
  ]
 }

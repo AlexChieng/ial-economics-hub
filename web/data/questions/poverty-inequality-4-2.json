@@ -10,12 +10,12 @@
    "stem": "According to the charity Oxfam, the combined wealth of the 62 richest people in the world is the same as the wealth of the poorest half of the world’s population. The value of the combined wealth of the poorest half of the world’s population has fallen by 38% between 2010 and 2016. (Source: adapte",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "d from https://www.oxfam.org/en/pressroom/pressreleases /201",
      "marks": null
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "6-01-18/62-people-own-same-half-world-reveals-oxfam-davos-report) (a) Explain the distinction between income and wealth. (2) (b) Explain one likely reason why global wealth inequality has increased. (2) (Total for Question 1 = 4 marks) 1",
      "marks": 2
     }
@@ -33,12 +33,12 @@
    "stem": "2 The chart below shows the UK Gini coefficient of incomes, 2007 to 2013. 2013 2012 2011 2010 2009 2008 2007 Gini coefficient 0.40 0.38 0.36 0.34 0.32 0.30 0.28 0.26 0.24 0.22 0.20 0 Year (a) Explain one likely reason for the change in UK income ineq",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "2 The chart below shows the UK Gini coefficient of incomes, 2007 to 2013. 2013 2012 2011 2010 2009 2008 2007 Gini coefficient 0.40 0.38 0.36 0.34 0.32 0.30 0.28 0.26 0.24 0.22 0.20 0 Year (a) Explain one likely reason for the change in UK income inequality since 2007. (4)",
      "marks": 4
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "2 (b) Which one of the following values for the Gini coefficient is correct if there is perfect income equality? (1) A 0 B 0.5 C 1 D 50:50 (Total for Question 2 = 5 marks) END OF SECTION A",
      "marks": 1
     }
@@ -70,8 +70,22 @@
    "stem": "Globalisation and Inequality Figure 1: Proportion of population in absolute poverty (US$1.90-a-day 2011 PPP) 70 60 50 % 40 30 20 10 0 1990 1992 1994 1996 1998 2000 2002 2004 2006 2008 2010 2012 Year Key: Sub-Saharan Africa East Asia",
    "parts": [],
    "marks_total": 17,
-   "years": [],
-   "year_label": null
+   "years": [
+    1990,
+    1992,
+    1994,
+    1996,
+    1998,
+    2000,
+    2002,
+    2004,
+    2006,
+    2008,
+    2010,
+    2011,
+    2012
+   ],
+   "year_label": "2000–2012"
   },
   {
    "question_no": 4,
@@ -97,6 +111,7 @@
    "parts": [],
    "marks_total": 0,
    "years": [
+    1998,
     1999,
     2000,
     2001,
@@ -109,9 +124,10 @@
     2008,
     2009,
     2010,
-    2011
+    2011,
+    2012
    ],
-   "year_label": "2000–2011"
+   "year_label": "2000–2012"
   },
   {
    "question_no": 7,
@@ -119,14 +135,31 @@
    "stem": "The Lion Kings Figure 1 External debt of selected African countries as a % of Gross Domestic Product (GDP), 1995-2009 150 125 % of GDP 100 75 50 25 0 1995 1996 1997 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 Burkina Faso Uganda Ghana Ethiopia Figure 2 The World’s Fastest-Growing Economies 2001-2010: Annual Average GDP Growth (%) Angola 11.1 China 9.5 China 10.5 India 8.2 Myanmar 10.3 Ethiopia 8.1 Nigeria 8.9 Mozambique 7.7 Ethiopia 8.4 Tanzania 7.2 Kazakhstan 8.2 Vietnam 7.2 Chad 7.9 Congo 7.0 Mozambique 7.9 Ghana 7.0 Cambodia 7.7 Zambia 6.9 Rwanda 7.6 Nigeria 6.8 (African countries in bold italics)",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "7 (b) With reference to the information provided and your own knowledge, examine two factors that might explain the differing rates of decline in absolute poverty in East Asia and Sub-Saharan Africa. (8) 8",
      "marks": 8
     }
    ],
    "marks_total": 10,
-   "years": [],
-   "year_label": null
+   "years": [
+    1995,
+    1996,
+    1997,
+    1998,
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010
+   ],
+   "year_label": "2000–2010"
   },
   {
    "question_no": 9,
@@ -134,17 +167,17 @@
    "stem": "9 (c) Assess the view that ‘some level of inequality is desirable to maintain an appropriate incentive structure in the economy’ (Extract B, lines 19 and 20). (10) 10 11",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "",
      "marks": null
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "9 In terms of income distribution and wealth distribution Brazil is one of the most unequal countries in the world. Its income Gini coefficient is 0.449 and it is ranked number 2 in the world for its wealth inequality. Evaluate possible economic causes of income and wealth inequalities within a country such as Brazil. (25) 48 49 50 51 52 (Total for Question 9 = 25 marks) 53 10 Over the past 25 years, income inequality has been increasing in many developed countries. For example, from 2007 to 2011 Spain’s Gini coefficient rose by 6.0 percentage points, and Ireland’s by 6.6 percentage points. Evaluate the factors which may have caused this increase in income inequality. Refer to a developed economy of your choice in your answer. (25) 54 55 (Total for Question 10 = 25 marks) 56 *11 Between 1986 and 2010, income inequality, as measured by the Gini coefficient, increased from 0.21 to 0.26 in Sweden; from 0.25 to 0.3 in Germany; and from 0.37 to 0.41 in the USA. (a) Assess possible causes of an increase in income inequality within a country. (20) (b) Evaluate ways by which income inequality and wealth inequality might be reduced in a developed country of your choice. (30) 57 58 59 60 61 62 63 64 65 66 67 (Total for Question 11 = 50 marks) 68 *12 (a) Assess the effect of globalisation on inequality in the world economy. (20) (b) Inequality within many developed countries is increasing. Evaluate the impact of policies designed to reduce inequality in a developed country of your choice. (30) 69 70 71 72 73 74 75 76 (Total for Question 12 = 50 marks) 77 *13 (a) Assess the causes of absolute poverty in a developing country of your choice. (20) (b) To what extent is reducing the number of people living in absolute poverty sufficient to achieve economic development? (30) 78 79 80 81 82 83 84 85 (Total for Question 13 = 50 marks) 86 14* Examine the causes of income and wealth inequality in the UK or any country of your choice. (20) 87 88 89 90 91 92 93",
      "marks": 20
     },
     {
-     "letter": "(c)",
+     "letter": "c",
      "text": "9 (c) Assess the view that ‘some level of inequality is desirable to maintain an appropriate incentive structure in the economy’ (Extract B, lines 19 and 20). (10) 10 11 (Total for Question 3 = 23 marks) 12",
      "marks": 10
     }
@@ -179,7 +212,7 @@
    "stem": "20 (a) With reference to Figure 2, describe what has happened to income inequality in Russia. Illustrate your answer with a Lorenz curve diagram. (8)",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "20 (a) With reference to Figure 2, describe what has happened to income inequality in Russia. Illustrate your answer with a Lorenz curve diagram. (8)",
      "marks": 8
     }
@@ -194,7 +227,7 @@
    "stem": "25 (a) With reference to the information provided, explain the distinction between absolute poverty and relative poverty. (5)",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "25 (a) With reference to the information provided, explain the distinction between absolute poverty and relative poverty. (5)",
      "marks": 5
     }
@@ -218,9 +251,10 @@
     2010,
     2011,
     2012,
-    2013
+    2013,
+    2015
    ],
-   "year_label": "2000–2013"
+   "year_label": "2000–2015"
   },
   {
    "question_no": 29,
@@ -228,7 +262,7 @@
    "stem": "29 (b) With reference to the information provided, examine possible reasons why the proportion of the population in relative poverty in Russia has declined despite the Gini coefficient increasing over the same period. (10) 30",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "29 (b) With reference to the information provided, examine possible reasons why the proportion of the population in relative poverty in Russia has declined despite the Gini coefficient increasing over the same period. (10) 30 (Total for Question 6 = 18 marks) 31",
      "marks": 10
     }
@@ -247,9 +281,11 @@
     2000,
     2001,
     2008,
-    2011
+    2010,
+    2011,
+    2015
    ],
-   "year_label": "2000–2011"
+   "year_label": "2000–2015"
   },
   {
    "question_no": 47,

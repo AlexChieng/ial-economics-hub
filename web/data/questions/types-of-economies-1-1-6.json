@@ -10,7 +10,7 @@
    "stem": "1 (a) Define the term ‘free market economy’. (1) (b) Explain one advantage of a free market economy compared to a command economy. (2) (Total for Question 1 = 4 marks) 1",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "(Total for Question 1 = 4 marks) 1",
      "marks": 2
     }
@@ -25,12 +25,12 @@
    "stem": "2 Free market economics is being challenged. The arguments for and against are being increasingly discussed within many countries. (a) Explain how resources are allocated in a free market economy. (2) (b) Which one of the following statements is true",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "C Karl Marx advocated allocating resources via the free market D Karl",
      "marks": null
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "Marx criticised the private ownership of factors of production (Total for Question 2 = 3 marks) 2",
      "marks": 1
     }
@@ -45,8 +45,11 @@
    "stem": "One reason for the existence of mixed economies is that (1) A the profit motive is always undesirable B the free market economy always allocates resources efficiently C competition between firms ensures consumer welfare is maximised D the free market economy may lead to market failure. Answer Explanation (3) ( ) END OF SECTION A 3 M35967A_GCE_AS_Economics_Jan_2012 2 03/09/2009 10:58:50",
    "parts": [],
    "marks_total": 4,
-   "years": [],
-   "year_label": null
+   "years": [
+    2009,
+    2012
+   ],
+   "year_label": "2009、2012"
   }
  ]
 }

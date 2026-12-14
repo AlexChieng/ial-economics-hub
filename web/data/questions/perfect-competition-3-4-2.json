@@ -10,12 +10,12 @@
    "stem": "In Sicily, many households can grow lemons of the same quality as each other. Chiara decides to sell lemons at her local market, expecting to make a normal p",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "rofit. She notices that all of the many lemon sellers are charging exactly the same price. (a) Draw diagrams showing the equilibrium",
      "marks": 4
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "positions for both the lemon market and a typical firm in the long run. (4) Firm Market (b) Which one of the following will exist in the short run if Chiara makes a loss? (1) A Allocative efficiency and productive efficiency B Allocative efficiency and productive inefficiency C Allocative inefficiency and productive efficiency D Allocative inefficiency and productive inefficiency (Total for Question 1 = 5 marks) 1",
      "marks": 4
     }
@@ -84,8 +84,11 @@
    "stem": "Firms are leaving a perfectly competitive industry. This suggests that for these firms: (1) A average revenue exceeds marginal revenue B marginal revenue exceeds average revenue C average fixed cost exceeds average revenue D average variable cost exceeds average revenue E average costs equal average revenue. Answer Explanation (3) ( ) 14 38819A_GCE_Economics_June_2011.i2 2 17/11/2010 14:30:32",
    "parts": [],
    "marks_total": 4,
-   "years": [],
-   "year_label": null
+   "years": [
+    2010,
+    2011
+   ],
+   "year_label": "2010–2011"
   },
   {
    "question_no": 12,

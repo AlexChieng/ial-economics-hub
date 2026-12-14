@@ -10,7 +10,7 @@
    "stem": "(a) The income elasticity of demand for bus travel is estimated to be –1.5. This implies that: (1) A a 10% increase in fares will lead to a 15% decrease in passengers B as unemployment falls, more people will use buses C b",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "us travel has a negative cross elasticity of demand compared to rail travel D bus travel is an inferior good (b) Explain why a firm might try to reduce the price elasticity of demand for its products. (3) (Total for Question 1 = 4 marks) 1",
      "marks": 3
     }
@@ -25,17 +25,17 @@
    "stem": "2 Between 2016 and 2017 the average price of new build houses in the UK rose by an estimated 5.4%. Year Quantity of UK new house builds 2016 134 612 2017 162 880 (a) With reference to the data provided, calculate the price elasticity of supply for ne",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "build house prices in one region of the UK causes a 10% increase in the number of houses built. Ceteris paribus, this suggests that supply of new house builds is: A perfec",
      "marks": 1
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "",
      "marks": null
     },
     {
-     "letter": "(c)",
+     "letter": "c",
      "text": "ild houses in the UK rose by an estimated 5.4%. Year Quantity of UK new house builds 2016 134 612 2017 162 880 (a) With reference to the data provided, calculate the price elasticity of supply for new house builds between 2016 and 2017. You are advised to show your workings. (2) (b) A 2.5% increase in new build house prices in one region of the UK causes a 10% increase in the number of houses built. Ceteris paribus, this suggests that supply of new house builds is: A perfectly price elastic B perfectly price inelastic C relatively price elastic D relatively price inelastic 2 (1) (c) Explain one factor that is likely to determine the price elasticity of supply of new house builds. (2) (Total for Question 2 = 5 marks) 3",
      "marks": 2
     }
@@ -53,12 +53,12 @@
    "stem": "3 Amazon Prime, Netflix and NowTV all charge £7.99 per month for streaming very similar film and television services. (a) The most likely cross price elasticity of demand for close substitutes is: (1) A – 2.1 B – 0.1 C + 0.1 D + 2.1 \u0007In 2016 the aver",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "",
      "marks": null
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "3 Amazon Prime, Netflix and NowTV all charge £7.99 per month for streaming very similar film and television services. (a) The most likely cross price elasticity of demand for close substitutes is: (1) A – 2.1 B – 0.1 C + 0.1 D + 2.1 In 2016 the average cinema ticket price in the UK was £7.41, and there were 19.1 million tickets sales. The price elasticity of demand was estimated to be –0.5. (b) Calculate the new total revenue if prices were raised by 3% in 2017 to £7.63, if everything else remained unchanged. You are advised to show your working. (3) (Total for Question 3 = 4 marks) 4",
      "marks": 1
     }
@@ -76,12 +76,12 @@
    "stem": "4 Average weekly pocket money for children aged under 10 years 2015 2017 £7 £8.75 In the UK, Freddo is a popular chocolate snack bought by children who are under 10 years old. Freddo’s income elasticity of demand is estimated to be –0.1. (a) Calculat",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "",
      "marks": null
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "4 Average weekly pocket money for children aged under 10 years 2015 2017 £7 £8.75 In the UK, Freddo is a popular chocolate snack bought by children who are under 10 years old. Freddo’s income elasticity of demand is estimated to be –0.1. (a) Calculate the percentage change in quantity demanded for Freddos between 2015 and 2017, ceteris paribus: (1) A –0.8% B –2% C –2.5% D –25% (b) Explain one reason why the income elasticity of demand is significant to the producer of Freddos. (3) (Total for Question 4 = 4 marks) 5",
      "marks": 1
     }
@@ -99,7 +99,7 @@
    "stem": "The number of individual weekly ticket sales from UK National Lottery games operated by Camelot was 73 million in the financial year 2015–2016. The sale price of each lottery ticket was £2. This figure included 24 pence of tax revenue on each ticket sold. Research conducted for HMRC estimated the cross elasticity of demand for using gaming machines to be 1.28 in response to changes in the price of national lottery tickets.\nIn October 2013 Camelot increased the price of a national lottery ticket from £1 to £2. Explain the likely impact of the price increase of national lottery tickets on the demand for using gaming machines. (2) ( ) 6",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "5 New quantity demanded per month (000) New quantity supplied per month (000) (b) Research conducted in New Zealand in 2014 estimated the cross elasticity of demand for e-cigarettes to be 0.16 in response to changes in the price of tobacco. This implies that a 5% increase in the price of tobacco will cause the percentage change in demand for e-cigarettes to be: (1) A -31.25 B -0.16 C 0.8 D 31.25 (Total for Question 7 = 1 mark) 9",
      "marks": 1
     }
@@ -107,9 +107,11 @@
    "marks_total": 2,
    "years": [
     2013,
-    2014
+    2014,
+    2015,
+    2016
    ],
-   "year_label": "2013–2014"
+   "year_label": "2013–2016"
   },
   {
    "question_no": 6,
@@ -117,7 +119,7 @@
    "stem": "6 In February 2016 the Daily Mail newspaper increased its price from 60p to 65p. By August 2016 its sales had fallen by 5.41%. (a) Ceteris paribus, calculate the price elasticity of demand for the Daily Mail newspaper over this period. You are advise",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "6 In February 2016 the Daily Mail newspaper increased its price from 60p to 65p. By August 2016 its sales had fallen by 5.41%. (a) Ceteris paribus, calculate the price elasticity of demand for the Daily Mail newspaper over this period. You are advised to show your working. (2)",
      "marks": 2
     }
@@ -134,7 +136,7 @@
    "stem": "The table shows market data for e-cigarette kits. The original equilibrium price is £23. Price £ Quantity demanded per month (000) Quantity supplied per month (000) 25 5 9 24 6 8 23 7 7 22 8 6 21 9",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "7 (b) Which one of the following is most likely to be a determinant of price elasticity of demand for the Daily Mail newspaper? (1) A Availability of rival newspapers B Change in population size C Decrease in the cost of producing the Daily Mail newspaper D Expected rise in the price of the Daily Mail newspaper (Total for Question 6 = 3 marks) 8",
      "marks": 1
     }
@@ -149,12 +151,12 @@
    "stem": "8 Between 2010 and 2015 the average price of tea in the UK increased from £7.20 per kilo to £8.48 per kilo. Over the same period the quantity of tea purchased fell from 97 million kilos to 76 million kilos. (a) Assume that the change in the quantity",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "",
      "marks": 1
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "8 Between 2010 and 2015 the average price of tea in the UK increased from £7.20 per kilo to £8.48 per kilo. Over the same period the quantity of tea purchased fell from 97 million kilos to 76 million kilos. (a) Assume that the change in the quantity of tea purchased was only caused by the change in the price of tea. Calculate the price elasticity of demand for tea in response to the rise in its price. You are advised to show your working. (2) (b) Calculate the change in total sales revenue for UK tea retailers between 2010 and 2015. You are advised to show your working. (2)",
      "marks": 2
     }
@@ -172,33 +174,35 @@
    "stem": "10 (c) Estimates for the demand for black tea in the UK suggest that it is an inferior good. This implies it has a negative: (1) A cross elasticity of demand B income elasticity of demand C price elasticity of demand D price elasticity of supply (Tot",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "",
      "marks": 1
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "10 (c) Estimates for the demand for black tea in the UK suggest that it is an inferior good. This implies it has a negative: (1) A cross elasticity of demand B income elasticity of demand C price elasticity of demand D price elasticity of supply (Total for Question 8 = 5 marks) 11 9 “Since peaking at 132p a litre in July 2014, petrol prices have fallen by 20%”. (Source: adapted from UK petrol prices cut again, L Elliott, The Guardian 12-1-15 http://www.theguardian.com/business/2015/jan/12/oil-slump-uk-petrol-prices-fall) (a) What is the expected percentage change in the quantity of petrol demanded if the price elasticity of demand is –0.2? (1) A –0.4% B +0.4% C –4% D +4% (b) The price elasticity of demand for petrol is –0.2. Explain the change to the total revenue of petrol stations as a result of cutting their prices. (3) (Total for Question 9 = 4 marks) 12",
      "marks": 1
     },
     {
-     "letter": "(c)",
+     "letter": "c",
      "text": "10 At the start of the 2012–13 football season the average ticket price in the top four English football leagues increased by 11%. During the 2012–13 season attendance fell 5%. (a) With reference to the data provided, calculate the price elasticity of demand for football tickets in the English football leagues. You are advised to show your working. (2) (b) Derby County Football Club has found that the price elasticity of demand for their tickets is –0.3. Demand for their tickets is: (1) A perfectly price elastic B perfectly price inelastic C relatively price elastic D relatively price inelastic Answer (c) Given the price elasticity of demand for Derby County Football Club’s tickets, explain the likely impact on their revenue of an increase in ticket prices. (2) (Total for Question 10 = 5 marks) 13",
      "marks": 2
     }
    ],
    "marks_total": 5,
    "years": [
-    2014
+    2012,
+    2014,
+    2015
    ],
-   "year_label": "2014"
+   "year_label": "2012–2015"
   },
   {
    "question_no": 11,
    "paper_section": "A",
-   "stem": "The table shows the quantity of PlayStation 4 games demanded and supplied. Price Quantity demanded per month (000s) Quantity supplied per month (000s) £25 400 320 £30 360 360 £35 320 400 £40 280 440 £45 240 480 New quantity supplied per month (000s) As a result of an increase in packaging costs for the games, supply decreased by 80 000 at all prices. PlayStation 4 games and PlayStation 4 consoles have a negative cross-elasticity of demand. This implies that these goods are: (1) A complements B inferior C normal D substitutes Answer (Total for Question 11 = 1 mark) 14",
+   "stem": "The table shows the quantity of PlayStation 4 games demanded and supplied. Price Quantity demanded per month (000s) Quantity supplied per month (000s) £25 400 320 £30 360 360 £35 320 400 £40 280 440 £45 240 480 New quantity supplied per month (000s) As a result of an increase in packaging costs for the games, supply decreased by 80 000 at all prices. PlayStation 4 games and PlayStation 4 consoles have a negative cross-elasticity of demand. This implies that these goods are: (1) A complements B inferior C normal D substitutes Answer ( ) 14",
    "parts": [],
-   "marks_total": 4,
+   "marks_total": 1,
    "years": [],
    "year_label": null
   },
@@ -271,8 +275,10 @@
    "stem": "UK elasticities of demand for air travel (2011 estimates) Price elasticity of demand –0.6 Income elasticity of demand +1.3 It may be deduced from the data in the table that (1) A air travel is a normal good and demand for it is price inelastic B a decrease in the price of air travel will increase total revenue C air travel is an inferior good and demand for it is price elastic D an increase in income will cause the price of air travel to fall Answer Explanation (3) ( ) 25",
    "parts": [],
    "marks_total": 4,
-   "years": [],
-   "year_label": null
+   "years": [
+    2011
+   ],
+   "year_label": "2011"
   },
   {
    "question_no": 22,
@@ -322,8 +328,10 @@
    "stem": "Estimates of UK income and price elasticity of demand for milk and cheese Dairy product Income elasticity of demand Price elasticity of demand Milk 0.05 -0.36 Cheese 0.23 -0.35 Source: https://statistics.defra.gov.uk/esg/publications/nfs/2000/Section6.pdf From the information in the table it can be deduced that milk and cheese: (1) A Are inferior goods with a price inelastic demand B Have a positive cross elasticity of demand C Are inferior goods with a price elastic demand D Are normal goods with a price inelastic demand. Answer Explanation (3) ( ) 31",
    "parts": [],
    "marks_total": 4,
-   "years": [],
-   "year_label": null
+   "years": [
+    2000
+   ],
+   "year_label": "2000"
   },
   {
    "question_no": 27,
@@ -331,8 +339,10 @@
    "stem": "World market price of bananas 2009 940 920 900 880 $ per tonne 860 840 820 800 780 760 740 0 Feb Mar Apr May Jun Month Jul Aug Sep Oct From the graph it can be deduced over the period that (1) A the monthly total revenue for banana producers would have increased if demand was price inelastic B there is an excess demand for bananas C the monthly total revenue for banana producers would have decreased if demand was price inelastic D the trend in banana prices will encourage producers to increase output. Answer Explanation (3) ( ) 32",
    "parts": [],
    "marks_total": 4,
-   "years": [],
-   "year_label": null
+   "years": [
+    2009
+   ],
+   "year_label": "2009"
   },
   {
    "question_no": 28,
@@ -358,8 +368,10 @@
    "stem": "Type of flight Short haul business Short haul leisure Price elasticity of demand -0.70 -1.52 Source: Department of Finance Canada 2008 (www.fin.gc.ca/fin-eng.html) The table shows estimated price elasticities of demand for air travel for business and leisure customers of ‘Air Canada’, an airline company. It may be deduced from the data in the table that (1) A demand is more price elastic for business travellers than leisure travellers B an increase in price for business travellers and a decrease in price for leisure travellers will increase total revenue C air travel is an inferior good D The cross elasticity of demand for business air travel with regard to a change in price of leisure air travel is negative. Answer Explanation (3) ( )",
    "parts": [],
    "marks_total": 4,
-   "years": [],
-   "year_label": null
+   "years": [
+    2008
+   ],
+   "year_label": "2008"
   },
   {
    "question_no": 32,
@@ -397,12 +409,12 @@
    "stem": "35 A mobile phone company has 2 million customers for a package of services. Each customer pays a monthly fee of £25. The company conducts market research and estimates that price elasticity of demand for this package is –2. If the company reduces mo",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "",
      "marks": null
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "35 A mobile phone company has 2 million customers for a package of services. Each customer pays a monthly fee of £25. The company conducts market research and estimates that price elasticity of demand for this package is –2. If the company reduces monthly fees by £5, the change in total revenue is likely to be: A + £6 million. B – £3 million. C – £6 million. D + £3 million. (a) Answer (b) Explanation (1) (3) (Total for Question 35 = 4 marks) 40",
      "marks": 1
     }
@@ -417,19 +429,24 @@
    "stem": "M35967A_GCE_AS_Economics_Jan_2014 4 03/09/2009 10:58:50",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "",
      "marks": null
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "36 Estimates of income elasticity of demand for selected soft drinks for the period 2001 – 2006: Soft drink Fizzy drinks Fruit drinks Bottled water Income elasticity of demand - 0.24 + 0.16 + 1.05 From the data in the table it may be deduced that: A An increase in consumer income will lead to a more than proportionate increase in demand for fruit drinks. B A decrease in consumer income will cause a fall in the demand for all of the drinks. C An increase in consumer income will lead to a decrease in demand for fizzy drinks. D A decrease in consumer income will lead to a less than proportionate decrease in demand for bottled water. (a) Answer (b) Explanation (1) (3) (Total for Question 36 = 4 marks)",
      "marks": 1
     }
    ],
    "marks_total": 4,
-   "years": [],
-   "year_label": null
+   "years": [
+    2001,
+    2006,
+    2009,
+    2014
+   ],
+   "year_label": "2001–2014"
   },
   {
    "question_no": 37,
@@ -438,9 +455,11 @@
    "parts": [],
    "marks_total": 5,
    "years": [
-    1991
+    1991,
+    2009,
+    2018
    ],
-   "year_label": null
+   "year_label": "2009、2018"
   },
   {
    "question_no": 38,
@@ -448,8 +467,10 @@
    "stem": "M34479RRA_Paper_GCE_AS_Economics4 4 12/02/2009 10:35:11",
    "parts": [],
    "marks_total": 8,
-   "years": [],
-   "year_label": null
+   "years": [
+    2009
+   ],
+   "year_label": "2009"
   },
   {
    "question_no": 39,
@@ -484,12 +505,12 @@
    "stem": "Jan Ju 2 ne 0 0 01 01",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "",
      "marks": 1
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "2 Figure 1: The price of rice, January to May 00 (price per tonne US$) $ 1,000 900 800 700 600 500 400 300 Jan Feb Mar 2008 Apr May Extract 1 Soaring rice prices The price of rice increased dramatically from $400 to $1,000 per tonne between January and May 2008, sparking food riots and protests in many countries, ranging from Haiti in the Caribbean to Pakistan in Asia. The soaring price of rice is due to rising incomes in developing countries such as China, and population growth in India and Indonesia; severe flooding and droughts in rice growing regions have also had an effect – the most recent example being a cyclone which devastated Myanmar in May 2008. In Thailand, one of the world’s largest rice producers, farmers have responded by raising supply. Fields which have been unused for many years are now being ploughed and rice seed planted. Farmers are even contemplating three or four harvests a year rather than the usual one or two. Many have given up jobs in towns and cities to return to the countryside and cash in from growing rice. 5 10 Extract 2 (Source: ‘Fear of rice riots as surge in demand hits nations across the Far East’ by Leo Lewis, The Times, 8th April 2008.) Government intervention in the rice market Governments in several rice growing countries such as India, Vietnam, Egypt and Cambodia have imposed restrictions on rice exports in order to switch supplies to their own domestic consumers. This should make rice more affordable. However, it could cause problems in the long term since rice farmers will not benefit from the high global price that consumers in developed countries are prepared to pay. It will affect the incentive to produce. The governments are also considering a buffer stock scheme which aims to adjust market supply between good and poor harvests and so guarantee rice at an affordable price. However, buffer stock schemes have failed spectacularly in other commodity markets, for example, coffee, cocoa and tin. These have reflected problems in funding and excess production. The millions of rice growers in Asia could make it unworkable. 5 10 130 M34479RRA_Paper_GCE_AS_Economics20 20 12/02/2009 10:35:13 (a) Assess whether the demand for ri",
      "marks": 5
     }
@@ -497,9 +518,10 @@
    "marks_total": 5,
    "years": [
     2008,
+    2009,
     2015
    ],
-   "year_label": "2008、2015"
+   "year_label": "2008–2015"
   },
   {
    "question_no": 5,
@@ -509,9 +531,10 @@
    "marks_total": 2,
    "years": [
     1998,
-    2018
+    2018,
+    2023
    ],
-   "year_label": "2018"
+   "year_label": "2018、2023"
   },
   {
    "question_no": 8,
@@ -537,12 +560,12 @@
    "stem": "The latest figures show that 9% of disadvantaged undergraduates do not continue in higher education beyond their first year. In comparison, the average drop-out rate among students from the high-income backgrounds was less than 5%. The gap continues to widen. A report, published by the Office for Fair Access, concluded that: ‘The significance of this for students is huge. Higher education can be a transformational experience that opens doors to rewarding careers and social mobility, but this is only the case if students achieve successful outcomes.’ 45 15",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "",
      "marks": 1
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "10 (a) Using cross elasticity of demand, discuss the likely relationship between the price of beef and the demand for chicken and fish. (6) 101 (b) Assess whether beef and beef burgers are likely to be normal goods or inferior goods. (8) (Total for Question 50 = 14 marks) 102",
      "marks": 6
     }
@@ -577,12 +600,12 @@
    "stem": "15 (a) With reference to Extract 1, explain why the price elasticity of supply of sugar is likely to change over time. (4) 114 (b) With reference to the last paragraph in Extract 2 and your own knowledge, discuss whether chocolate and other confectio",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "",
      "marks": null
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "15 (a) With reference to Extract 1, explain why the price elasticity of supply of sugar is likely to change over time. (4) 114 (b) With reference to the last paragraph in Extract 2 and your own knowledge, discuss whether chocolate and other confectionery are likely to be normal or inferior goods. (10) 115 (Total for Question 53 = 14 marks) 116",
      "marks": 4
     }
@@ -663,6 +686,7 @@
     2010,
     2012,
     2014,
+    2015,
     2016
    ],
    "year_label": "2004–2016"
@@ -691,8 +715,19 @@
    "stem": "The market for housing Figure 1 – Estimates of the price elasticity of supply of new housing, selected countries 2.5 2.0 1.5 Price elasticity of supply 1.0 0.5 USA Finland Great Britain Netherlands 0.0 , “The Price Responsiveness of Housing Supply in OECD Countries”, Figure 3, OECD Economics Department Working Papers, No. 837, OECD Publishing. http://dx.doi.org/10.1787/5kgk9qhrnn33-en) Figure 2 – Index of UK house prices (1993 = 100) 400 Index 375 350 325 300 275 250 225 200 Q3 Q1 Q3 Q1 Q3 Q1 Q3 Q1 Q3 Q1 Q3 Q1 Q3 Q1 Q3 Q1 2007 2008 2008 2009 2009 2010 2010 2011 2011 2012 2012 2013 2013 2014 2014 2015",
    "parts": [],
    "marks_total": 5,
-   "years": [],
-   "year_label": null
+   "years": [
+    1993,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015
+   ],
+   "year_label": "2007–2015"
   },
   {
    "question_no": 42,
@@ -700,8 +735,19 @@
    "stem": "Figure 3: Number of applications to UCAS according to median income of area lowest household income below £23 000 highest household income above £35 400 90 000 Number of applications 80 000 70 000 60 000 50 000 40 000 30 000 20 000 10 000 0 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016",
    "parts": [],
    "marks_total": 4,
-   "years": [],
-   "year_label": null
+   "years": [
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016
+   ],
+   "year_label": "2007–2016"
   },
   {
    "question_no": 43,
@@ -766,8 +812,10 @@
    "stem": "Figure 2: UK retail electricity and gas supply: market share by company, 2016 Company Electricity % Gas % British Gas 23",
    "parts": [],
    "marks_total": 0,
-   "years": [],
-   "year_label": null
+   "years": [
+    2016
+   ],
+   "year_label": "2016"
   },
   {
    "question_no": 48,
@@ -785,6 +833,7 @@
    "parts": [],
    "marks_total": 6,
    "years": [
+    1995,
     2009,
     2010
    ],
@@ -854,9 +903,10 @@
     2005,
     2006,
     2007,
-    2008
+    2008,
+    2009
    ],
-   "year_label": "2003–2008"
+   "year_label": "2003–2009"
   },
   {
    "question_no": 56,
@@ -889,7 +939,7 @@
    "stem": "The rice market 8",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "58 Extract A Government intervention on tobacco There was a time when smoking was fashionable. Television and magazine advertisements glorified smoking. Everyone from your dad to your doctor smoked in all places – cars, restaurants and even hospitals. Tobacco is still the single biggest cause of cancer in the world and the leading cause of preventable deaths. Nearly 80% of the 1 billion smokers worldwide live in low- and middle-income countries. 5 Bans on tobacco advertising, promotion and sponsorship can reduce tobacco consumption. Comprehensive smoking bans covering indoor workplaces, public places and public transport have been introduced in 48 countries. Tobacco taxes are the most cost-effective way to reduce tobacco use, especially among the young and people in low-income groups. A tax increase that raises tobacco prices by 10% decreases tobacco consumption by 4% in high-income countries and 5% in low- and middle-income countries. However, some 8 million people are expected to die each year by 2030 – because they have smoked tobacco or have been exposed to passive smoking. The use of alternative products such as electronic cigarettes (e-cigarettes) are gaining in popularity but information about their effects is uncertain. Little research has yet been done about the long-term health effects of e-cigarettes and the nicotine dispensed by e-cigarettes is highly addictive. The illegal tobacco market still counts for 1 in every 10 cigarettes consumed globally. In addition, tobacco companies still spend tens of billions of dollars each year on advertising and promoting tobacco products and sponsoring events. They continuously challenge the regulatory measures governments are taking. (Source: adapted from http://www.who.int/topics/tobacco/en/ and http://www.who.int/ mediacentre/commentaries/reducing-tobacco-use/en/) 59 10 15 20 Extract B Free market approach Are free markets incompatible with good health? If the solution to every problem involves banning advertising, raising prices and restricting availability, you might easily conclude that the free market is the disease and government regulation is the cure. From this perspective, the providers of food, alcohol",
      "marks": 6
     }
@@ -922,7 +972,7 @@
    "stem": "61 (b) With reference to Extract A, lines 11–13, calculate the price elasticity of demand for tobacco cigarettes in high-income countries and in low-middle-income countries. You are advised to show your working. (4) High-income countries Low-middle-i",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "61 (b) With reference to Extract A, lines 11–13, calculate the price elasticity of demand for tobacco cigarettes in high-income countries and in low-middle-income countries. You are advised to show your working. (4) High-income countries Low-middle-income countries",
      "marks": 4
     }
@@ -937,7 +987,7 @@
    "stem": "62 (c) With reference to Figure 1, assess the likely reasons for the difference in price elasticity of demand for tobacco cigarettes and e-cigarettes. (15) 63 (Total for Question 40 = 25 marks)",
    "parts": [
     {
-     "letter": "(c)",
+     "letter": "c",
      "text": "62 (c) With reference to Figure 1, assess the likely reasons for the difference in price elasticity of demand for tobacco cigarettes and e-cigarettes. (15) 63 (Total for Question 40 = 25 marks)",
      "marks": 15
     }
@@ -961,8 +1011,11 @@
    "stem": "Extract A Problems facing UK first time buyers Over a third of aspiring first time buyers in the UK have given up hope of ever being able to save for a deposit to buy a property, new research has found. A deposit is the minimum amount that must be paid upfront when buying a property, which is a proportion of the price of the property. The UK Government has a Help to Buy scheme designed to help people buy a home. The government subsidises the mortgage (loan) needed to buy a property, so buyers require a smaller amount saved as a deposit. Under this scheme, first time buyers need as little as a 5% deposit to qualify for a mortgage. This is due to end in the first few months of 2017. The research from mortgage insurer Genworth says this will mean a return to 20% deposits, which would see the average time needed to save for a deposit rise from three years to over 10 years. “Trying to buy your first home in the current climate is like chasing a runaway train. Even with good salaries that could comfortably support a mortgage, thousands of aspiring first time buyers can only save modest sums, especially those who are already paying rent. This deposit trap is why many feel they are left with the all or nothing choice of borrowing from family or waving goodbye to ever owning a home,” said Simon Crone, a vice president at Genworth. “Help to Buy has significantly improved access to mortgages with deposits that are actually realistic to save. The numbers using the scheme may be modest, but it has made significant inroads in the short-term to boost access at the lower end of the property market,” he pointed out. 5 10 15 20\nExtract B Housing and flood defences A radical new approach to housing and a £2.3 billion of investment in flood defences were announced as part of the UK Government’s new National Infrastructure Plan 2014. One key proposal is for the government to plan, build and sell homes. An initial programme on a government-owned former airfield near Cambridge will see",
    "parts": [],
    "marks_total": 0,
-   "years": [],
-   "year_label": null
+   "years": [
+    2014,
+    2017
+   ],
+   "year_label": "2014、2017"
   },
   {
    "question_no": 68,
@@ -995,7 +1048,9 @@
    "stem": "Index 1996 = 100 Motoring (cars) Bus fares Rail fares Retail Price Index Average gross weekly household income (£ current prices) Bus travel (billion vehicle km travelled) 5.0 001 £541 5.2 2 99 1 6 £397",
    "parts": [],
    "marks_total": 0,
-   "years": [],
+   "years": [
+    1996
+   ],
    "year_label": null
   }
  ]

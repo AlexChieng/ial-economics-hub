@@ -7,11 +7,13 @@
   {
    "question_no": 1,
    "paper_section": "A",
-   "stem": "A number of business groups have signed an open letter to the UK Government asking it to commit to delivering the full High Speed 2 rail link. This will connect London to the northern cities of Manchester and Leeds at a cost of £56 billion and reduce journey times by as much as 50%. (Source adapted from: https://www.theguardian.com/uk-news/2019/jun/22/business-headsurge-next-pm-to-commit-to-finishing-hs2) Government spending on the High Speed 2 rail link is an example of which of the following? (1) A Automatic stabilisers B Capital expenditure C Current expenditure D Transfer payments (Total for Question 1 = 1 mark) 1",
+   "stem": "A number of business groups have signed an open letter to the UK Government asking it to commit to delivering the full High Speed 2 rail link. This will connect London to the northern cities of Manchester and Leeds at a cost of £56 billion and reduce journey times by as much as 50%. (Source adapted from: https://www.theguardian.com/uk-news/2019/jun/22/business-headsurge-next-pm-to-commit-to-finishing-hs2) Government spending on the High Speed 2 rail link is an example of which of the following? (1) A Automatic stabilisers B Capital expenditure C Current expenditure D Transfer payments ( ) 1",
    "parts": [],
    "marks_total": 1,
-   "years": [],
-   "year_label": null
+   "years": [
+    2019
+   ],
+   "year_label": "2019"
   },
   {
    "question_no": 2,
@@ -19,17 +21,17 @@
    "stem": "2 In August 2018 the Monetary Policy Committee of the Bank of England raised the UK’s base interest rate from 0.5% to 0.75%. (a) Define the term ‘interest rate’. (1) (b) Annotate the aggregate demand (AD) and short-run aggregate supply (SRAS) diagram",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "",
      "marks": 1
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "2 In August 2018 the Monetary Policy Committee of the Bank of England raised the UK’s base interest rate from 0.5% to 0.75%. (a) Define the term ‘interest rate’. (1) (b) Annotate the aggregate demand (AD) and short-run aggregate supply (SRAS) diagram below to show the possible impact of a rise in the base interest rate on the equilibrium level of real output and the price level. Price level SRAS P1 AD Y1",
      "marks": 1
     },
     {
-     "letter": "(c)",
+     "letter": "c",
      "text": "2 Real output (2) (c) Which one of the following demand-side policies best explains a rise in the base interest rate? (1) A Contractionary fiscal policy B Contractionary monetary policy C Expansionary fiscal policy D Expansionary monetary policy (Total for Question 2 = 4 marks) 3",
      "marks": 2
     }
@@ -46,12 +48,12 @@
    "stem": "3 The UK has experienced a budget deficit since 2001. The government aimed to reach a budget surplus by 2019, but in 2016 this target was abandoned. (a) Explain one likely reason why the 2019 budget surplus target was abandoned. (2) (b) Explain the l",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "",
      "marks": 1
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "3 The UK has experienced a budget deficit since 2001. The government aimed to reach a budget surplus by 2019, but in 2016 this target was abandoned. (a) Explain one likely reason why the 2019 budget surplus target was abandoned. (2) (b) Explain the likely impact of abandoning the budget surplus target on the UK national debt. (2)",
      "marks": 2
     }
@@ -59,9 +61,10 @@
    "marks_total": 2,
    "years": [
     2001,
-    2016
+    2016,
+    2019
    ],
-   "year_label": "2001、2016"
+   "year_label": "2001–2019"
   },
   {
    "question_no": 4,
@@ -69,17 +72,17 @@
    "stem": "4 (c) If a government takes decisions to target a budget surplus, this is an example of: (1) A contractionary monetary policy B discretionary fiscal policy C expansionary fiscal policy D expansionary monetary policy (Total for Question 3 = 5 marks) 5",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "",
      "marks": 1
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "",
      "marks": null
     },
     {
-     "letter": "(c)",
+     "letter": "c",
      "text": "4 (c) If a government takes decisions to target a budget surplus, this is an example of: (1) A contractionary monetary policy B discretionary fiscal policy C expansionary fiscal policy D expansionary monetary policy (Total for Question 3 = 5 marks) 5",
      "marks": 1
     }
@@ -114,6 +117,7 @@
    "marks_total": 4,
    "years": [
     1997,
+    2005,
     2006,
     2007,
     2008,
@@ -127,7 +131,7 @@
     2017,
     2018
    ],
-   "year_label": "2006–2018"
+   "year_label": "2005–2018"
   },
   {
    "question_no": 3,
@@ -185,6 +189,7 @@
    "parts": [],
    "marks_total": 20,
    "years": [
+    1997,
     2018
    ],
    "year_label": "2018"
@@ -202,6 +207,7 @@
     2007,
     2010,
     2011,
+    2016,
     2017
    ],
    "year_label": "2004–2017"
@@ -212,8 +218,10 @@
    "stem": "UK economic recovery Figure 1: Components of aggregate demand in selected countries 2014 Consumption Investment Government spending Exports Imports UK 66% 14% 21% –2% Germany 57% 17% 19% 6% France 57% 20% 25% –2% China 34% 49% 14% 3% Country NB: Figures may not add up to 100% due to rounding calculations.",
    "parts": [],
    "marks_total": 15,
-   "years": [],
-   "year_label": null
+   "years": [
+    2014
+   ],
+   "year_label": "2014"
   },
   {
    "question_no": 10,
@@ -221,7 +229,7 @@
    "stem": "UK incomes, inflation and monetary policy Figure 1 – UK average weekly household real income 700 680 660 £ 640 620 600 580 2006 2007 2008 2009 2010 2011 2012 2013\nFigure 2 – UK inflation rate as measured by percentage changes in the Consumer Price Index (CPI) 6.0 5.0 4.0 % 3.0 2.0 1.0 Oct 2014 Jul 2014 Apr 2014 Jan 2014 Oct 2013 Jul 2013 Apr 2013 Jan 2013 Oct 2012 Jul 2012 Apr 2012 Jan 2012 Oct 2011 Jul 2011 Apr 2011 Jan 2011 0.0",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "10 (a) Evaluate whether the MPC has been successful in controlling the UK’s inflation rate since 2011. (20) 50 51 52",
      "marks": 20
     }
@@ -235,9 +243,10 @@
     2010,
     2011,
     2012,
-    2013
+    2013,
+    2014
    ],
-   "year_label": "2006–2013"
+   "year_label": "2006–2014"
   },
   {
    "question_no": 11,
@@ -264,6 +273,7 @@
    "years": [
     2005,
     2008,
+    2014,
     2015
    ],
    "year_label": "2005–2015"
@@ -293,9 +303,16 @@
    "parts": [],
    "marks_total": 0,
    "years": [
-    2012
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014
    ],
-   "year_label": "2012"
+   "year_label": "2007–2014"
   },
   {
    "question_no": 16,
@@ -315,6 +332,7 @@
    "parts": [],
    "marks_total": 42,
    "years": [
+    2005,
     2008,
     2009,
     2010,
@@ -322,7 +340,7 @@
     2012,
     2015
    ],
-   "year_label": "2008–2015"
+   "year_label": "2005–2015"
   },
   {
    "question_no": 18,
@@ -330,7 +348,7 @@
    "stem": "Real incomes, growth and monetary and fiscal policy Extract 1 UK incomes fall more than 3.5% in real terms in 2011, ONS reveals UK households are facing pay cuts in real terms of more than 3.5% as salary increases fail to keep pace with inflation, official figures reveal. The median salary for a full-time worker in the UK rose 1.4% in 2011 to £26 244, compared with a headline Consumer Price Index (CPI) inflation rate of 5%, according to the Office for National Statistics (ONS). The General Secretary of the Trades Union Congress (TUC), Brendan Barber, said the latest figures showed the UK’s sluggish economic growth was due to a squeeze on wages rather than the wider economic crises. “Today’s figures confirm that 2011 has been a year of wage stagnation, with pay rises far outstripped by inflation, and lowpaid employees being squeezed particularly hard,” he said. “Falling wages and selfdefeating austerity have been the main reasons for the UK’s economic woes, rather than a eurozone crisis which has yet to fully show up in official statistics,” he further added. 5 10 Extract 2 UK growth for final quarter of 2011 revised down Britain’s struggle to shake off the effects of the recession has been set back by news that the economy shrank more than previously thought in the final quarter of 2011 and remains no bigger than in the autumn of 2010. The Office for National Statistics estimated that the Gross Domestic Product (GDP) fell 0.3% in the fourth quarter of 2011, down from its previous estimate of 0.2%. Though most think the economy is now growing again, the figures still provided fresh information for critics of the coalition government’s fiscal (budget) deficit reduction policies of cuts in government spending and increases in tax. An opposition spokesman said the news showed the March 2012 Budget from Chancellor George Osborne “made the wrong choice in sticking to policies that are failing on jobs, growth and the deficit.” 5 10 Extract 3 Outlook for the UK Economy 2012",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "18 Inflation of average consumer prices (percentage 15 change) 1980 12 9 1990 6 1985 2010 3 2005 1995 2000 0 0 1 2 3 4 5 6 7 8 9 10 11 12 13 unemployment rate (percentage of total labour force) *The 2010 figure is predicted Source: http://www.imf.org/external/pubs/ft/weo/2010/02/weodata/index.aspx Figure 3 United Kingdom Unemployment rate by duration (annual data from the Labour Force Survey) Date Unemployed for less than one year % Unemployed for more than one year % Total % 2004 3.8 1.0 4.8 2005 3.9 1.0 4.9 2006 4.2 1.2 5.4 2007 4.1 1.3 5.4 2008 4.3 1.4 5.7 2009 5.8 2.0 7.8 Source: http://www.bankofengland.co.uk/publications/inflationreport/ir10feb3.xls 148 (a) Assess the usefulness of the information provided in Extracts 1 and 2 and Figure 3 to the MPC when making interest rate decisions. (12) 149 150 *(b) Discuss the fiscal and supply side policies the UK Government could pursue to reduce the rate of unemployment. Refer to Extract 2 and Figure 3 in your answer. (30) 151 152 153 (Total for Question 23 = 42 marks) 154",
      "marks": 12
     }
@@ -359,7 +377,7 @@
    "stem": "Consumption, Investment and the UK Government’s Fiscal Target Extract 1 Components of Aggregate Demand (Report from the Office of Budgetary Responsibility) The real disposable income of UK households is forecast to have fallen by 2.3% in 2011, a post-war record. Earnings growth is not expected to overtake inflation again until 2013 and not by a significant margin until 2014. As a result, we expect consumer spending to remain broadly constant in real terms in 2012 before picking up as real household disposable income starts growing again. 5 We expect private sector employment to rise by around 1.7 million between the start of 2011 and the start of 2017, but this will be partly offset by a fall of around 710,000 in general government employment. The government still aims to reduce the budget deficit rapidly in order to achieve its fiscal target. Business investment has shown virtually no growth in 2011. The CBI’s latest Quarterly Industrial Trends Survey suggests that the investment that has taken place has largely replaced worn out assets, rather than added to the capital stock. Businesses have used some of their profits to pay back bank loans and they may also have started to build up cash reserves against further shocks as uncertainty over the outlook has risen. This might lead to a reduction in business investment in 2012. We also continue to predict a small current account deficit in the medium term. Figure 1 UK savings ratio: percentage of UK household disposable income saved 10 Forecast 9 8 7 Percentage 6 of disposable 5 income 4 saved 3 2 1 0 2000 01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 Year 118 10 15 Figure 2 The UK output gap 2 Forecast 1 0 _ % 1 _2 _3 _4 _5 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 Figure 3 Total UK Government public spending and tax receipts",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "19 Source: statistics.gov.uk 159 M35006A_paper_GCE_Economics_Pape2 2 11/12/2009 09:34:24 Figure 2 Unemployment: ILO and the Claimant Count Millions 3.5 3 2.5 2 ILO Claimant count 1.5 1 0.5 197 4 197 8 198 2 198 6 199 0 199 4 199 8 20 02 20 06 201 0 0 Years Source: www.statistics.gov.uk Extract 2 Unemployment: ILO and the Claimant Count ILO unemployment is now 6.7% (2.1 million). In some regions it is much higher, for example the West Midlands (8.4%) and the North East of England (8.3%). While ILO unemployment is still much lower, so far, than in the recent recessions of the 1980s and 1990s, it is forecast that the level will go above 3 million in 2010. The employment rate for people of working age is 73.8% as measured by the International Labour Organisation (ILO). 5 The claimant count has now increased continuously for 14 months. The claimant count rate in March 2009 was 4.5% (1.5 million), up 0.2% on the previous month and 2.1% higher than in March 2008. Source: adapted from ‘First Release labour market statistics’ April 2009 ONS 160 M35006A_paper_GCE_Economics_Pape3 3 11/12/2009 09:34:24 Figure 3 Total immigration into the UK 1998 to 2007 Thousands 700 Immigration 600 500 400 300 200 100 0 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 Figure 4 Estimates for the main reason for immigration to the UK, 2007 No reason stated 6% Other 11% Definite job 30% Formal study 26% Looking for work 12% Accompany/join friends and family 15% Source: http://www.statistics.gov.uk/pdfdir/tim1108/pdf 161 M35006A_paper_GCE_Economics_Pape4 4 11/12/2009 09:34:24 (a) With reference to Figure 1 and Extract 1, distinguish between fiscal policy and monetary policy. (6) 162 M35006A_paper_GCE_Economics_Pape6 6 11/12/2009 09:34:24 *(b) discuss the likely effectiveness of ‘expansionary... fiscal and monetary policies’ (Extract 1, lines 2 to 3) as means of closing the output gap. (16) 163 M35006A_paper_GCE_Economics_Pape7 7 11/12/2009 09:34:24 164 M35006A_paper_GCE_Economics_Pape8 8 11/12/2009 09:34:24 /,<( ,5 ? 6<&,* 25 = 22 )5'60 165 M35006A_paper_GCE_Economics_Pape9 9 11/12/2009 09:34:25",
      "marks": 6
     }
@@ -396,7 +414,7 @@
    "stem": "Fundamental to this problem is the UK’s low productivity, which in 2015 remains around 20 percentage points below the average for the rest of the G7. It is vital that the government tackles this problem, particularly in the sectors that are currently facing difficulties. This will require relaxing the planning system to promote more house-building, the removal of burdens on UK manufacturers such as carbon taxes, finally getting shale gas exploration going, and reforming apprenticeships to rapidly improve skills in construction, manufacturing and technology. 25 43 30",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "20 (a) Discuss the likely success of the ECB’s quantitative easing programme in moving Eurozone inflation closer to ‘the central bank’s ceiling of 2%’ (Extract A, line 17). (12) 34 35",
      "marks": 12
     }
@@ -456,13 +474,14 @@
    "stem": "26 Monetary Policy Extract 1 MPC agreement on rates freeze All nine members of the Bank of England’s Monetary Policy Committee (MPC) voted in favour of freezing interest rates at an historic low of 0.5 per cent, according to the minutes of their Apri",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "26 Monetary Policy Extract 1 MPC agreement on rates freeze All nine members of the Bank of England’s Monetary Policy Committee (MPC) voted in favour of freezing interest rates at an historic low of 0.5 per cent, according to the minutes of their April 2009 meeting. The MPC has aggressively cut the cost of borrowing from 5 per cent to 0.5 per cent since October 2008 in an effort to stimulate UK economic growth. 5 Policy makers noted that the prospect of households holding back on spending was probably the biggest risk to an economic recovery. Household consumption fell by 1 per cent in the fourth quarter of 2008 and the ratio of savings to disposable income was higher than expected. Since then, developments in household spending have been more encouraging. Data on retail sales and car registrations have suggested a slowdown in the rate of decline of consumption. There are indications that confidence and affordability in the housing market are improving, although from very low levels, in the first quarter of 2009. Nevertheless, it is too soon to be sure whether a more significant recovery in consumers’ expenditure is in prospect. 10 15 The Committee noted that consumer price inflation had risen to 3.2 per cent in February, higher than expected and above the MPC’s own target. Despite this, the Committee continued to hold the view that inflation would fall back below its 2 per cent target by the second half of the year. Source: adapted from The Times Online April 22, 2009. Figure 1: UK average house prices indicated by two large mortgage lenders, by quarter, 1999–2009 £ 250,000 Halifax Nationwide 200,000 150,000 100,000 50,000 Years 8 9 20 0 20 0 20 07 6 20 0 20 05 4 20 0 20 03 20 02 20 01 0 20 0 199 9 0.00 Source: Halifax/Nationwide 166 M35006A_paper_GCE_Economics_Pape18 18 11/12/2009 09:34:26 6.0 5.0 4.0 3.0 2.0 1.0 19 9 19 9 9 20 00 20 01 20 02 20 02 20 03 20 04 20 05 20 05 20 06 20 07 20 08 20 08 0.0 9 multiple of average income Figure 2: Average house prices (bought by first-time buyers) as a multiple of average income, by quarter Source: http://www.nationwide.co.uk/hpi/historical.htm 167 M35006A_paper_GCE_Economics_Pape19 19 11/12/2009 09:34:26 (a) examine how",
      "marks": 14
     }
    ],
    "marks_total": 44,
    "years": [
+    1999,
     2008,
     2009
    ],
@@ -509,7 +528,7 @@
    "stem": "30 (a) Using an aggregate demand and aggregate supply diagram, evaluate the effect on output of the half a million public sector job cuts (Extract 1, Line 12). (12) 143 144 *(b) In light of the information provided, assess the case for an i",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "30 (a) Using an aggregate demand and aggregate supply diagram, evaluate the effect on output of the half a million public sector job cuts (Extract 1, Line 12). (12) 143 144 *(b) In light of the information provided, assess the case for an increase in the base interest rate set by the Monetary Policy Committee. (12) 145 /,<( ,5 ? 6<&,* 22 = 24 )5'60 146",
      "marks": 12
     }
@@ -552,7 +571,7 @@
    "stem": "36 (b) Discuss ‘looser fiscal policy’ and ‘supply-side reforms’ (Extract A, lines 20 and 21) that may be used by governments of Eurozone countries to increase economic growth. (15) 37 38",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "36 (b) Discuss ‘looser fiscal policy’ and ‘supply-side reforms’ (Extract A, lines 20 and 21) that may be used by governments of Eurozone countries to increase economic growth. (15) 37 38 39 (Total for Question = 27 marks) 40",
      "marks": 15
     }
@@ -567,13 +586,16 @@
    "stem": "Figure 2: Nominal GDP per capita at Purchasing Power Parities (PPPs) (the base year 2000=100) 150 140 130 120 110 100 90 0 2000 2002 France 2004 2006 Germany 2008 2010 2012 2014 United Kingdom",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "41 Gross Domestic 39 Product 37 35 33 0 1990_91 1994_95 1998_99 2002_03 Government tax receipts 2006_07 2010_11 Government spending 2014_15 (Source for Figures 1–3: © Crown Copyright Office of Budget Responsibility Economic and Fiscal Outlook, November 2011) 119 (a) With reference to Figure 3, identify the change in the UK budget deficit between 2002–03 and 2010–11. (4) 120 *(b) Evaluate the macroeconomic effects of the UK government trying to reduce its budget deficit, assuming economic growth remains weak. (30) 121 122 123 (Total for Question 19 = 34 marks) 124 20 Inflation and the Standard of Living Figure 1 UK rate of inflation (annual percentage change as measured by the CPI) 6 5 4 % 3 2 1 0 2008 2009 2010 2011 Extract 1 The UK rate of inflation falls A supermarket price war, cheaper air fares and lower petrol prices caused inflation to slow to 5% in October 2011, ending its recent upward trend and prompting economists to predict it will fall sharply in 2012. The annual increase in the consumer price index peaked at 5.2% in September 2011. With the cost of petrol, food and air travel all dropping in October, having risen in the same month in 2010, the overall rate of inflation was pushed down. Even though the rate of inflation has begun to fall as economists had expected, the annual rate remains well above the Bank of England’s 2% target, prompting another letter of explanation from Sir Mervyn King, Governor of the Bank of England, to George Osborne, Chancellor of the Exchequer. In November 2011, Sir Mervyn wrote that “inflation will fall back sharply in the next six months or so and continue falling thereafter to around target by the end of next year”. He could make the prediction because large price rises that occurred towards the end of 2010 were beginning to drop out of the inflation calculation, since they happened over a year previously. The rate of inflation would fall sharply as this process accelerated in early 2012 once the rise in value added tax to 20% no longer counted in the measure. 5 10 15 Even though Sir Mervyn pointed to lower inflation in the future, the average rate tolerated by the Bank of England over the previous four years had been 3",
      "marks": 4
     }
    ],
    "marks_total": 4,
    "years": [
+    1990,
+    1994,
+    1998,
     2000,
     2002,
     2004,
@@ -613,7 +635,7 @@
    "stem": "45 (a) Analyse two potential problems for the UK economy of an increase in the base rate of interest. (8) 62 63 *(b ) Evaluate policies that could be used to return the UK’s inflation rate to its 2% target. (30) 6",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "45 (a) Analyse two potential problems for the UK economy of an increase in the base rate of interest. (8) 62 63 *(b ) Evaluate policies that could be used to return the UK’s inflation rate to its 2% target. (30) 64 65 66 67 (Total for Question 11 = 38 marks) 68",
      "marks": 8
     }
@@ -640,7 +662,9 @@
    "years": [
     1999,
     2008,
+    2012,
     2013,
+    2014,
     2015
    ],
    "year_label": "2008–2015"
@@ -660,14 +684,16 @@
    "stem": "53 (b) Evaluate demand-side policy responses to the Global Financial Crisis of 2008. (20) 54 55",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "53 (b) Evaluate demand-side policy responses to the Global Financial Crisis of 2008. (20) 54 55 56 (Total for Question 10 = 40 marks) 57",
      "marks": 20
     }
    ],
    "marks_total": 20,
-   "years": [],
-   "year_label": null
+   "years": [
+    2008
+   ],
+   "year_label": "2008"
   },
   {
    "question_no": 58,
@@ -675,8 +701,11 @@
    "stem": "Figure 3 UK savings ratio (percentage of disposable income saved by households) 8 7.5 7 6.5 6 % 5.5 5 4.5 4 3.5 0 Apr 2014 Jul 2014 Oct 2014 Jan 2015 Apr 2015 Jul 2015",
    "parts": [],
    "marks_total": 0,
-   "years": [],
-   "year_label": null
+   "years": [
+    2014,
+    2015
+   ],
+   "year_label": "2014–2015"
   },
   {
    "question_no": 59,
@@ -697,9 +726,11 @@
    "marks_total": 0,
    "years": [
     2013,
-    2014
+    2014,
+    2015,
+    2020
    ],
-   "year_label": "2013–2014"
+   "year_label": "2013–2020"
   },
   {
    "question_no": 70,
@@ -720,9 +751,10 @@
     2010,
     2012,
     2013,
-    2014
+    2014,
+    2020
    ],
-   "year_label": "2010–2014"
+   "year_label": "2010–2020"
   },
   {
    "question_no": 85,
@@ -731,9 +763,17 @@
    "parts": [],
    "marks_total": 0,
    "years": [
-    2014
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015
    ],
-   "year_label": "2014"
+   "year_label": "2007–2015"
   },
   {
    "question_no": 98,

@@ -48,8 +48,11 @@
    "stem": "M35967A_GCE_AS_Economics_Jan_2015 5 03/09/2009 10:58:50",
    "parts": [],
    "marks_total": 4,
-   "years": [],
-   "year_label": null
+   "years": [
+    2009,
+    2015
+   ],
+   "year_label": "2009、2015"
   },
   {
    "question_no": 9,
@@ -57,8 +60,11 @@
    "stem": "M35967A_GCE_AS_Economics_Jan_2019 9 03/09/2009 10:58:51 SECTION B Read all extracts/figures before answering. Write your answers in the spaces provided.",
    "parts": [],
    "marks_total": 5,
-   "years": [],
-   "year_label": null
+   "years": [
+    2009,
+    2019
+   ],
+   "year_label": "2009、2019"
   },
   {
    "question_no": 2,
@@ -120,6 +126,7 @@
     2010,
     2012,
     2014,
+    2015,
     2016
    ],
    "year_label": "2004–2016"
@@ -199,7 +206,7 @@
    "stem": "Discuss two possible government measures to improve the mobility of labour in the coal mining industry. (14) 44 45 ( ) 46",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "15 (a) Explain one reason why the government intervenes in labour markets by imposing a National Minimum Wage. (4)",
      "marks": 4
     }
@@ -231,9 +238,10 @@
     2005,
     2006,
     2007,
-    2008
+    2008,
+    2009
    ],
-   "year_label": "2003–2008"
+   "year_label": "2003–2009"
   },
   {
    "question_no": 18,
@@ -340,6 +348,7 @@
     2003,
     2005,
     2007,
+    2008,
     2009,
     2011,
     2013
@@ -353,11 +362,15 @@
    "parts": [],
    "marks_total": 0,
    "years": [
+    1999,
+    2007,
+    2008,
     2013,
+    2015,
     2016,
     2020
    ],
-   "year_label": "2013–2020"
+   "year_label": "2007–2020"
   },
   {
    "question_no": 36,
@@ -375,9 +388,10 @@
    "parts": [],
    "marks_total": 0,
    "years": [
-    2007
+    2007,
+    2020
    ],
-   "year_label": "2007"
+   "year_label": "2007、2020"
   },
   {
    "question_no": 48,
@@ -385,7 +399,7 @@
    "stem": "48 (b) With reference to the last paragraph of Extract 2, analyse why government failure might result from an increase in the National Minimum Wage. (6) 49 *(c) With reference to Extract 2, to what extent might an increase in the National Minimum Wag",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "48 (b) With reference to the last paragraph of Extract 2, analyse why government failure might result from an increase in the National Minimum Wage. (6) 49 *(c) With reference to Extract 2, to what extent might an increase in the National Minimum Wage lead to job losses in hairdressing? Illustrate your answer with an appropriate labour market diagram. (14) 50 51 52 *(d) Apart from the National Minimum Wage, discuss the factors which might influence the supply of labour to hairdressing or to another occupation of your choice. (14) 53 54 (Total for Question 16 = 38 marks) 55",
      "marks": 6
     }
@@ -401,9 +415,10 @@
    "parts": [],
    "marks_total": 0,
    "years": [
-    2008
+    2008,
+    2009
    ],
-   "year_label": "2008"
+   "year_label": "2008–2009"
   },
   {
    "question_no": 58,

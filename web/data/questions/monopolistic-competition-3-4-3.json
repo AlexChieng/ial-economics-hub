@@ -10,19 +10,21 @@
    "stem": "According to the Royal Mail, more hair and beauty salons opened on UK high streets last year than any other type of independent business, with a net increase of 10%, representing 626 new salons. (Source: adapted f",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "rom https://www.theguardian.com/small-business-network/2016/nov/18/ beauty-boom-or-bust-uk-too-many-salons) (a) The UK hair and beauty industry is an example of monopolistic competition because: (1) A firms spend nothing on advertising and research B the industry",
      "marks": 1
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "is dominated by a few large firms C the products are homogenous D there are low barriers to entry and exit (b) Draw a cost and revenue diagram to show the long-run equilibrium of a firm in monopolistic competition. (4) (Total for Question 1 = 5 marks) 1",
      "marks": 4
     }
    ],
    "marks_total": 5,
-   "years": [],
-   "year_label": null
+   "years": [
+    2016
+   ],
+   "year_label": "2016"
   },
   {
    "question_no": 2,

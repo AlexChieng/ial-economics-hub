@@ -67,11 +67,12 @@ export default function Nav() {
           ))}
         </nav>
 
-        <span className="hidden items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold lg:inline-flex"
-          style={{ borderColor: "var(--harrow-line)", background: "#fff" }}>
+        <Link href="/progress/" className="hidden items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold lg:inline-flex"
+          style={{ borderColor: "var(--harrow-line)", background: "#fff", color: "var(--harrow-navy)" }}
+          title="学习总览 My Progress">
           <span style={{ color: "var(--harrow-muted)" }}>进度</span>
           <span style={{ color: "var(--harrow-green)" }}>{prog}/23</span>
-        </span>
+        </Link>
 
         <span className="inline-flex overflow-hidden rounded-full border text-xs" style={{ borderColor: "var(--harrow-line)" }}>
           <button onClick={() => setLang(false)}
@@ -102,6 +103,9 @@ export default function Nav() {
           </div>
           <div className="mt-2 flex items-center justify-between text-xs" style={{ color: "var(--harrow-muted)" }}>
             <span>进度 {prog}/23</span>
+            <Link href="/progress/" onClick={() => setMenu(false)} className="font-semibold" style={{ color: "var(--harrow-navy)" }}>
+              学习总览 My Progress →
+            </Link>
           </div>
         </nav>
       )}

@@ -361,9 +361,12 @@ export default function BookletClient({ units }: { units: Unit[] }) {
             <div className="mt-1 h-1.5 overflow-hidden rounded-full" style={{ background: "#efe8d8" }}>
               <div className="h-full rounded-full" style={{ width: `${(prog.length / Math.max(1, sections.length)) * 100}%`, background: "var(--harrow-green)" }} />
             </div>
-            <button className="btn ghost" style={{ marginTop: 6, padding: "3px 10px", fontSize: 12 }} onClick={() => setProg([])}>
-              <RotateCcw size={12} /> Reset 重置
-            </button>
+            <div className="mt-1.5 flex items-center gap-2">
+              <button className="btn ghost" style={{ padding: "3px 10px", fontSize: 12 }} onClick={() => setProg([])}>
+                <RotateCcw size={12} /> Reset 重置
+              </button>
+              <Link href="/progress/" style={{ fontSize: 12, fontWeight: 600 }}>总览 →</Link>
+            </div>
           </div>
           <h3 className="flex items-center gap-1.5 text-sm tracking-wide" style={{ color: "var(--harrow-gold)" }}>
             <BookMarked size={15} /> CONTENTS 目录

@@ -19,17 +19,17 @@
    "stem": "2 The following illustrates the daily average cost curve for a doughnut producer: Costs (£) Average Cost 0 Z Output (a) Explain what happens to total cost at output levels greater than Z. (2) (b) At output levels greater than Z, which one of the foll",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "",
      "marks": 1
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "2 The following illustrates the daily average cost curve for a doughnut producer: Costs (£) Average Cost 0 Z Output (a) Explain what happens to total cost at output levels greater than Z. (2) (b) At output levels greater than Z, which one of the following correctly identifies what will happen to the cost? Average variable cost Marginal cost A Falls Falls Rises B Falls Rises Rises C Rises Rises Falls D Rises Rises Rises",
      "marks": 2
     },
     {
-     "letter": "(c)",
+     "letter": "c",
      "text": "2 Average fixed cost (1) (c) For a luxury doughnut producer the average selling price is £2. The average variable cost is 40% of the selling price and its fixed cost per day is £300. Calculate total costs per day assuming it produces 400 doughnuts per day. (2) (Total for Question 2 = 5 marks) 3",
      "marks": 1
     }
@@ -76,12 +76,12 @@
    "stem": "6 Figure 1 shows the distribution of the revenue received from the sale of a Starbucks cappuccino drink priced at £2.27 in 2015. Figure 1 Coffee 4% Milk 4% Packaging 8% Rent/rates 15% Admin/ overheads 15% Labour 24% VAT 17% Profit 13% (Source: adapte",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "",
      "marks": 1
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "6 Figure 1 shows the distribution of the revenue received from the sale of a Starbucks cappuccino drink priced at £2.27 in 2015. Figure 1 Coffee 4% Milk 4% Packaging 8% Rent/rates 15% Admin/ overheads 15% Labour 24% VAT 17% Profit 13% (Source: adapted from Allegra strategies research and analysis, reported in The Times, 27th January 2015) (a) Which one of the following is a fixed cost to Starbucks? (1) A Coffee B Milk C Packaging D Rent (b) Explain the difference between fixed costs and variable costs. (2)",
      "marks": 1
     }
@@ -98,8 +98,10 @@
    "stem": "Blackberry made a loss of $4.4 billion in quarter 3, 2013 but continued to operate. Explain one condition under which loss-making firms might continue to operate in the short-run. (4) ( ) 10",
    "parts": [],
    "marks_total": 4,
-   "years": [],
-   "year_label": null
+   "years": [
+    2013
+   ],
+   "year_label": "2013"
   },
   {
    "question_no": 8,
@@ -107,7 +109,7 @@
    "stem": "Assume a firm is operating under conditions of perfect competition. The market price is above the firm’s average cost. Which of the following are the most likely long run consequences for this firm? (1) A Its price will fall and it will increase output B Its price will fall and it will decrease output C Its price will rise and it will increase output D It will keep its price and output unchanged E It will shut down and exit the industry Answer Explanation (3) ( ) 11",
    "parts": [
     {
-     "letter": "(c)",
+     "letter": "c",
      "text": "8 (c) With reference to Figure 1, calculate the profit (in pence) for a cappuccino drink. You are advised to show your working. (2) (Total for Question 6 = 5 marks) 9",
      "marks": 2
     }
@@ -185,7 +187,7 @@
   {
    "question_no": 16,
    "paper_section": "A",
-   "stem": "A sports equipment chain of shops faces a downward sloping demand curve and is making supernormal profits. The impact of a significant rise in the rent for the shops is likely to lead to (1) Price Profit A No change No change B Rise No change C Rise Fall D Fall Fall E No change Fall Answer Explanation (3) ( ) 21",
+   "stem": "A sports equipment chain of shops faces a downward sloping demand curve and is making supernormal profits. The impact of a significant rise in the rent for the shops is likely to lead to (1)\nPrice | Profit\nA: No change | No change\nB: Rise | No change\nC: Rise | Fall\nD: Fall | Fall\nE: No change | Fall",
    "parts": [],
    "marks_total": 4,
    "years": [],
@@ -194,7 +196,7 @@
   {
    "question_no": 17,
    "paper_section": "A",
-   "stem": "In October 2011 Boeing’s 787 Dreamliner aircraft entered commercial operation. The firm announced that its fixed costs of development had been much higher than expected. Assuming the firm is profit maximising, what impact is an increase in fixed costs likely to have on output, price and profit? (1) Output Price Profit A No change No change No change B No change No change Fall C No change Rise No change D Fall Rise No change E Fall Rise Fall Answer Explanation (3) ( ) 22",
+   "stem": "In October 2011 Boeing’s 787 Dreamliner aircraft entered commercial operation. The firm announced that its fixed costs of development had been much higher than expected. Assuming the firm is profit maximising, what impact is an increase in fixed costs likely to have on output, price and profit? (1)\nOutput | Price | Profit\nA: No change | No change | No change\nB: No change | No change | Fall\nC: No change | Rise | No change\nD: Fall | Rise | No change\nE: Fall | Rise | Fall",
    "parts": [],
    "marks_total": 4,
    "years": [
@@ -225,7 +227,7 @@
   {
    "question_no": 21,
    "paper_section": "A",
-   "stem": "The price of cotton, a major cost component in the clothing sold by retailers Next, Primark and Debenhams, is predicted to rise significantly. What will be the effect on these firms, if other factors remain constant? (1) Output Profits A Rise Rise B Constant Constant C Fall Fall D Constant Fall E Fall Constant Answer Explanation (3) ( ) 26",
+   "stem": "The price of cotton, a major cost component in the clothing sold by retailers Next, Primark and Debenhams, is predicted to rise significantly. What will be the effect on these firms, if other factors remain constant? (1)\nOutput | Profits\nA: Rise | Rise\nB: Constant | Constant\nC: Fall | Fall\nD: Constant | Fall\nE: Fall | Constant",
    "parts": [],
    "marks_total": 4,
    "years": [],
@@ -234,7 +236,7 @@
   {
    "question_no": 22,
    "paper_section": "A",
-   "stem": "A large number of small bakeries in a competitive industry are taken over and combined to form a single monopoly supplier. Assuming constant average costs, what effect will this have on price and output? (1) Price Output A fall fall B no change no change C rise rise D no change fall E rise fall Answer Explanation (3) ( ) 27",
+   "stem": "A large number of small bakeries in a competitive industry are taken over and combined to form a single monopoly supplier. Assuming constant average costs, what effect will this have on price and output? (1)\nPrice | Output\nA: fall | fall\nB: no change | no change\nC: rise | rise\nD: no change | fall\nE: rise | fall",
    "parts": [],
    "marks_total": 4,
    "years": [],
@@ -246,8 +248,11 @@
    "stem": "If a firm’s fixed costs increase by 20 per cent, marginal costs will increase by: (1) A zero B 10% C 20% D 100% E 200%. Answer Explanation (3) ( ) 28 38819A_GCE_Economics_June_2011.i6 6 17/11/2010 14:30:33",
    "parts": [],
    "marks_total": 4,
-   "years": [],
-   "year_label": null
+   "years": [
+    2010,
+    2011
+   ],
+   "year_label": "2010–2011"
   },
   {
    "question_no": 24,
@@ -312,8 +317,10 @@
    "stem": "M36989A_paper_GCE_Economics_June8 8 11/12/2009 09:35:20",
    "parts": [],
    "marks_total": 14,
-   "years": [],
-   "year_label": null
+   "years": [
+    2009
+   ],
+   "year_label": "2009"
   },
   {
    "question_no": 32,
@@ -321,8 +328,11 @@
    "stem": "M36367A_GCE_Economics_Jan_2010.i4 4 10/09/2009 11:55:34",
    "parts": [],
    "marks_total": 0,
-   "years": [],
-   "year_label": null
+   "years": [
+    2009,
+    2010
+   ],
+   "year_label": "2009–2010"
   },
   {
    "question_no": 33,
@@ -330,8 +340,11 @@
    "stem": "M36367A_GCE_Economics_Jan_2010.i6 6 10/09/2009 11:55:34 SECTION B Read all extracts/figures before answering. Write your answers in the spaces provided.",
    "parts": [],
    "marks_total": 9,
-   "years": [],
-   "year_label": null
+   "years": [
+    2009,
+    2010
+   ],
+   "year_label": "2009–2010"
   },
   {
    "question_no": 36,
@@ -378,12 +391,12 @@
    "stem": "Extract C Why did Thomas Cook shut down? Thomas Cook Group plc ceased trading on 23 September 2019. The collapse of Thomas Cook left 600 000 travellers stranded overseas and approximately 21 000 worldwide employees were left without a job. Thomas Cook’s management said that the failure of rescue talks between banks, shareholders and the UK Government meant it had no choice but to shut down the business. But in truth the tour operator’s problems go back much further. A disastrous merger in 2007, increased debts, the internet revolution in holiday booking and Brexit uncertainty all contributed to the failure of the business. In 2007 it merged with MyTravel. Thomas Cook directors had an objective of rapid company growth over short-term profitability. The merger was supposed to create a European giant, promising £75 million-a-year cost savings and a springboard to challenge emerging internet rivals. In reality, Thomas Cook was merging with a company that had only made a profit once in the previous six years, and the deal left the Group with huge debts. In May 2019, the firm reported a £1.5 billion loss. 5 10 15 The role of the management in Thomas Cook’s collapse is being investigated by the UK Government. Thomas Cook executives’ salaries and bonuses have been questioned. Directors received salaries totalling £20 million in the five years before its collapse. The Chief Executive Officer (CEO) earned a £500 000 cash bonus in 2017 and about £8.5 million in his five years with the company. It seems that around £4 million of this was in the form of shares. The share price reached £1.46 in 2018, but each share is now worthless. 20 The CEO said that the directors had worked “exhaustively” to rescue Thomas Cook and create a long-term turnaround strategy. “It is a matter of profound regret to me and the rest of the board that we were not successful.” 25 The UK prime minister admitted that the government refused to grant £150 million as a subsidy to help rescue Thomas Cook in th",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "",
      "marks": null
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "5 (a) Explain one possible reason for the trend in newspaper sales as shown in Figure 2. (4) 114 (b) Assess the possibility of some printed newspapers shutting down as a result of the trend in newspaper sales. (8) 115 (Total for Question 46 = 12 marks) 116",
      "marks": 4
     }
@@ -435,6 +448,7 @@
    "marks_total": 1,
    "years": [
     2000,
+    2004,
     2006,
     2010,
     2011,
@@ -451,8 +465,10 @@
    "stem": "Source: http://www.brandrepublic.com/InDepth/Features/790070-Insight-Coffee---Inst Extract 1 Changing Tastes The rise of the coffee shop has brought urban café culture to the UK. While consumers are connoisseurs of brewed and filter coffee on the high street, they are, however, opting for convenience at home, where instant coffee still dominates. Amongst instant coffees, there is a growing willingness among consumers to trade up to premium and speciality varieties. Growing awareness of health, wellbeing and ethical trading are also affecting consumers’ purchasing decisions, and, therefore, the market. Instant coffee accounts for more than 80% of the total UK market for coffee. Nescafé leads the field, and last year announced a £17 million promotional investment in its instant range. 5 10 Source: Ahttp://www.brandrepublic.com/InDepth/Features/790070-Insight-Coffee---Inst 122 M36989A_paper_GCE_Economics_June19 19 11/12/2009 09:35:21 Extract 2 Can instant coffee give Starbucks a boost? In the US, instant coffee is regarded as being cheap and tasteless. The global instant coffee market is worth $17.7 billion, just $700 million of which is sold in America. Instead, Americans drink brewed and filter coffee – 65 billion cups of it a year. Starbucks, best known as ‘the home of the $4 latte’, is gambling its luxury image by entering the instant coffee market with a new brand called Via, which can be sold through supermarkets and other outlets. At first, Via will come in packets of twelve individual servings, costing less than $1 per cup. This is much more than other instant coffees, but much less than a cup of coffee at one of Starbucks’ cafés. As John Quelch, a Harvard Business school professor said: “Instant, soluble coffee has long been an unspeakable wasteland. Conventional wisdom would be that no premium brand should go near it”. But Howard Shultz, the chief executive of Starbucks, believes that with a superior instant coffee, he can take a share of the consumers who cu",
    "parts": [],
    "marks_total": 0,
-   "years": [],
-   "year_label": null
+   "years": [
+    2009
+   ],
+   "year_label": "2009"
   },
   {
    "question_no": 25,
@@ -460,7 +476,7 @@
    "stem": "25 In December 2009 the Royal Mail announced that it had made a 4% increase in profits compared to 2008, despite a fall of 3 million items a day in the amount of post being sent. The most likely reason for the increase in profits was (1) A an increas",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "25 (a) Examine two possible reasons why a motorway services operator might exit the industry. (8) 60 61 *(b) Discuss the likely impact on the profitability of motorway services operators if they are forced to display the prices of petrol at other outlets further along the motorway (Extract 1). Use a cost and revenue diagram to support your answer. (12) 62 63 (Total for Question 33 = 20 marks) 64 34 5( \"(A(,% (, ;& B +(*) 0.@ 5 +5) ; A;5; / .5(,% B +(*) 05( 6 05.?.) 05( \"(A(,% *(+ 0E4F :E8#O 05-  S 4032 :8Q#%E! 258Q5 F *8E4O3 4032! E% 4205- .O-% :E8*0LF 85 %R:8ELF L8 .05> 5 NU9N! L.% L8L3 F.E% 8* L.% L8: *0P% *8E%0-5 *8E4O3 4032 E5#F E% .%# HU= 8* L.% .05%F% 4E2%L>  304L% 8* :50 485- :E%5LF 05 .05 8P%E L.% F*%LS 8* #84%FL0 33S :E8#O %# *8E4O3 4032 QF :OF.05- :E0 %F %P%E .0-.%E> .% 84:%L0L085 OL.8E0L0%F 05 .05 .P%  OF%# *8E%0-5 *0E4F 8* :EL0 0:L05- 05  85F:0E S L8 *0R L.% :E0 % 8* *8E4O3 4032> .%S E% %0505P%FL0-L%# *8E 33%-%# :E0 %/*0R05- 5# 5L0/ 84:%L0L0P% %.P08OE> S%L. OLE0L085! Q.0 . %FL3& 8O-.L 05 0LF $99>6 033085 L2%8P%E 8* *0T%EDF  S *88# OF05%FF! 0F  OF%# 385- Q0L. 8L.%E *8E4O3 4032 :E8#O %EF 8* AP083L055L0/4858:83S 3QF P0 .0-. :E0 %F 5# 3040L%# 4E2%L 84:%L0L085B S L.% .05%F% E%-O3L8ES OL.8E0LS! L.% L0853 %P%38:4%5L 5# %*8E4 8440FF085 ;<> S%L. OLE0L085 .F %%5  L0P%3S 8/8:%EL05- Q0L. DF E%P0%Q 8* L.% 05#OFLES!  F:82%FQ845 *E84 %FL3& F0#> E%5LF! *%E*O3 L.L L.% 38 3 *8E4O3 4032 :E8#O LF 4S % 8O5L%E*%0L 8E 8L.%EQ0F% L05L%#! -8 L8 %RLE%4% 3%5-L.F L8 OS 04:8EL%# *8E4O3 4032> .0F *8338QF L.% F 5#3 05 NUU' Q.%5 4%3405%! 05 #84%FL0 33S :E8#O %# *8E4O3 4032! 2033%# F0R  0%F 5# OF%# F0 25%FF 05 MUU UUU 8L.%EF>  L05 8* *8E%0-5/4#% *8E4O3 4032 L.L F%33F *8E K9U 05 E0L05 E%L03F *8E F 4O . F KMU 05 .05>  *38OE0F.05- 3 2 4E2%L .F 3%# L8 L05F 8* 4032 :8Q#%E %05- F4O--3%# 05 *E84 OE8:% 5# F83# 85305%> E0 %F .P% E0F%5 S MU= F05 % NUU'> A%8:3% E% Q03305- L8 :S L.L 48O5L *8E  :E8#O L *E84  E5# L.%S LEOFL L8 .P% %LL%E F*%LS! :EL0 O3E3S Q.%5 0L 05P83P%F .03#E%5 5#  0%F!B F0# 4%F 8S!  F%508E 53SFL> % F0# L.L 85FO4%EF E",
      "marks": 8
     }
@@ -490,8 +506,10 @@
    "stem": "Energy and telecommunication markets in the UK Figure 1: Average annual household bill from the Big Six UK energy suppliers, 2017 1250 1000 * Average annual bill £ 750 500 250 po w er En Po w er RW h N E.O SS E ED F tis Sc ot Br iti sh Ga s 0 Average annual bill on standard variable tariff Supplier’s cheapest annual average tariff *market cheapest annual tariff",
    "parts": [],
    "marks_total": 12,
-   "years": [],
-   "year_label": null
+   "years": [
+    2017
+   ],
+   "year_label": "2017"
   },
   {
    "question_no": 31,
@@ -547,7 +565,7 @@
    "stem": "Using a cost and revenue diagram, discuss two reasons why Revolymer is to stop selling its Rev7 confectionery gum in the US. (12) 71 ( ) 72",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "35 (a) With reference to Extract 2, explain what is meant by economies of scale. (4)",
      "marks": 4
     }
@@ -600,9 +618,10 @@
     1995,
     2000,
     2005,
-    2010
+    2010,
+    2012
    ],
-   "year_label": "2000–2010"
+   "year_label": "2000–2012"
   },
   {
    "question_no": 41,
@@ -610,8 +629,20 @@
    "stem": "Extract A Energy price cap to fix ‘broken’ market in UK The Prime Minister recently said that the regulator Ofgem (Office of Gas and Electricity Markets) should limit electricity and gas suppliers’ most expensive tariffs. Under the planned new legislation, the energy bills of 11 million households will be capped for as long as five years. The government claimed this cap could save households up to £100 a year. This legislation would force Ofgem to change the licence conditions for energy suppliers so that they are required to cap electricity and gas prices. The measure will apply to anyone on a standard variable tariff, the expensive plans that customers are moved to when cheaper, fixed-price deals end. Ofgem will need to consult energy companies on how the cap is calculated, the government said. The Prime Minister repeated her claim that she had to act because the ‘market is broken’, a charge the big energy companies reject. “I have been clear that our broken energy market has to change – it has to offer fairer prices for millions of loyal customers who have been paying hundreds of pounds too much,” she said. However, Michael Lewis, chief executive of E.ON said “the government must guard against any unintended consequences that undermine customer service and push up prices as a whole. A price cap will not be good for customers. It will reduce competition and innovation”. Smaller suppliers such as First Utility said the Big Six had only themselves to blame for the cap, because they had kept millions of people on standard variable tariffs. 5 10 15 20\nFigure 2: The monthly rental cost of a telephone landline BT Retail 20 19 18 17 16 15 Price 14 (£) 13 12 11 10 9 8 7 0 Virgin Media Orange/EE Wholesale Line Rental* 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 *Wholesale line rental – the rental price BT Openreach charges telephone service providers",
    "parts": [],
    "marks_total": 8,
-   "years": [],
-   "year_label": null
+   "years": [
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016
+   ],
+   "year_label": "2006–2016"
   },
   {
    "question_no": 42,
@@ -620,9 +651,10 @@
    "parts": [],
    "marks_total": 8,
    "years": [
-    2016
+    2016,
+    2017
    ],
-   "year_label": "2016"
+   "year_label": "2016–2017"
   },
   {
    "question_no": 43,
@@ -657,12 +689,12 @@
    "stem": "Iberia and BA merger Extract 1 Uniting in the sky – Iberia and BA at last agree to get together to sort out their problems Like two drowning men, Iberia and British Airways (BA) have long seen each other as potential means of staying afloat. The rate at which the airlines have been sinking at last forced them into each other’s arms on November 12th 2009, when a merger was agreed. BA made big pre-tax losses in the year to the end of March as it suffered from the credit crisis and the global economic slump. Iberia actually managed a small profit in 2008. Just as the terms of the merger were agreed Iberia announced a loss in the latest quarter, which includes the usually profitable summer months. BA said that it had lost £292m in the first half of the year, which includes the summer period. These airlines are not alone in their concerns. The total losses for the world’s airlines this year are estimated to be £17.6 billion. By agreeing to merge, the two firms will join the trend for big European airlines to get bigger. This has become an attractive means to make substantial cost savings as they compete against low-cost rivals and try to cope with a dramatic fall in numbers of the profit-making business passengers. The two companies estimate that within five years the new group will save some £429m a year by cutting overlapping routes, and by combining maintenance, office functions and business-class lounges. They may also have more buying power when it comes to negotiations to buy new planes from Boeing and Airbus. The deal will put the firms back into the big leagues of European aviation. Their combined revenues will put them closer to Air France-KLM, the product of a similar deal in 2004 and Germany’s Lufthansa, which has expanded its operations with a series of smaller takeovers of Swiss and Austrian airlines since 2005. Iberia and BA will combine their businesses but maintain separate corporate operations. This will allow them to maintain their roles as the national",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "",
      "marks": null
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "45 (a) Using examples from the data, explain what is meant by a ‘shut-down point’ (Extract 1 line 4). (4) (b) Using the data in Extract 1 and an appropriate diagram, discuss why Jessops was making a loss before it went into administration. (8) 75 (Total for Question 36 = 12 marks) 76",
      "marks": 4
     }
@@ -671,9 +703,10 @@
    "years": [
     2004,
     2005,
-    2008
+    2008,
+    2009
    ],
-   "year_label": "2004–2008"
+   "year_label": "2004–2009"
   },
   {
    "question_no": 46,
@@ -683,6 +716,8 @@
    "marks_total": 12,
    "years": [
     2001,
+    2002,
+    2004,
     2005,
     2007,
     2009
@@ -710,8 +745,10 @@
    "stem": "Extract 2 Apple: the only way is down? If Apple’s revenue was compared to a country’s GDP, it would be only slightly smaller than that of Denmark. Impressive though this may be, Apple’s record-breaking profits are under threat if Chinese growth slows down. To date, Apple has sold more iPhones in China than in the US. This quarter’s recent profits – $18 billion for the first quarter of 2015 – reflect Apple’s ability to maintain profit margins even while selling phones in China at reduced prices in order to enter that market. The iPhone and iPad are superb devices, but they are not so radically different from those made by rivals. It is economies of scale that preserve Apple’s position, while others struggle to innovate, design and produce in such numbers. Competitors envy those profit margins, and talk about ‘democratising’ technology, which means bringing prices down to make equally beautiful devices attainable for all. It is, for now at least, a very optimistic view. That’s largely because the iPhone combines the ‘cool’ factor with superior design and, unless Apple’s image is ruined, it will continue to be more attractive to millions of consumers than any other phone. No other manufacturer, whether South Korea’s Samsung or China’s Xiaomi, has managed to break into the high-cost, high-margin market in the same way as Apple. The same is true with the iPad, and the same is likely to go for the Apple Watch. What, however, happens next? No company has ever sustained such world-beating performance for years on end, and when it comes to technology new trends come and go from various companies all the time. Statistics suggest Apple’s sales and profits are likely to be affected by the global slowdown in growth, most particularly that of China, and turbulence in world markets. But there are two key things to consider: first, there is a new technology landscape that makes monopolies more likely than ever. We are all likely to use one search engine online. We are similarly loy",
    "parts": [],
    "marks_total": 12,
-   "years": [],
-   "year_label": null
+   "years": [
+    2015
+   ],
+   "year_label": "2015"
   },
   {
    "question_no": 49,
@@ -739,7 +776,7 @@
    "stem": "The UK economy Figure 3: GDP per hour worked, nominal values at PPPs, percentage above or below UK level, 2018 Japan Italy US France Germany -10 0 10 20 Percentages 30 40 (Source adapted from: ONS.gov.uk) 133 Figure 4: UK index of output per hour worked, base year 2016 = 100 130 120 110 100 Index 90 80 70 60 50 2000 2005 2010 2015 2018 Key Productivity if pre-crisis trend had continued Actual UK productivity (Source adapted from: ONS.gov.uk) 134 Figure 5: Proportion of adults with low literacy and/or numeracy skills, by age, selected countries Aged 16-24 Aged 55-65 Italy US England Spain N. Ireland France Canada Germany Japan S Korea 0 10 20 30 40 50 60 (Source adapted from: OECD.org) (Figures 3, 4 and 5 Source: FT.com 2016 data published https://www.ft.com/content/6ada0002‑9a57‑11e8‑9702‑5946bae86e6d 2018) 135 Extract D The end of the High Street? Homebase, the UK’s second‑largest do‑it‑yourself (DIY) retailer, made £20–40 million a year profit up to 2016. The Australian conglomerate Wesfarmers bought Homebase for £340 million in 2016, and began to rebrand 24 stores under its own name. It scaled back on curtain, cushion and other homeware sales in favour of power tools and building materials. In 2018 Wesfarmers sold the DIY chain for £1, in the face of “extremely challenging” market conditions and excess store space. The chain was bought by restructuring specialist Hilco, which had also rescued the music chain HMV in 2013, and the stores have gone back to using the Homebase name. Over 70% of Homebase stores are currently losing money and the new owner wants to exit loss‑making stores and agree to rent reductions, as sales fell 10% in 2018. Homebase has gone back to popular products and brands dropped by its previous owner Wesfarmers. The closures will add to the mounting job losses on Britain’s high streets. About 25 000 jobs have gone in the first seven months of 2018, according to analysis by an economics thinktank. A further 8 300 jobs are under threat at suppli",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "50 (b) Examine the likely effect of a further slowdown in growth in China on the profits of Apple. Use a cost and revenue diagram to support your answer. (8) 51 (Total for Question 31 = 12 marks) 52",
      "marks": 8
     }
@@ -763,9 +800,10 @@
    "parts": [],
    "marks_total": 8,
    "years": [
-    2006
+    2006,
+    2016
    ],
-   "year_label": "2006"
+   "year_label": "2006、2016"
   },
   {
    "question_no": 53,

@@ -7,9 +7,9 @@
   {
    "question_no": 1,
    "paper_section": "A",
-   "stem": "HS2 is a high-speed rail network linking the north and south of England. HS2 will be four years late and cost double the Department for Transport’s original estimate.\nDefine the term ‘government failure’. (1) (Total for Question 1 = 1 mark) 1",
+   "stem": "HS2 is a high-speed rail network linking the north and south of England. HS2 will be four years late and cost double the Department for Transport’s original estimate.\nDefine the term ‘government failure’. (1) ( ) 1",
    "parts": [],
-   "marks_total": 0,
+   "marks_total": 1,
    "years": [],
    "year_label": null
   },
@@ -106,8 +106,10 @@
    "stem": "M34479RRA_Paper_GCE_AS_Economics20 20 12/02/2009 10:35:13",
    "parts": [],
    "marks_total": 0,
-   "years": [],
-   "year_label": null
+   "years": [
+    2009
+   ],
+   "year_label": "2009"
   },
   {
    "question_no": 19,
@@ -115,8 +117,10 @@
    "stem": "M34479RRA_Paper_GCE_AS_Economics27 27 12/02/2009 10:35:14 End of Section B ( ) 20 M34479RRA_Paper_GCE_AS_Economics28 28 12/02/2009 10:35:14",
    "parts": [],
    "marks_total": 0,
-   "years": [],
-   "year_label": null
+   "years": [
+    2009
+   ],
+   "year_label": "2009"
   },
   {
    "question_no": 20,
@@ -135,9 +139,10 @@
     2004,
     2005,
     2006,
-    2007
+    2007,
+    2009
    ],
-   "year_label": "2000–2007"
+   "year_label": "2000–2009"
   }
  ]
 }

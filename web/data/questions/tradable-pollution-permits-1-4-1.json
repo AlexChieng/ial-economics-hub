@@ -10,12 +10,12 @@
    "stem": "1 The EU tradable pollution permits scheme is expected to become more effective by 2020, due to recent reductions in the number of tradable pollution permits. (Source adapted from: https://ec.europa.eu/clima/policies/ets_en) (a) Explain one likely ef",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "nintended consequences C fills information gaps for businesses D means lower administrativ",
      "marks": 1
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "e costs (Total for Question 1 = 5 marks) 1",
      "marks": 1
     }
@@ -81,9 +81,10 @@
    "parts": [],
    "marks_total": 0,
    "years": [
-    2015
+    2015,
+    2020
    ],
-   "year_label": "2015"
+   "year_label": "2015、2020"
   }
  ]
 }

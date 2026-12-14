@@ -10,12 +10,12 @@
    "stem": "(a) Define the term ‘external benefits’. (1) Diagram A shows the market for nurser",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "y school places. Diagram A Costs/ benefit £ MPC=MSC V R P1 Pe T MSB S MPB 0 Qe Q1 Quantity of nursery school places (b) Which one of the following measures could a government introduce to achieve the social optimum consumption of nursery school places? It could intr",
      "marks": 1
     },
     {
-     "letter": "(c)",
+     "letter": "c",
      "text": "oduce a: (1) A maximum price of 0P1 per unit B subsidy of RS per unit C tax of VT per unit D minimum price of 0P1 per unit (c) Annotate on Diagram A the welfare gain area and the new social optimum output resulting from successful government intervention in the market for nursery places. (2) (Total for Question 1 = 4 marks) 1",
      "marks": 1
     }
@@ -30,19 +30,21 @@
    "stem": "2 The external benefits of higher education include increased tax revenue, faster economic growth, greater innovation and labour market flexibility. (Source adapted from: https://www.timeshighereducation.com/news/higher-education-itsgood-for-you-and-",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "ey-answer) (a) Draw an externalities diagram to show the likely impact of the consumption of higher educa",
      "marks": null
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "tion. (4) (b) On average, in the UK, a working-age graduate earns approximately £10 000 more per year than a non-graduate. (Source adapted from: https://assets.publishing.service.gov.uk/government/uploads/ system/uploads/attachment_data/file/701720/GLMS_2017.pdf ) This suggests a university degree provides a substantial (1) A external benefit B external cost C private benefit D social cost (Total for Question 2 = 5 marks) 2",
      "marks": 4
     }
    ],
    "marks_total": 5,
-   "years": [],
-   "year_label": null
+   "years": [
+    2017
+   ],
+   "year_label": "2017"
   },
   {
    "question_no": 3,
@@ -113,7 +115,7 @@
    "stem": "Adults for 7 Nights from Monday 25 May 2020",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "2 (b) 86 (Total for Question 22 = 16 marks) 87 78",
      "marks": 4
     }
@@ -283,10 +285,18 @@
    "parts": [],
    "marks_total": 14,
    "years": [
+    2007,
+    2008,
     2009,
-    2010
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016
    ],
-   "year_label": "2009–2010"
+   "year_label": "2007–2016"
   },
   {
    "question_no": 19,
@@ -319,7 +329,7 @@
    "stem": "Using the concept of external costs, assess the possible economic effects of building the Pebble Mill copper mine in Alaska, referred to in Extract 2. Use an appropriate diagram in your answer. (14) 75 76 ( ) 77",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "20 (a) Distinguish between private costs and external costs. (4)",
      "marks": 4
     }
@@ -356,7 +366,7 @@
    "stem": "23 The Housing Market Extract 1 Record fall in house prices House prices fell by 13.4% between October 2007 and September 2008, the fastest rate for more than 50 years, according to Halifax Bank, Britain’s biggest mortgage lender. The average price o",
    "parts": [
     {
-     "letter": "(i)",
+     "letter": "i",
      "text": "23 The Housing Market Extract 1 Record fall in house prices House prices fell by 13.4% between October 2007 and September 2008, the fastest rate for more than 50 years, according to Halifax Bank, Britain’s biggest mortgage lender. The average price of a house fell from £198,533 to £172,108 over the period. Rising unemployment has reduced consumer confidence and new mortgages (house purchase loans) have become difficult to obtain. Banks have become very cautious over whom they lend to after experiencing losses from bad debtors. Howard Archer, economist at Global Insight, predicted that the average house price will continue to fall to around £134,000 by 2010 due to concerns over the length of the economic downturn. The recent cuts in interest rates may have little impact as housing remains unaffordable for many people. (Source: adapted from: ‘House prices falling at fastest rate for 50 years, says the Halifax’ by Myra Butterworth, The Telegraph, 10th October 2008.) Figure 1: Average house prices and weekly earnings by selected region in England Region Average house Average annual price earnings (i) Unemployment rate (%) (ii) Yorks and Humber North West West Midlands East Anglia South East Greater London £128 591 £137 487 £162 861 £169 788 £233 086 £269 723 £22 932 £23 411 £23 343 £24 342 £25 990 £31 861 6.2 6.6 6.4 4.8 4.5 7.5 National £172 108 £24 888 5.7 (Source: HBOS.co.uk; ONS regional earnings survey, November 2008; Labour Force Survey (June-August 2008).) (i) Annual gross earnings per adult in employment by region – median figures, April 2008. (ii) Unemployment rate is the percentage of a region’s workforce who are unemployed. 88 79 80 5 10",
      "marks": null
     }
@@ -364,9 +374,10 @@
    "marks_total": 16,
    "years": [
     2007,
-    2008
+    2008,
+    2010
    ],
-   "year_label": "2007–2008"
+   "year_label": "2007–2010"
   },
   {
    "question_no": 24,

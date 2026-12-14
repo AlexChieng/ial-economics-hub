@@ -21,24 +21,27 @@
    "stem": "2 The following table shows the sales (millions) of tablet computers in quarter 3, 2012 and quarter 3, 2013: Sales of tablets (millions) Manufacturer Quarter 3, 2012 Quarter 3, 2013 Apple 14.0 14.1 Samsung 4.3 9.7 Asus 2.3 3.5 Lenovo 0.4 2.3 Acer 0.3",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "",
      "marks": 1
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "The following table shows the sales (millions) of tablet computers in quarter 3, 2012 and quarter 3, 2013: Sales of tablets (millions) Manufacturer Quarter 3, 2012 Quarter 3, 2013 Apple 14",
      "marks": 1
     },
     {
-     "letter": "(c)",
+     "letter": "c",
      "text": ".0 14.1 Samsung 4.3 9.7 Asus 2.3 3.5 Lenovo 0.4 2.3 Acer 0.3 1.2 others 13.5 16.8 Total 34.8 47.6 (a) The 3-firm concentration ratio in quarter 3, 2012 was 59.2%. Calculate the 3-firm concentration ratio in quarter 3, 2013 in this market. You are advised to show your working. (2) (b) It can be deduced from this data that the tablet computer market is: A monopolistically competitive B perfectly competitive C oligopolistic D a natural monopoly Answer 2 (1) (c) Explain one barrier to entry that is likely to exist in the tablet computer market. (2) (Total for Question 2 = 5 marks) 3",
      "marks": 2
     }
    ],
    "marks_total": 5,
-   "years": [],
-   "year_label": null
+   "years": [
+    2012,
+    2013
+   ],
+   "year_label": "2012–2013"
   },
   {
    "question_no": 3,
@@ -200,12 +203,12 @@
    "stem": "Extract 3 Pressure on for motorway services operators with vast debts How to get today’s motorway users to spend money is a major problem that Roadchef and its rival operators Moto and Welcome Break have had to tackle. And with collectively hundreds of millions of pounds of debt on their balance sheets, the pressure is on. In 2007, Welcome Break, Britain’s second-biggest motorway services operator, was on the brink of exiting the industry as it desperately tried to rearrange its £376 million debt. Roadchef, its smaller rival, was also struggling. Like Welcome Break its credit rating had been downgraded and it was in danger of breaching its debt arrangements. Roadchef was bought by Israeli property company Delek Group. Welcome Break and Roadchef, along with Moto, still have vast debts, with servicing costs in the range of £15 million and £78 million a year. But why is there so much debt in these companies when motorists regard service stations as roadside goldmines for their owners because of ‘captive’ customers and high prices? One reason is the huge investment needed. Moto says its new service area at Wetherby, West Yorkshire, cost £24 million to build. There are also the high overheads caused by its many obligations. Service stations must be open 24 hours a day, 365 days a year. There is a legal requirement to provide free parking for at least two hours, toilets, hot food and drink. Yet they are still not allowed to market themselves as destinations in their own right, mainly because of fears that traffic building up on the slip roads could cause accidents on the motorways. And they are still not allowed to serve or sell alcohol, a high-margin product for retailers. Does it matter that the service stations are massively indebted? According to one commentator, ‘The attractive thing about these companies is that they generate a huge amount of cash. If you can use that to service the debt and still make a profit, what does it matter that you are not going to pay the",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "10 (a) With reference to Figure 1, briefly explain the market structure that best describes the UK branded coffee shop market. (5)",
      "marks": 5
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "10 (a) With reference to Figure 1 and Extract A, explain what is meant by a ‘highly concentrated’ market for potato crisps (Extract A, lines 2–3). (5) 25 (b) In Extract A, lines 15–16, it was suggested that some firms may respond to the advertising ban by cutting the prices of their products. Using game theory and the information provided in Figure 1 and Extract A, discuss the effects on firms of cutting prices in an oligopolistic market. (12) 26 27 (Total for Question 19 = 17 marks)",
      "marks": 5
     }
@@ -232,8 +235,10 @@
    "stem": "Markets for food and drinks high in fat, salt or sugar (HFSS) Figure 1: UK market share of potato crisps, 2017 Firm Walkers Brand Size All Walkers Market share of firm Price (£) 55.3% of which: Regular Standard 35 g 28.1% 0.45 Regular Max 50 g 7.4% 0.63 Sensations 40 g 2.0% 0.59 Doritos 40 g 4.7% 0.45 13.1% Other KP KP Tayto Golden Wonder Other Market share of product Other 50 g 0.52 22.7% 4.2% <40g 3.1% 0.38 40g+ 1.1% 0.72 17.8%",
    "parts": [],
    "marks_total": 9,
-   "years": [],
-   "year_label": null
+   "years": [
+    2017
+   ],
+   "year_label": "2017"
   },
   {
    "question_no": 20,
@@ -241,14 +246,16 @@
    "stem": "Branded coffee shops Figure 1: Market share of UK branded coffee shops, 2015, percentages Others 29% Costa Coffee 31% Pret a Manger 5% Morrisons 6% Tesco 7% Starbucks 13% Caffè Nero 9%",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "20 (a) Briefly explain the market structure which best describes the UK instant coffee market. (4) 116 *(b) Assess the methods by which the manufacturers of instant coffee might compete with each other in both the UK and the US. (16) 117 118 (Total for Question 37 = 20 marks) 119",
      "marks": 4
     }
    ],
    "marks_total": 4,
-   "years": [],
-   "year_label": null
+   "years": [
+    2015
+   ],
+   "year_label": "2015"
   },
   {
    "question_no": 21,
@@ -337,13 +344,24 @@
    "marks_total": 4,
    "years": [
     1998,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
     2010,
     2011,
+    2012,
+    2013,
+    2014,
     2015,
     2016,
-    2017
+    2017,
+    2021
    ],
-   "year_label": "2010–2017"
+   "year_label": "2003–2021"
   },
   {
    "question_no": 30,
@@ -351,7 +369,7 @@
    "stem": "With reference to an industry of your choice, examine strategies firms might use to increase consumer loyalty. Use game theory to support your answer. (12) 80 81 ( ) 82 31  2*>  2 $(<392@\n$ &\"  &%\n&\n\"\n# ' ?929 + ($9  99 3 2'% 23 2 %/ *<\"# *', 9$9$*( $3 >$9$(\" *2 9# ' N#AQ Q#A I I+# #IA4-I 4I4A +4O I+#A# -B  1.4A !-B60Q LB#! Q I+# 1-2 12L' ILA#AB 4' AB I4 A-2* 2#O 14!#0B I4 I+#  1A/#I: 4A I+# 6BI IO4 Q#AB -I ##2  !-B10 ''-A LI I+-B Q#A I+# 6AI-#B O#A# -2 'L00 BO-2* *-2: #06#! Q *4N#A21#2I -0,4LIB 2! O-I+ !# I LA!#2B 0-*+I#2#! Q 2/AL6I Q +AQB0#A 2! #2#A0 4I4AB 7 8 A#  / 42 I+#-A '##I: 4A! I+# 4I+#A 1#1 #A 4' #IA4-I@B -* +A## -B I+A-N-2*: +# -**#BI -16 I 42 I+# 46#2-2* !Q OB 1!# Q  40/BO*#2 B0442 O+- + -B I4 # L-0I -2  2#O ' I4AQ -2 #22#BB##: +-B -B LB-2* B41# 42 #A2 '4A 04 0 12L' ILA#AB: LA46#@B 1A/#I,0#!-2* A1/#A -B I/-2* -1 I I+# +#AI 4' I+# 1#A- 2 1A/#I '4A I+# '-ABI I-1# -2 4N#A KS Q#AB: IB 40! 14N# -B .LBI 42# B-*2 4' A#/L6 -2  1A/#I 42 # !41-2I#! Q I+# -* +A## 2!  B100 400# I-42 4' 62#B# A-N0B: +# A# #BB-42 B#2I A B0#B -2 1#A-  '00-2* 'A41 5E:( 1-00-42 -2 KSSD I4 .LBI 4N#A 5S 1-00-42 -2 KSS3 7B## -*LA# K8: -2 # I+#2 B0#B +N# A-B#2: 0#B -2 # #1 #A KS5S O#A# #;L-N0#2I I4 2 22L0 AI# 4' 5K:D 1-00-42 AB I+# #BI 6#A'4A12 # B-2 # KSS% O-I+  6A#!- I#! 5S9 A-B# -2 KS55: 20QBIB 64-2I I4 2 -16A4N#1#2I -2 I+# A#!-IO4AI+-2#BB 4' LQ#AB O+- + -2 A#B#B I+# O-00-2*2#BB 4' 2/B I4 0#2!: 1#A- 2B A# LQ-2* -* #P6#2B-N# N#+- 0#B *-2: +# KSS% AB+ 004O#! +AQB0#A  2! 4A! I4 BIA#2*I+#2 12*#1#2I 2! 6LB+ I+A4L*+ +2*#B I+I +! 042* ##2 04 /#! Q L2-42B: 6 -IQ OB LI !ABI- 00Q 4A! 04B#! 5D ' I4A-#B 2! A#!L #! #1604Q## 2L1 #AB Q 4N#A )S9:\n2!42#! A2!B BL + B",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "30 (a) With reference to Figure 1, what can be deduced about the market structure of petrol retailing in the UK? (4) 43 *(b) Evaluate strategies that petrol retailing firms could use to increase profit. (16) 44 45 (Total for Question 22 = 20 marks) 46",
      "marks": 4
     }
@@ -379,7 +397,7 @@
    "stem": "The global yogurt market Extract 1 Yoplait, a French yogurt firm, has plenty of potential buyers Five years ago the French Government was concerned over rumours that Danone, the world’s biggest maker of yogurts, would be bought out by the US giant, PepsiCo. The French prime minister put Danone on a list of companies to be kept under French ownership. Now, however, Yoplait – the world’s second-biggest yogurt firm – is on the market. PAI Partners, a French private-equity company, is selling 50% of the firm. The rest is held by Sodiaal, France’s biggest dairy co-operative. Once again, bidders are interested. Demand for yogurt is booming across the world. According to a recent study, it is the fastest-growing sector in the dairy industry. The Chinese have been converted to yogurt in part by the addition of small plastic spoons to pots. Even the United States of America is considered an emerging market when it comes to yogurt. The average French person eats 30kg of yogurt per year compared with only 10kg for Americans. Although Yoplait is lagging behind Danone in almost all countries, the two are equally placed in America where Yoplait has had a business arrangement with General Mills for 30 years to sell their yogurts. This has been a great success, but General Mills and Yoplait are currently in disagreement over terms for the renewal of their agreement. Ken Powell, the chief executive of General Mills, does not appear keen to take control of Yoplait, but this could change if Yoplait were to move to dissolve the relationship. The most likely buyer is Lactalis, a French firm that could take over Yoplait in partnership with Nestlé. It put in a $1.76 billion bid for the whole company in November 2010. Other possible buyers include Unilever, a big Anglo-Dutch firm, and America’s Kraft. A bid by PepsiCo cannot be ruled out. The maker of fizzy drinks and crisps wants to expand the healthier end of its range. Yoplait would be a perfect fit—as Danone would have been a few years",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "33 (b) With reference to Figure 3 and other information provided, discuss the price and non-price strategies that Starbucks may use to increase profitability. (12) 34 35 (Total for Question 20 = 17 marks) 36",
      "marks": 12
     }
@@ -436,8 +454,10 @@
    "stem": "The market for instant coffee Figure 1: UK Instant coffee market shares, 2007–8 Coffee brand Market share (%) Nescafé 51 of which Nescafé original 25 Nescafé Gold Blend 13 other Nescafé",
    "parts": [],
    "marks_total": 20,
-   "years": [],
-   "year_label": null
+   "years": [
+    2007
+   ],
+   "year_label": "2007"
   },
   {
    "question_no": 38,
@@ -445,16 +465,17 @@
    "stem": "38 The Pharmaceutical Industry Figure 1: Global Pharmaceutical Companies by market capitalisation, March 2009, $bn $bn 0 50 100 150 Roche/Genentech* Roche Genentech Pfizer/Wyeth* Pfizer Wyeth 200 Johnson & Johnson Novartis Merck/Schering-Plough* Merc",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "38 The Pharmaceutical Industry Figure 1: Global Pharmaceutical Companies by market capitalisation, March 2009, $bn $bn 0 50 100 150 Roche/Genentech* Roche Genentech Pfizer/Wyeth* Pfizer Wyeth 200 Johnson & Johnson Novartis Merck/Schering-Plough* Merck ScheringPlough GlaxoSmithKline Abbott Laboratories Sanofi-Aventis *Assuming deal goes ahead Extract 1 Merck’s manoeuvres In recent times there has been a series of mergers between pharmaceutical companies. Merck, a US company, has agreed to take over Schering-Plough; Pfizer is acquiring Wyeth; and Roche, a Swiss pharmaceutical company, is paying $46.8bn for 44% of Genentech, an American firm. Big drugs companies hope mergers and takeovers will solve their various problems: the lack of new blockbuster drugs coming through their research pipelines; competition from generic (non-brand name) drugs as patents expire, the global economic crisis, and an over-dependence on sales in America, where health-care reforms are likely to reduce profit margins. However, the evidence suggests that many of the supposed benefits of pharmaceutical mega-mergers fail to materialise: bigger firms are no better at innovation, and are often worse. But bosses are pressing ahead anyway. The main attraction of buying Schering-Plough is that Merck will double (to 18) the number of drugs it has in late-stage development. Merck will also strengthen its international and over-the-counter sales, both areas where Schering is strong (70% of its revenues come from outside America). In addition, Mr Clark promises that there will be cost savings of $3.5 billion a year after 2011. But this sounds unlikely, given that both companies are already cutting costs heavily. And if the two firms’ research teams are so complementary and do not overlap much, as Merck claims, who is going to get sacked? The deal does at least answer critics who complained that Merck was not acting as vigorously as competitors in buying rivals and moving into new markets. But it also represents a change in strategy for Merck, which unlike many of its competitors has stayed on the sidelines during the industry’s previous waves of mega-mergers. Instead, the company has always preferred",
      "marks": 4
     }
    ],
    "marks_total": 16,
    "years": [
-    2009
+    2009,
+    2011
    ],
-   "year_label": "2009"
+   "year_label": "2009、2011"
   },
   {
    "question_no": 39,
@@ -473,7 +494,7 @@
    "stem": "40 (a) Assess the evidence that the electricity generating companies in Germany are operating as a cartel. (8) 111 *(b) Apart from operating as a cartel, discuss the ways in which firms might compete in the German electricity generating market. Refer",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "40 (a) Assess the evidence that the electricity generating companies in Germany are operating as a cartel. (8) 111 *(b) Apart from operating as a cartel, discuss the ways in which firms might compete in the German electricity generating market. Refer to game theory in your answer. (12) 112 (Total for Question 36 = 20 marks) 113",
      "marks": 8
     }
@@ -488,7 +509,7 @@
    "stem": "95 (a) Using the information provided, explain the market structure in the supply of yogurt. (4) 96 * (b) With reference to Extract 2, discuss how the launch of the new product Yoplait Greek yogurt may influence the behaviour of rival firms. (16) 97",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "95 (a) Using the information provided, explain the market structure in the supply of yogurt. (4) 96 * (b) With reference to Extract 2, discuss how the launch of the new product Yoplait Greek yogurt may influence the behaviour of rival firms. (16) 97 98 (Total for Question 33 = 20 marks) 99",
      "marks": 4
     }

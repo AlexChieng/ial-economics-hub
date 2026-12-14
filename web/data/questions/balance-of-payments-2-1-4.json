@@ -10,12 +10,12 @@
    "stem": "British pound to US dollar exchange rate (value of one pound in dollars), June 2017 to June 2019. 1.40 Value of one pound in dollars 1.35 1.30 1.25 1.20 1",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "st Jan 2018 1st Jan 2019 (Source adapted from: https://www.xe.com/currencycharts/?from=GBP&to=USD&view=2Y) (a) Which one of the following has been the overall change in the British pound to US dollar exchange rate",
      "marks": 1
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "from 1st January 2018 to 1st January 2019? A Appreciation B Depreciation C Devaluation D Revaluation 1 (1) (b) Explain the likely impact of the change in the exchange rate of the pound shown in the graph from 1st January 2018 to 1st January 2019 on the UK current account of the balance of payments. (4) (Total for Question 1 = 5 marks) 2",
      "marks": 1
     }
@@ -34,12 +34,12 @@
    "stem": "2 The UK’s net monthly balance of trade in goods and services, by value, January 2014 to January 2018, is shown in the chart below. 2 0 £ billions -2 -4 -6 2014 2015 2016 2017 2018 (a) Which one of the following can be inferred from the above chart o",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "2014 to January 2018, is shown in the chart below. 2 0 £ billions -2 -4 -6 2014 2015 2016 2017 2018 (a) Which one of the following can be inferred from the above chart over the period shown? A The government was spending more than it received in taxation B The UK’s balance of trade, by value, was always in equilibrium C The value of imports",
      "marks": null
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "was greater than the value of exports D The value of inflows was greater than the value of outflows 3 (1) (b) Explain one likely reason for the UK’s balance of trade in goods and services over the period shown. Refer to the chart on page 6 in your answer. (3) (Total for Question 2 = 4 marks) 4",
      "marks": 1
     }
@@ -60,17 +60,28 @@
    "stem": "3 United States current account of the balance of payments, 1993–2015 0 –100 –200 –300 US$ (billions) –400 –500 –600 –700 –800 –900 –1000 1994 1996 1998 2000 2002 2004 2006 2008 2010 2012 2014 Year (Source: http://data.worldbank.org/indicator/BN.CAB.",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "3 United States current account of the balance of payments, 1993–2015 0 –100 –200 –300 US$ (billions) –400 –500 –600 –700 –800 –900 –1000 1994 1996 1998 2000 2002 2004 2006 2008 2010 2012 2014 Year (Source: http://data.worldbank.org/indicator/BN.CAB.XOKA. CD?end=2015&locations=US&start=1993) (a) Calculate the percentage change in the United States current account deficit on the balance of payments between 1998 and 2006. (2)",
      "marks": 2
     }
    ],
    "marks_total": 2,
    "years": [
+    1993,
+    1994,
+    1996,
     1998,
-    2006
+    2000,
+    2002,
+    2004,
+    2006,
+    2008,
+    2010,
+    2012,
+    2014,
+    2015
    ],
-   "year_label": "2006"
+   "year_label": "2000–2015"
   },
   {
    "question_no": 4,
@@ -78,7 +89,7 @@
    "stem": "4 Figure 1 shows data on the UK’s balance of trade. Figure 1 – UK’s balance of trade January 2013 to January 2015 £ billion, seasonally adjusted 10 8 6 4 2 0 -2 -4 -6 -8 -10 -12 2015 Jan 2014 Dec 2014 Nov 2014 Oct 2014 Sep 2014 Aug 2014 Jul 2014 Jun",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "4 Figure 1 shows data on the UK’s balance of trade. Figure 1 – UK’s balance of trade January 2013 to January 2015 £ billion, seasonally adjusted 10 8 6 4 2 0 -2 -4 -6 -8 -10 -12 2015 Jan 2014 Dec 2014 Nov 2014 Oct 2014 Sep 2014 Aug 2014 Jul 2014 Jun 2014 May 2014 Apr 2014 Mar 2014 Feb 2014 Jan 2013 Dec 2013 Nov 2013 Oct 2013 Sep 2013 Aug 2013 Jul 2013 Jun 2013 May 2013 Apr 2013 Mar 2013 Feb 2013 Jan Balance of Trade in Goods Balance of Total UK Trade Balance of Trade in Services (Source: http://www.ons.gov.uk/ons/rel/uktrade/uk-trade/january-2015/ summ-uk-trade--january-2015.html) (a) Which one of the following can be inferred from Figure 1 in the period shown? (1) A The total UK trade deficit was the largest in June 2013 B The trade in goods was always in surplus between January 2013 and January 2015 C The total UK trade deficit was the smallest in January 2014 D The trade in goods deficit was the smallest in June 2013",
      "marks": 1
     }
@@ -97,12 +108,12 @@
    "stem": "The chart below shows the annual percentage change in the value of US exports and imports. Throughout this period, the USA has run a trade deficit. Annual percentage change in the value of US exports and imports (nominal values), July 2011–January 2013",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "",
      "marks": 4
     },
     {
-     "letter": "(c)",
+     "letter": "c",
      "text": "5 (b) Explain the term ‘current account of the balance of payments’. (2) (c) Using the chart on page 6, which one of the following may be inferred about the United States balance of payments? (1) A The current account deficit decreased between 2001 and 2006 B The current account surplus increased between 2001 and 2006 C There was a current account deficit for the entire period shown D There was a current account surplus for the entire period shown (Total for Question 3 = 5 marks) 6",
      "marks": 2
     }
@@ -122,7 +133,7 @@
    "stem": "7 (b) Explain one likely reason for the reduction in the total UK trade deficit in January 2015. (3) (Total for Question 4 = 4 marks) 8",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "7 (b) Explain one likely reason for the reduction in the total UK trade deficit in January 2015. (3) (Total for Question 4 = 4 marks) 8",
      "marks": 3
     }
@@ -148,12 +159,12 @@
    "stem": "15 Annual percentage change Imports 10 5 0 (Source: WTO Press Release, 10 April 2013, Press/688, http://www.wto.org/english/news_e/pres13_e/pr688_e.htm) (a) With reference to the chart above, which one of the following statements is correct? A In the",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "",
      "marks": null
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "15 Annual percentage change Imports 10 5 0 (Source: WTO Press Release, 10 April 2013, Press/688, http://www.wto.org/english/news_e/pres13_e/pr688_e.htm) (a) With reference to the chart above, which one of the following statements is correct? A In the year to December 2012, the US trade balance improved B In the year to September 2012, the US trade balance worsened C In the year to November 2011, the US trade balance improved D In the year to August 2012, the US trade balance worsened Answer 9 (1) Feb-13 Jan-13 Dec-12 Nov-12 Oct-12 Sep-12 Aug-12 Jul-12 Jun-12 May-12 Apr-12 Mar-12 Feb-12 Jan-12 Dec-11 Nov-11 Oct-11 Sep-11 Aug-11 Jul-11 –5 (b) Explain the likely effect of an increase in US income tax rates on the US trade balance. (4) (Total for Question 5 = 5 marks) END OF SECTION A",
      "marks": 1
     }
@@ -181,7 +192,7 @@
    "stem": "However, a number of concerns remain, particularly in relation to the UK’s current account deficit, which reached a record high of 6% of GDP in the third quarter of 2014. This was primarily a result of a sharp decline in the rate of return on UK investments overseas. Low export growth meant that the UK’s trade deficit persisted. 10 In 2012, the Chancellor had announced a target for the UK to export £1 trillion of goods and services by 2020, which would require an annual growth rate of 8%. However, the annual growth in UK exports had reached just 2.7%. The Office for Budget Responsibility (OBR) forecast that UK exports will only reach £630 billion by 2020 – a third lower than the government’s target. 15 Exports in services continued to grow in 2015, but the UK’s goods industries were struggling. It was particularly concerning that data showed output in the UK’s construction and manufacturing industries falling. Indeed, the output of the manufacturing sector remained 6.3% below its pre-recession peak. Households, meanwhile, are set to become even more indebted over the coming years. It is projected that the household gross debt to income ratio will rise by 26 percentage points between 2015 to 2020, returning to levels last seen before the Global Financial Crisis. The economy did not appear to be rebalancing away from consumer driven growth towards export-led growth, making another recession almost inevitable.",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "5 (a) With reference to Extract 1, define a “deficit in the trade of goods and services on the current account of the balance of payments” (lines 2–3). (4)",
      "marks": 4
     }
@@ -189,6 +200,7 @@
    "marks_total": 4,
    "years": [
     2012,
+    2014,
     2015,
     2020
    ],
@@ -230,13 +242,18 @@
    "parts": [],
    "marks_total": 10,
    "years": [
+    2007,
+    2008,
+    2009,
+    2010,
     2011,
     2012,
     2013,
     2014,
-    2015
+    2015,
+    2016
    ],
-   "year_label": "2011–2015"
+   "year_label": "2007–2016"
   },
   {
    "question_no": 9,
@@ -244,8 +261,10 @@
    "stem": "UK economic recovery Figure 1: Components of aggregate demand in selected countries 2014 Consumption Investment Government spending Exports Imports UK 66% 14% 21% –2% Germany 57% 17% 19% 6% France 57% 20% 25% –2% China 34% 49% 14% 3% Country NB: Figures may not add up to 100% due to rounding calculations.",
    "parts": [],
    "marks_total": 8,
-   "years": [],
-   "year_label": null
+   "years": [
+    2014
+   ],
+   "year_label": "2014"
   },
   {
    "question_no": 10,
@@ -261,9 +280,10 @@
     2010,
     2011,
     2012,
-    2013
+    2013,
+    2014
    ],
-   "year_label": "2006–2013"
+   "year_label": "2006–2014"
   },
   {
    "question_no": 11,
@@ -272,6 +292,7 @@
    "parts": [],
    "marks_total": 12,
    "years": [
+    1997,
     2018
    ],
    "year_label": "2018"
@@ -291,6 +312,7 @@
     2012,
     2013,
     2014,
+    2016,
     2017
    ],
    "year_label": "2007–2017"
@@ -334,9 +356,11 @@
     2008,
     2009,
     2010,
-    2012
+    2011,
+    2012,
+    2015
    ],
-   "year_label": "2004–2012"
+   "year_label": "2004–2015"
   },
   {
    "question_no": 18,
@@ -435,7 +459,7 @@
    "stem": "29 (b) With reference to the information provided and your own knowledge, assess the likely causes of the UK’s trade deficit. (10) 30 31 (Total for Question 9 =",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "29 (b) With reference to the information provided and your own knowledge, assess the likely causes of the UK’s trade deficit. (10) 30 31 (Total for Question 9 = 14 marks)",
      "marks": 10
     }
@@ -450,7 +474,7 @@
    "stem": "30 (a) With reference to Figure 1, explain the term ‘net trade’. (4)",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "30 (a) With reference to Figure 1, explain the term ‘net trade’. (4)",
      "marks": 4
     }
@@ -477,7 +501,9 @@
    "years": [
     1999,
     2008,
+    2012,
     2013,
+    2014,
     2015
    ],
    "year_label": "2008–2015"
@@ -490,9 +516,11 @@
    "marks_total": 0,
    "years": [
     2013,
-    2014
+    2014,
+    2015,
+    2020
    ],
-   "year_label": "2013–2014"
+   "year_label": "2013–2020"
   },
   {
    "question_no": 41,
@@ -504,9 +532,10 @@
     2010,
     2012,
     2013,
-    2014
+    2014,
+    2020
    ],
-   "year_label": "2010–2014"
+   "year_label": "2010–2020"
   },
   {
    "question_no": 46,
@@ -514,7 +543,7 @@
    "stem": "46 (b) Explain the likely consequence of weakness in the eurozone economy for the UK’s balance of trade. (6)",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "46 (b) Explain the likely consequence of weakness in the eurozone economy for the UK’s balance of trade. (6)",
      "marks": 6
     }
@@ -529,7 +558,7 @@
    "stem": "47 (c) Explain two likely effects of ‘the recent fall in the value of sterling’ (Extract 2, lines 17-18) on the UK economy. (8) 48 (Total for Question 12 = 26 marks) 49 13 \u0014 &*@ 6<) *<\u001b .5,",
    "parts": [
     {
-     "letter": "(c)",
+     "letter": "c",
      "text": "47 (c) Explain two likely effects of ‘the recent fall in the value of sterling’ (Extract 2, lines 17-18) on the UK economy. (8) 48 (Total for Question 12 = 26 marks) 49 13  &*@ 6<) *< .5, ?<&@&<C * <$ (* , .C) *<6 &#?5 -  ?6&* 66 &*@ 6<) *< /;* < >D-D .5& 60\n74JA \" *GG6 EEMMM:G*\")JA!,1: 40E1\"MBE!G /4)EIQ5HEB\"6E5#EJ.+M4A.\"AB+/\"BB+6A4!J G,L\"+41B8 50 &#?5 = 5, ?<&@&<C . 5 $,?5 A,5' /0 6&* >DD7\nC 4J1GA,\"B\nA1 \" \"A01O G/O 1! 1! 61 74JA \" *GG6 EEMMM:G*\")JA!,1: 40E1\"MBE!G /4)EIQ5HEB\"6E5#EJ.+M4A.\"AB+/\"BB+6A4!J G,L\"+41B8 &#?5 \" ?55 *< ,?*< , <$  46 (* , .C) *<6 6  . 5 *<# ,  < ?55 *< )5' < .5& 6  5 1 ,  IQQI $I:5 IQQH $5:C IQQ( $I:Q IQQ' $5:# IQQD $I:# IQQC $I:I IQQ# $Q:2 IQQ2 $5:( IQ5Q $I:C IQ55 $5:' IQ5I $H:# 74JA \"B *GG6 EEMMM:41B:)4L:J.E41BEA\"/E 46EJ1,G\"!+.,1)!40+ /1 \"+4&+6O0\"1GBEIQ5HE,1!\"N:*G0/ 1! *GG6 EEMMM:G*\")JA!,1: 40E JB,1\"BBEIQ55EB\"6EIQEJ.+6A4!J G,L,GO+&//B+ \"*,1!+ 406\"G,G4AB8 51 B<5< - 5, ?<&@&<C #.  <A *  * <$ ,<$ 5 7 *<&,*6 A& *6 <, (5# 6< &* >D C 56 \"\"6 A\" \"BB,41 1! B/4M A\" 4L\"AO *L\" M,!\"1\"! A,G,1@B 6A4!J G,L,GO )6 M,G* G*\" 4G*\"A A, * C 1G,41B G4 ,GB /A)\"BG B,1 \" 522(  4A!,1) G4 4&&, ,/ &,)JA\"B: G &A40 G*\" &&, \" &4A G,41/ GG,BG, B 78 B*4M\"! G*G G*\" 4JG6JG 6\"A *4JA &A40  M4A.\"AB ,1 IQ5I MB I9 !4M1 41 ,GB 6A\"+B/J06 /\"L\"/B ,1 IQQC 1! 5D9 \"/4M G*\" L\"A)\" 4& 4G*\"A /\"!,1) ,1!JBGA,/,B\"! 1G,41B: ' *\"  B,! G*G 4JG6JG 6\"A *4JA M4A.\"! ,1 A,G,1 MB I29 /4M\"A G*1 ,1 G*\"  1! I(9 /4M\"A G*1 ,1 \"A01O 1! A1 \": 1! 1! G/O *! B/,)*G/O *,)*\"A 6A4!J G,L,GO G*1 G*\"  1! 41/O 41\" C 1G,41 $ 61 $ *!  M4AB\" A\" 4A!: A,G,1@B )A4BB !40\"BG, 6A4!J G ,B BG,// \"/4M ,GB 6\". A\" *\"! ,1 IQQ# JG !\"B6,G\" G*\" !\"\"6\"BG A\" \"BB,41 4& 04!\"A1 G,0\"B G*\" B*.\"+4JG ,1 G*\" / 4JA 0A.\"G MB /\"BB B\"L\"A\" G*1 ,1 G*\" !4M1GJA1B 4& G*\" 52#QB 1! 522QB: *\" 40 ,1G,41 4& M\". 4JG6JG",
      "marks": 8
     }
@@ -546,9 +575,11 @@
    "marks_total": 0,
    "years": [
     1997,
-    2009
+    2007,
+    2009,
+    2012
    ],
-   "year_label": "2009"
+   "year_label": "2007–2012"
   },
   {
    "question_no": 57,
@@ -559,9 +590,11 @@
    "years": [
     2000,
     2008,
-    2011
+    2011,
+    2013,
+    2014
    ],
-   "year_label": "2000–2011"
+   "year_label": "2000–2014"
   },
   {
    "question_no": 59,
@@ -569,7 +602,7 @@
    "stem": "59 (b) Explain two likely costs to the UK economy of a sustained UK deficit in the trade of goods and services on the current account of the balance of payments. (8) 60 *(c) With reference to Extract 1, assess the likely effect of a fall in the sterl",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "59 (b) Explain two likely costs to the UK economy of a sustained UK deficit in the trade of goods and services on the current account of the balance of payments. (8) 60 *(c) With reference to Extract 1, assess the likely effect of a fall in the sterling exchange rate on the UK’s deficit in the trade of goods and services. (12) 61 (Total for Question 14 = 24 marks) 62 ? 6<&,* 15  5,A<$ * <$ (* , C) *<6 &#?5 -\n(  #5,A<$ 3?5< 5 ,* 3?5< 5\n52G=  4D #=2/ D) +00+. +/ > ) +00+. +/ > FL336 &#?5 >  (* , C) *<6 ?55 *< ,?*< >DD+%-D /; &((&,*60 >DD+ >D-D = +0 (22 > *!F8' *1?8! = +0 > =H+ > &F8? '18E ?<,<( 5 &* #,, 6 * 6 5@& 6 %>+27 %\" 2! 02/ 5+0D = >D 4=2$D> 0 +H+ 0 >6 FL8@ E38! G== 0D D=0># => *'81 *318? ,<( ?55 *< ,?*< (* %-\"2D %=82\" ?55 *< ,?*< (* 6 1 ,  %-271 %>2!1 52G=  4D #=2/ D) ##+ 2# D+20. DD+>D+> =2I0 24K=+()D6 63 B<5< - ,5 )*C <$ 5 ( 5  66&,* 6<5<6 *,A ) 202/K +> >D+.. >)2I+0( 20.K H =K .+/+D >+(0> 2# D) )24 *#2= = .0+0( 2# ((= (D /0 IK #=2/ D #+00 20>G/4D+20 0 (2H =0/ 0D >4 0 +0( D2 +0H >D/ 0D 0 J42=D>8 ) (2H =0/ 0D<> #.D+20=K #+>. 42.+K I+.. >D=D D2 = G +D> G ( D #++D8 ) #% #2= G ( D  >420>++.+DK #2= >D> D)D +0 2= = D2 /+0D+0 D) += .+H+0( >D0 = > )2G> )2. > I+.. )H D2 = G D) += >H+0(> 0 +0= > D) += 2==2I+0( #G=D) =8 2G> )2. D +> #2= >D D2 (=2I #=2/ 3@L7 2# +>42>. +02/ D2  = 2= 3?&7 2= CF83D=+..+20 K FL3&8 J42=D> = (=2I+0( GD 02D > >D=20(.K > D)2> 2# >2/ 2D) = G=24 0 2G0D=+ >8 )D +> /2= D) FL7 4.G> 4= +D+20 +0 D) 42G0 >+0 FLL! > /> D2  )H+0( H+=DG..K 02 +/4D 20 +/42=D>8 )+> )> 20D=+GD D2 D)  <> .=( >D H = = 2= D= +0 (22 > #++D +0 FL3L8 > D) 0- 2# 0(.0 <> 20 D=K 2.+K 2//+DD 5 6 >+ +0 /+0GD > D2 +D> .>D / D+0( +D<> 42>>+. :D)D 2/ >D+ >G>D+DGD > #2= >2/ +/42=D (22 > 0 > =H+ > = 02D H+.. ;8 =+D+0<> /0G#DG=+0( > +> >2 4. D D)D D) 202/K /K 02 .20( =  4. 2# = >420 +0( D2 (+0> +0 2/4 D+D+H 0 >>8 ) =  0D +>+20> 2# D)  D2 /+0D+0  = 2= .2I L8&7 > +0D = >D =D )H",
      "marks": 8
     }
@@ -584,12 +617,12 @@
    "stem": "73 (a) With reference to Figure 2, explain the term exchange rate. (4) (b) Using the data in Figure 2, calculate the percentage change in the value of the pound against the Euro between 2004 and 2009. (4) 74 *(c) Evaluate the likely effects on the UK",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "",
      "marks": null
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "73 (a) With reference to Figure 2, explain the term exchange rate. (4) (b) Using the data in Figure 2, calculate the percentage change in the value of the pound against the Euro between 2004 and 2009. (4) 74 *(c) Evaluate the likely effects on the UK’s current account of the balance of payments of changes in consumption, investment and the exchange rate of the pound sterling (£), as shown in Figures 1 and 2. (30) 75 76 77 (Total for Question 17 = 38 marks)",
      "marks": 4
     }

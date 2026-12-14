@@ -155,7 +155,7 @@
    "stem": "However, the CMA investigation found no evidence of anti-competitive practices by firms. There has even been an increase in new entrant energy suppliers over recent years and their combined market share has reached 12% in both gas and electricity supply. To protect consumers, the CMA has introduced various measures to open up and increase competition in the UK energy market. These include: • the creation of a database designed to help consumers switch energy suppliers – rival suppliers can directly contact these customers • the conversion of all homes to smart energy meters making it easier for customers to measure energy consumption and switch supplier • new rules to protect the four million vulnerable customers using prepaid meters – this includes a temporary price cap until smart meters have been installed.\n33 10 15 Extract B Proposals to regulate profits in the UK energy market Currently energy retail companies make an average profit of 7% of total revenue. The Chairman of the Competition and Markets Authority (CMA) suggested that these profits are as much as five times higher than they should be, given the companies’ limited role in marketing, metering and billing customers. He recommended a profit cap of 1.25% of total revenue. However, Scottish Power criticised proposals for regulating profits saying that it would reduce investment in the energy industry and undermine long-term energy provision. The firm claimed that such a low rate of return is below the profit margin made by supermarkets. 5 10 All six large energy firms are vertically integrated – producing as well as distributing gas and electricity. This can provide efficiency benefits but also harm competition.\nExtract C Skills shortages in the UK energy sector The energy sector is facing a skills shortage of engineers and technicians. Some 29% of employers in the gas and electricity industries report unfilled job vacancies compared with an average of 18% across all industries. A lack of information",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "5 (a) With reference to Extract 1, what is meant by anti-competitive behaviour (Extract 1 line 3)? (4) 91 * (b) Assess the likely impact on economic efficiency in the UK banking industry of increased regulation of UK banks. (12) 92 (Total for Question 31 = 16 marks) 93",
      "marks": 4
     }
@@ -195,11 +195,14 @@
     2002,
     2005,
     2006,
+    2007,
     2008,
     2009,
-    2010
+    2010,
+    2011,
+    2012
    ],
-   "year_label": "2000–2010"
+   "year_label": "2000–2012"
   },
   {
    "question_no": 12,
@@ -225,7 +228,7 @@
    "stem": "15 A report by the University of East Anglia into the Private Finance Initiative and the Norfolk and Norwich University Hospital in June 2009 argued that the hospital was costing £20 million a year more than if it were run in the public sector. Sourc",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "15 (a) With reference to Extract A, discuss the likely effectiveness of ‘measures to open up and increase competition’ in the UK energy market. (12) 35 36",
      "marks": 12
     }
@@ -257,14 +260,16 @@
    "stem": "Energy and telecommunication markets in the UK Figure 1: Average annual household bill from the Big Six UK energy suppliers, 2017 1250 1000 * Average annual bill £ 750 500 250 po w er En Po w er RW h E.O N SS E ED F tis Sc ot Br iti sh Ga s 0 Average annual bill on standard variable tariff Supplier’s cheapest annual average tariff *market cheapest annual tariff",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "20 (a) Using examples from the data, explain what is meant by the private finance initiative (PFI), (Extract 1, line 1). (4) 82 * (b) In the light of the information provided, assess the likely benefits of PFI schemes to consumers. (12) 83 84 85 * (c) Apart from PFI, discuss ways in which government intervention might promote economic efficiency in markets. (16) 86 87 (Total for Question 30 = 32 marks) 88",
      "marks": 4
     }
    ],
    "marks_total": 15,
-   "years": [],
-   "year_label": null
+   "years": [
+    2017
+   ],
+   "year_label": "2017"
   },
   {
    "question_no": 21,
@@ -279,6 +284,7 @@
     2010,
     2012,
     2014,
+    2015,
     2016
    ],
    "year_label": "2004–2016"
@@ -339,8 +345,20 @@
    "stem": "Extract A Energy price cap to fix ‘broken’ market in UK The Prime Minister recently said that the regulator Ofgem (Office of Gas and Electricity Markets) should limit electricity and gas suppliers’ most expensive tariffs. Under the planned new legislation, the energy bills of 11 million households will be capped for as long as five years. The government claimed this cap could save households up to £100 a year. This legislation would force Ofgem to change the licence conditions for energy suppliers so that they are required to cap electricity and gas prices. The measure will apply to anyone on a standard variable tariff, the expensive plans that customers are moved to when cheaper, fixed-price deals end. Ofgem will need to consult energy companies on how the cap is calculated, the government said. The Prime Minister repeated her claim that she had to act because the ‘market is broken’, a charge the big energy companies reject. “I have been clear that our broken energy market has to change – it has to offer fairer prices for millions of loyal customers who have been paying hundreds of pounds too much,” she said. However, Michael Lewis, chief executive of E.ON said “the government must guard against any unintended consequences that undermine customer service and push up prices as a whole. A price cap will not be good for customers. It will reduce competition and innovation”. Smaller suppliers such as First Utility said the Big Six had only themselves to blame for the cap, because they had kept millions of people on standard variable tariffs. 5 10 15 20\nFigure 2: The monthly rental cost of a telephone landline BT Retail 20 19 18 17 16 15 Price 14 (£) 13 12 11 10 9 8 7 0 Virgin Media Orange/EE Wholesale Line Rental* 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 *Wholesale line rental – the rental price BT Openreach charges telephone service providers",
    "parts": [],
    "marks_total": 0,
-   "years": [],
-   "year_label": null
+   "years": [
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016
+   ],
+   "year_label": "2006–2016"
   },
   {
    "question_no": 27,
@@ -352,9 +370,10 @@
     2005,
     2006,
     2012,
-    2016
+    2016,
+    2017
    ],
-   "year_label": "2005–2016"
+   "year_label": "2005–2017"
   },
   {
    "question_no": 28,
@@ -397,8 +416,10 @@
    "stem": "Figure 2: UK retail electricity and gas supply: market share by company, 2016 Company Electricity % Gas % British Gas 23",
    "parts": [],
    "marks_total": 8,
-   "years": [],
-   "year_label": null
+   "years": [
+    2016
+   ],
+   "year_label": "2016"
   },
   {
    "question_no": 33,
@@ -406,8 +427,12 @@
    "stem": "Maintaining competition in markets Extract 1 Reckitt could face £80m fine over Gaviscon ‘market abuse’ The household goods giant Reckitt Benckiser (RB) has been accused by the Office of Fair Trading (OFT) of deliberately exploiting its ‘dominant market position’ to stop National Health Service (NHS) doctors from supplying generic (unbranded) versions of its Gaviscon indigestion medicine. When a patent ends, rival companies can legally copy the ingredients of the drug using the generic formula. However, RB withdrew Gaviscon Original from the NHS prescription database with the effect that open competition was delayed until 2007. This meant that when doctors tried to prescribe the original product, they could only find the new Gaviscon Advance on the database. This new drug is patent-protected until 2016. An industry informant claimed that generic copies of Gaviscon Original could have saved the NHS about £40 million since 1999, when the patent ended. 5",
    "parts": [],
    "marks_total": 16,
-   "years": [],
-   "year_label": null
+   "years": [
+    1999,
+    2007,
+    2016
+   ],
+   "year_label": "2007、2016"
   },
   {
    "question_no": 34,
@@ -426,7 +451,7 @@
    "stem": "35 (a) With reference to Extract 1, explain why governments allow patents to be granted. (4) 99 *(b) With reference to the information provided and your own knowledge, to what extent is the government’s competition policy successful in promoting comp",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "35 (a) With reference to Extract 1, explain why governments allow patents to be granted. (4) 99 *(b) With reference to the information provided and your own knowledge, to what extent is the government’s competition policy successful in promoting competition between firms? (12) 100 (Total for Question 33 = 16 marks) 101",
      "marks": 4
     }
@@ -450,7 +475,7 @@
    "stem": "37 (b) With reference to Extract B, assess how the regulation of energy suppliers’ profits is likely to affect consumers and suppliers in the energy market. (10) 38 (Tot",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "37 (b) With reference to Extract B, assess how the regulation of energy suppliers’ profits is likely to affect consumers and suppliers in the energy market. (10) 38 (Total for Question 21 = 22 marks)",
      "marks": 10
     }
@@ -483,8 +508,10 @@
    "stem": "Extract 2 Apple: the only way is down? If Apple’s revenue was compared to a country’s GDP, it would be only slightly smaller than that of Denmark. Impressive though this may be, Apple’s record-breaking profits are under threat if Chinese growth slows down. To date, Apple has sold more iPhones in China than in the US. This quarter’s recent profits – $18 billion for the first quarter of 2015 – reflect Apple’s ability to maintain profit margins even while selling phones in China at reduced prices in order to enter that market. The iPhone and iPad are superb devices, but they are not so radically different from those made by rivals. It is economies of scale that preserve Apple’s position, while others struggle to innovate, design and produce in such numbers. Competitors envy those profit margins, and talk about ‘democratising’ technology, which means bringing prices down to make equally beautiful devices attainable for all. It is, for now at least, a very optimistic view. That’s largely because the iPhone combines the ‘cool’ factor with superior design and, unless Apple’s image is ruined, it will continue to be more attractive to millions of consumers than any other phone. No other manufacturer, whether South Korea’s Samsung or China’s Xiaomi, has managed to break into the high-cost, high-margin market in the same way as Apple. The same is true with the iPad, and the same is likely to go for the Apple Watch. What, however, happens next? No company has ever sustained such world-beating performance for years on end, and when it comes to technology new trends come and go from various companies all the time. Statistics suggest Apple’s sales and profits are likely to be affected by the global slowdown in growth, most particularly that of China, and turbulence in world markets. But there are two key things to consider: first, there is a new technology landscape that makes monopolies more likely than ever. We are all likely to use one search engine online. We are similarly loy",
    "parts": [],
    "marks_total": 0,
-   "years": [],
-   "year_label": null
+   "years": [
+    2015
+   ],
+   "year_label": "2015"
   },
   {
    "question_no": 56,
@@ -493,6 +520,7 @@
    "parts": [],
    "marks_total": 0,
    "years": [
+    1990,
     2004,
     2012
    ],

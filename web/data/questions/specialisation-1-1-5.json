@@ -19,12 +19,12 @@
    "stem": "2 Henry Ford designed his first moving assembly line in 1913, and revolutionised the car production process of the Ford Model T. This assembly line, at the first Ford factory, became the benchmark for mass production methods around the world. (a) The",
    "parts": [
     {
-     "letter": "(a)",
+     "letter": "a",
      "text": "ssembly line, at the first Ford factory, became the benchmark for mass production methods around the world. (a) The benefits of specialisation and division",
      "marks": null
     },
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "of labour are mostly associated with: (1) A Adam Smith B Friedrich Hayek C John Maynard Keynes D Karl Marx (b) Explain one advantage of the division of labour in car production. (3) (Total for Question 2 = 4 marks) 2",
      "marks": 1
     }
@@ -39,7 +39,7 @@
    "stem": "3 (a) Which one of the following is the most likely consequence of an increase in the division of labour in the production of smartphones? (1) A Decrease in boredom for smartphone workers B Decrease in use of specialised manufacturing equipment C Dec",
    "parts": [
     {
-     "letter": "(b)",
+     "letter": "b",
      "text": "3 (a) Which one of the following is the most likely consequence of an increase in the division of labour in the production of smartphones? (1) A Decrease in boredom for smartphone workers B Decrease in use of specialised manufacturing equipment C Decrease in the cost per unit of smartphones D Increase in training costs per worker (b) Explain what function money has in improving specialisation in the production of smartphones. (3) (Total for Question 3 = 4 marks) 3",
      "marks": 1
     }
@@ -81,8 +81,10 @@
    "stem": "M34479RRA_Paper_GCE_AS_Economics3 3 12/02/2009 10:35:11 SECTION B Read all figures/extracts before answering. Write your answers in the spaces provided.",
    "parts": [],
    "marks_total": 10,
-   "years": [],
-   "year_label": null
+   "years": [
+    2009
+   ],
+   "year_label": "2009"
   },
   {
    "question_no": 8,
@@ -91,9 +93,11 @@
    "parts": [],
    "marks_total": 10,
    "years": [
-    2013
+    2000,
+    2013,
+    2014
    ],
-   "year_label": "2013"
+   "year_label": "2000–2014"
   },
   {
    "question_no": 9,
