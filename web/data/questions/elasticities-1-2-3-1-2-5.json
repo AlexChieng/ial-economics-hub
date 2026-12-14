@@ -7,7 +7,7 @@
   {
    "question_no": 1,
    "paper_section": "A",
-   "stem": "1 (a) The income elasticity of demand for bus travel is estimated to be –1.5. This implies that: (1) A a 10% increase in fares will lead to a 15% decrease in passengers B as unemployment falls, more people will use buses C bus travel has a negative c",
+   "stem": "(a) The income elasticity of demand for bus travel is estimated to be –1.5. This implies that: (1) A a 10% increase in fares will lead to a 15% decrease in passengers B as unemployment falls, more people will use buses C b",
    "parts": [
     {
      "letter": "(b)",
@@ -27,7 +27,7 @@
     {
      "letter": "(a)",
      "text": "build house prices in one region of the UK causes a 10% increase in the number of houses built. Ceteris paribus, this suggests that supply of new house builds is: A perfec",
-     "marks": null
+     "marks": 1
     },
     {
      "letter": "(b)",
@@ -50,7 +50,7 @@
   {
    "question_no": 3,
    "paper_section": "A",
-   "stem": "3 Amazon Prime, Netflix and NowTV all charge £7.99 per month for streaming very similar film and television services. (a) The most likely cross price elasticity of demand for close substitutes is: (1) A – 2.1 B – 0.1 C + 0.1 D + 2.1 In 2016 the aver",
+   "stem": "3 Amazon Prime, Netflix and NowTV all charge £7.99 per month for streaming very similar film and television services. (a) The most likely cross price elasticity of demand for close substitutes is: (1) A – 2.1 B – 0.1 C + 0.1 D + 2.1 \u0007In 2016 the aver",
    "parts": [
     {
      "letter": "(a)",
@@ -96,7 +96,7 @@
   {
    "question_no": 5,
    "paper_section": "A",
-   "stem": "5 The number of individual weekly ticket sales from UK National Lottery games operated by Camelot was 73 million in the financial year 2015–2016. The sale price of each lottery ticket was £2. This figure included 24 pence of tax revenue on each ticke",
+   "stem": "The number of individual weekly ticket sales from UK National Lottery games operated by Camelot was 73 million in the financial year 2015–2016. The sale price of each lottery ticket was £2. This figure included 24 pence of tax revenue on each ticket sold. Research conducted for HMRC estimated the cross elasticity of demand for using gaming machines to be 1.28 in response to changes in the price of national lottery tickets.\nIn October 2013 Camelot increased the price of a national lottery ticket from £1 to £2. Explain the likely impact of the price increase of national lottery tickets on the demand for using gaming machines. (2) ( ) 6",
    "parts": [
     {
      "letter": "(b)",
@@ -106,9 +106,10 @@
    ],
    "marks_total": 2,
    "years": [
+    2013,
     2014
    ],
-   "year_label": "2014"
+   "year_label": "2013–2014"
   },
   {
    "question_no": 6,
@@ -130,7 +131,7 @@
   {
    "question_no": 7,
    "paper_section": "A",
-   "stem": "7 (b) Which one of the following is most likely to be a determinant of price elasticity of demand for the Daily Mail newspaper? (1) A Availability of rival newspapers B Change in population size C Decrease in the cost of producing the Daily Mail news",
+   "stem": "The table shows market data for e-cigarette kits. The original equilibrium price is £23. Price £ Quantity demanded per month (000) Quantity supplied per month (000) 25 5 9 24 6 8 23 7 7 22 8 6 21 9",
    "parts": [
     {
      "letter": "(b)",
@@ -150,7 +151,7 @@
     {
      "letter": "(a)",
      "text": "",
-     "marks": null
+     "marks": 1
     },
     {
      "letter": "(b)",
@@ -173,7 +174,7 @@
     {
      "letter": "(a)",
      "text": "",
-     "marks": null
+     "marks": 1
     },
     {
      "letter": "(b)",
@@ -195,29 +196,17 @@
   {
    "question_no": 11,
    "paper_section": "A",
-   "stem": "11 The table shows the quantity of PlayStation 4 games demanded and supplied. Price Quantity demanded per month (000s) Quantity supplied per month (000s) £25 400 320 £30 360 360 £35 320 400 £40 280 440 £45 240 480 New quantity supplied per month (000",
-   "parts": [
-    {
-     "letter": "",
-     "text": "11 The table shows the quantity of PlayStation 4 games demanded and supplied. Price Quantity demanded per month (000s) Quantity supplied per month (000s) £25 400 320 £30 360 360 £35 320 400 £40 280 440 £45 240 480 New quantity supplied per month (000",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "The table shows the quantity of PlayStation 4 games demanded and supplied. Price Quantity demanded per month (000s) Quantity supplied per month (000s) £25 400 320 £30 360 360 £35 320 400 £40 280 440 £45 240 480 New quantity supplied per month (000s) As a result of an increase in packaging costs for the games, supply decreased by 80 000 at all prices. PlayStation 4 games and PlayStation 4 consoles have a negative cross-elasticity of demand. This implies that these goods are: (1) A complements B inferior C normal D substitutes Answer (Total for Question 11 = 1 mark) 14",
+   "parts": [],
+   "marks_total": 4,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 12,
    "paper_section": "A",
-   "stem": "12 Type of passenger flight Income elasticity of demand Short haul 1.6 Long haul 1.8 The table shows estimated income elasticities of demand for short haul and long haul passenger flights in the United States. It may be deduced from the data in the t",
-   "parts": [
-    {
-     "letter": "",
-     "text": "12 Type of passenger flight Income elasticity of demand Short haul 1.6 Long haul 1.8 The table shows estimated income elasticities of demand for short haul and long haul passenger flights in the United States. It may be deduced from the data in the t",
-     "marks": null
-    }
-   ],
+   "stem": "Type of passenger flight Income elasticity of demand Short haul 1.6 Long haul 1.8 The table shows estimated income elasticities of demand for short haul and long haul passenger flights in the United States. It may be deduced from the data in the table that (1) A demand is income elastic for both short haul and long haul passenger flights B demand for short haul passenger flights with regard to a change in price of long haul passenger flights is positive C a fall in real income would lead to a proportionately greater increase in demand for long haul passenger flights compared to short haul passenger flights D price elasticity of supply of long haul passenger flights exceeds that of short haul passenger flights Answer Explanation (3) ( ) 15",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -225,15 +214,9 @@
   {
    "question_no": 13,
    "paper_section": "A",
-   "stem": "13 Price per holiday to Ibiza £ £600 £500 D 0 200 300 Quantity of holidays per week The diagram shows the demand curve faced by a firm selling holidays to Ibiza. If the firm increases the price of its holidays from £500 to £600 then, other things bei",
-   "parts": [
-    {
-     "letter": "",
-     "text": "13 Price per holiday to Ibiza £ £600 £500 D 0 200 300 Quantity of holidays per week The diagram shows the demand curve faced by a firm selling holidays to Ibiza. If the firm increases the price of its holidays from £500 to £600 then, other things bei",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Price per holiday to Ibiza £ £600 £500 D 0 200 300 Quantity of holidays per week The diagram shows the demand curve faced by a firm selling holidays to Ibiza. If the firm increases the price of its holidays from £500 to £600 then, other things being equal, its weekly total revenue will (1) A increase, since demand is price inelastic B decrease, since demand is price elastic C increase, since demand is price elastic D decrease, since demand is price inelastic Answer",
+   "parts": [],
+   "marks_total": 4,
    "years": [],
    "year_label": null
   },
@@ -241,13 +224,7 @@
    "question_no": 14,
    "paper_section": "A",
    "stem": "14 Estimates of income elasticity of demand for selected products in the UK Food item Income elasticity of demand Fish 0.7 Milk and Eggs 0.9 Meat 1.2 Other things being equal, the data in the table suggest that: (1) A The demand for milk and eggs is",
-   "parts": [
-    {
-     "letter": "",
-     "text": "14 Estimates of income elasticity of demand for selected products in the UK Food item Income elasticity of demand Fish 0.7 Milk and Eggs 0.9 Meat 1.2 Other things being equal, the data in the table suggest that: (1) A The demand for milk and eggs is",
-     "marks": null
-    }
-   ],
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -255,29 +232,17 @@
   {
    "question_no": 16,
    "paper_section": "A",
-   "stem": "16 Explanation (3) (Total for Question 13 = 4 marks) 17",
-   "parts": [
-    {
-     "letter": "",
-     "text": "16 Explanation (3) (Total for Question 13 = 4 marks) 17",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Explanation (3) ( ) 17",
+   "parts": [],
+   "marks_total": 4,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 17,
    "paper_section": "A",
-   "stem": "17 A negative cross elasticity of demand may be expected for which of the following pair of goods? (1) A Motor vehicles and rail travel B Bus transport and potatoes C Motor vehicles and petrol D Bus transport and taxi services Answer Explanation (3)",
-   "parts": [
-    {
-     "letter": "",
-     "text": "17 A negative cross elasticity of demand may be expected for which of the following pair of goods? (1) A Motor vehicles and rail travel B Bus transport and potatoes C Motor vehicles and petrol D Bus transport and taxi services Answer Explanation (3)",
-     "marks": null
-    }
-   ],
+   "stem": "A negative cross elasticity of demand may be expected for which of the following pair of goods? (1) A Motor vehicles and rail travel B Bus transport and potatoes C Motor vehicles and petrol D Bus transport and taxi services Answer Explanation (3) ( ) 21",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -285,14 +250,8 @@
   {
    "question_no": 18,
    "paper_section": "A",
-   "stem": "18 Estimates of income elasticity of demand for selected food items in Cyprus and the Maldives. Product Cyprus Maldives Cereals e.g. rice –0.12 0.50 Fish 0.37 0.64 Oils and fats 0.00 0.52 It may be deduced from the data in the table that (1) A the de",
-   "parts": [
-    {
-     "letter": "",
-     "text": "18 Estimates of income elasticity of demand for selected food items in Cyprus and the Maldives. Product Cyprus Maldives Cereals e.g. rice –0.12 0.50 Fish 0.37 0.64 Oils and fats 0.00 0.52 It may be deduced from the data in the table that (1) A the de",
-     "marks": null
-    }
-   ],
+   "stem": "Estimates of income elasticity of demand for selected food items in Cyprus and the Maldives. Product Cyprus Maldives Cereals e.g. rice –0.12 0.50 Fish 0.37 0.64 Oils and fats 0.00 0.52 It may be deduced from the data in the table that (1) A the demand for fish is income inelastic in both countries B the demand for oils and fats is perfectly income elastic in Cyprus C cereals are a normal good in Cyprus but an inferior good in the Maldives D the demand for oils and fats is more responsive than the demand for fish to a change in income in the Maldives Answer Explanation (3) ( ) 22",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -300,14 +259,8 @@
   {
    "question_no": 19,
    "paper_section": "A",
-   "stem": "19 Market research estimates that a 100% increase in the price of coffee in Uganda leads to a 33% increase in the quantity supplied. This information suggests the supply of coffee in Uganda is (1) A income inelastic B price elastic C unit elastic D p",
-   "parts": [
-    {
-     "letter": "",
-     "text": "19 Market research estimates that a 100% increase in the price of coffee in Uganda leads to a 33% increase in the quantity supplied. This information suggests the supply of coffee in Uganda is (1) A income inelastic B price elastic C unit elastic D p",
-     "marks": null
-    }
-   ],
+   "stem": "Market research estimates that a 100% increase in the price of coffee in Uganda leads to a 33% increase in the quantity supplied. This information suggests the supply of coffee in Uganda is (1) A income inelastic B price elastic C unit elastic D price inelastic Answer Explanation (3) ( ) 23 20 @F,0F\"@ 4& ,2 40\" \"/@F, ,FM 4& !\"02! &4? @\"/\" F\"! ,F\"0@ ,2 ?, 2. 2!  4, =: 4& *'  \"?\"/@ \":): ?, \" O:(B 1O:OH ,@* O:BH %O:GB 4  4 5:OH %O:'A 74I? \" *FF6 CCKKK:\"?@:I@!:)4JCFC 2F\"?2F,42/44!\"02!C  ,)I?\"@ *J\" \"\"2 ?4I2!\"! I68 F 0M \" !\"!I \"! &?40 F*\" !F ,2 F*\" F /\" F*F /-0  F*\" !\"02! &4? F4  4 ,@ ,2 40\" ,2\"/@F, ,2 4F* 4I2F?,\"@  F*\" !\"02! &4? &,@* ,@ 04?\" ?\"@642@,J\" F4 *2)\"@ ,2 ,2 40\" ,2 4F* 4I2F?,\"@ F*2 F*\" !\"02! &4? F4  4  \"?\"/@ ?\"  24?0/ )44! ,2 ?, 2. IF 2 ,2&\"?,4? )44! ,2 F*\"\n5O9 ,2 ?\"@\" ,2 ,2 40\" K4I/! I@\"  04?\" F*2 5O9 ,2 ?\"@\" ,2 !\"02! &4? &,@* ,2 4F* 4I2F?,\"@ 2@K\"? L6/2F,42 /;0 : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: :::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: :::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: :::::::::::::::::::",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -315,14 +268,8 @@
   {
    "question_no": 21,
    "paper_section": "A",
-   "stem": "21 UK elasticities of demand for air travel (2011 estimates) Price elasticity of demand –0.6 Income elasticity of demand +1.3 It may be deduced from the data in the table that (1) A air travel is a normal good and demand for it is price inelastic B a",
-   "parts": [
-    {
-     "letter": "",
-     "text": "21 UK elasticities of demand for air travel (2011 estimates) Price elasticity of demand –0.6 Income elasticity of demand +1.3 It may be deduced from the data in the table that (1) A air travel is a normal good and demand for it is price inelastic B a",
-     "marks": null
-    }
-   ],
+   "stem": "UK elasticities of demand for air travel (2011 estimates) Price elasticity of demand –0.6 Income elasticity of demand +1.3 It may be deduced from the data in the table that (1) A air travel is a normal good and demand for it is price inelastic B a decrease in the price of air travel will increase total revenue C air travel is an inferior good and demand for it is price elastic D an increase in income will cause the price of air travel to fall Answer Explanation (3) ( ) 25",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -330,14 +277,8 @@
   {
    "question_no": 22,
    "paper_section": "A",
-   "stem": "22 D Price per Apple iPhone (£) 0 Demand for RIM Blackberry phones (millions) The diagram shows the relationship between the price of the Apple iPhone and the demand for the RIM Blackberry phone. It can be deduced from the diagram that these two good",
-   "parts": [
-    {
-     "letter": "",
-     "text": "22 D Price per Apple iPhone (£) 0 Demand for RIM Blackberry phones (millions) The diagram shows the relationship between the price of the Apple iPhone and the demand for the RIM Blackberry phone. It can be deduced from the diagram that these two good",
-     "marks": null
-    }
-   ],
+   "stem": "D Price per Apple iPhone (£) 0 Demand for RIM Blackberry phones (millions) The diagram shows the relationship between the price of the Apple iPhone and the demand for the RIM Blackberry phone. It can be deduced from the diagram that these two goods (1) A are price elastic in demand B have a negative cross elasticity of demand C have a zero cross elasticity of demand D are substitutes for each other Answer Explanation (3) ( ) 26",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -345,14 +286,8 @@
   {
    "question_no": 23,
    "paper_section": "A",
-   "stem": "23 With reference to the reason provided, which of the following is most likely to have a high price elasticity of supply? (1) A IT Technicians, because there is a high demand for their services B New houses, because they take a long time to build C",
-   "parts": [
-    {
-     "letter": "",
-     "text": "23 With reference to the reason provided, which of the following is most likely to have a high price elasticity of supply? (1) A IT Technicians, because there is a high demand for their services B New houses, because they take a long time to build C",
-     "marks": null
-    }
-   ],
+   "stem": "With reference to the reason provided, which of the following is most likely to have a high price elasticity of supply? (1) A IT Technicians, because there is a high demand for their services B New houses, because they take a long time to build C Wheat, because large stockpiles are available D Organic vegetables, because they have close substitutes Answer Explanation (3) ( ) 27",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -360,14 +295,8 @@
   {
    "question_no": 24,
    "paper_section": "A",
-   "stem": "24 The table below shows UK estimates of the percentage changes in price and quantity demanded for fresh fruit and fresh vegetables between 2007 and 2008. You may use the last column for your workings. Type of food Price change (%) Quantity demanded",
-   "parts": [
-    {
-     "letter": "",
-     "text": "24 The table below shows UK estimates of the percentage changes in price and quantity demanded for fresh fruit and fresh vegetables between 2007 and 2008. You may use the last column for your workings. Type of food Price change (%) Quantity demanded",
-     "marks": null
-    }
-   ],
+   "stem": "The table below shows UK estimates of the percentage changes in price and quantity demanded for fresh fruit and fresh vegetables between 2007 and 2008. You may use the last column for your workings. Type of food Price change (%) Quantity demanded (%) Fresh fruit 7.0 –7.7 Fresh vegetables 8.0 –9.6 Other things being equal the data in the table suggest that: (1) A Demand is more price elastic for fresh vegetables than fresh fruit. B Total revenue has increased for producers of both fresh fruit and fresh vegetables. C Demand is price inelastic for both fresh fruit and fresh vegetables. D There is a negative income elasticity of demand for fresh fruit and fresh vegetables. Answer Explanation (3) ( ) 28",
+   "parts": [],
    "marks_total": 4,
    "years": [
     2007,
@@ -378,15 +307,9 @@
   {
    "question_no": 25,
    "paper_section": "A",
-   "stem": "25 The table below shows UK average weekly income and selected transport statistics 2002–2008. Year 2002 2008 Average gross weekly household income (in real terms at 2002 prices) £552 £604 Cars and taxis 393 402 Buses and coaches 5.2 5.2 Bicycles 4.4",
-   "parts": [
-    {
-     "letter": "",
-     "text": "25 The table below shows UK average weekly income and selected transport statistics 2002–2008. Year 2002 2008 Average gross weekly household income (in real terms at 2002 prices) £552 £604 Cars and taxis 393 402 Buses and coaches 5.2 5.2 Bicycles 4.4",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "The table below shows UK average weekly income and selected transport statistics 2002–2008. Year 2002 2008 Average gross weekly household income (in real terms at 2002 prices) £552 £604 Cars and taxis 393 402 Buses and coaches 5.2 5.2 Bicycles 4.4 4.7 Rail 48",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2002,
     2008
@@ -396,14 +319,8 @@
   {
    "question_no": 26,
    "paper_section": "A",
-   "stem": "26 Estimates of UK income and price elasticity of demand for milk and cheese Dairy product Income elasticity of demand Price elasticity of demand Milk 0.05 -0.36 Cheese 0.23 -0.35 Source: https://statistics.defra.gov.uk/esg/publications/nfs/2000/Sect",
-   "parts": [
-    {
-     "letter": "",
-     "text": "26 Estimates of UK income and price elasticity of demand for milk and cheese Dairy product Income elasticity of demand Price elasticity of demand Milk 0.05 -0.36 Cheese 0.23 -0.35 Source: https://statistics.defra.gov.uk/esg/publications/nfs/2000/Sect",
-     "marks": null
-    }
-   ],
+   "stem": "Estimates of UK income and price elasticity of demand for milk and cheese Dairy product Income elasticity of demand Price elasticity of demand Milk 0.05 -0.36 Cheese 0.23 -0.35 Source: https://statistics.defra.gov.uk/esg/publications/nfs/2000/Section6.pdf From the information in the table it can be deduced that milk and cheese: (1) A Are inferior goods with a price inelastic demand B Have a positive cross elasticity of demand C Are inferior goods with a price elastic demand D Are normal goods with a price inelastic demand. Answer Explanation (3) ( ) 31",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -411,14 +328,8 @@
   {
    "question_no": 27,
    "paper_section": "A",
-   "stem": "27 World market price of bananas 2009 940 920 900 880 $ per tonne 860 840 820 800 780 760 740 0 Feb Mar Apr May Jun Month Jul Aug Sep Oct From the graph it can be deduced over the period that (1) A the monthly total revenue for banana producers would",
-   "parts": [
-    {
-     "letter": "",
-     "text": "27 World market price of bananas 2009 940 920 900 880 $ per tonne 860 840 820 800 780 760 740 0 Feb Mar Apr May Jun Month Jul Aug Sep Oct From the graph it can be deduced over the period that (1) A the monthly total revenue for banana producers would",
-     "marks": null
-    }
-   ],
+   "stem": "World market price of bananas 2009 940 920 900 880 $ per tonne 860 840 820 800 780 760 740 0 Feb Mar Apr May Jun Month Jul Aug Sep Oct From the graph it can be deduced over the period that (1) A the monthly total revenue for banana producers would have increased if demand was price inelastic B there is an excess demand for bananas C the monthly total revenue for banana producers would have decreased if demand was price inelastic D the trend in banana prices will encourage producers to increase output. Answer Explanation (3) ( ) 32",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -426,14 +337,8 @@
   {
    "question_no": 28,
    "paper_section": "A",
-   "stem": "28 Jackie’s income decreases from £2 000 to £1 800 per month. As a result, the number of times Jackie goes to the cinema decreases from twice to once per month. Her income elasticity of demand for cinema visits is: (1) A –0.5 B 0.5 C –5.0 D 5.0 Answe",
-   "parts": [
-    {
-     "letter": "",
-     "text": "28 Jackie’s income decreases from £2 000 to £1 800 per month. As a result, the number of times Jackie goes to the cinema decreases from twice to once per month. Her income elasticity of demand for cinema visits is: (1) A –0.5 B 0.5 C –5.0 D 5.0 Answe",
-     "marks": null
-    }
-   ],
+   "stem": "Jackie’s income decreases from £2 000 to £1 800 per month. As a result, the number of times Jackie goes to the cinema decreases from twice to once per month. Her income elasticity of demand for cinema visits is: (1) A –0.5 B 0.5 C –5.0 D 5.0 Answer Explanation (3) ( ) 33",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -441,14 +346,8 @@
   {
    "question_no": 29,
    "paper_section": "A",
-   "stem": "29 Explanation (3) (Total for Question 25 = 4 marks) 30",
-   "parts": [
-    {
-     "letter": "",
-     "text": "29 Explanation (3) (Total for Question 25 = 4 marks) 30",
-     "marks": null
-    }
-   ],
+   "stem": "Explanation (3) ( ) 30",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -456,14 +355,8 @@
   {
    "question_no": 31,
    "paper_section": "A",
-   "stem": "31 Type of flight Short haul business Short haul leisure Price elasticity of demand -0.70 -1.52 Source: Department of Finance Canada 2008 (www.fin.gc.ca/fin-eng.html) The table shows estimated price elasticities of demand for air travel for business",
-   "parts": [
-    {
-     "letter": "",
-     "text": "31 Type of flight Short haul business Short haul leisure Price elasticity of demand -0.70 -1.52 Source: Department of Finance Canada 2008 (www.fin.gc.ca/fin-eng.html) The table shows estimated price elasticities of demand for air travel for business",
-     "marks": null
-    }
-   ],
+   "stem": "Type of flight Short haul business Short haul leisure Price elasticity of demand -0.70 -1.52 Source: Department of Finance Canada 2008 (www.fin.gc.ca/fin-eng.html) The table shows estimated price elasticities of demand for air travel for business and leisure customers of ‘Air Canada’, an airline company. It may be deduced from the data in the table that (1) A demand is more price elastic for business travellers than leisure travellers B an increase in price for business travellers and a decrease in price for leisure travellers will increase total revenue C air travel is an inferior good D The cross elasticity of demand for business air travel with regard to a change in price of leisure air travel is negative. Answer Explanation (3) ( )",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -471,14 +364,8 @@
   {
    "question_no": 32,
    "paper_section": "A",
-   "stem": "32 The cross elasticity of demand for tea is likely to be (1) A negative following a change in the price of milk B positive following an increase in income since tea is an inferior good C negative following a change in the price of coffee D positive",
-   "parts": [
-    {
-     "letter": "",
-     "text": "32 The cross elasticity of demand for tea is likely to be (1) A negative following a change in the price of milk B positive following an increase in income since tea is an inferior good C negative following a change in the price of coffee D positive",
-     "marks": null
-    }
-   ],
+   "stem": "The cross elasticity of demand for tea is likely to be (1) A negative following a change in the price of milk B positive following an increase in income since tea is an inferior good C negative following a change in the price of coffee D positive following a decrease in income since tea is a normal good. Answer Explanation (3) ( )",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -486,14 +373,8 @@
   {
    "question_no": 33,
    "paper_section": "A",
-   "stem": "33 UK Household Expenditure (Index numbers 1971 = 100) 005 239 % change +40.5% 147 460 It can be deduced that between 1991 and 2005: (1) A Food and soft drinks were inferior goods B Income elasticity of demand for food and soft drinks was greater tha",
-   "parts": [
-    {
-     "letter": "",
-     "text": "33 UK Household Expenditure (Index numbers 1971 = 100) 005 239 % change +40.5% 147 460 It can be deduced that between 1991 and 2005: (1) A Food and soft drinks were inferior goods B Income elasticity of demand for food and soft drinks was greater tha",
-     "marks": null
-    }
-   ],
+   "stem": "UK Household Expenditure (Index numbers 1971 = 100) 005 239 % change +40.5% 147 460 It can be deduced that between 1991 and 2005: (1) A Food and soft drinks were inferior goods B Income elasticity of demand for food and soft drinks was greater than +1.0 C Food and soft drinks had a positive cross elasticity of demand with respect to clothing and footwear D Income elasticity of demand for clothing and footwear was greater than that for food and soft drinks Answer Explanation (3) ( )",
+   "parts": [],
    "marks_total": 4,
    "years": [
     1991,
@@ -504,14 +385,8 @@
   {
    "question_no": 34,
    "paper_section": "A",
-   "stem": "34 Market for X Market for Y Price of X Price of Y S Pe S S1 P1 P1 Pe D1 D 0 Qe Q1 Quantity of X D 0 Qe Q1 Quantity of Y The diagrams show the effects of an increase in supply of good X on the demand and price of good Y. Which of the following is mos",
-   "parts": [
-    {
-     "letter": "",
-     "text": "34 Market for X Market for Y Price of X Price of Y S Pe S S1 P1 P1 Pe D1 D 0 Qe Q1 Quantity of X D 0 Qe Q1 Quantity of Y The diagrams show the effects of an increase in supply of good X on the demand and price of good Y. Which of the following is mos",
-     "marks": null
-    }
-   ],
+   "stem": "Market for X Market for Y Price of X Price of Y S Pe S S1 P1 P1 Pe D1 D 0 Qe Q1 Quantity of X D 0 Qe Q1 Quantity of Y The diagrams show the effects of an increase in supply of good X on the demand and price of good Y. Which of the following is most likely to be represented by good X and good Y? (1) A Lamb and chicken B Bus travel and potatoes C Computer games consoles and computer games software D Leather and beef. Answer Explanation (3) ( ) 35",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -539,7 +414,7 @@
   {
    "question_no": 36,
    "paper_section": "A",
-   "stem": "36 M35967A_GCE_AS_Economics_Jan_2014 4 03/09/2009 10:58:50",
+   "stem": "M35967A_GCE_AS_Economics_Jan_2014 4 03/09/2009 10:58:50",
    "parts": [
     {
      "letter": "(a)",
@@ -559,15 +434,9 @@
   {
    "question_no": 37,
    "paper_section": "A",
-   "stem": "37 M35967A_GCE_AS_Economics_Jan_2018 8 03/09/2009 10:58:51 Year 1991 Real household disposable 170 income Expenditure on food and 117 soft drinks Expenditure on clothing 187 and footwear 2",
-   "parts": [
-    {
-     "letter": "",
-     "text": "37 M35967A_GCE_AS_Economics_Jan_2018 8 03/09/2009 10:58:51 Year 1991 Real household disposable 170 income Expenditure on food and 117 soft drinks Expenditure on clothing 187 and footwear 2",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "M35967A_GCE_AS_Economics_Jan_2018 8 03/09/2009 10:58:51 Year 1991 Real household disposable 170 income Expenditure on food and 117 soft drinks Expenditure on clothing 187 and footwear 2",
+   "parts": [],
+   "marks_total": 5,
    "years": [
     1991
    ],
@@ -576,76 +445,52 @@
   {
    "question_no": 38,
    "paper_section": "A",
-   "stem": "38 M34479RRA_Paper_GCE_AS_Economics4 4 12/02/2009 10:35:11",
-   "parts": [
-    {
-     "letter": "",
-     "text": "38 M34479RRA_Paper_GCE_AS_Economics4 4 12/02/2009 10:35:11",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "M34479RRA_Paper_GCE_AS_Economics4 4 12/02/2009 10:35:11",
+   "parts": [],
+   "marks_total": 8,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 39,
    "paper_section": "A",
-   "stem": "39 M34479RRA_Paper_GCE_AS_Economics7 7",
-   "parts": [
-    {
-     "letter": "",
-     "text": "39 M34479RRA_Paper_GCE_AS_Economics7 7",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "M34479RRA_Paper_GCE_AS_Economics7 7",
+   "parts": [],
+   "marks_total": 4,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 41,
    "paper_section": "A",
-   "stem": "41 SECTION B Write your answers in the spaces provided.",
-   "parts": [
-    {
-     "letter": "",
-     "text": "41 SECTION B Write your answers in the spaces provided.",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "SECTION B Write your answers in the spaces provided.",
+   "parts": [],
+   "marks_total": 4,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 61,
    "paper_section": "A",
-   "stem": "61 Billion passenger kilometres travelled by: (Source: © Crown Copyright, adapted from Figures 8.3 and 17.3 in the Annual Abstract of Statistics and Social Trends 2010) The data in the table suggest that over the period (1) A The income elasticity of",
-   "parts": [
-    {
-     "letter": "",
-     "text": "61 Billion passenger kilometres travelled by: (Source: © Crown Copyright, adapted from Figures 8.3 and 17.3 in the Annual Abstract of Statistics and Social Trends 2010) The data in the table suggest that over the period (1) A The income elasticity of",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Billion passenger kilometres travelled by:\nThe data in the table suggest that over the period (1) A The income elasticity of demand for bus and coach travel is equal to 1.0. B The income elasticity of demand for travel by bicycle is negative. C The price elasticity of demand for rail travel is positive. D The income elasticity of demand for travel by cars and taxis is positive. Answer",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 2,
    "paper_section": "B",
-   "stem": "2 Jan Ju 2 ne 0 0 01 01",
+   "stem": "Jan Ju 2 ne 0 0 01 01",
    "parts": [
     {
      "letter": "(a)",
      "text": "",
-     "marks": null
+     "marks": 1
     },
     {
      "letter": "(b)",
-     "text": "2 Figure 1: The price of rice, January to May 00 (price per tonne US$) $ 1,000 900 800 700 600 500 400 300 Jan Feb Mar 2008 Apr May Extract 1 Soaring rice prices The price of rice increased dramatically from $400 to $1,000 per tonne between January and May 2008, sparking food riots and protests in many countries, ranging from Haiti in the Caribbean to Pakistan in Asia. The soaring price of rice is due to rising incomes in developing countries such as China, and population growth in India and Indonesia; severe flooding and droughts in rice growing regions have also had an effect – the most recent example being a cyclone which devastated Myanmar in May 2008. In Thailand, one of the world’s largest rice producers, farmers have responded by raising supply. Fields which have been unused for many years are now being ploughed and rice seed planted. Farmers are even contemplating three or four h",
+     "text": "2 Figure 1: The price of rice, January to May 00 (price per tonne US$) $ 1,000 900 800 700 600 500 400 300 Jan Feb Mar 2008 Apr May Extract 1 Soaring rice prices The price of rice increased dramatically from $400 to $1,000 per tonne between January and May 2008, sparking food riots and protests in many countries, ranging from Haiti in the Caribbean to Pakistan in Asia. The soaring price of rice is due to rising incomes in developing countries such as China, and population growth in India and Indonesia; severe flooding and droughts in rice growing regions have also had an effect – the most recent example being a cyclone which devastated Myanmar in May 2008. In Thailand, one of the world’s largest rice producers, farmers have responded by raising supply. Fields which have been unused for many years are now being ploughed and rice seed planted. Farmers are even contemplating three or four harvests a year rather than the usual one or two. Many have given up jobs in towns and cities to return to the countryside and cash in from growing rice. 5 10 Extract 2 (Source: ‘Fear of rice riots as surge in demand hits nations across the Far East’ by Leo Lewis, The Times, 8th April 2008.) Government intervention in the rice market Governments in several rice growing countries such as India, Vietnam, Egypt and Cambodia have imposed restrictions on rice exports in order to switch supplies to their own domestic consumers. This should make rice more affordable. However, it could cause problems in the long term since rice farmers will not benefit from the high global price that consumers in developed countries are prepared to pay. It will affect the incentive to produce. The governments are also considering a buffer stock scheme which aims to adjust market supply between good and poor harvests and so guarantee rice at an affordable price. However, buffer stock schemes have failed spectacularly in other commodity markets, for example, coffee, cocoa and tin. These have reflected problems in funding and excess production. The millions of rice growers in Asia could make it unworkable. 5 10 130 M34479RRA_Paper_GCE_AS_Economics20 20 12/02/2009 10:35:13 (a) Assess whether the demand for ri",
      "marks": 5
     }
    ],
@@ -659,15 +504,9 @@
   {
    "question_no": 5,
    "paper_section": "B",
-   "stem": "5 However, funding higher education continues to be a major issue. English universities charge some of the world’s highest fees. Interest rates on student loans are now 6.3%. There are a large number of courses where graduates are likely to earn less",
-   "parts": [
-    {
-     "letter": "",
-     "text": "5 However, funding higher education continues to be a major issue. English universities charge some of the world’s highest fees. Interest rates on student loans are now 6.3%. There are a large number of courses where graduates are likely to earn less",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "However, funding higher education continues to be a major issue. English universities charge some of the world’s highest fees. Interest rates on student loans are now 6.3%. There are a large number of courses where graduates are likely to earn less than non-graduates, despite an average of £50 000 of debt. The Department for Education estimates that 45% of the value of loans will not be repaid. Outstanding student loans in England totalled more than £100 billion in 2018. By 2023 total outstanding student loans are forecast to rise to £120 billion. One option for revising student fees could be to charge higher fees for courses that are more expensive to teach or that have a better chance of higher earnings. That would make Science or Mathematics degrees more expensive to study than English or Philosophy. 10 15 At most universities the level of fees is likely to be the same flat rate of £9 250 per year. However, science-based courses need more expensive equipment and courses such as medicine require more teaching time and personal instruction. Tuition fees were introduced in 1998 at £1 000 per year. They are currently £9 250. Economists estimate that the price elasticity of demand for higher education is about –0.5. Charging £9 250 a year for an undergraduate degree makes England very expensive by international standards. Scotland has no fees for Scottish students, and fees in Wales and Northern Ireland are significantly lower. Much of Europe has low or no fees and Germany, which used to charge fees, has abolished them, replacing them with a graduate tax. 20",
+   "parts": [],
+   "marks_total": 2,
    "years": [
     1998,
     2018
@@ -677,42 +516,30 @@
   {
    "question_no": 8,
    "paper_section": "B",
-   "stem": "8 Scottish Power 11",
-   "parts": [
-    {
-     "letter": "",
-     "text": "8 Scottish Power 11",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Scottish Power 11",
+   "parts": [],
+   "marks_total": 4,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 9,
    "paper_section": "B",
-   "stem": "9 RWE (nPower) 10",
-   "parts": [
-    {
-     "letter": "",
-     "text": "9 RWE (nPower) 10",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "RWE (nPower) 10",
+   "parts": [],
+   "marks_total": 4,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 10,
    "paper_section": "B",
-   "stem": "10 The latest figures show that 9% of disadvantaged undergraduates do not continue in higher education beyond their first year. In comparison, the average drop-out rate among students from the high-income backgrounds was less than 5%. The gap continu",
+   "stem": "The latest figures show that 9% of disadvantaged undergraduates do not continue in higher education beyond their first year. In comparison, the average drop-out rate among students from the high-income backgrounds was less than 5%. The gap continues to widen. A report, published by the Office for Fair Access, concluded that: ‘The significance of this for students is huge. Higher education can be a transformational experience that opens doors to rewarding careers and social mobility, but this is only the case if students achieve successful outcomes.’ 45 15",
    "parts": [
     {
      "letter": "(a)",
      "text": "",
-     "marks": null
+     "marks": 1
     },
     {
      "letter": "(b)",
@@ -727,15 +554,9 @@
   {
    "question_no": 12,
    "paper_section": "B",
-   "stem": "12 Total 100 100 (Sources: https://www.ofgem.gov.uk/chart/ electricity-supply-market-shares-company-domestic-gb and https://www.ofgem.gov.uk/data-portal/retail-market-indicators) Extract A Competition and Markets Authority (CMA) report into the UK en",
-   "parts": [
-    {
-     "letter": "",
-     "text": "12 Total 100 100 (Sources: https://www.ofgem.gov.uk/chart/ electricity-supply-market-shares-company-domestic-gb and https://www.ofgem.gov.uk/data-portal/retail-market-indicators) Extract A Competition and Markets Authority (CMA) report into the UK en",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Total 100 100 (Sources: https://www.ofgem.gov.uk/chart/ electricity-supply-market-shares-company-domestic-gb and https://www.ofgem.gov.uk/data-portal/retail-market-indicators) Extract A Competition and Markets Authority (CMA) report into the UK energy market An investigation into the UK energy market by the CMA concluded that customers have been paying £1.4 billion a year more than they would in a fully competitive market. It found that 70% of domestic customers of the six largest energy firms were on an expensive standard rate. These customers could each save over £300 a year by switching to a cheaper deal but appear reluctant to do so.",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2016
    ],
@@ -744,15 +565,9 @@
   {
    "question_no": 13,
    "paper_section": "B",
-   "stem": "13 SSE 16",
-   "parts": [
-    {
-     "letter": "",
-     "text": "13 SSE 16",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "13 Price per holiday to Ibiza £ £600 £500 D 0 200 300 Quantity of holidays per week The diagram shows the demand curve faced by a firm selling holidays to Ibiza. If the firm increases the price of its holidays from £500 to £600 then, other things bei",
+   "parts": [],
+   "marks_total": 4,
    "years": [],
    "year_label": null
   },
@@ -779,15 +594,9 @@
   {
    "question_no": 22,
    "paper_section": "B",
-   "stem": "22 April 2009. 121 5 10 15",
-   "parts": [
-    {
-     "letter": "",
-     "text": "22 April 2009. 121 5 10 15",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "April 2009. 121 5 10 15",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2009
    ],
@@ -796,15 +605,9 @@
   {
    "question_no": 25,
    "paper_section": "B",
-   "stem": "25 The only country with comparable fees is the United States. Top private colleges can charge more than the equivalent of £30 000 per year while state colleges can charge local students less than fees in England. Despite this, student numbers at Eng",
-   "parts": [
-    {
-     "letter": "",
-     "text": "25 The only country with comparable fees is the United States. Top private colleges can charge more than the equivalent of £30 000 per year while state colleges can charge local students less than fees in England. Despite this, student numbers at Eng",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "The only country with comparable fees is the United States. Top private colleges can charge more than the equivalent of £30 000 per year while state colleges can charge local students less than fees in England. Despite this, student numbers at English universities have continued to increase from 450 000 in 1998 to over 700 000 in 2018. Students from all backgrounds are more likely to go to university than ever before.",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     1998,
     2018
@@ -814,15 +617,9 @@
   {
    "question_no": 30,
    "paper_section": "B",
-   "stem": "30 However, applicants from low-income areas are much less likely to go to university than applicants from high-income areas. The Universities and Colleges Admissions Service (UCAS) found that in the most deprived 10% of postal areas about 20% of you",
-   "parts": [
-    {
-     "letter": "",
-     "text": "30 However, applicants from low-income areas are much less likely to go to university than applicants from high-income areas. The Universities and Colleges Admissions Service (UCAS) found that in the most deprived 10% of postal areas about 20% of you",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "However, applicants from low-income areas are much less likely to go to university than applicants from high-income areas. The Universities and Colleges Admissions Service (UCAS) found that in the most deprived 10% of postal areas about 20% of young people went to university in 2018, compared with 50% in the highest income areas. Research by University College London revealed that even when candidates from low-income areas had the same exam results, they were much less likely to apply to university than candidates from high-income areas. 35",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2018
    ],
@@ -831,29 +628,17 @@
   {
    "question_no": 36,
    "paper_section": "B",
-   "stem": "36 EON 16",
-   "parts": [
-    {
-     "letter": "",
-     "text": "36 EON 16",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "36 M35967A_GCE_AS_Economics_Jan_2014 4 03/09/2009 10:58:50",
+   "parts": [],
+   "marks_total": 3,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 37,
    "paper_section": "B",
-   "stem": "Question 37 The market for higher education in the UK Figure 1: Average graduate earnings, according to subject studied, compared to average non-graduate earnings (per cent) 2018 selected subjects. Economics Medicine Architecture Business Law Psychol",
-   "parts": [
-    {
-     "letter": "",
-     "text": "Question 37 The market for higher education in the UK Figure 1: Average graduate earnings, according to subject studied, compared to average non-graduate earnings (per cent) 2018 selected subjects. Economics Medicine Architecture Business Law Psychol",
-     "marks": null
-    }
-   ],
+   "stem": "The market for higher education in the UK Figure 1: Average graduate earnings, according to subject studied, compared to average non-graduate earnings (per cent) 2018 selected subjects. Economics Medicine Architecture Business Law Psychology Philosophy English Agriculture Creative arts Top 5 Bottom 5 –20% 0% 20% 40%\nFigure 2: Student loans outstanding at the end of financial years 2013 to 2018 in England 120 000 100 000 £ million 80 000 60 000 40 000 20 000 0 45 418 2013 53 668 2014 63 776 2015 74 960 2016 87 629 2017 102 357 2018 Financial year",
+   "parts": [],
    "marks_total": 5,
    "years": [
     2013,
@@ -868,14 +653,8 @@
   {
    "question_no": 38,
    "paper_section": "B",
-   "stem": "Question 38 The UK energy market Figure 1: UK retail electricity and gas real price indices, 2004–2015 Gas Indices: 2010 (base) = 100 Electricity 140 index 120 100 80 60 40 20 0 2004 2006 2008 2010 2012 2014 2016 (Source: https://assets.publishing.se",
-   "parts": [
-    {
-     "letter": "",
-     "text": "Question 38 The UK energy market Figure 1: UK retail electricity and gas real price indices, 2004–2015 Gas Indices: 2010 (base) = 100 Electricity 140 index 120 100 80 60 40 20 0 2004 2006 2008 2010 2012 2014 2016 (Source: https://assets.publishing.se",
-     "marks": null
-    }
-   ],
+   "stem": "The UK energy market Figure 1: UK retail electricity and gas real price indices, 2004–2015 Gas Indices: 2010 (base) = 100 Electricity 140 index 120 100 80 60 40 20 0 2004 2006 2008 2010 2012 2014 2016",
+   "parts": [],
    "marks_total": 8,
    "years": [
     2004,
@@ -891,14 +670,8 @@
   {
    "question_no": 39,
    "paper_section": "B",
-   "stem": "Question 39 Energy markets Figure 1: Annual surplus or shortage of uranium, measured in millions of kilograms 25 Kg millions Surplus 15 5 0 -5 -15 15 20 16 20 17 20 18 20 19 20 20 20 21 20 22 20 23 20 24 20 25 20 26 20 27 20 28 20 29 20 30 14 20 20 2",
-   "parts": [
-    {
-     "letter": "",
-     "text": "Question 39 Energy markets Figure 1: Annual surplus or shortage of uranium, measured in millions of kilograms 25 Kg millions Surplus 15 5 0 -5 -15 15 20 16 20 17 20 18 20 19 20 20 20 21 20 22 20 23 20 24 20 25 20 26 20 27 20 28 20 29 20 30 14 20 20 2",
-     "marks": null
-    }
-   ],
+   "stem": "Energy markets Figure 1: Annual surplus or shortage of uranium, measured in millions of kilograms 25 Kg millions Surplus 15 5 0 -5 -15 15 20 16 20 17 20 18 20 19 20 20 20 21 20 22 20 23 20 24 20 25 20 26 20 27 20 28 20 29 20 30 14 20 20 20 20 13 -25",
+   "parts": [],
    "marks_total": 10,
    "years": [],
    "year_label": null
@@ -906,29 +679,17 @@
   {
    "question_no": 40,
    "paper_section": "B",
-   "stem": "Question 40 The market for cigarettes Figure 1: Price elasticity of demand - a comparison between tobacco and e-cigarettes Price of packet of 20 tobacco cigarettes Price of e-cigarette kit £7.70–£9.50 £9.99–£19.99 Average price per tobacco cigarette",
-   "parts": [
-    {
-     "letter": "",
-     "text": "Question 40 The market for cigarettes Figure 1: Price elasticity of demand - a comparison between tobacco and e-cigarettes Price of packet of 20 tobacco cigarettes Price of e-cigarette kit £7.70–£9.50 £9.99–£19.99 Average price per tobacco cigarette",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "The market for cigarettes Figure 1: Price elasticity of demand - a comparison between tobacco and e-cigarettes Price of packet of 20 tobacco cigarettes Price of e-cigarette kit £7.70–£9.50 £9.99–£19.99 Average price per tobacco cigarette Single cigarette equivalent price of an e-cigarette 48p 7p Price elasticity of demand for tobacco cigarettes Price elasticity of demand for e-cigarettes –0.35 –1.9",
+   "parts": [],
+   "marks_total": 16,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 41,
    "paper_section": "B",
-   "stem": "Question 41 The market for housing Figure 1 – Estimates of the price elasticity of supply of new housing, selected countries 2.5 2.0 1.5 Price elasticity of supply 1.0 0.5 USA Finland Great Britain Netherlands 0.0 , “The Price Responsiveness of Housi",
-   "parts": [
-    {
-     "letter": "",
-     "text": "Question 41 The market for housing Figure 1 – Estimates of the price elasticity of supply of new housing, selected countries 2.5 2.0 1.5 Price elasticity of supply 1.0 0.5 USA Finland Great Britain Netherlands 0.0 , “The Price Responsiveness of Housi",
-     "marks": null
-    }
-   ],
+   "stem": "The market for housing Figure 1 – Estimates of the price elasticity of supply of new housing, selected countries 2.5 2.0 1.5 Price elasticity of supply 1.0 0.5 USA Finland Great Britain Netherlands 0.0 , “The Price Responsiveness of Housing Supply in OECD Countries”, Figure 3, OECD Economics Department Working Papers, No. 837, OECD Publishing. http://dx.doi.org/10.1787/5kgk9qhrnn33-en) Figure 2 – Index of UK house prices (1993 = 100) 400 Index 375 350 325 300 275 250 225 200 Q3 Q1 Q3 Q1 Q3 Q1 Q3 Q1 Q3 Q1 Q3 Q1 Q3 Q1 Q3 Q1 2007 2008 2008 2009 2009 2010 2010 2011 2011 2012 2012 2013 2013 2014 2014 2015",
+   "parts": [],
    "marks_total": 5,
    "years": [],
    "year_label": null
@@ -936,14 +697,8 @@
   {
    "question_no": 42,
    "paper_section": "B",
-   "stem": "42 Figure 3: Number of applications to UCAS according to median income of area lowest household income below £23 000 highest household income above £35 400 90 000 Number of applications 80 000 70 000 60 000 50 000 40 000 30 000 20 000 10 000 0 2007 2",
-   "parts": [
-    {
-     "letter": "",
-     "text": "42 Figure 3: Number of applications to UCAS according to median income of area lowest household income below £23 000 highest household income above £35 400 90 000 Number of applications 80 000 70 000 60 000 50 000 40 000 30 000 20 000 10 000 0 2007 2",
-     "marks": null
-    }
-   ],
+   "stem": "Figure 3: Number of applications to UCAS according to median income of area lowest household income below £23 000 highest household income above £35 400 90 000 Number of applications 80 000 70 000 60 000 50 000 40 000 30 000 20 000 10 000 0 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -951,14 +706,8 @@
   {
    "question_no": 43,
    "paper_section": "B",
-   "stem": "43 Extract A Rethinking tuition fees The value of a degree is significant. The latest data shows that the median university graduate income was £10 000 more than the average non-graduate income in 2018. This ‘graduate premium’ means graduates will co",
-   "parts": [
-    {
-     "letter": "",
-     "text": "43 Extract A Rethinking tuition fees The value of a degree is significant. The latest data shows that the median university graduate income was £10 000 more than the average non-graduate income in 2018. This ‘graduate premium’ means graduates will co",
-     "marks": null
-    }
-   ],
+   "stem": "Extract A Rethinking tuition fees The value of a degree is significant. The latest data shows that the median university graduate income was £10 000 more than the average non-graduate income in 2018. This ‘graduate premium’ means graduates will contribute significantly to the economy. In addition, the government will benefit greatly from additional tax revenues.",
+   "parts": [],
    "marks_total": 10,
    "years": [
     2008,
@@ -975,29 +724,17 @@
   {
    "question_no": 44,
    "paper_section": "B",
-   "stem": "44 Extract B Low-income university students twice as likely to drop out than high-income ones The number of students from low-income areas who drop out of university before finishing their degree is at its highest in five years, indicating a consider",
-   "parts": [
-    {
-     "letter": "",
-     "text": "44 Extract B Low-income university students twice as likely to drop out than high-income ones The number of students from low-income areas who drop out of university before finishing their degree is at its highest in five years, indicating a consider",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Extract B Low-income university students twice as likely to drop out than high-income ones The number of students from low-income areas who drop out of university before finishing their degree is at its highest in five years, indicating a considerable waste of scarce educational resources. This news comes at the same time as a drive to recruit students from poorer backgrounds, with universities spending a total of £725 million on access initiatives in the past academic year alone. A number of top universities have started to lower their A level grade offers to students from low-income areas, in an attempt to encourage them to apply. However, there is a danger with ‘enticing’ disadvantaged students through lower grade offers, if universities are not going to provide ongoing support for them once they begin their courses. 5",
+   "parts": [],
+   "marks_total": 10,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 45,
    "paper_section": "B",
-   "stem": "45 Tobacco consumption in Britain Figure 1 Percentage of adults in Great Britain who smoke cigarettes, 1974–2010 60 50 40 % 30 20 0 1974 1976 1978 1980 1982 1984 1986 1988 1990 1992 1994 1996 1998 2000 2002 2004 2006 2008 2010 10 Figure 2 The estimat",
-   "parts": [
-    {
-     "letter": "",
-     "text": "45 Tobacco consumption in Britain Figure 1 Percentage of adults in Great Britain who smoke cigarettes, 1974–2010 60 50 40 % 30 20 0 1974 1976 1978 1980 1982 1984 1986 1988 1990 1992 1994 1996 1998 2000 2002 2004 2006 2008 2010 10 Figure 2 The estimat",
-     "marks": null
-    }
-   ],
+   "stem": "Tobacco consumption in Britain Figure 1 Percentage of adults in Great Britain who smoke cigarettes, 1974–2010 60 50 40 % 30 20 0 1974 1976 1978 1980 1982 1984 1986 1988 1990 1992 1994 1996 1998 2000 2002 2004 2006 2008 2010 10 Figure 2 The estimated costs of tobacco smoking in Britain Type of cost £ billion per year National Health Service 2.7 Loss of productivity from smoking breaks at work 2.9 Staff absence from work owing to tobacco-related illnesses 2.5 Cleaning up tobacco litter 0.3 House fires from tobacco smoking 0.5 Loss of output from early death of smokers 4.1 Loss of output from early death of passive smokers 0.7 Total 13.7",
+   "parts": [],
    "marks_total": 10,
    "years": [
     1990,
@@ -1017,45 +754,26 @@
   {
    "question_no": 46,
    "paper_section": "B",
-   "stem": "",
-   "parts": [
-    {
-     "letter": "",
-     "text": "",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "46",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
-   "year_label": null,
-   "diagram": true
+   "year_label": null
   },
   {
    "question_no": 47,
    "paper_section": "B",
-   "stem": "47 Figure 2: UK retail electricity and gas supply: market share by company, 2016 Company Electricity % Gas % British Gas 23",
-   "parts": [
-    {
-     "letter": "",
-     "text": "47 Figure 2: UK retail electricity and gas supply: market share by company, 2016 Company Electricity % Gas % British Gas 23",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Figure 2: UK retail electricity and gas supply: market share by company, 2016 Company Electricity % Gas % British Gas 23",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 48,
    "paper_section": "B",
-   "stem": "48 The price of coal Figure 1: The rising price of Australian coal 140 120 100 80 $ US/tonne 60 40 20 0 9 9 00 00",
-   "parts": [
-    {
-     "letter": "",
-     "text": "48 The price of coal Figure 1: The rising price of Australian coal 140 120 100 80 $ US/tonne 60 40 20 0 9 9 00 00",
-     "marks": null
-    }
-   ],
+   "stem": "The price of coal Figure 1: The rising price of Australian coal 140 120 100 80 $ US/tonne 60 40 20 0 9 9 00 00",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -1063,15 +781,9 @@
   {
    "question_no": 50,
    "paper_section": "B",
-   "stem": "50 The price of beef Figure 1 The price of beef and chicken for fast food restaurants 2009 – 2010 200 ground beef, high quality 150 US cents per pound in 100 weight chicken 50 ground beef, standard quality 0 M J J A S O N D J F M A 2009 2010 Extract",
-   "parts": [
-    {
-     "letter": "",
-     "text": "50 The price of beef Figure 1 The price of beef and chicken for fast food restaurants 2009 – 2010 200 ground beef, high quality 150 US cents per pound in 100 weight chicken 50 ground beef, standard quality 0 M J J A S O N D J F M A 2009 2010 Extract",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "The price of beef Figure 1 The price of beef and chicken for fast food restaurants 2009 – 2010 200 ground beef, high quality 150 US cents per pound in 100 weight chicken 50 ground beef, standard quality 0 M J J A S O N D J F M A 2009 2010 Extract 1 Rising price of beef It is not a happy time in American fast food restaurants. Rising beef prices have reduced profit margins at the McDonalds, Burger King and Wendy chains. They have found it difficult to pass on higher beef prices to their customers through the sale of burgers such as the ‘Big Mac’ and ‘Whopper’. Instead, the fast food restaurants have responded by promoting sales of chicken burgers and fish fillets. 5 Beef prices have risen due to higher costs for cattle feed and severe drought conditions in Australia and New Zealand (the main suppliers of beef for American fast food restaurants). However, there is some good news. The fast food restaurants have benefited from the recession as consumers made savings by switching from eating at expensive restaurants to cheaper burger bars.\n99 10 Extract 2 Cattle farms damaging the rainforest Deforestation in Brazil releases an estimated 400 million tonnes of carbon dioxide into the atmosphere every year, making the country one of the biggest emitters of the gas in the world. An average of 7,330 square miles of rainforest has been lost each year since 1995. The destruction of rainforest has accelerated over the past few years due to soaring beef and soya prices. Farmers are burning more rainforest to turn land into cattle ranches and into fields for growing crops. However, the President of Brazil announced plans to reduce deforestation by subsidising sustainable development projects. These include replanting trees and creating eco-friendly tourism as alternative means of providing employment and income for local communities. The amount of funds made available has not been revealed. The proposals also include an increase in the policing of forested areas and severe penal",
+   "parts": [],
+   "marks_total": 6,
    "years": [
     2009,
     2010
@@ -1081,14 +793,8 @@
   {
    "question_no": 51,
    "paper_section": "B",
-   "stem": "",
-   "parts": [
-    {
-     "letter": "",
-     "text": "",
-     "marks": null
-    }
-   ],
+   "stem": "Difficult times for house builders and first time buyers Figure 1 UK house prices, year on year % change 15 10 Nationwide 5 0 % Halifax –5 –10 –15 –20 2007 2008 2009 2010 Figure 2 Share prices of the seven largest UK house builders, percentage change Company % change (Jan 1st–Nov 5th 2010) Berkeley Group +2.9 Redrow –16.2 Bovis Homes Group –18.8 Persimmon –23.0 Bellway –31.7 Barratt Developments –32.9 Taylor Wimpey –32.9\n103 Figure 3 Affordability of UK property for first-time buyers Mortgage payments as a % of average take home pay for first-time buyers 60 50 40 % 30 20 10 0 2007 2008 2009 2010 Extract 1 Falling house prices There are fears of a housing market crash following the largest ever recorded monthly fall in house prices in September 2010. According to Halifax Bank, over £6000 (3.6%) was wiped off the average house price. More than £1 billion has been knocked off the stock market value of Britain’s seven leading house building firms between January and November 2010, over a period when share prices generally have increased by nearly 20%. The fall in house prices has caused the supply of new housing to fall sharply. Builders’ profits and employment have suffered. Howard Archer, Chief economist at Global Insight, believes house prices will continue to fall by 10% in 2011. He added that a combination of factors was affecting house prices, including: high (and rising) unemployment, limited wage growth, deteriorating consumer confidence and difficulties in getting a mortgage. 104 5",
+   "parts": [],
    "marks_total": 6,
    "years": [
     2007,
@@ -1097,41 +803,29 @@
     2010,
     2011
    ],
-   "year_label": "2007–2011",
-   "diagram": true
+   "year_label": "2007–2011"
   },
   {
    "question_no": 52,
    "paper_section": "B",
-   "stem": "52 Extract A Uranium: the unloved metal Uranium is a fuel source for nuclear energy production. The price of uranium has fallen to a 13-year low. Uranium is a relatively common metal but locating it in the right concentrations can be difficult. Austr",
-   "parts": [
-    {
-     "letter": "",
-     "text": "52 Extract A Uranium: the unloved metal Uranium is a fuel source for nuclear energy production. The price of uranium has fallen to a 13-year low. Uranium is a relatively common metal but locating it in the right concentrations can be difficult. Austr",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Extract A Uranium: the unloved metal Uranium is a fuel source for nuclear energy production. The price of uranium has fallen to a 13-year low. Uranium is a relatively common metal but locating it in the right concentrations can be difficult. Australia has the biggest known resource of uranium, followed by Kazakhstan. Kazakhstan’s production has increased significantly since 2007, accounting for a large proportion of the surplus of this metal. Given the large stockpiles of uranium some firms have ceased production. The biggest impact on the uranium market has been the devastating accident at the nuclear power station in Fukushima, Japan, in 2011. The accident caused a leak of radiation. The accident reduced confidence in the entire nuclear industry, as high doses of radiation leaks increase the risk of cancer. In addition the high cost of safely storing radioactive waste has delayed the building of new nuclear power stations. Japan initially closed all of its 50 nuclear power stations which reduced the demand for uranium. But it has since concluded that nuclear power must be part of its mix of energy suppliers. 5 10 Despite this setback in 2016 work started on a new uranium mine in Spain to meet the expected rise in demand for the metal. Uranium is a controlled material, so mining companies have to comply with many regulations before opening a new mine. When it opens in 2018, this will be the only uranium mine in Europe, producing 2.2 million kilos a year. It has been in development for more than a decade. 15 Most developed countries, with the notable exception of Germany, have concluded that nuclear power is an essential part of their energy supply. The US and UK are committed to building new nuclear power stations, the latter providing a £30 billion subsidy to build a new nuclear plant at Hinkley Point. China is also building a further 60 nuclear power stations. 20 Supporters of nuclear power say it provides a reliable source of energy at a time when the world’s po",
+   "parts": [],
+   "marks_total": 16,
    "years": [
+    2007,
     2010,
     2011,
     2016,
     2018
    ],
-   "year_label": "2010–2018"
+   "year_label": "2007–2018"
   },
   {
    "question_no": 53,
    "paper_section": "B",
-   "stem": "53 The Price of Sugar Figure 1: World price of sugar US cents per kilo 50 40 30 20 10 0 2007 2008 2009 Extract 1 Soaring price of sugar Sugar prices around the world more than doubled over the last few years, reaching 50.8 US cents per kilo in 2009,",
-   "parts": [
-    {
-     "letter": "",
-     "text": "53 The Price of Sugar Figure 1: World price of sugar US cents per kilo 50 40 30 20 10 0 2007 2008 2009 Extract 1 Soaring price of sugar Sugar prices around the world more than doubled over the last few years, reaching 50.8 US cents per kilo in 2009,",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "The Price of Sugar Figure 1: World price of sugar US cents per kilo 50 40 30 20 10 0 2007 2008 2009 Extract 1 Soaring price of sugar Sugar prices around the world more than doubled over the last few years, reaching 50.8 US cents per kilo in 2009, a 28-year high. Sugar production in Brazil, the world’s largest producer, has been hit by heavy rain. Brazil is also diverting part of its sugar cane crop to making ethanol fuel for use by motor vehicles.",
+   "parts": [],
+   "marks_total": 10,
    "years": [
     2007,
     2008,
@@ -1142,14 +836,8 @@
   {
    "question_no": 54,
    "paper_section": "B",
-   "stem": "54 Rising Food Prices 8 2 2  Figure 1 Food and Agricultural Organisation (FAO) Food Price Indices, 000– 00 250 Nominal 200 Real 150 8 7 2 2 2 2 2 2 2 2 2 000 001 00 003 004 005 006 00 00 100 Source: ftp://ftp.fao.org/docrep/fao/meeting/013/k2414e.pd",
-   "parts": [
-    {
-     "letter": "",
-     "text": "54 Rising Food Prices 8 2 2  Figure 1 Food and Agricultural Organisation (FAO) Food Price Indices, 000– 00 250 Nominal 200 Real 150 8 7 2 2 2 2 2 2 2 2 2 000 001 00 003 004 005 006 00 00 100 Source: ftp://ftp.fao.org/docrep/fao/meeting/013/k2414e.pd",
-     "marks": null
-    }
-   ],
+   "stem": "Rising Food Prices 8 2 2  Figure 1 Food and Agricultural Organisation (FAO) Food Price Indices, 000– 00 250 Nominal 200 Real 150 8 7 2 2 2 2 2 2 2 2 2 000 001 00 003 004 005 006 00 00 100 Source: ftp://ftp.fao.org/docrep/fao/meeting/013/k2414e.pdf Extract 1 Food Prices The UK faces a major food crisis unless urgent steps are taken to support its agricultural sector, warns a report by Chatham House, an influential research organisation. The report suggests that UK consumers must expect to pay significantly more for food to ensure long term security. It warns that developed countries have tended to take their food supply for granted and that recent sharp rises in commodity prices will occur more frequently in the future. 5 The rapid rise in food prices is linked to the growth in global population and rising incomes in the developing world, along with increased costs of agricultural production. The report warns of the limited availability of land for agricultural expansion in the UK and recommends a discussion of using intensive farming methods and genetically modified crops to increase output. However, this could reduce quality and bio-diversity while increasing the risk of crop diseases. 117 10 The UK produces just 48% of the food it consumes. Around 30% comes from the rest of Europe and the remaining 22% from non-European countries. A crisis could develop through some form of external shock, such as animal or crop disease, or extreme weather events leading to a shortage of affordable food. It is households on low incomes which are hit the hardest by rising food prices. The report calls for government funding to expand agricultural production, innovation and skills. This includes guaranteed minimum prices to encourage more domestic agricultural production. The report also indicates the need for consumer attitudes to change. Around one third of all food purchased is thrown away, some 6.7 million tonnes a year, most of which is edible. Source: ‘Britain must revive far",
+   "parts": [],
    "marks_total": 6,
    "years": [],
    "year_label": null
@@ -1157,14 +845,8 @@
   {
    "question_no": 55,
    "paper_section": "B",
-   "stem": "55 The Motor vehicle market Figure 1: UK new car sales Year UK new car sales (million) 2003 2.58 2004 2.57 2005 2.44 2006 2.35 2007 2.40 2008 2.26 2009 (forecast) 2.16 Source: Society of Motor Manufacturers and Traders fact sheet 2009; www.smmt.co.uk",
-   "parts": [
-    {
-     "letter": "",
-     "text": "55 The Motor vehicle market Figure 1: UK new car sales Year UK new car sales (million) 2003 2.58 2004 2.57 2005 2.44 2006 2.35 2007 2.40 2008 2.26 2009 (forecast) 2.16 Source: Society of Motor Manufacturers and Traders fact sheet 2009; www.smmt.co.uk",
-     "marks": null
-    }
-   ],
+   "stem": "The Motor vehicle market Figure 1: UK new car sales Year UK new car sales (million) 2003 2.58 2004 2.57 2005 2.44 2006 2.35 2007 2.40 2008 2.26 2009 (forecast) 2.16 Source: Society of Motor Manufacturers and Traders fact sheet 2009; www.smmt.co.uk",
+   "parts": [],
    "marks_total": 6,
    "years": [
     2003,
@@ -1179,14 +861,8 @@
   {
    "question_no": 56,
    "paper_section": "B",
-   "stem": "56 Oil prices $ per barrel 125 100 75 50 0 2004 2005 2006 2007 2008 2009 Extract 1 Soaring oil prices Oil prices increased by more than 400 per cent between the start of 2004 and July 2008, from $25 to $139 a barrel, largely caused by rapid economic",
-   "parts": [
-    {
-     "letter": "",
-     "text": "56 Oil prices $ per barrel 125 100 75 50 0 2004 2005 2006 2007 2008 2009 Extract 1 Soaring oil prices Oil prices increased by more than 400 per cent between the start of 2004 and July 2008, from $25 to $139 a barrel, largely caused by rapid economic",
-     "marks": null
-    }
-   ],
+   "stem": "Oil prices $ per barrel 125 100 75 50 0 2004 2005 2006 2007 2008 2009 Extract 1 Soaring oil prices Oil prices increased by more than 400 per cent between the start of 2004 and July 2008, from $25 to $139 a barrel, largely caused by rapid economic growth in China and speculative buying by traders intent on making quick profits. The major oil exporters were unable to respond by increasing production, due to a prolonged period of under-investment in refining capacity. 5 The high oil prices have led to an increase in oil exploration and investment in other regions. Many small oil fields in the North Sea that were once too small, too deep or too dangerous to explore are now being developed, but this could take many years to come on stream. Brazil and Azerbaijan have also invested heavily to raise future production. 10\n123 M35967A_GCE_AS_Economics_Jan_20110 10 03/09/2009 10:58:51",
+   "parts": [],
    "marks_total": 6,
    "years": [
     2004,
@@ -1201,27 +877,20 @@
   {
    "question_no": 57,
    "paper_section": "B",
-   "stem": "",
-   "parts": [
-    {
-     "letter": "",
-     "text": "",
-     "marks": null
-    }
-   ],
+   "stem": "Road congestion and road pricing in Great Britain Figure 1: Road transport statistics Number of licensed private cars (millions) Private cars vehicle traffic (billion vehicle km travelled) Public roads in use (km) 001 23.9 006 26.5 2 6 21.2 2 99 1 359.9 382.8 402.4 387,000 391,000 398,000",
+   "parts": [],
    "marks_total": 6,
    "years": [],
-   "year_label": null,
-   "diagram": true
+   "year_label": null
   },
   {
    "question_no": 58,
    "paper_section": "B",
-   "stem": "58 Extract A Government intervention on tobacco There was a time when smoking was fashionable. Television and magazine advertisements glorified smoking. Everyone from your dad to your doctor smoked in all places – cars, restaurants and even hospitals",
+   "stem": "The rice market 8",
    "parts": [
     {
      "letter": "(a)",
-     "text": "58 Extract A Government intervention on tobacco There was a time when smoking was fashionable. Television and magazine advertisements glorified smoking. Everyone from your dad to your doctor smoked in all places – cars, restaurants and even hospitals. Tobacco is still the single biggest cause of cancer in the world and the leading cause of preventable deaths. Nearly 80% of the 1 billion smokers worldwide live in low- and middle-income countries. 5 Bans on tobacco advertising, promotion and sponsorship can reduce tobacco consumption. Comprehensive smoking bans covering indoor workplaces, public places and public transport have been introduced in 48 countries. Tobacco taxes are the most cost-effective way to reduce tobacco use, especially among the young and people in low-income groups. A tax increase that raises tobacco prices by 10% decreases tobacco consumption by 4% in high-income coun",
+     "text": "58 Extract A Government intervention on tobacco There was a time when smoking was fashionable. Television and magazine advertisements glorified smoking. Everyone from your dad to your doctor smoked in all places – cars, restaurants and even hospitals. Tobacco is still the single biggest cause of cancer in the world and the leading cause of preventable deaths. Nearly 80% of the 1 billion smokers worldwide live in low- and middle-income countries. 5 Bans on tobacco advertising, promotion and sponsorship can reduce tobacco consumption. Comprehensive smoking bans covering indoor workplaces, public places and public transport have been introduced in 48 countries. Tobacco taxes are the most cost-effective way to reduce tobacco use, especially among the young and people in low-income groups. A tax increase that raises tobacco prices by 10% decreases tobacco consumption by 4% in high-income countries and 5% in low- and middle-income countries. However, some 8 million people are expected to die each year by 2030 – because they have smoked tobacco or have been exposed to passive smoking. The use of alternative products such as electronic cigarettes (e-cigarettes) are gaining in popularity but information about their effects is uncertain. Little research has yet been done about the long-term health effects of e-cigarettes and the nicotine dispensed by e-cigarettes is highly addictive. The illegal tobacco market still counts for 1 in every 10 cigarettes consumed globally. In addition, tobacco companies still spend tens of billions of dollars each year on advertising and promoting tobacco products and sponsoring events. They continuously challenge the regulatory measures governments are taking. (Source: adapted from http://www.who.int/topics/tobacco/en/ and http://www.who.int/ mediacentre/commentaries/reducing-tobacco-use/en/) 59 10 15 20 Extract B Free market approach Are free markets incompatible with good health? If the solution to every problem involves banning advertising, raising prices and restricting availability, you might easily conclude that the free market is the disease and government regulation is the cure. From this perspective, the providers of food, alcohol",
      "marks": 6
     }
    ],
@@ -1232,14 +901,8 @@
   {
    "question_no": 59,
    "paper_section": "B",
-   "stem": "59 The UK Tobacco Market Figure 1: UK Cigarette Consumption (2000 – 2006) UK Cigarette Consumption 90 81.5 Billions of cigarettes 80 79 76 74 72 70 67.5 2004 2005 2006 70 60 50 40 30 20 10 0 2000 2001 2002 2003 Year Figure 2: Cigarette Tax in selecte",
-   "parts": [
-    {
-     "letter": "",
-     "text": "59 The UK Tobacco Market Figure 1: UK Cigarette Consumption (2000 – 2006) UK Cigarette Consumption 90 81.5 Billions of cigarettes 80 79 76 74 72 70 67.5 2004 2005 2006 70 60 50 40 30 20 10 0 2000 2001 2002 2003 Year Figure 2: Cigarette Tax in selecte",
-     "marks": null
-    }
-   ],
+   "stem": "The UK Tobacco Market Figure 1: UK Cigarette Consumption (2000 – 2006) UK Cigarette Consumption 90 81.5 Billions of cigarettes 80 79 76 74 72 70 67.5 2004 2005 2006 70 60 50 40 30 20 10 0 2000 2001 2002 2003 Year Figure 2: Cigarette Tax in selected EU countries (2000 – 2006) Cigarette Tax in Selected EU Countries 2007 (Tax on main brand of 20 cigarettes) £4.03 £2.71 £1.67 £1.26 £0.42 UK FRANCE ITALY SPAIN LATVIA 134 Extract One Tobacco smoking in decline The government can be proud of its achievements in implementing strong tobacco control measures over recent years. The ban on tobacco advertising in 2003 and effective public health campaigns have helped smokers to give up. The ban on smoking in pubs, clubs and restaurants in July 2007 means the decline is set to continue. However, smoking is hardly declining among socially disadvantaged groups. Currently, the government is unlikely to reduce health inequalities and in fact the gap is set to widen. It is vitally important that the government increases measures to help poorer smokers to quit by widening access to ‘stop smoking’ treatments and maintaining funding of its mass media educational campaigns. The use of nicotine patches and gum, which are intended to reduce dependency on cigarettes, has helped many smokers give up. The government should also renew its efforts to reduce the illegal practice of tobacco smuggling which has encouraged smoking. Extract Two Tobacco taxes too high The UK has a higher tax rate on cigarettes than any other European Union country and according to figures from Her Majesty’s Revenue and Customs, as much as £25 billion in revenue has been lost since 2000 due to smuggling and cross-border shopping. The Tobacco Manufacturer’s Association estimate that UK tax was not paid on 27 per cent of cigarettes consumed in 2006. Despite the introduction of a smoking ban in pubs, clubs and restaurants in England in July 2007 more than twenty-five per cent of the adult population continue to smoke. Man",
+   "parts": [],
    "marks_total": 10,
    "years": [
     2000,
@@ -1248,9 +911,10 @@
     2003,
     2004,
     2005,
-    2006
+    2006,
+    2007
    ],
-   "year_label": "2000–2006"
+   "year_label": "2000–2007"
   },
   {
    "question_no": 61,
@@ -1285,46 +949,27 @@
   {
    "question_no": 64,
    "paper_section": "B",
-   "stem": "",
-   "parts": [
-    {
-     "letter": "",
-     "text": "",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "64",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
-   "year_label": null,
-   "diagram": true
+   "year_label": null
   },
   {
    "question_no": 65,
    "paper_section": "B",
-   "stem": "65 Extract A Problems facing UK first time buyers Over a third of aspiring first time buyers in the UK have given up hope of ever being able to save for a deposit to buy a property, new research has found. A deposit is the minimum amount that must be",
-   "parts": [
-    {
-     "letter": "",
-     "text": "65 Extract A Problems facing UK first time buyers Over a third of aspiring first time buyers in the UK have given up hope of ever being able to save for a deposit to buy a property, new research has found. A deposit is the minimum amount that must be",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Extract A Problems facing UK first time buyers Over a third of aspiring first time buyers in the UK have given up hope of ever being able to save for a deposit to buy a property, new research has found. A deposit is the minimum amount that must be paid upfront when buying a property, which is a proportion of the price of the property. The UK Government has a Help to Buy scheme designed to help people buy a home. The government subsidises the mortgage (loan) needed to buy a property, so buyers require a smaller amount saved as a deposit. Under this scheme, first time buyers need as little as a 5% deposit to qualify for a mortgage. This is due to end in the first few months of 2017. The research from mortgage insurer Genworth says this will mean a return to 20% deposits, which would see the average time needed to save for a deposit rise from three years to over 10 years. “Trying to buy your first home in the current climate is like chasing a runaway train. Even with good salaries that could comfortably support a mortgage, thousands of aspiring first time buyers can only save modest sums, especially those who are already paying rent. This deposit trap is why many feel they are left with the all or nothing choice of borrowing from family or waving goodbye to ever owning a home,” said Simon Crone, a vice president at Genworth. “Help to Buy has significantly improved access to mortgages with deposits that are actually realistic to save. The numbers using the scheme may be modest, but it has made significant inroads in the short-term to boost access at the lower end of the property market,” he pointed out. 5 10 15 20\nExtract B Housing and flood defences A radical new approach to housing and a £2.3 billion of investment in flood defences were announced as part of the UK Government’s new National Infrastructure Plan 2014. One key proposal is for the government to plan, build and sell homes. An initial programme on a government-owned former airfield near Cambridge will see",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 68,
    "paper_section": "B",
-   "stem": "68 Extract 1 Fluctuations in cocoa prices The price of cocoa has risen to record levels following poor harvests in West Africa. Between November 2014 and December 2015 cocoa prices increased from £1 840 to £2 230 per tonne. Strong winds from the El N",
-   "parts": [
-    {
-     "letter": "",
-     "text": "68 Extract 1 Fluctuations in cocoa prices The price of cocoa has risen to record levels following poor harvests in West Africa. Between November 2014 and December 2015 cocoa prices increased from £1 840 to £2 230 per tonne. Strong winds from the El N",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Extract 1 Fluctuations in cocoa prices The price of cocoa has risen to record levels following poor harvests in West Africa. Between November 2014 and December 2015 cocoa prices increased from £1 840 to £2 230 per tonne. Strong winds from the El Nino weather effect led to drought conditions damaging the cocoa crop. Traders have also purchased extra cocoa in advance for fears of a shortage next year, raising prices further according to Edward George at Ecobank, a major African bank. Three quarters of global production remains concentrated in just a few West African countries such as Ivory Coast, the world’s biggest producer. Cocoa trees take five years to grow to maturity and the availability of suitable land for expansion is severely limited. Cocoa is subject to enormous price fluctuations. This creates instability in income, employment and investment among cocoa farmers. The governments of West Africa are considering a buffer stock scheme which aims to adjust supply between good and poor harvests to stabilise the cocoa market. However, such a scheme failed some thirty years ago because of funding problems and difficulties in organising the thousands of cocoa farmers. 5 10 15\nExtract 2 Chocolate prices set to rise Cocoa is a key ingredient in making chocolate products. The increase in cocoa prices is almost certain to lead to a rise in the price of premium brands of chocolate such as Godiva and Lindt, which contain high levels of cocoa. However, for standard chocolate brands such as Mars and Cadbury, higher cocoa prices may have little impact on the price of chocolate bars. The producers may seek to avoid raising prices by reducing the size of the chocolate bars or altering the ingredients. In the long term, as emerging markets continue to grow, demand for cocoa from China and India is likely to increase. Consumers in these countries are developing a strong taste for chocolate.\n69 5",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2014,
     2015
@@ -1334,15 +979,9 @@
   {
    "question_no": 80,
    "paper_section": "B",
-   "stem": "80 Extract 1 The decline of tobacco smoking in Britain Tobacco smoking has fallen over the past fifty years following government health campaigns warning people of its dangers and greater regulations on its sale and consumption. Higher taxes on cigar",
-   "parts": [
-    {
-     "letter": "",
-     "text": "80 Extract 1 The decline of tobacco smoking in Britain Tobacco smoking has fallen over the past fifty years following government health campaigns warning people of its dangers and greater regulations on its sale and consumption. Higher taxes on cigar",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Extract 1 The decline of tobacco smoking in Britain Tobacco smoking has fallen over the past fifty years following government health campaigns warning people of its dangers and greater regulations on its sale and consumption. Higher taxes on cigarettes have also contributed to the decline in smoking. The tax on tobacco now accounts for 80% of the £7.45 price paid for a premium packet of cigarettes. 5 The leading anti-smoking pressure group ASH, believes it will take a further fifty years to eliminate smoking in Britain. ASH claims that up to two-thirds of lifelong smokers are eventually killed by their habit. Extract 2 Tobacco taxation In the 2012 Budget the Chancellor George Osborne increased the tax on tobacco by 5 percentage points above the rate of inflation (known as the tobacco tax escalator). This added 37 pence to the price of a packet of cigarettes. The government received £12.1 billion in revenue from indirect taxes on tobacco in 2012. Despite price increases on tobacco contributing to a fall in its demand, total expenditure has risen (including the tax receipts). For example, consumer expenditure on tobacco increased from £15.1 billion in 2010 to £15.3 billion in 2011. Tobacco consumption among 11–15-year-old children has not changed over the past five years with 5% being regular smokers. Tobacco smoking also remains much higher for low income workers in manual occupations (29%) compared to higher income workers in professional and managerial occupations (13%). 5 10 There has also been a significant switch in tobacco sales, from high quality, expensive brands to low quality and cheap cigarettes. The latter now account for 30% of the British market. Extract 3 Tobacco smuggling and government regulations Around 20% of all tobacco smoked in the UK is smuggled into the country and the government loses more than £2 billion a year in potential tax revenue. High tobacco taxes are blamed for creating the illegal trade. The trade is dominated by criminal gangs who",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2010,
     2011,
@@ -1353,15 +992,9 @@
   {
    "question_no": 99,
    "paper_section": "B",
-   "stem": "99 Index 1996 = 100 Motoring (cars) Bus fares Rail fares Retail Price Index Average gross weekly household income (£ current prices) Bus travel (billion vehicle km travelled) 5.0 001 £541 5.2 2 99 1 6 £397",
-   "parts": [
-    {
-     "letter": "",
-     "text": "99 Index 1996 = 100 Motoring (cars) Bus fares Rail fares Retail Price Index Average gross weekly household income (£ current prices) Bus travel (billion vehicle km travelled) 5.0 001 £541 5.2 2 99 1 6 £397",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Index 1996 = 100 Motoring (cars) Bus fares Rail fares Retail Price Index Average gross weekly household income (£ current prices) Bus travel (billion vehicle km travelled) 5.0 001 £541 5.2 2 99 1 6 £397",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   }

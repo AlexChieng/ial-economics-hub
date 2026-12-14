@@ -1,5 +1,9 @@
 @import "tailwindcss";
 
+@layer components {
+main { min-height: 62vh; }
+
+
 :root {
   --harrow-cream: #f6f1e5;
   --harrow-paper: #fdfbf5;
@@ -38,7 +42,7 @@ body.lang-en .zh { display: none; }
 .zh { color: #4a4438; }
 
 /* ---------- 通用组件 ---------- */
-.container-x { margin: 0 auto; width: 100%; max-width: 1120px; padding: 0 20px; }
+.container-x { margin: 0 auto; width: 100%; max-width: 1120px; padding-inline: 20px; }
 
 .card {
   background: #fff;
@@ -157,4 +161,6 @@ table.kt tr:nth-child(even) td { background: #faf7ef; }
   .chip { min-height: 30px; padding: 5px 12px; }
   .nav-link { padding: 8px 10px; }
   .sec-link { padding: 8px 10px; }
+}
+
 }

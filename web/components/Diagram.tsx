@@ -308,26 +308,27 @@ function Generic({ spec }: any) {
   );
 }
 
-export default function Diagram({ spec }: { spec: any }) {
+export default function Diagram({ spec, state: extState, hideToggle }: { spec: any; state?: string; hideToggle?: boolean }) {
   const states: string[] = spec?.states || [];
   const [state, setState] = useState(states[0] || "base");
+  const active = extState !== undefined ? extState : state;
   if (!spec) return null;
 
   const render = () => {
     switch (spec.type) {
-      case "ppf": return <PPF state={state} />;
-      case "adas": return <ADAS state={state} />;
-      case "lras": return <LRAS state={state} />;
+      case "ppf": return <PPF state={active} />;
+      case "adas": return <ADAS state={active} />;
+      case "lras": return <LRAS state={active} />;
       case "phillips": return <Phillips />;
       case "jcurve": return <JCurve />;
       case "laffer": return <Laffer />;
       case "lorenz": return <Lorenz />;
       case "demand":
       case "supply":
-      case "equilibrium": return <Market kind={spec.type} state={state} />;
-      case "externality": return <Externality state={state} />;
+      case "equilibrium": return <Market kind={spec.type} state={active} />;
+      case "externality": return <Externality state={active} />;
       case "tariff": return <Tariff />;
-      case "price-control": return <PriceControl state={state} />;
+      case "price-control": return <PriceControl state={active} />;
       case "costs": return <Costs />;
       default: return <Generic spec={spec} />;
     }
@@ -336,13 +337,13 @@ export default function Diagram({ spec }: { spec: any }) {
   return (
     <div className="rounded-2xl border p-4" style={{ borderColor: "var(--harrow-line)", background: "linear-gradient(135deg,#fff,#fbf8f0)" }}>
       <div className="mx-auto max-w-[380px]">{render()}</div>
-      {states.length > 1 && (
+      {states.length > 1 && !hideToggle && (
         <div className="mt-3 flex flex-wrap justify-center gap-2">
           {states.map((st) => (
             <button
               key={st}
-              className={"btn ghost text-xs" + (st === state ? " on" : "")}
-              style={st === state ? { background: "var(--harrow-navy)", color: "#fff" } : {}}
+              className={"btn ghost text-xs" + (st === active ? " on" : "")}
+              style={st === active ? { background: "var(--harrow-navy)", color: "#fff" } : {}}
               onClick={() => setState(st)}
             >
               {st === "base" ? "基准 Base" : st.replace(/_/g, " ")}

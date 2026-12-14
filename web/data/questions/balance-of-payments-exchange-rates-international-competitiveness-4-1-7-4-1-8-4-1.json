@@ -12,7 +12,7 @@
     {
      "letter": "(a)",
      "text": "",
-     "marks": null
+     "marks": 1
     },
     {
      "letter": "(b)",
@@ -92,29 +92,17 @@
   {
    "question_no": 6,
    "paper_section": "A",
-   "stem": "6 SECTION B Read all extracts/figures before answering. Write your answers in the spaces provided.",
-   "parts": [
-    {
-     "letter": "",
-     "text": "6 SECTION B Read all extracts/figures before answering. Write your answers in the spaces provided.",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "SECTION B Read all extracts/figures before answering. Write your answers in the spaces provided.",
+   "parts": [],
+   "marks_total": 12,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 4,
    "paper_section": "B",
-   "stem": "Question 4 The UK economy since the financial crisis Figure 1: Pound sterling to US$ exchange rate, 2016-17 1.50 $ per £ UK votes to leave the EU 1.40 UK general election announced 1.30 Price of £1 in US dollars 1.20 1.10 (Source: adapted from https:",
-   "parts": [
-    {
-     "letter": "",
-     "text": "Question 4 The UK economy since the financial crisis Figure 1: Pound sterling to US$ exchange rate, 2016-17 1.50 $ per £ UK votes to leave the EU 1.40 UK general election announced 1.30 Price of £1 in US dollars 1.20 1.10 (Source: adapted from https:",
-     "marks": null
-    }
-   ],
+   "stem": "The UK economy since the financial crisis Figure 1: Pound sterling to US$ exchange rate, 2016-17 1.50 $ per £ UK votes to leave the EU 1.40 UK general election announced 1.30 Price of £1 in US dollars 1.20 1.10",
+   "parts": [],
    "marks_total": 8,
    "years": [],
    "year_label": null
@@ -122,14 +110,8 @@
   {
    "question_no": 5,
    "paper_section": "B",
-   "stem": "Question 5 The Eurozone economy Figure 1: Exchange rate of the euro (€) to the British pound (£) 1.00 0.95 0.90 price of one euro in pounds 0.85 0.80 0.75 0.70 0 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 Year (Source: https://www.ecb.europa.e",
-   "parts": [
-    {
-     "letter": "",
-     "text": "Question 5 The Eurozone economy Figure 1: Exchange rate of the euro (€) to the British pound (£) 1.00 0.95 0.90 price of one euro in pounds 0.85 0.80 0.75 0.70 0 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 Year (Source: https://www.ecb.europa.e",
-     "marks": null
-    }
-   ],
+   "stem": "The Eurozone economy Figure 1: Exchange rate of the euro (€) to the British pound (£) 1.00 0.95 0.90 price of one euro in pounds 0.85 0.80 0.75 0.70 0 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 Year",
+   "parts": [],
    "marks_total": 10,
    "years": [
     2011
@@ -139,15 +121,9 @@
   {
    "question_no": 6,
    "paper_section": "B",
-   "stem": "6 Ghana’s Economy Figure 1 GDP growth rate 2004–2013 (annual % change in GDP) 15 10 % 5 0 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 Ghana Sub-Saharan Africa (excluding South Africa)",
-   "parts": [
-    {
-     "letter": "",
-     "text": "6 Ghana’s Economy Figure 1 GDP growth rate 2004–2013 (annual % change in GDP) 15 10 % 5 0 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 Ghana Sub-Saharan Africa (excluding South Africa)",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Ghana’s Economy Figure 1 GDP growth rate 2004–2013 (annual % change in GDP) 15 10 % 5 0 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 Ghana Sub-Saharan Africa (excluding South Africa)",
+   "parts": [],
+   "marks_total": 12,
    "years": [
     2004,
     2007,
@@ -161,15 +137,9 @@
   {
    "question_no": 7,
    "paper_section": "B",
-   "stem": "7 May 2017 Apr 2017 Mar 2017 Feb 2017 Jan 2017 Dec 2016 Nov 2016 Oct 2016 Aug 2016 July 2016 June 2016 May 2016 Apr 2016 Mar 2016 Feb 2016 Jan 2016 0 Sep 2016 1.00 Extract A UK companies use forward currency market The Norfolk-based picture frames ma",
-   "parts": [
-    {
-     "letter": "",
-     "text": "7 May 2017 Apr 2017 Mar 2017 Feb 2017 Jan 2017 Dec 2016 Nov 2016 Oct 2016 Aug 2016 July 2016 June 2016 May 2016 Apr 2016 Mar 2016 Feb 2016 Jan 2016 0 Sep 2016 1.00 Extract A UK companies use forward currency market The Norfolk-based picture frames ma",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "May 2017 Apr 2017 Mar 2017 Feb 2017 Jan 2017 Dec 2016 Nov 2016 Oct 2016 Aug 2016 July 2016 June 2016 May 2016 Apr 2016 Mar 2016 Feb 2016 Jan 2016 0 Sep 2016 1.00 Extract A UK companies use forward currency market The Norfolk-based picture frames maker Nielsen Bainbridge recently made forward contracts in the foreign exchange market to reduce the impact of currency fluctuations. The pound’s post-Brexit referendum depreciation has been a test of nerve for Nielsen Bainbridge and many other importers. At present the company’s suppliers are located in Europe or China. “Currency therefore has a big impact on our business and the margins we can obtain,” says Ms Burdett, the Finance Director. Forward contracts enable institutions, businesses and individuals to lock in an exchange rate over a certain period of time regardless of how the rate moves during that time. Ms Burdett buys currency as soon as Nielsen Bainbridge confirms a large order as a way to fix costs. One third of UK business managers are considering shifting from EU to UK suppliers. 5 10\nExtract B Bank of England seeking to prevent future bank bailouts The Bank of England has ordered big lenders in the UK to find £116 billion of funding to ensure that taxpayers will never again have to bail out the banking sector. The Bank intends to publish details of how each of the big lenders would cope in the event they find themselves in a situation similar to Royal Bank of Scotland and Lloyds Banking Group, which needed £65 billion of taxpayer bailouts during the 2008 Global Financial Crisis. This had a significant negative impact on the UK government’s national debt and, many would argue, increased the need for contractionary fiscal policy. Having said that, the UK government sold all its shares in Lloyds Banking Group in 2017 and, according to the Chancellor of the Exchequer, “recovered every penny of its investment in Lloyds”. 5 10 Sir Jon Cunliffe, the deputy governor at the Bank responsible for financial stability",
+   "parts": [],
+   "marks_total": 1,
    "years": [
     2016,
     2017
@@ -179,14 +149,8 @@
   {
    "question_no": 8,
    "paper_section": "B",
-   "stem": "8 The Lion Kings Figure 1 External debt of selected African countries as a % of Gross Domestic Product (GDP), 1995-2009 150 125 % of GDP 100 75 50 25 0 1995 1996 1997 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 Burkina Faso Uganda Gha",
-   "parts": [
-    {
-     "letter": "",
-     "text": "8 The Lion Kings Figure 1 External debt of selected African countries as a % of Gross Domestic Product (GDP), 1995-2009 150 125 % of GDP 100 75 50 25 0 1995 1996 1997 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 Burkina Faso Uganda Gha",
-     "marks": null
-    }
-   ],
+   "stem": "The Lion Kings Figure 1 External debt of selected African countries as a % of Gross Domestic Product (GDP), 1995-2009 150 125 % of GDP 100 75 50 25 0 1995 1996 1997 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 Burkina Faso Uganda Ghana Ethiopia Figure 2 The World’s Fastest-Growing Economies 2001-2010: Annual Average GDP Growth (%) Angola 11.1 China 9.5 China 10.5 India 8.2 Myanmar 10.3 Ethiopia 8.1 Nigeria 8.9 Mozambique 7.7 Ethiopia 8.4 Tanzania 7.2 Kazakhstan 8.2 Vietnam 7.2 Chad 7.9 Congo 7.0 Mozambique 7.9 Ghana 7.0 Cambodia 7.7 Zambia 6.9 Rwanda 7.6 Nigeria 6.8 (African countries in bold italics) 35 Figure 3 Forecast Annual Average GDP Growth (%), 2011-2015 (African countries in bold italics) Extract 1 Africa on the point of take-off The World Bank says Africa “could be on the brink of an economic takeoff much like China was thirty years ago”. Jeffrey Sachs, one of the leading experts on developing countries, says the continent could become “the surprise winner of the coming decade”. The scale and extent of Africa’s economic boom is unprecedented: from 2001 - 2010 six out of the ten fastest growing countries were African. In eight of the last ten years, Africa’s lion states have grown faster than Asia’s tigers. The fastest-growing economy in the world in 2011 was Ghana at 13%, compared with barely 1% in most European countries and just over 1% in America. Thanks to external debt relief in Africa and the massive increase in borrowing in Europe, many European countries are now more indebted than African nations. New African billionaires and multi-millionaires are being created at an astonishing rate and the wealth is trickling down. Some 313 million people, 34% of the continent’s population, spend $2.20 a day, a 100% rise in less than 20 years, according to the African Development Bank Group (AfDB). Some African firms are now so big they are buying global rivals. South African Breweries has bought America’s Miller, to become SAB Miller, the world’s",
+   "parts": [],
    "marks_total": 5,
    "years": [
     2000,
@@ -199,15 +163,9 @@
   {
    "question_no": 9,
    "paper_section": "B",
-   "stem": "9 Brazil Figure 1 Brazil’s Gross Domestic Product (GDP) per capita (PPP) in US dollars ($) Figure 2 Population of Brazil (millions) (Source for Figure 1 and Figure 2: © Index Mundi) Figure 3 Annual Foreign Direct Investment in Brazil (billion US$) *e",
-   "parts": [
-    {
-     "letter": "",
-     "text": "9 Brazil Figure 1 Brazil’s Gross Domestic Product (GDP) per capita (PPP) in US dollars ($) Figure 2 Population of Brazil (millions) (Source for Figure 1 and Figure 2: © Index Mundi) Figure 3 Annual Foreign Direct Investment in Brazil (billion US$) *e",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Brazil Figure 1 Brazil’s Gross Domestic Product (GDP) per capita (PPP) in US dollars ($) Figure 2 Population of Brazil (millions) (Source for Figure 1 and Figure 2: © Index Mundi) Figure 3 Annual Foreign Direct Investment in Brazil (billion US$) *estimate",
+   "parts": [],
+   "marks_total": 23,
    "years": [
     2007,
     2009,
@@ -234,31 +192,18 @@
   {
    "question_no": 11,
    "paper_section": "B",
-   "stem": "",
-   "parts": [
-    {
-     "letter": "",
-     "text": "",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Trade Imbalances Figure 1: Value of Chinese renminbi against the US Dollar Aug 2004 Jan 2005 Jan 2006 Jan 2007 Jan 2008 Jan 2009 Aug 2009 Chinese renminbi/US Dollar 8.75 8.50 8.25 China re-pegs the renminbi to the dollar 8.00 7.75 7.50 7.25 7.00 6.75 Source: http://www.marketskeptics.com/2010/04/cracks-appearing-in-us-financial-system.html Figure 2: US trade deficits with China since 1990 90 91 92 93 94 95 96 97 98 99 00 01 02 03 04 05 06 07 08 09 1990: $10 billion. 1991: $13 billion. 1992: $18 billion. 1993: $23 billion. 1994: $30 billion. 1995: $34 billion. 1996: $40 billion. 1997: $50 billion. 1998: $57 billion. 1999: $69 billion. 2000: $84 billion. 2001: $83 billion. 2002: $103 billion. 2003: $124 billion. 2004: $162 billion. 2005: $202 billion. 2006: $234 billion. 2007: $259 billion. 2008: $268 billion. 2009 (until August): $144 billion. TOTAL: $2,009 billion Source: http://www.census.gov/foreign-trade/balance/c5700.html",
+   "parts": [],
+   "marks_total": 30,
    "years": [],
-   "year_label": null,
-   "diagram": true
+   "year_label": null
   },
   {
    "question_no": 12,
    "paper_section": "B",
-   "stem": "12 Figure 2: Eurozone inflation rate as measured by the Consumer Prices Index (CPI) 3.25 3 2.75 2.5 2.25 Annual 2 percentage change 1.75 in prices 1.5 1.25 1 0.75 0.5 0.25 0 2011 2012 2013 2014 2015 Year (Source: adapted from http://www.imf.org/exter",
-   "parts": [
-    {
-     "letter": "",
-     "text": "12 Figure 2: Eurozone inflation rate as measured by the Consumer Prices Index (CPI) 3.25 3 2.75 2.5 2.25 Annual 2 percentage change 1.75 in prices 1.5 1.25 1 0.75 0.5 0.25 0 2011 2012 2013 2014 2015 Year (Source: adapted from http://www.imf.org/exter",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Figure 2: Eurozone inflation rate as measured by the Consumer Prices Index (CPI) 3.25 3 2.75 2.5 2.25 Annual 2 percentage change 1.75 in prices 1.5 1.25 1 0.75 0.5 0.25 0 2011 2012 2013 2014 2015 Year",
+   "parts": [],
+   "marks_total": 1,
    "years": [
     2011,
     2012,
@@ -271,7 +216,7 @@
   {
    "question_no": 13,
    "paper_section": "B",
-   "stem": "13 Extract A European Central Bank disappoints markets with weaker than expected stimulus Mario Draghi, president of the European Central Bank (ECB), surprised financial markets in November 2015 with a less ambitious package of monetary stimulus than",
+   "stem": "Extract A European Central Bank disappoints markets with weaker than expected stimulus Mario Draghi, president of the European Central Bank (ECB), surprised financial markets in November 2015 with a less ambitious package of monetary stimulus than many had anticipated. The ECB cut its base interest rate by 0.1% to minus 0.3% in order to encourage private banks to lend funds to companies and households rather than deposit them at the central bank. The central bank agreed to extend its €60 billion (£45 billion) monthly bond-buying quantitative easing (QE) programme for a further six months. The ECB’s €1.1 trillion QE scheme had originally been due to end in September 2016. 5 “We are doing more because it works,” Mr Draghi said. Yet the ECB did not increase the size of its monthly asset purchases and also disappointed those expecting that it would cut interest rates more aggressively. 10 The euro rose almost 3% against the dollar to $1.08 after the announcement. Italian and Spanish bond yields both jumped by 0.27% to 1.62% and 1.72% respectively. The ECB’s economists reduced their inflation forecasts for the next two years. They now predict consumer prices in the Eurozone rising by just 1% in 2016 and 1.6% in 2017 – still below the central bank’s ceiling of 2%. In November 2015, the inflation rate was just 0.1% and core inflation, excluding volatile items such as fuel and food, dropped to 0.9%. Mr Draghi stressed again that monetary policy alone could not restore the Eurozone to economic health. He called for looser fiscal policy among member states to support aggregate demand and more rapid implementation of supply-side reforms. “In order to reap the full benefits from our monetary policy measures, other policy areas must contribute decisively,” he said.\n14 15 20",
    "parts": [
     {
      "letter": "(a)",
@@ -280,7 +225,7 @@
     },
     {
      "letter": "(b)",
-     "text": "13 The British pound fell by over 10% to a 30-year low against the US dollar after the UK voted to leave the European Union. To what extent will this depreciation impact on future economic growth in the UK? (25) 62 63 64 65 (Total for Question 13 = 25 marks) 66 *14 The trade-weighted exchange rate of the US dollar appreciated by over 20 percentage points between January 2013 and January 2016. (a) Assess the possible causes of this increase in the exchange rate of the US dollar. (20) (b) Evaluate the possible economic effects of the appreciation of the US dollar. (30) 67 68 69 70 71 72 73 74 75 76 77 (Total for Question 14 = 50 marks) 78 *15 In 2015 Switzerland was ranked first in the Global Competitiveness Index while the UK was ranked tenth, Portugal was ranked thirty-eighth and Greece eighty-first. (a) Assess the factors influencing a country’s competitiveness. (20) (b) Evaluate measur",
+     "text": "13 The British pound fell by over 10% to a 30-year low against the US dollar after the UK voted to leave the European Union. To what extent will this depreciation impact on future economic growth in the UK? (25) 62 63 64 65 (Total for Question 13 = 25 marks) 66 *14 The trade-weighted exchange rate of the US dollar appreciated by over 20 percentage points between January 2013 and January 2016. (a) Assess the possible causes of this increase in the exchange rate of the US dollar. (20) (b) Evaluate the possible economic effects of the appreciation of the US dollar. (30) 67 68 69 70 71 72 73 74 75 76 77 (Total for Question 14 = 50 marks) 78 *15 In 2015 Switzerland was ranked first in the Global Competitiveness Index while the UK was ranked tenth, Portugal was ranked thirty-eighth and Greece eighty-first. (a) Assess the factors influencing a country’s competitiveness. (20) (b) Evaluate measures by which the competitiveness of the goods and services produced by the UK, Greece and Portugal might be increased. (30) 79 80 81 82 83 84 85 86 87 88 89 (Total for Question 15 = 50 marks) 90 *16 UK productivity, as measured by output per worker, was 25 percentage points below the average for the rest of the major G7 economies in 2012, the widest gap since 1992. (a) Assess the view that productivity is the most significant factor influencing the international competitiveness of an economy’s goods and services. (20) (b) Evaluate the impact of a fall in productivity on an economy. (30) 91 92 93 94 95 96 97 98 99 100 101 (Total for Question 16 = 50 marks) 102 *17 (a) In 2011, Germany recorded a trade in goods surplus of €146.1 billion whereas the USA recorded a trade in goods deficit of $737 billion and the UK a deficit of £99.7 billion. Assess the possible causes of such differences in trade balances. (20) (b) Evaluate means by which trade imbalances could be reduced. (30) 103 104 105 106 107 108 109 110 (Total for Question 17 = 50 marks) 111 18 *(a) The UK fell from 9th to 12th place in The Global Competitiveness Index between 2007 and 2008. Examine the factors which might have caused a decrease in the international competitiveness of the UK’s goods and services. (20) *(b) Evalu",
      "marks": 20
     }
    ],
@@ -300,15 +245,9 @@
   {
    "question_no": 18,
    "paper_section": "B",
-   "stem": "18 Figure 2 Ghana’s current account of the balance of payments as a proportion of GDP, 2005–2014 0 –2 –4 –2.5 –4 –5.1 –6 –6.5 % –8 –8.2 –10 –10.8 –12 –11.6 –14 –12.1 –12.3 –14.6 –16 2004 2006 2008 2010 2012 2014 Figure 3 Ghana’s government budget bal",
-   "parts": [
-    {
-     "letter": "",
-     "text": "18 Figure 2 Ghana’s current account of the balance of payments as a proportion of GDP, 2005–2014 0 –2 –4 –2.5 –4 –5.1 –6 –6.5 % –8 –8.2 –10 –10.8 –12 –11.6 –14 –12.1 –12.3 –14.6 –16 2004 2006 2008 2010 2012 2014 Figure 3 Ghana’s government budget bal",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Figure 2 Ghana’s current account of the balance of payments as a proportion of GDP, 2005–2014 0 –2 –4 –2.5 –4 –5.1 –6 –6.5 % –8 –8.2 –10 –10.8 –12 –11.6 –14 –12.1 –12.3 –14.6 –16 2004 2006 2008 2010 2012 2014 Figure 3 Ghana’s government budget balance as a proportion of GDP 2005–2014 0 –0.4 –5 –2.7 –4.2 –5 –7.5 –8.1 –10 –9.5 % –10.1 –11.8 –15 –20 –24.2 –25 2004 2006 2008 2010 2012 2014",
+   "parts": [],
+   "marks_total": 50,
    "years": [
     2004,
     2006,
@@ -322,15 +261,9 @@
   {
    "question_no": 19,
    "paper_section": "B",
-   "stem": "19 Figure 4 Exchange rate: US dollars per 1 Ghana cedi, July 2007 to September 2014 1.25 1.05 0.85 US$ 0.65 0.45 0.25 2008 2009 2010 2012 2011 2013 2014 Figure 5 Central Government expenditure, 2009-2014 (% of GDP) 2009 2010 2011 2012 2013 2014 24.8",
-   "parts": [
-    {
-     "letter": "",
-     "text": "19 Figure 4 Exchange rate: US dollars per 1 Ghana cedi, July 2007 to September 2014 1.25 1.05 0.85 US$ 0.65 0.45 0.25 2008 2009 2010 2012 2011 2013 2014 Figure 5 Central Government expenditure, 2009-2014 (% of GDP) 2009 2010 2011 2012 2013 2014 24.8",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Figure 4 Exchange rate: US dollars per 1 Ghana cedi, July 2007 to September 2014 1.25 1.05 0.85 US$ 0.65 0.45 0.25 2008 2009 2010 2012 2011 2013 2014 Figure 5 Central Government expenditure, 2009-2014 (% of GDP) 2009 2010 2011 2012 2013 2014 24.8 25.7 25.1 33.1 31.8 31.1 Wages and salaries 6.8 8.7 7.5 10.0 10.4 9.7 Interest payments 2.7 3.0 2.7 3.4 4.7 6.8 Transfers to other Government units 3.5 4.2 4.2 6.0 4.9 4.6 Capital expenditure 6.8 6.7 6.2 6.6 5.1 4.8 Other 5.0 3.1 4.5 7.1 6.7 5.2 Total Government expenditure of which: 20 Extract 1 Ghana seeks International Monetary Fund (IMF) help after its currency depreciates by 40% Ghana, the country that was the prime example of the ‘Africa rising’ story of strong economic growth and improved governance, is to seek help from the IMF. The reversal of fortunes underlines the challenges the continent still faces. The West African nation will turn to the IMF for financial assistance after its currency (the cedi) plunged by 40% in value against the US dollar, making the cedi the worst performing currency in the world in 2014. Ghana is the second sub-Saharan African country to turn to the IMF for help in 2014, after Zambia announced its intention to do so in June. Ghana’s request for a bailout is likely to shake some investors, as Ghana was seen as a model of economic and political development in the continent. In 2007 it became the first country in sub-Saharan Africa, apart from South Africa, to raise $750 million through the issue of 10-year government bonds. Although the continent still has some of the world’s fastest-growing economies, issues including conflict, strikes, overspending by the state and the slow pace of reforms have put a brake on expansion. The opening of talks with the IMF about a financial rescue is a policy reversal for John Mahama, Ghana’s president, who has long insisted that his country would resolve its economic problems using home-grown solutions. Critics said Mr Mahama’s government has been slow to",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2007,
     2008,
@@ -351,26 +284,20 @@
    "parts": [
     {
      "letter": "(a)",
-     "text": "8888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8",
+     "text": "8888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888",
      "marks": null
     }
    ],
-   "marks_total": null,
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 39,
    "paper_section": "B",
-   "stem": "39 Extract 1 Brazil’s economy overtakes UK Brazil has claimed the UK’s spot as the world’s sixth largest economy after official figures showed its economy grew 2.7% in 2011 against the UK’s 0.8%. France remains in fifth place behind Germany, Japan, C",
-   "parts": [
-    {
-     "letter": "",
-     "text": "39 Extract 1 Brazil’s economy overtakes UK Brazil has claimed the UK’s spot as the world’s sixth largest economy after official figures showed its economy grew 2.7% in 2011 against the UK’s 0.8%. France remains in fifth place behind Germany, Japan, C",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Extract 1 Brazil’s economy overtakes UK Brazil has claimed the UK’s spot as the world’s sixth largest economy after official figures showed its economy grew 2.7% in 2011 against the UK’s 0.8%. France remains in fifth place behind Germany, Japan, China and the US. The per capita income of Brazilians remains less than a third of that enjoyed in the UK at approximately $11 900 (£7 400) per head, but the gap is narrowing all the time while developed economies largely stagnate. Brazil's dash for growth can be traced back to the mid-1990s when a series of privatisations ended the state's dominance of commercial life. China became a big customer, with a particular liking for soya beans and iron ore. The US also began to invest heavily in the country. Top of the list of economic attractions is agriculture and the processing of foodstuffs, which account for about a quarter of Brazilian GDP and 36% of exports. In the last 20 years it has become the world's largest producer of sugarcane, coffee and tropical fruits. It also has the world's largest commercial cattle herd (50% larger than that of the US) at 170 million animals, according to official figures. Oil is expected to become the next big commodity for export, especially if a way can be found to drill safely in the Atlantic's deep waters. Reserves are believed to equal those shared by Norway and the UK in the North Sea. President Lula da Silva brought in social policies to raise the incomes of Brazil's poorest people after his election in 2002. Dilma Rousseff, his successor, oversees a country where most people are considered middle class. Absolute poverty has dropped dramatically from 10% of the population in 2004 to 2.2% in 2009 and inequality, as measured by the Gini coefficient, has fallen to a 50-year low of 0.519. Key factors in these trends have been low inflation, consistent economic growth, social programmes and real increases in the minimum wage. Rousseff is a strong advocate of tackling corruption and increasin",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2002,
     2004,
@@ -382,11 +309,11 @@
   {
    "question_no": 41,
    "paper_section": "B",
-   "stem": "41 (b) Examine the likely effects of the appreciation of the real, Brazil’s currency, on its Balance of Payments accounts. (10) 42 (Total for Question 9 = 18 marks) 43 10 3&4&4 &* 9% <3,A,* &$<3 - <$ 9",
+   "stem": "41 (b) Examine the likely effects of the appreciation of the real, Brazil’s currency, on its Balance of Payments accounts. (10) 42 (Total for Question 9 = 18 marks) 43 10 \u00033&4&4 &* 9% \u0005<3,A,* \u0006&$<3 -\u0019 \u0002<\u001b$ 9 \u001b",
    "parts": [
     {
      "letter": "(b)",
-     "text": "41 (b) Examine the likely effects of the appreciation of the real, Brazil’s currency, on its Balance of Payments accounts. (10) 42 (Total for Question 9 = 18 marks) 43 10 3&4&4 &* 9% <3,A,* &$<3 - <$ 9  !&94 4  . 3 *9$ ,  , 4 ( 9  <3,A,* ,<*93& 4 /;B-B0\n&$<3 ; 9&,*(  94 4  . 3 *9$ ,  , 4 ( 9  <3,A,* ,<*93& 4 /;B-B0\n63I@ ! %3@ +(I@!A 4  H I@3AFF I@35!0 0+30 )FF5 DD!559!I@3AFF9! 9!I@359!ID  )!D J DH* HCP'HP44*DDH*HCP'HP44**97 44 &$<3 : * ).(,@) *9 &* 4 ( 9  <3,A,* ,<*93& 4 . 3  *9 /;B-B0\n63I@ ! I@3AFF I@35!0 0+30 )FF5 DD!559!I@3AFF9! 9!I@359!IDAFF+AF+ AJ!M5.+0! D+0 !M95)5D 0!/5.3N/!0FJAFF+A",
+     "text": "41 (b) Examine the likely effects of the appreciation of the real, Brazil’s currency, on its Balance of Payments accounts. (10) 42 (Total for Question 9 = 18 marks) 43 10 3&4&4 &* 9% <3,A,* &$<3 - <$ 9  !&94 4  . 3 *9$ ,  , 4 ( 9  <3,A,* ,<*93& 4 /;B-B0\n&$<3 ; 9&,*(  94 4  . 3 *9$ ,  , 4 ( 9  <3,A,* ,<*93& 4 /;B-B0\n63I@ ! %3@ +(I@!A 4  H I@3AFF I@35!0 0+30 )FF5 DD!559!I@3AFF9! 9!I@359!ID  )!D J DH* HCP'HP44*DDH*HCP'HP44**97 44 &$<3 : * ).(,@) *9 &* 4 ( 9  <3,A,* ,<*93& 4 . 3  *9 /;B-B0\n63I@ ! I@3AFF I@35!0 0+30 )FF5 DD!559!I@3AFF9! 9!I@359!IDAFF+AF+ AJ!M5.+0! D+0 !M95)5D 0!/5.3N/!0FJAFF+AF+ A2J !F+.! J.33-JFJHP4P7 &$<3 # *&9 ,<3 ,494 &* 4 ( 9  <3,A,* ,<*93& 4 /;BBB -BB0\n63I@ ! I@3AFF I@35!0 0+30 )FF5 DD55AA39!I@3AFF9! 9!I@359!ID0I+DA)3L9 3; FA!F$0/JIMJ I. .0($!07 45 ?939 - & 3 * 4 &* . 3 ,3)* &* <3,A,* ,*,)& 4 )! %!@ F)F @!! !?A !F @+A+A /+()F ! F)! %+@AF 3% A+/+.@ 5@3.!/A !.A!L)!@! +0 F)! I@3O30! )A !!0 3@0! 3IF9 0 3K!/!@ HP4P @!.0 ,3+0! @!! ! +0 !+0( %3@ ! F3 55.N %3@ %I0 A %@3/ F)! I@35!0 0+30 67 @!A I! A )!/! 0 F)! 0F!@0F+30. 30!F@N I0 6 79  %!L /30F)A .F!@ +0 5@+. HP44 3@FI(. ! /! F)! 0!MF 3I0F@N F3 A!!- AIAF0F+. %+00 +. AI553@F9 .F)3I() ! 303/+ (@3LF) 5+ -! I5 +0 /3AF  3I0F@+!A +0 HP4P F)!@! L!@! /@-! +%%!@!0 !A +0 5!@%3@/0 !9 !@/0N?A ! 303/N +A 33/+0( L+F) @3AA 3/!AF+ @3 I F 67 +0 @!A+0( G9&8 IF F)! @+A) ! 303/N 30F@ F! N 49C8 +0 F)! %+0. :I@F!@ 3% HP4P 0 +A %3@! AF F3 (@3L N .!AA F)0 48 +0 HP449 )! 3IF.33%3@ @!! ! +A L3@A!  %!.. N G918 +0 HP4P9 F +A 03F.! F)F  +0 3I0F@+!A 3IFA+ ! F)! I@3 AI ) A @+F+0 3.0 0 !A5! +..N L! !0 (@!L F  @F! %AF!@ F)0 F)! I@3O30! K!@(! +0 F)! %+@AF",
      "marks": 10
     }
    ],
@@ -398,14 +325,8 @@
    "question_no": 44,
    "paper_section": "B",
    "stem": "44 USA",
-   "parts": [
-    {
-     "letter": "",
-     "text": "44 USA",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
@@ -427,19 +348,14 @@
   {
    "question_no": 49,
    "paper_section": "B",
-   "stem": "49 Extract 1 US trade disputes President Obama has promised that two million of the jobs which America needs to create in the next five years are to come from doubling US exports. The US is to have a National Export Initiative which will include an e",
-   "parts": [
-    {
-     "letter": "",
-     "text": "49 Extract 1 US trade disputes President Obama has promised that two million of the jobs which America needs to create in the next five years are to come from doubling US exports. The US is to have a National Export Initiative which will include an e",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Extract 1 US trade disputes President Obama has promised that two million of the jobs which America needs to create in the next five years are to come from doubling US exports. The US is to have a National Export Initiative which will include an export promotion cabinet and a policy of getting tough with trading partners who “have not played by the same set of rules” as the US. A major problem is the undervaluation of China’s currency, the renminbi, against the dollar. President Obama will also have to settle several trade disputes, especially the one with Mexico. Mexico imported $129 billion in American exports in 2009. In response to trade union pressure, the US Congress cancelled a trial programme that allowed Mexican trucks to travel more freely into the US. In retaliation, Mexico imposed $2.4 billion in tariffs on a variety of American goods, resulting in a loss of $2.6 billion in US exports and 25 000 jobs. Additionally, in 2009, Brazil persuaded the World Trade Organisation (WTO) that American government subsidies and loan guarantees to cotton growers violated WTO rules. This ruling allows Brazil to impose $560m in retaliatory tariffs on cotton goods, beauty products and cars. More importantly, Brazil is free to impose other penalties, most notably ignoring US patents in the media, pharmaceutical and technology industries. This retaliation by Brazil could result in thousands of American workers losing their jobs. 5 10 15 Source: The Sunday Times, 14 March 2010 and the Financial Times, 12 March 2010. Extract 2 The Chinese currency The undervaluation of China’s currency, the renminbi, against the dollar has been a source of tension between the US and China for some time. The Chinese government has kept the renminbi at 6.83 per dollar since mid-2008 to protect its exporters from the global recession and a contraction in world trade. China has accumulated a record $2.4 trillion of reserves and $889 billion of US government debt, partly as a result of its exchange",
+   "parts": [],
+   "marks_total": 0,
    "years": [
-    2009
+    2009,
+    2010
    ],
-   "year_label": "2009"
+   "year_label": "2009–2010"
   },
   {
    "question_no": 51,
@@ -459,30 +375,20 @@
   {
    "question_no": 56,
    "paper_section": "B",
-   "stem": "56 N36990A_paper_GCE_Economics_Pape25 25 16/11/2009 11:30:01 Figure 3: UK Public Sector Net Debt (the National Debt) as a percentage of GDP: 2002–2014 80 70 79% 60 % of GDP 50 40 FORECAST 30 20 13 /1 4 2 /1 11 0 20 /1 20 09 /0 8 6 20 07 /0 05 4 20 0",
-   "parts": [
-    {
-     "letter": "",
-     "text": "56 N36990A_paper_GCE_Economics_Pape25 25 16/11/2009 11:30:01 Figure 3: UK Public Sector Net Debt (the National Debt) as a percentage of GDP: 2002–2014 80 70 79% 60 % of GDP 50 40 FORECAST 30 20 13 /1 4 2 /1 11 0 20 /1 20 09 /0 8 6 20 07 /0 05 4 20 0",
-     "marks": null
-    }
+   "stem": "N36990A_paper_GCE_Economics_Pape25 25 16/11/2009 11:30:01 Figure 3: UK Public Sector Net Debt (the National Debt) as a percentage of GDP: 2002–2014 80 70 79% 60 % of GDP 50 40 FORECAST 30 20 13 /1 4 2 /1 11 0 20 /1 20 09 /0 8 6 20 07 /0 05 4 20 03 20 20 01 /0 /0 2 20 Source: The Independent, 23 April 2009 Sean O’Grady ‘So much for balancing the books: this is worse than we ever imagined’. Figure 4: Public Sector Net Debt as a percentage of GDP in Selected countries (2008 forecasts) Figure 5: Sterling’s (£) trade-weighted index; 2005 = 100 130 120 % of GDP 110 Italy 105 100 Canada 58",
+   "parts": [],
+   "marks_total": 0,
+   "years": [
+    2009
    ],
-   "marks_total": null,
-   "years": [],
-   "year_label": null
+   "year_label": "2009"
   },
   {
    "question_no": 58,
    "paper_section": "B",
-   "stem": "58 N36990A_paper_GCE_Economics_Pape27 27 16/11/2009 11:30:05 *12 Assess the likely economic implications of ‘the 27% decline in sterling’s tradeweighted index... between July 2007 and March 2009’ (Extract 2, lines 17–18). (15) 59",
-   "parts": [
-    {
-     "letter": "",
-     "text": "58 N36990A_paper_GCE_Economics_Pape27 27 16/11/2009 11:30:05 *12 Assess the likely economic implications of ‘the 27% decline in sterling’s tradeweighted index... between July 2007 and March 2009’ (Extract 2, lines 17–18). (15) 59",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "N36990A_paper_GCE_Economics_Pape27 27 16/11/2009 11:30:05 *12 Assess the likely economic implications of ‘the 27% decline in sterling’s tradeweighted index... between July 2007 and March 2009’ (Extract 2, lines 17–18). (15) 59",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2007,
     2009
@@ -492,60 +398,36 @@
   {
    "question_no": 60,
    "paper_section": "B",
-   "stem": "60 N36990A_paper_GCE_Economics_Pape37 37 16/11/2009 11:30:23 (Total for Question 12 = 15 marks) END OF SECTION B",
-   "parts": [
-    {
-     "letter": "",
-     "text": "60 N36990A_paper_GCE_Economics_Pape37 37 16/11/2009 11:30:23 (Total for Question 12 = 15 marks) END OF SECTION B",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "N36990A_paper_GCE_Economics_Pape37 37 16/11/2009 11:30:23 ( ) END OF SECTION B",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 61,
    "paper_section": "B",
-   "stem": "61 SECTION C Write your answers in the spaces provided.",
-   "parts": [
-    {
-     "letter": "",
-     "text": "61 SECTION C Write your answers in the spaces provided.",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "SECTION C Write your answers in the spaces provided.",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 65,
    "paper_section": "B",
-   "stem": "65 Country Source: http://www.imf.org/external/pubs/ weo 57 1975 80 85 90 95 2000 05",
-   "parts": [
-    {
-     "letter": "",
-     "text": "65 Country Source: http://www.imf.org/external/pubs/ weo 57 1975 80 85 90 95 2000 05",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Country Source: http://www.imf.org/external/pubs/ weo 57 1975 80 85 90 95 2000 05",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 70,
    "paper_section": "B",
-   "stem": "70 Japan 201 UK",
-   "parts": [
-    {
-     "letter": "",
-     "text": "70 Japan 201 UK",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Japan 201 UK",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
@@ -553,14 +435,8 @@
    "question_no": 80,
    "paper_section": "B",
    "stem": "80 France 67",
-   "parts": [
-    {
-     "letter": "",
-     "text": "80 France 67",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
@@ -568,14 +444,8 @@
    "question_no": 90,
    "paper_section": "B",
    "stem": "90 Germany 77",
-   "parts": [
-    {
-     "letter": "",
-     "text": "90 Germany 77",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   }

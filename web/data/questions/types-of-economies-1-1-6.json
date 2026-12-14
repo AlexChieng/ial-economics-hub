@@ -12,7 +12,7 @@
     {
      "letter": "(b)",
      "text": "(Total for Question 1 = 4 marks) 1",
-     "marks": null
+     "marks": 2
     }
    ],
    "marks_total": 4,
@@ -32,7 +32,7 @@
     {
      "letter": "(b)",
      "text": "Marx criticised the private ownership of factors of production (Total for Question 2 = 3 marks) 2",
-     "marks": null
+     "marks": 1
     }
    ],
    "marks_total": 3,
@@ -42,14 +42,8 @@
   {
    "question_no": 3,
    "paper_section": "A",
-   "stem": "3 One reason for the existence of mixed economies is that (1) A the profit motive is always undesirable B the free market economy always allocates resources efficiently C competition between firms ensures consumer welfare is maximised D the free mark",
-   "parts": [
-    {
-     "letter": "",
-     "text": "3 One reason for the existence of mixed economies is that (1) A the profit motive is always undesirable B the free market economy always allocates resources efficiently C competition between firms ensures consumer welfare is maximised D the free mark",
-     "marks": null
-    }
-   ],
+   "stem": "One reason for the existence of mixed economies is that (1) A the profit motive is always undesirable B the free market economy always allocates resources efficiently C competition between firms ensures consumer welfare is maximised D the free market economy may lead to market failure. Answer Explanation (3) ( ) END OF SECTION A 3 M35967A_GCE_AS_Economics_Jan_2012 2 03/09/2009 10:58:50",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null

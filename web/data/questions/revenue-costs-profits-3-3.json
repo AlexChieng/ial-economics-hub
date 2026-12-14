@@ -7,14 +7,8 @@
   {
    "question_no": 1,
    "paper_section": "A",
-   "stem": "1 Patrick Street Productions produces musicals. Its latest production is ‘It’s a Wonderful Life’ and the total cost of this production is $200 000. The ticket price is $40. The theatre has a capacity of 300 seats. The company aims for revenue maximis",
-   "parts": [
-    {
-     "letter": "",
-     "text": "1 Patrick Street Productions produces musicals. Its latest production is ‘It’s a Wonderful Life’ and the total cost of this production is $200 000. The ticket price is $40. The theatre has a capacity of 300 seats. The company aims for revenue maximis",
-     "marks": null
-    }
-   ],
+   "stem": "Patrick Street Productions produces musicals. Its latest production is ‘It’s a Wonderful Life’ and the total cost of this production is $200 000. The ticket price is $40. The theatre has a capacity of 300 seats. The company aims for revenue maximisation. If this is achieved, revenue from ticket sales will cover 30% of total costs. Charitable donations contribute 12.5% towards total cost and a government subsidy ensures the production covers all of its costs. (Source adapted from: https://www.cbc.ca/news/canada/british-columbia/a-bit-ofa-desperate-time-as-costs-rise-professional-theatre-companies-survive-rather-thanthrive-1.5489733) Calculate the total revenue from ticket sales for ‘It’s a Wonderful Life’, assuming it is shown only five times, all at full capacity. You are advised to show your working. (2) ( ) 1",
+   "parts": [],
    "marks_total": 2,
    "years": [],
    "year_label": null
@@ -27,7 +21,7 @@
     {
      "letter": "(a)",
      "text": "",
-     "marks": null
+     "marks": 1
     },
     {
      "letter": "(b)",
@@ -47,14 +41,8 @@
   {
    "question_no": 3,
    "paper_section": "A",
-   "stem": "3 In 2016, the insurance group Esure undertook a demerger with its GoCompare price comparison website. Following the demerger, GoCompare announced in 2017 a profit of £17.5 million, up 21.5% on 2016. Total revenue in 2017 was £75.8 million, up 4.1% o",
-   "parts": [
-    {
-     "letter": "",
-     "text": "3 In 2016, the insurance group Esure undertook a demerger with its GoCompare price comparison website. Following the demerger, GoCompare announced in 2017 a profit of £17.5 million, up 21.5% on 2016. Total revenue in 2017 was £75.8 million, up 4.1% o",
-     "marks": null
-    }
-   ],
+   "stem": "In 2016, the insurance group Esure undertook a demerger with its GoCompare price comparison website. Following the demerger, GoCompare announced in 2017 a profit of £17.5 million, up 21.5% on 2016. Total revenue in 2017 was £75.8 million, up 4.1% on 2016.\nCalculate, using the information provided, the total costs of GoCompare in 2016. (4) ( ) 4",
+   "parts": [],
    "marks_total": 4,
    "years": [
     2016,
@@ -65,29 +53,17 @@
   {
    "question_no": 4,
    "paper_section": "A",
-   "stem": "4 Emily owns and operates a nail ink salon. The diagram shows the cost and revenue curves for treatments at her nail ink salon. Initially, Emily sets her price to maximise profits. Costs, Revenue per treatment (£) MC AC 17 12 9",
-   "parts": [
-    {
-     "letter": "",
-     "text": "4 Emily owns and operates a nail ink salon. The diagram shows the cost and revenue curves for treatments at her nail ink salon. Initially, Emily sets her price to maximise profits. Costs, Revenue per treatment (£) MC AC 17 12 9",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Emily owns and operates a nail ink salon. The diagram shows the cost and revenue curves for treatments at her nail ink salon. Initially, Emily sets her price to maximise profits. Costs, Revenue per treatment (£) MC AC 17 12 9",
+   "parts": [],
+   "marks_total": 4,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 5,
    "paper_section": "A",
-   "stem": "5 In 2015 JCB, the construction equipment manufacturer, experienced a 6% fall in revenue. This resulted from a reduction in sales of construction equipment to emerging markets. Draw a cost and revenue diagram to show the likely impact of a reduction",
-   "parts": [
-    {
-     "letter": "",
-     "text": "5 In 2015 JCB, the construction equipment manufacturer, experienced a 6% fall in revenue. This resulted from a reduction in sales of construction equipment to emerging markets. Draw a cost and revenue diagram to show the likely impact of a reduction",
-     "marks": null
-    }
-   ],
+   "stem": "In 2015 JCB, the construction equipment manufacturer, experienced a 6% fall in revenue. This resulted from a reduction in sales of construction equipment to emerging markets. Draw a cost and revenue diagram to show the likely impact of a reduction in sales of construction equipment on JCB’s profits. (4) ( ) 7",
+   "parts": [],
    "marks_total": 4,
    "years": [
     2015
@@ -102,7 +78,7 @@
     {
      "letter": "(a)",
      "text": "",
-     "marks": null
+     "marks": 1
     },
     {
      "letter": "(b)",
@@ -119,14 +95,8 @@
   {
    "question_no": 7,
    "paper_section": "A",
-   "stem": "7 Blackberry made a loss of $4.4 billion in quarter 3, 2013 but continued to operate. Explain one condition under which loss-making firms might continue to operate in the short-run. (4) (Total for Question 7 = 4 marks) 10",
-   "parts": [
-    {
-     "letter": "",
-     "text": "7 Blackberry made a loss of $4.4 billion in quarter 3, 2013 but continued to operate. Explain one condition under which loss-making firms might continue to operate in the short-run. (4) (Total for Question 7 = 4 marks) 10",
-     "marks": null
-    }
-   ],
+   "stem": "Blackberry made a loss of $4.4 billion in quarter 3, 2013 but continued to operate. Explain one condition under which loss-making firms might continue to operate in the short-run. (4) ( ) 10",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -134,7 +104,7 @@
   {
    "question_no": 8,
    "paper_section": "A",
-   "stem": "8 AR 0 25",
+   "stem": "Assume a firm is operating under conditions of perfect competition. The market price is above the firm’s average cost. Which of the following are the most likely long run consequences for this firm? (1) A Its price will fall and it will increase output B Its price will fall and it will decrease output C Its price will rise and it will increase output D It will keep its price and output unchanged E It will shut down and exit the industry Answer Explanation (3) ( ) 11",
    "parts": [
     {
      "letter": "(c)",
@@ -149,14 +119,8 @@
   {
    "question_no": 9,
    "paper_section": "A",
-   "stem": "9 In 2016, Tata Steel reported that it made losses of £1 million a day from its UK operations. Under which one of the following conditions is a firm with short-term losses most likely to shut down operations? (1) A It is not covering average fixed co",
-   "parts": [
-    {
-     "letter": "",
-     "text": "9 In 2016, Tata Steel reported that it made losses of £1 million a day from its UK operations. Under which one of the following conditions is a firm with short-term losses most likely to shut down operations? (1) A It is not covering average fixed co",
-     "marks": null
-    }
-   ],
+   "stem": "In 2016, Tata Steel reported that it made losses of £1 million a day from its UK operations. Under which one of the following conditions is a firm with short-term losses most likely to shut down operations? (1) A It is not covering average fixed costs in the short run B It is not covering average variable costs in the short run C It is experiencing diseconomies of scale D It is not covering marginal costs in the short run E There are low sunk costs in the industry Answer Explanation (3) ( ) 12",
+   "parts": [],
    "marks_total": 4,
    "years": [
     2016
@@ -166,14 +130,8 @@
   {
    "question_no": 10,
    "paper_section": "A",
-   "stem": "10 Commodities such as oil, copper and iron ore have fallen significantly in price since 2011. These commodities are major costs for manufacturing firms such as BAE (aerospace) and BMW Mini (cars). The most likely consequences for these firms of lowe",
-   "parts": [
-    {
-     "letter": "",
-     "text": "10 Commodities such as oil, copper and iron ore have fallen significantly in price since 2011. These commodities are major costs for manufacturing firms such as BAE (aerospace) and BMW Mini (cars). The most likely consequences for these firms of lowe",
-     "marks": null
-    }
-   ],
+   "stem": "Commodities such as oil, copper and iron ore have fallen significantly in price since 2011. These commodities are major costs for manufacturing firms such as BAE (aerospace) and BMW Mini (cars). The most likely consequences for these firms of lower commodity prices are: (1) Output Profits A Rise Rise B Constant Constant C Fall Fall D Constant Fall E Constant Fall Answer Explanation (3) ( ) 13",
+   "parts": [],
    "marks_total": 4,
    "years": [
     2011
@@ -183,14 +141,8 @@
   {
    "question_no": 11,
    "paper_section": "A",
-   "stem": "11 A firm which prints greetings cards records its short run costs. It observes that the average cost per card decreases as more are produced, although the marginal cost is rising. It follows that (1) A there are economies of scale B the law of dimin",
-   "parts": [
-    {
-     "letter": "",
-     "text": "11 A firm which prints greetings cards records its short run costs. It observes that the average cost per card decreases as more are produced, although the marginal cost is rising. It follows that (1) A there are economies of scale B the law of dimin",
-     "marks": null
-    }
-   ],
+   "stem": "A firm which prints greetings cards records its short run costs. It observes that the average cost per card decreases as more are produced, although the marginal cost is rising. It follows that (1) A there are economies of scale B the law of diminishing returns has not yet set in C the fixed costs are zero D marginal costs rise whenever average costs fall E marginal costs are below average costs Answer Explanation (3) ( ) 14",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -198,15 +150,9 @@
   {
    "question_no": 12,
    "paper_section": "A",
-   "stem": "12 The following table shows the number of new technology ‘Tech Companies’ based at East End Tech City, a technology cluster located in East London. Year Number of Tech Companies 2009 15 2010 85 2011 200 2012 5 000 2013 15 600 (Source: UHY Hacker You",
-   "parts": [
-    {
-     "letter": "",
-     "text": "12 The following table shows the number of new technology ‘Tech Companies’ based at East End Tech City, a technology cluster located in East London. Year Number of Tech Companies 2009 15 2010 85 2011 200 2012 5 000 2013 15 600 (Source: UHY Hacker You",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "The following table shows the number of new technology ‘Tech Companies’ based at East End Tech City, a technology cluster located in East London. Year Number of Tech Companies 2009 15 2010 85 2011 200 2012 5 000 2013 15 600\nThe data suggest that Tech Companies in East London are experiencing (1) A external economies of scale B high commercial barriers to entry C financial diseconomies of scale D diminishing marginal returns E an increasing level of merger activity Answer",
+   "parts": [],
+   "marks_total": 1,
    "years": [
     2009,
     2010,
@@ -219,14 +165,8 @@
   {
    "question_no": 14,
    "paper_section": "A",
-   "stem": "14 Lufthansa, a German airline, owned British Midlands International (BMI), a loss-making airline. Lufthansa announced plans to sell BMI in November 2011. Which one of the following is the most likely reason for this sale? (1) A The BMI part of the b",
-   "parts": [
-    {
-     "letter": "",
-     "text": "14 Lufthansa, a German airline, owned British Midlands International (BMI), a loss-making airline. Lufthansa announced plans to sell BMI in November 2011. Which one of the following is the most likely reason for this sale? (1) A The BMI part of the b",
-     "marks": null
-    }
-   ],
+   "stem": "Lufthansa, a German airline, owned British Midlands International (BMI), a loss-making airline. Lufthansa announced plans to sell BMI in November 2011. Which one of the following is the most likely reason for this sale? (1) A The BMI part of the business was facing increasing marginal returns B BMI was experiencing falling marginal costs C To benefit from conglomerate integration D To increase market concentration E To reduce diseconomies of scale Answer Explanation (3) ( ) 19",
+   "parts": [],
    "marks_total": 4,
    "years": [
     2011
@@ -236,14 +176,8 @@
   {
    "question_no": 15,
    "paper_section": "A",
-   "stem": "15 Explanation (3) (Total for Question 12 = 4 marks) 16 13 .% L 3% %38Q -0P%F L.% ,/*0E4 85 %5LEL085 EL08 05  F%3% L085 8* 05#OFLE03 F% L8EF 05 L.% >  ;.5 $'\"(5+ ., ,;5;(., 5;(. 88# 45O* LOE05- 9H>' %L3 .8OF%.83# *OE50LOE% 45O* L",
-   "parts": [
-    {
-     "letter": "",
-     "text": "15 Explanation (3) (Total for Question 12 = 4 marks) 16 13 .% L 3% %38Q -0P%F L.% ,/*0E4 85 %5LEL085 EL08 05  F%3% L085 8* 05#OFLE03 F% L8EF 05 L.% >  ;.5 $'\"(5+ ., ,;5;(., 5;(. 88# 45O* LOE05- 9H>' %L3 .8OF%.83# *OE50LOE% 45O* L",
-     "marks": null
-    }
-   ],
+   "stem": "15 Explanation (3) (Total for Question 12 = 4 marks) 16 13 \u0014.% L\u001a 3% %38Q -0P%F L.% ,/*0E4 85 %5LE\u001aL085 E\u001aL08 05 \u001a F%3% L085 8* 05#OFLE0\u001a3 F% L8EF 05 L.% \u0015\u0013\u0001> \u0012 \u001a;.5 $'\"(5+ \u001a.,\u001a ,;5\u0017;(., 5\u0017;(. \u000688# 4\u001a5O*\u001a LOE05- 9H>' %L\u001a3 .8OF%.83# *OE50LOE% 4\u001a5O*\u001a L",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -251,14 +185,8 @@
   {
    "question_no": 16,
    "paper_section": "A",
-   "stem": "16 A sports equipment chain of shops faces a downward sloping demand curve and is making supernormal profits. The impact of a significant rise in the rent for the shops is likely to lead to (1) Price Profit A No change No change B Rise No change C Ri",
-   "parts": [
-    {
-     "letter": "",
-     "text": "16 A sports equipment chain of shops faces a downward sloping demand curve and is making supernormal profits. The impact of a significant rise in the rent for the shops is likely to lead to (1) Price Profit A No change No change B Rise No change C Ri",
-     "marks": null
-    }
-   ],
+   "stem": "A sports equipment chain of shops faces a downward sloping demand curve and is making supernormal profits. The impact of a significant rise in the rent for the shops is likely to lead to (1) Price Profit A No change No change B Rise No change C Rise Fall D Fall Fall E No change Fall Answer Explanation (3) ( ) 21",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -266,14 +194,8 @@
   {
    "question_no": 17,
    "paper_section": "A",
-   "stem": "17 In October 2011 Boeing’s 787 Dreamliner aircraft entered commercial operation. The firm announced that its fixed costs of development had been much higher than expected. Assuming the firm is profit maximising, what impact is an increase in fixed c",
-   "parts": [
-    {
-     "letter": "",
-     "text": "17 In October 2011 Boeing’s 787 Dreamliner aircraft entered commercial operation. The firm announced that its fixed costs of development had been much higher than expected. Assuming the firm is profit maximising, what impact is an increase in fixed c",
-     "marks": null
-    }
-   ],
+   "stem": "In October 2011 Boeing’s 787 Dreamliner aircraft entered commercial operation. The firm announced that its fixed costs of development had been much higher than expected. Assuming the firm is profit maximising, what impact is an increase in fixed costs likely to have on output, price and profit? (1) Output Price Profit A No change No change No change B No change No change Fall C No change Rise No change D Fall Rise No change E Fall Rise Fall Answer Explanation (3) ( ) 22",
+   "parts": [],
    "marks_total": 4,
    "years": [
     2011
@@ -283,14 +205,8 @@
   {
    "question_no": 18,
    "paper_section": "A",
-   "stem": "18 A firm cuts the price of its product. As a result, total revenue falls and marginal cost rises. Over this range of output, it can be inferred that (1) A the price elasticity of demand is relatively elastic and there are diseconomies of scale B the",
-   "parts": [
-    {
-     "letter": "",
-     "text": "18 A firm cuts the price of its product. As a result, total revenue falls and marginal cost rises. Over this range of output, it can be inferred that (1) A the price elasticity of demand is relatively elastic and there are diseconomies of scale B the",
-     "marks": null
-    }
-   ],
+   "stem": "A firm cuts the price of its product. As a result, total revenue falls and marginal cost rises. Over this range of output, it can be inferred that (1) A the price elasticity of demand is relatively elastic and there are diseconomies of scale B the price elasticity of demand is relatively inelastic and there are diminishing returns to a variable factor of production C the price elasticity of demand is unitary and there are diseconomies of scale D the firm's marginal profit would increase E the firm is making a loss Answer Explanation (3) ( ) 23 19 +- + 4' I+# '4004O-2* #BI #P60-2B I+# B+6# 4' I+# B+4AI AL2 1A*-20 4BI LAN# #IO##2  2! < -+.\n+# 0O 4' !-1-2-B+-2* 1A*-20 A#ILA2B  +# 0O 4' -2 A#B-2* 1A*-20 6A4!L I  N#A*# 4BIB A# A-B-2*  N#A*# NA- 0# 4BIB A# A-B-2*\n4241-#B 4' B 0# 2BO#A P602I-42 -:. : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : :",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -298,14 +214,8 @@
   {
    "question_no": 20,
    "paper_section": "A",
-   "stem": "20 General Motors made a loss of $4.3billion in 2009. Under which one of the following conditions are firms such as this likely to keep operating? (1) A The market is highly contestable B They are covering average variable costs in the short run C To",
-   "parts": [
-    {
-     "letter": "",
-     "text": "20 General Motors made a loss of $4.3billion in 2009. Under which one of the following conditions are firms such as this likely to keep operating? (1) A The market is highly contestable B They are covering average variable costs in the short run C To",
-     "marks": null
-    }
-   ],
+   "stem": "General Motors made a loss of $4.3billion in 2009. Under which one of the following conditions are firms such as this likely to keep operating? (1) A The market is highly contestable B They are covering average variable costs in the short run C Total revenue is less than total cost in the long run D They are covering marginal costs in the short run E There are low sunk costs in the industry Answer Explanation (3) ( ) 25",
+   "parts": [],
    "marks_total": 4,
    "years": [
     2009
@@ -315,14 +225,8 @@
   {
    "question_no": 21,
    "paper_section": "A",
-   "stem": "21 The price of cotton, a major cost component in the clothing sold by retailers Next, Primark and Debenhams, is predicted to rise significantly. What will be the effect on these firms, if other factors remain constant? (1) Output Profits A Rise Rise",
-   "parts": [
-    {
-     "letter": "",
-     "text": "21 The price of cotton, a major cost component in the clothing sold by retailers Next, Primark and Debenhams, is predicted to rise significantly. What will be the effect on these firms, if other factors remain constant? (1) Output Profits A Rise Rise",
-     "marks": null
-    }
-   ],
+   "stem": "The price of cotton, a major cost component in the clothing sold by retailers Next, Primark and Debenhams, is predicted to rise significantly. What will be the effect on these firms, if other factors remain constant? (1) Output Profits A Rise Rise B Constant Constant C Fall Fall D Constant Fall E Fall Constant Answer Explanation (3) ( ) 26",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -330,14 +234,8 @@
   {
    "question_no": 22,
    "paper_section": "A",
-   "stem": "22 A large number of small bakeries in a competitive industry are taken over and combined to form a single monopoly supplier. Assuming constant average costs, what effect will this have on price and output? (1) Price Output A fall fall B no change no",
-   "parts": [
-    {
-     "letter": "",
-     "text": "22 A large number of small bakeries in a competitive industry are taken over and combined to form a single monopoly supplier. Assuming constant average costs, what effect will this have on price and output? (1) Price Output A fall fall B no change no",
-     "marks": null
-    }
-   ],
+   "stem": "A large number of small bakeries in a competitive industry are taken over and combined to form a single monopoly supplier. Assuming constant average costs, what effect will this have on price and output? (1) Price Output A fall fall B no change no change C rise rise D no change fall E rise fall Answer Explanation (3) ( ) 27",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -345,14 +243,8 @@
   {
    "question_no": 23,
    "paper_section": "A",
-   "stem": "23 If a firm’s fixed costs increase by 20 per cent, marginal costs will increase by: (1) A zero B 10% C 20% D 100% E 200%. Answer Explanation (3) (Total for Question 23 = 4 marks) 28 38819A_GCE_Economics_June_2011.i6 6 17/11/2010 14:30:33",
-   "parts": [
-    {
-     "letter": "",
-     "text": "23 If a firm’s fixed costs increase by 20 per cent, marginal costs will increase by: (1) A zero B 10% C 20% D 100% E 200%. Answer Explanation (3) (Total for Question 23 = 4 marks) 28 38819A_GCE_Economics_June_2011.i6 6 17/11/2010 14:30:33",
-     "marks": null
-    }
-   ],
+   "stem": "If a firm’s fixed costs increase by 20 per cent, marginal costs will increase by: (1) A zero B 10% C 20% D 100% E 200%. Answer Explanation (3) ( ) 28 38819A_GCE_Economics_June_2011.i6 6 17/11/2010 14:30:33",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -360,14 +252,8 @@
   {
    "question_no": 24,
    "paper_section": "A",
-   "stem": "24 Costs/ revenues (£) MC Z X V T AC •Y •W AVC • US • AR O R Quantity MR The diagram shows the costs and revenues for a profit maximising firm in a market. The most likely outcome for the firm, assuming no change in costs or demand, is to (1) A conti",
-   "parts": [
-    {
-     "letter": "",
-     "text": "24 Costs/ revenues (£) MC Z X V T AC •Y •W AVC • US • AR O R Quantity MR The diagram shows the costs and revenues for a profit maximising firm in a market. The most likely outcome for the firm, assuming no change in costs or demand, is to (1) A conti",
-     "marks": null
-    }
-   ],
+   "stem": "Costs/ revenues (£) MC Z X V T AC •Y •W AVC • US • AR O R Quantity MR The diagram shows the costs and revenues for a profit maximising firm in a market. The most likely outcome for the firm, assuming no change in costs or demand, is to (1) A continue in business and make supernormal profit ZYWX B continue in business and raise the price C continue in business and cut the price D continue in business in the short run but shut down in the long run E shut down immediately. Answer Explanation (3) ( ) 29",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -375,14 +261,8 @@
   {
    "question_no": 25,
    "paper_section": "A",
-   "stem": "25 In December 2009 the Royal Mail announced that it had made a 4% increase in profits compared to 2008, despite a fall of 3 million items a day in the amount of post being sent. The most likely reason for the increase in profits was (1) A an increas",
-   "parts": [
-    {
-     "letter": "",
-     "text": "25 In December 2009 the Royal Mail announced that it had made a 4% increase in profits compared to 2008, despite a fall of 3 million items a day in the amount of post being sent. The most likely reason for the increase in profits was (1) A an increas",
-     "marks": null
-    }
-   ],
+   "stem": "In December 2009 the Royal Mail announced that it had made a 4% increase in profits compared to 2008, despite a fall of 3 million items a day in the amount of post being sent. The most likely reason for the increase in profits was (1) A an increase in contestability in the postal market B a fall in the real price of postage stamps C a rise in nominal wages of postal workers D a fall in employment in the Royal Mail E external diseconomies of scale in the postal industry. Answer Explanation (3) ( )",
+   "parts": [],
    "marks_total": 4,
    "years": [
     2008,
@@ -393,14 +273,8 @@
   {
    "question_no": 26,
    "paper_section": "A",
-   "stem": "26 Total revenue 0 X Output The diagram shows the total revenue curve of a firm. It can be deduced that: (1) A average revenue and marginal revenue will be upward sloping as output increases B average revenue will be equal to marginal revenue as outp",
-   "parts": [
-    {
-     "letter": "",
-     "text": "26 Total revenue 0 X Output The diagram shows the total revenue curve of a firm. It can be deduced that: (1) A average revenue and marginal revenue will be upward sloping as output increases B average revenue will be equal to marginal revenue as outp",
-     "marks": null
-    }
-   ],
+   "stem": "Total revenue 0 X Output The diagram shows the total revenue curve of a firm. It can be deduced that: (1) A average revenue and marginal revenue will be upward sloping as output increases B average revenue will be equal to marginal revenue as output increases C average cost will be falling as output increases D the firm will be making maximum profit at output 0X E average revenue and marginal revenue will both be falling as output increases. Answer Explanation (3) ( )",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -408,14 +282,8 @@
   {
    "question_no": 27,
    "paper_section": "A",
-   "stem": "27 A mobile phone company finds that its total costs are best illustrated by the following curve. What can be deduced about costs over the usual range of output AB? (1) Costs Total costs 0 A B Quantity of Mobile Phones A Total costs are rising B Marg",
-   "parts": [
-    {
-     "letter": "",
-     "text": "27 A mobile phone company finds that its total costs are best illustrated by the following curve. What can be deduced about costs over the usual range of output AB? (1) Costs Total costs 0 A B Quantity of Mobile Phones A Total costs are rising B Marg",
-     "marks": null
-    }
-   ],
+   "stem": "A mobile phone company finds that its total costs are best illustrated by the following curve. What can be deduced about costs over the usual range of output AB? (1) Costs Total costs 0 A B Quantity of Mobile Phones A Total costs are rising B Marginal costs are zero C Average costs are constant D Average costs are rising E Marginal costs are rising. Answer Explanation (3) ( )",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -423,14 +291,8 @@
   {
    "question_no": 28,
    "paper_section": "A",
-   "stem": "28 A profit maximising monopolist facing constant average costs experiences a decrease in demand. Other things being equal, which of the following is likely to happen? (1) Output Price Profit A Stays constant Falls Falls B Rises Rises Stays constant",
-   "parts": [
-    {
-     "letter": "",
-     "text": "28 A profit maximising monopolist facing constant average costs experiences a decrease in demand. Other things being equal, which of the following is likely to happen? (1) Output Price Profit A Stays constant Falls Falls B Rises Rises Stays constant",
-     "marks": null
-    }
-   ],
+   "stem": "A profit maximising monopolist facing constant average costs experiences a decrease in demand. Other things being equal, which of the following is likely to happen? (1) Output Price Profit A Stays constant Falls Falls B Rises Rises Stays constant C Stays constant Rises Falls D Falls Rises Falls E Falls Falls Falls Answer Explanation (3) ( ) END OF SECTION A",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -439,89 +301,53 @@
    "question_no": 30,
    "paper_section": "A",
    "stem": "30 Revenue £",
-   "parts": [
-    {
-     "letter": "",
-     "text": "30 Revenue £",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "parts": [],
+   "marks_total": 4,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 31,
    "paper_section": "A",
-   "stem": "31 M36989A_paper_GCE_Economics_June8 8 11/12/2009 09:35:20",
-   "parts": [
-    {
-     "letter": "",
-     "text": "31 M36989A_paper_GCE_Economics_June8 8 11/12/2009 09:35:20",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "M36989A_paper_GCE_Economics_June8 8 11/12/2009 09:35:20",
+   "parts": [],
+   "marks_total": 14,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 32,
    "paper_section": "A",
-   "stem": "32 M36367A_GCE_Economics_Jan_2010.i4 4 10/09/2009 11:55:34",
-   "parts": [
-    {
-     "letter": "",
-     "text": "32 M36367A_GCE_Economics_Jan_2010.i4 4 10/09/2009 11:55:34",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "M36367A_GCE_Economics_Jan_2010.i4 4 10/09/2009 11:55:34",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 33,
    "paper_section": "A",
-   "stem": "33 M36367A_GCE_Economics_Jan_2010.i6 6 10/09/2009 11:55:34 SECTION B Read all extracts/figures before answering. Write your answers in the spaces provided.",
-   "parts": [
-    {
-     "letter": "",
-     "text": "33 M36367A_GCE_Economics_Jan_2010.i6 6 10/09/2009 11:55:34 SECTION B Read all extracts/figures before answering. Write your answers in the spaces provided.",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "M36367A_GCE_Economics_Jan_2010.i6 6 10/09/2009 11:55:34 SECTION B Read all extracts/figures before answering. Write your answers in the spaces provided.",
+   "parts": [],
+   "marks_total": 9,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 36,
    "paper_section": "A",
-   "stem": "36 MR Quantity of treatments per day Calculate the change in total supernormal profit if Emily changes her objective from profit maximisation to revenue maximisation. You are advised to show your working. (4) 5 (Total for Question 4 = 4 marks) 6",
-   "parts": [
-    {
-     "letter": "",
-     "text": "36 MR Quantity of treatments per day Calculate the change in total supernormal profit if Emily changes her objective from profit maximisation to revenue maximisation. You are advised to show your working. (4) 5 (Total for Question 4 = 4 marks) 6",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "MR Quantity of treatments per day Calculate the change in total supernormal profit if Emily changes her objective from profit maximisation to revenue maximisation. You are advised to show your working. (4) 5 ( ) 6",
+   "parts": [],
+   "marks_total": 8,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 2,
    "paper_section": "B",
-   "stem": "2 Adults for 7 Nights from Monday 25 May 2020",
-   "parts": [
-    {
-     "letter": "",
-     "text": "2 Adults for 7 Nights from Monday 25 May 2020",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Adults for 7 Nights from Monday 25 May 2020",
+   "parts": [],
+   "marks_total": 4,
    "years": [
     2018,
     2020
@@ -531,37 +357,25 @@
   {
    "question_no": 3,
    "paper_section": "B",
-   "stem": "3 Kenco 17 of which other Kenco",
-   "parts": [
-    {
-     "letter": "",
-     "text": "3 Kenco 17 of which other Kenco",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Kenco 17 of which other Kenco",
+   "parts": [],
+   "marks_total": 4,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 4,
    "paper_section": "B",
-   "stem": "4 Kenco Really Rich",
-   "parts": [
-    {
-     "letter": "",
-     "text": "4 Kenco Really Rich",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Kenco Really Rich",
+   "parts": [],
+   "marks_total": 4,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 5,
    "paper_section": "B",
-   "stem": "5 Extract C Why did Thomas Cook shut down? Thomas Cook Group plc ceased trading on 23 September 2019. The collapse of Thomas Cook left 600 000 travellers stranded overseas and approximately 21 000 worldwide employees were left without a job. Thomas C",
+   "stem": "Extract C Why did Thomas Cook shut down? Thomas Cook Group plc ceased trading on 23 September 2019. The collapse of Thomas Cook left 600 000 travellers stranded overseas and approximately 21 000 worldwide employees were left without a job. Thomas Cook’s management said that the failure of rescue talks between banks, shareholders and the UK Government meant it had no choice but to shut down the business. But in truth the tour operator’s problems go back much further. A disastrous merger in 2007, increased debts, the internet revolution in holiday booking and Brexit uncertainty all contributed to the failure of the business. In 2007 it merged with MyTravel. Thomas Cook directors had an objective of rapid company growth over short-term profitability. The merger was supposed to create a European giant, promising £75 million-a-year cost savings and a springboard to challenge emerging internet rivals. In reality, Thomas Cook was merging with a company that had only made a profit once in the previous six years, and the deal left the Group with huge debts. In May 2019, the firm reported a £1.5 billion loss. 5 10 15 The role of the management in Thomas Cook’s collapse is being investigated by the UK Government. Thomas Cook executives’ salaries and bonuses have been questioned. Directors received salaries totalling £20 million in the five years before its collapse. The Chief Executive Officer (CEO) earned a £500 000 cash bonus in 2017 and about £8.5 million in his five years with the company. It seems that around £4 million of this was in the form of shares. The share price reached £1.46 in 2018, but each share is now worthless. 20 The CEO said that the directors had worked “exhaustively” to rescue Thomas Cook and create a long-term turnaround strategy. “It is a matter of profound regret to me and the rest of the board that we were not successful.” 25 The UK prime minister admitted that the government refused to grant £150 million as a subsidy to help rescue Thomas Cook in th",
    "parts": [
     {
      "letter": "(a)",
@@ -586,30 +400,18 @@
   {
    "question_no": 6,
    "paper_section": "B",
-   "stem": "6 Kenco Really Smooth",
-   "parts": [
-    {
-     "letter": "",
-     "text": "6 Kenco Really Smooth",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Kenco Really Smooth",
+   "parts": [],
+   "marks_total": 4,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 10,
    "paper_section": "B",
-   "stem": "10 Extract 3 Pressure on for motorway services operators with vast debts How to get today’s motorway users to spend money is a major problem that Roadchef and its rival operators Moto and Welcome Break have had to tackle. And with collectively hundre",
-   "parts": [
-    {
-     "letter": "",
-     "text": "10 Extract 3 Pressure on for motorway services operators with vast debts How to get today’s motorway users to spend money is a major problem that Roadchef and its rival operators Moto and Welcome Break have had to tackle. And with collectively hundre",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Extract 3 Pressure on for motorway services operators with vast debts How to get today’s motorway users to spend money is a major problem that Roadchef and its rival operators Moto and Welcome Break have had to tackle. And with collectively hundreds of millions of pounds of debt on their balance sheets, the pressure is on. In 2007, Welcome Break, Britain’s second-biggest motorway services operator, was on the brink of exiting the industry as it desperately tried to rearrange its £376 million debt. Roadchef, its smaller rival, was also struggling. Like Welcome Break its credit rating had been downgraded and it was in danger of breaching its debt arrangements. Roadchef was bought by Israeli property company Delek Group. Welcome Break and Roadchef, along with Moto, still have vast debts, with servicing costs in the range of £15 million and £78 million a year. But why is there so much debt in these companies when motorists regard service stations as roadside goldmines for their owners because of ‘captive’ customers and high prices? One reason is the huge investment needed. Moto says its new service area at Wetherby, West Yorkshire, cost £24 million to build. There are also the high overheads caused by its many obligations. Service stations must be open 24 hours a day, 365 days a year. There is a legal requirement to provide free parking for at least two hours, toilets, hot food and drink. Yet they are still not allowed to market themselves as destinations in their own right, mainly because of fears that traffic building up on the slip roads could cause accidents on the motorways. And they are still not allowed to serve or sell alcohol, a high-margin product for retailers. Does it matter that the service stations are massively indebted? According to one commentator, ‘The attractive thing about these companies is that they generate a huge amount of cash. If you can use that to service the debt and still make a profit, what does it matter that you are not going to pay the",
+   "parts": [],
+   "marks_total": 3,
    "years": [
     2007,
     2008
@@ -619,30 +421,18 @@
   {
    "question_no": 15,
    "paper_section": "B",
-   "stem": "15 Says Harris: “It also identified that Costa Express brings drivers into the forecourt. 57% of the people asked said that Costa Express increases the likelihood of them visiting a forecourt, with over a third saying they would go out of their way t",
-   "parts": [
-    {
-     "letter": "",
-     "text": "15 Says Harris: “It also identified that Costa Express brings drivers into the forecourt. 57% of the people asked said that Costa Express increases the likelihood of them visiting a forecourt, with over a third saying they would go out of their way t",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Says Harris: “It also identified that Costa Express brings drivers into the forecourt. 57% of the people asked said that Costa Express increases the likelihood of them visiting a forecourt, with over a third saying they would go out of their way to visit a site with Costa Express and 91% choosing Costa Express because ‘the coffee always tastes great’.” 20 Starbucks coffee is also available on many petrol station forecourts. Euro Garages is now extending its partnership with the use of Starbucks ‘On The Go’ machines. With 57 sites already boasting these machines, customers who are busy and on the move can now purchase their Starbucks beverages to take away. “Plans are in place to rollout the Starbucks On The Go machines throughout the 120 forecourt locations,” explains Salim Hasan, head of operations at Euro Garages. “The Starbucks On The Go offer now completes the forecourt consumers’ coffee experience and they can now choose whether they want to sit and enjoy their beverage in the comfort of a store, use the drive-through facility or simply pick up a drink while in the forecourt.” 25\n55 30",
+   "parts": [],
+   "marks_total": 4,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 16,
    "paper_section": "B",
-   "stem": "16 Figure 5: Indonesia’s real GDP, annual percentage change 10 5 % change in GDP + 0 – 5 10 15 2006 08 10 12 14 16 140 Extract D Indonesia’s economic outlook The Indonesian economy is expected to grow by an average of 4.8% a year between 2017 and 202",
-   "parts": [
-    {
-     "letter": "",
-     "text": "16 Figure 5: Indonesia’s real GDP, annual percentage change 10 5 % change in GDP + 0 – 5 10 15 2006 08 10 12 14 16 140 Extract D Indonesia’s economic outlook The Indonesian economy is expected to grow by an average of 4.8% a year between 2017 and 202",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Figure 5: Indonesia’s real GDP, annual percentage change 10 5 % change in GDP + 0 – 5 10 15 2006 08 10 12 14 16 140 Extract D Indonesia’s economic outlook The Indonesian economy is expected to grow by an average of 4.8% a year between 2017 and 2021. Joko Widodo, president of Indonesia since 2014, is increasingly confident in his role and now has enough political support to pass some of his desired supply-side reforms. His government has been aggressively trying to improve the business and investment environment by easing regulations and offering tax incentives, for example to firms investing in special economic zones. Indonesia receives US$2.3 billion a year in overseas development aid, which is mainly spent on education and healthcare. There is also ongoing aid from international institutions and non-government organisations paying for restructuring after the 2004 Indian Ocean earthquake and tsunami, which led to the loss of over 170 000 lives and much damage to economic livelihood. Aid agencies have supported the Indonesian government in providing healthcare free at the point of access for 88 million of the poorest people, free schooling for 12 years for each child, and tertiary education for students accepted into university. There is a scheme to provide each of Indonesia’s 15.5 million poorest households with a cash transfer of 200 000 rupiah (US$14.37) a month. The World Bank has approved US$800 million in infrastructure loans to Indonesia, with another US$950 million as conditional loans. The Asian Development Bank has committed itself to lending US$2 billion. In December Japan’s development agency lent Indonesia US$535 million to construct two power stations. (Sources: adapted from http://country.eiu.com/Indonesia and http://www.economist.com/ news/special-report/21693404-after-decades-underinvestmentinfrastructure-spending-picking-up-last) 141 5 10 15 20 Extract E Indonesia’s economic policies as commodity prices collapse Indonesia is the world’s fourth larg",
+   "parts": [],
+   "marks_total": 1,
    "years": [
     2000,
     2006,
@@ -658,26 +448,20 @@
   {
    "question_no": 24,
    "paper_section": "B",
-   "stem": "24 Source: http://www.brandrepublic.com/InDepth/Features/790070-Insight-Coffee---Inst Extract 1 Changing Tastes The rise of the coffee shop has brought urban café culture to the UK. While consumers are connoisseurs of brewed and filter coffee on the",
-   "parts": [
-    {
-     "letter": "",
-     "text": "24 Source: http://www.brandrepublic.com/InDepth/Features/790070-Insight-Coffee---Inst Extract 1 Changing Tastes The rise of the coffee shop has brought urban café culture to the UK. While consumers are connoisseurs of brewed and filter coffee on the",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Source: http://www.brandrepublic.com/InDepth/Features/790070-Insight-Coffee---Inst Extract 1 Changing Tastes The rise of the coffee shop has brought urban café culture to the UK. While consumers are connoisseurs of brewed and filter coffee on the high street, they are, however, opting for convenience at home, where instant coffee still dominates. Amongst instant coffees, there is a growing willingness among consumers to trade up to premium and speciality varieties. Growing awareness of health, wellbeing and ethical trading are also affecting consumers’ purchasing decisions, and, therefore, the market. Instant coffee accounts for more than 80% of the total UK market for coffee. Nescafé leads the field, and last year announced a £17 million promotional investment in its instant range. 5 10 Source: Ahttp://www.brandrepublic.com/InDepth/Features/790070-Insight-Coffee---Inst 122 M36989A_paper_GCE_Economics_June19 19 11/12/2009 09:35:21 Extract 2 Can instant coffee give Starbucks a boost? In the US, instant coffee is regarded as being cheap and tasteless. The global instant coffee market is worth $17.7 billion, just $700 million of which is sold in America. Instead, Americans drink brewed and filter coffee – 65 billion cups of it a year. Starbucks, best known as ‘the home of the $4 latte’, is gambling its luxury image by entering the instant coffee market with a new brand called Via, which can be sold through supermarkets and other outlets. At first, Via will come in packets of twelve individual servings, costing less than $1 per cup. This is much more than other instant coffees, but much less than a cup of coffee at one of Starbucks’ cafés. As John Quelch, a Harvard Business school professor said: “Instant, soluble coffee has long been an unspeakable wasteland. Conventional wisdom would be that no premium brand should go near it”. But Howard Shultz, the chief executive of Starbucks, believes that with a superior instant coffee, he can take a share of the consumers who cu",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 25,
    "paper_section": "B",
-   "stem": "25 (a) Examine two possible reasons why a motorway services operator might exit the industry. (8) 60 61 *(b) Discuss the likely impact on the profitability of motorway services operators if they are forced to display the prices of petrol at ot",
+   "stem": "25 In December 2009 the Royal Mail announced that it had made a 4% increase in profits compared to 2008, despite a fall of 3 million items a day in the amount of post being sent. The most likely reason for the increase in profits was (1) A an increas",
    "parts": [
     {
      "letter": "(a)",
-     "text": "25 (a) Examine two possible reasons why a motorway services operator might exit the industry. (8) 60 61 *(b) Discuss the likely impact on the profitability of motorway services operators if they are forced to display the prices of petrol at other outlets further along the motorway (Extract 1). Use a cost and revenue diagram to support your answer. (12) 62 63 (Total for Question 33 = 20 marks) 64 34 5( \"(A(,% (, ;& B +(*) 0.@ 5 +5) ; A;5; / .5(,% B +(*) 05( 6 05.?.) 05( \"(A(,% *(+ 0E4F :E8#O 05-  S 4032 :8Q#%E! 258Q5 F *8E4O3 4032! E% 4205- .O-% :E8*0LF 85 %R:8ELF L8 .05> 5 NU9N! L.% L8L3 F.E% 8* L.% L8: *0P% *8E%0-5 *8E4O3 4032 E5#F E% .%# HU= 8* L.% .05%F% 4E2%L>  304L% 8* :50 485- :E%5LF 05 .05 8P%E L.% F*%LS 8* #84%FL0 33S :E8#O %# *8E4O3 4032 QF :OF.05- :E0 %F %P%E .0-.%E> .% 84:%L0L085 OL.8E0L0%F 05 .05 .P%  OF%# *8E%0-5 *0E4F 8* :E",
+     "text": "25 (a) Examine two possible reasons why a motorway services operator might exit the industry. (8) 60 61 *(b) Discuss the likely impact on the profitability of motorway services operators if they are forced to display the prices of petrol at other outlets further along the motorway (Extract 1). Use a cost and revenue diagram to support your answer. (12) 62 63 (Total for Question 33 = 20 marks) 64 34 5( \"(A(,% (, ;& B +(*) 0.@ 5 +5) ; A;5; / .5(,% B +(*) 05( 6 05.?.) 05( \"(A(,% *(+ 0E4F :E8#O 05-  S 4032 :8Q#%E! 258Q5 F *8E4O3 4032! E% 4205- .O-% :E8*0LF 85 %R:8ELF L8 .05> 5 NU9N! L.% L8L3 F.E% 8* L.% L8: *0P% *8E%0-5 *8E4O3 4032 E5#F E% .%# HU= 8* L.% .05%F% 4E2%L>  304L% 8* :50 485- :E%5LF 05 .05 8P%E L.% F*%LS 8* #84%FL0 33S :E8#O %# *8E4O3 4032 QF :OF.05- :E0 %F %P%E .0-.%E> .% 84:%L0L085 OL.8E0L0%F 05 .05 .P%  OF%# *8E%0-5 *0E4F 8* :EL0 0:L05- 05  85F:0E S L8 *0R L.% :E0 % 8* *8E4O3 4032> .%S E% %0505P%FL0-L%# *8E 33%-%# :E0 %/*0R05- 5# 5L0/ 84:%L0L0P% %.P08OE> S%L. OLE0L085! Q.0 . %FL3& 8O-.L 05 0LF $99>6 033085 L2%8P%E 8* *0T%EDF  S *88# OF05%FF! 0F  OF%# 385- Q0L. 8L.%E *8E4O3 4032 :E8#O %EF 8* AP083L055L0/4858:83S 3QF P0 .0-. :E0 %F 5# 3040L%# 4E2%L 84:%L0L085B S L.% .05%F% E%-O3L8ES OL.8E0LS! L.% L0853 %P%38:4%5L 5# %*8E4 8440FF085 ;<> S%L. OLE0L085 .F %%5  L0P%3S 8/8:%EL05- Q0L. DF E%P0%Q 8* L.% 05#OFLES!  F:82%FQ845 *E84 %FL3& F0#> E%5LF! *%E*O3 L.L L.% 38 3 *8E4O3 4032 :E8#O LF 4S % 8O5L%E*%0L 8E 8L.%EQ0F% L05L%#! -8 L8 %RLE%4% 3%5-L.F L8 OS 04:8EL%# *8E4O3 4032> .0F *8338QF L.% F 5#3 05 NUU' Q.%5 4%3405%! 05 #84%FL0 33S :E8#O %# *8E4O3 4032! 2033%# F0R  0%F 5# OF%# F0 25%FF 05 MUU UUU 8L.%EF>  L05 8* *8E%0-5/4#% *8E4O3 4032 L.L F%33F *8E K9U 05 E0L05 E%L03F *8E F 4O . F KMU 05 .05>  *38OE0F.05- 3 2 4E2%L .F 3%# L8 L05F 8* 4032 :8Q#%E %05- F4O--3%# 05 *E84 OE8:% 5# F83# 85305%> E0 %F .P% E0F%5 S MU= F05 % NUU'> A%8:3% E% Q03305- L8 :S L.L 48O5L *8E  :E8#O L *E84  E5# L.%S LEOFL L8 .P% %LL%E F*%LS! :EL0 O3E3S Q.%5 0L 05P83P%F .03#E%5 5#  0%F!B F0# 4%F 8S!  F%508E 53SFL> % F0# L.L 85FO4%EF E",
      "marks": 8
     }
    ],
@@ -692,14 +476,8 @@
   {
    "question_no": 29,
    "paper_section": "B",
-   "stem": "Question 29 The travel and tourism industry Figure 1: Package holiday market share of the six largest providers, booked by UK residents, 2019 TUI 29% 16% Jet2 Thomas Cook 13% 8% Expedia On The Beach BA Holidays 6% 4% (Source adapted from: https://kno",
-   "parts": [
-    {
-     "letter": "",
-     "text": "Question 29 The travel and tourism industry Figure 1: Package holiday market share of the six largest providers, booked by UK residents, 2019 TUI 29% 16% Jet2 Thomas Cook 13% 8% Expedia On The Beach BA Holidays 6% 4% (Source adapted from: https://kno",
-     "marks": null
-    }
-   ],
+   "stem": "The travel and tourism industry Figure 1: Package holiday market share of the six largest providers, booked by UK residents, 2019 TUI 29% 16% Jet2 Thomas Cook 13% 8% Expedia On The Beach BA Holidays 6% 4% (Source adapted from: https://knowledge.sharescope.co.uk/2019/10/16/finding-companiesthat-control-their-own-destinies/The Times/ATOL)",
+   "parts": [],
    "marks_total": 12,
    "years": [
     2019
@@ -709,14 +487,8 @@
   {
    "question_no": 30,
    "paper_section": "B",
-   "stem": "Question 30 Energy and telecommunication markets in the UK Figure 1: Average annual household bill from the Big Six UK energy suppliers, 2017 1250 1000 * Average annual bill £ 750 500 250 po w er En Po w er RW h N E.O SS E ED F tis Sc ot Br iti sh Ga",
-   "parts": [
-    {
-     "letter": "",
-     "text": "Question 30 Energy and telecommunication markets in the UK Figure 1: Average annual household bill from the Big Six UK energy suppliers, 2017 1250 1000 * Average annual bill £ 750 500 250 po w er En Po w er RW h N E.O SS E ED F tis Sc ot Br iti sh Ga",
-     "marks": null
-    }
-   ],
+   "stem": "Energy and telecommunication markets in the UK Figure 1: Average annual household bill from the Big Six UK energy suppliers, 2017 1250 1000 * Average annual bill £ 750 500 250 po w er En Po w er RW h N E.O SS E ED F tis Sc ot Br iti sh Ga s 0 Average annual bill on standard variable tariff Supplier’s cheapest annual average tariff *market cheapest annual tariff",
+   "parts": [],
    "marks_total": 12,
    "years": [],
    "year_label": null
@@ -724,15 +496,9 @@
   {
    "question_no": 31,
    "paper_section": "B",
-   "stem": "31 Apple and Samsung Extract 1 Jury awards over $1billion in patent victory to Apple Apple has won a powerful victory in its US patent battle with Samsung, after a jury found that the South Korean electronics firm breached design patents. The jury aw",
-   "parts": [
-    {
-     "letter": "",
-     "text": "31 Apple and Samsung Extract 1 Jury awards over $1billion in patent victory to Apple Apple has won a powerful victory in its US patent battle with Samsung, after a jury found that the South Korean electronics firm breached design patents. The jury aw",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Apple and Samsung Extract 1 Jury awards over $1billion in patent victory to Apple Apple has won a powerful victory in its US patent battle with Samsung, after a jury found that the South Korean electronics firm breached design patents. The jury awarded $1.05 billion in damages to Apple because they found that Samsung had copied features such as ‘rubberbanding’ scrolling, its sleek glass front, its touchscreen features such as ‘tap to zoom’ and ‘bounce back’ scrolling, its edge-to-edge glass front, rounded corners and app icons. The verdict that consumers could be confused between the two companies’ products will send shockwaves through the smartphone industry, with implications for other handset makers that use Google’s Android operating system. Analysts point out that the US ruling will have a global effect, because smartphone makers will be unwilling to create different products for different markets, to continue to innovate, to offer choices and to lower prices for the consumer. Figure 1 A Samsung Galaxy and an Apple iPhone (© Pieter Beens/Shutterstock) 47 5 10 Figure 2 iPhones sold in the first quarter of each year, globally (millions) 80 Unit sales in millions 70 60 50 40 30 20 10 0 2008 2009 2010 2011 2012 2013 2014 2015 2016\nFigure 3 Global market share of smartphones, 2015 Samsung 24.4% Others 37.1% Apple 17.9% Xiaomi 4.5% Lenovo 6.5% LG 4.5% Huawei 5.1%",
+   "parts": [],
+   "marks_total": 14,
    "years": [
     2008,
     2009,
@@ -749,14 +515,8 @@
   {
    "question_no": 32,
    "paper_section": "B",
-   "stem": "32 Motor Fuel Prices Figure 1 UK petrol retail market share OTHERS, 17% GB OILS, 12% BP, 14% UNBRANDED, 8% RONTEC, 5% ASDA, 2% TEXACO, 10% SAINSBURY'S, 3% MORRISONS, 3% ESSO, 10% TESCO, 6% SHELL, 10% (Source: http://i.dailymail.co.uk/i/pix/2013/01/15",
-   "parts": [
-    {
-     "letter": "",
-     "text": "32 Motor Fuel Prices Figure 1 UK petrol retail market share OTHERS, 17% GB OILS, 12% BP, 14% UNBRANDED, 8% RONTEC, 5% ASDA, 2% TEXACO, 10% SAINSBURY'S, 3% MORRISONS, 3% ESSO, 10% TESCO, 6% SHELL, 10% (Source: http://i.dailymail.co.uk/i/pix/2013/01/15",
-     "marks": null
-    }
-   ],
+   "stem": "Motor Fuel Prices Figure 1 UK petrol retail market share OTHERS, 17% GB OILS, 12% BP, 14% UNBRANDED, 8% RONTEC, 5% ASDA, 2% TEXACO, 10% SAINSBURY'S, 3% MORRISONS, 3% ESSO, 10% TESCO, 6% SHELL, 10%",
+   "parts": [],
    "marks_total": 12,
    "years": [],
    "year_label": null
@@ -764,37 +524,27 @@
   {
    "question_no": 33,
    "paper_section": "B",
-   "stem": "33 Motorway Service Areas (MSAs) in the UK Figure 1 Market share of MSA sites in the UK (103 sites) Other 13% Moto 39% Roadchef 21% Welcome Break 27% Extract 1 Letter concerning monopoly pricing at Motorway Service Areas I am writing to bring to your",
-   "parts": [
-    {
-     "letter": "",
-     "text": "33 Motorway Service Areas (MSAs) in the UK Figure 1 Market share of MSA sites in the UK (103 sites) Other 13% Moto 39% Roadchef 21% Welcome Break 27% Extract 1 Letter concerning monopoly pricing at Motorway Service Areas I am writing to bring to your",
-     "marks": null
-    }
+   "stem": "Motorway Service Areas (MSAs) in the UK Figure 1 Market share of MSA sites in the UK (103 sites) Other 13% Moto 39% Roadchef 21% Welcome Break 27% Extract 1 Letter concerning monopoly pricing at Motorway Service Areas I am writing to bring to your attention the issue of petrol prices. Returning from Germany yesterday evening, I needed to buy petrol on the M25 and stopped at a service station, not wanting to add extra miles or risk getting lost by coming off the motorway. Normally the price is advertised in advance but in this particular case it wasn’t. I was horrified to see that I was being charged £1.47 which as you’ll know is more than 15 pence above the average rate across the country. I had no choice but to buy the petrol at this price. Everyone knows that petrol is more expensive at motorway services, but I am writing to ask you to consider putting a cap on the amount of profiteering by these firms selling petrol at inflated prices. In some European countries it is normal to see the price at a service station and the next two after that so you can make a choice as to where to stop and buy your petrol, but in this country it’s a complete monopoly. Letter to the Highways Agency November 2012 58 5 10 Extract 2 Pricing at Motorway Service Areas It’s no secret that Motorway Service Areas manage to provide the seemingly impossible combination of being both notoriously expensive and notoriously poor quality. This is usually attributed to the fact that they are seen to have a captive market and a monopoly on the motorway, often being the only easily accessible facilities for at least 15 miles, the minimum distance permitted between MSAs. However, the gap between MSAs often exceeds 50 miles. Before we start complaining about the prices of services, we should first work out what we’re comparing them to. While the obvious comparison would be a supermarket or high street shop, a more accurate one would be an airport or railway station – places which are also under fire fo",
+   "parts": [],
+   "marks_total": 9,
+   "years": [
+    2012
    ],
-   "marks_total": null,
-   "years": [],
-   "year_label": null
+   "year_label": "2012"
   },
   {
    "question_no": 34,
    "paper_section": "B",
-   "stem": "34 Figure 2: Jet2 package holiday prices to Sorrento Price before Thomas Cook shutdown Price 12 hours after Thomas Cook shutdown",
-   "parts": [
-    {
-     "letter": "",
-     "text": "34 Figure 2: Jet2 package holiday prices to Sorrento Price before Thomas Cook shutdown Price 12 hours after Thomas Cook shutdown",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Figure 2: Jet2 package holiday prices to Sorrento Price before Thomas Cook shutdown Price 12 hours after Thomas Cook shutdown",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 35,
    "paper_section": "B",
-   "stem": "35 (a) With reference to Extract 2, explain what is meant by economies of scale. (4)",
+   "stem": "Using a cost and revenue diagram, discuss two reasons why Revolymer is to stop selling its Rev7 confectionery gum in the US. (12) 71 ( ) 72",
    "parts": [
     {
      "letter": "(a)",
@@ -809,15 +559,9 @@
   {
    "question_no": 36,
    "paper_section": "B",
-   "stem": "36 Camera retailing Extract 1 Peter Jones reopens Jessops Jessops, the photography retailer, made a surprise return to the high street in March 2013 when Peter Jones, one of Britain’s best-known entrepreneurs on the BBC programme Dragons’ Den, relaun",
-   "parts": [
-    {
-     "letter": "",
-     "text": "36 Camera retailing Extract 1 Peter Jones reopens Jessops Jessops, the photography retailer, made a surprise return to the high street in March 2013 when Peter Jones, one of Britain’s best-known entrepreneurs on the BBC programme Dragons’ Den, relaun",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Camera retailing Extract 1 Peter Jones reopens Jessops Jessops, the photography retailer, made a surprise return to the high street in March 2013 when Peter Jones, one of Britain’s best-known entrepreneurs on the BBC programme Dragons’ Den, relaunched the chain 11 weeks after it collapsed. Jessops, which was founded in Leicester in 1935, reached shut-down point in January 2013. Jessops suffered both from consumers’ shift to buying cameras on the internet and their increased reliance on cameras built into mobile phones. Mr Jones became Chief Executive of Jessops after buying the firm from its administrators PricewaterhouseCoopers. Mr Jones made his money from the telecoms industry and operates some stores for Vodafone and has online retail investments. He has invested £4 million in Jessops and will reopen around 40 shops, far fewer than the 187 shops the retailer had before. “Britain’s high street is fighting back,” Mr Jones said as he reopened a refurbished flagship Oxford Street store, adding that shops could compete with online traders if prices are competitive. “Who would not want to buy a camera from expert and enthusiastic staff?” he said. Stores will feature areas to try out products before buying. Customers will be able to create photo albums and take photography courses through the Jessops Academy. Staff will also turn photos into calendars and posters while you wait. Mr Jones said companies such as Apple had proved that customers would spend time and money in a welcoming environment with quality staff in busy locations. “It is very Apple-ish. We have learnt from other retailers, I believe Jessops is an iconic British brand which can lead the retail resurgence on Britain’s high streets, powered by new innovations and world-leading, expert staff” he said. “Image is everything and, even in the mobile and tablet era, there’s no substitute for a quality camera when it comes to taking the perfect picture.” 73 5 10 15 20 Mr Jones has reduced fixed costs from £8 mi",
+   "parts": [],
+   "marks_total": 8,
    "years": [
     2013
    ],
@@ -826,14 +570,8 @@
   {
    "question_no": 37,
    "paper_section": "B",
-   "stem": "37 Egg farming, egg distribution, food manufacturing and supermarkets Extract 1 A letter from a chicken farmer Our problems started four years ago when the big egg packaging and distribution firms merged, purchasing nearly 70% of the eggs produced. I",
-   "parts": [
-    {
-     "letter": "",
-     "text": "37 Egg farming, egg distribution, food manufacturing and supermarkets Extract 1 A letter from a chicken farmer Our problems started four years ago when the big egg packaging and distribution firms merged, purchasing nearly 70% of the eggs produced. I",
-     "marks": null
-    }
-   ],
+   "stem": "Egg farming, egg distribution, food manufacturing and supermarkets Extract 1 A letter from a chicken farmer Our problems started four years ago when the big egg packaging and distribution firms merged, purchasing nearly 70% of the eggs produced. I lost £40 000 last year and I could see the profits of Noble Foods [the UK's biggest egg distributor] increasing. There was no competition anymore and prices paid to egg farmers stayed low, while everything else, like the cost of chicken feed, was going up. New EU regulations preventing the housing of hens in conventional ‘battery’ cages have meant installing new cages, costing over £14 per hen. Many egg farmers like me are unable to absorb the costs of buying the new cages and some egg farmers have left the industry. 750 000 hens have been slaughtered across the UK. 5 Extract 2 The egg distribution business - profile of Noble Foods Limited Noble Foods, the UK’s largest egg packaging and distribution business, operates 160 vehicles from seven sites, 365 days a year, employing over 150 full-time drivers in temperature controlled vehicles. Eggs are collected from over 325 individual farm producers located throughout the UK and transferred to a packing centre, where they are sorted and boxed for delivery to customers. Pre-tax profits at Noble Foods increased by £1.4 million in 2011. 5 Extract 3 Increased costs of eggs for food manufacture Eggs – both in liquid and powdered form – are used in a variety of food products from biscuits and cakes to pasta and mayonnaise. The reduced supply of eggs, caused by the new EU regulations, is damaging the profits of some food manufacturers. Several of them are closing down their production lines because they cannot afford the soaring cost of eggs from distribution firms. However, they cannot raise their prices because supermarkets refuse to pass on any increase to consumers. 77 5 Extract 4 British farmers forced to pay the cost of supermarket price wars Farmers say they are being forced ou",
+   "parts": [],
    "marks_total": 8,
    "years": [
     2011
@@ -843,14 +581,8 @@
   {
    "question_no": 38,
    "paper_section": "B",
-   "stem": "38 The UK household energy market Extract 1 Price cuts by the ‘Big Six’ energy companies 99% of all gas and electricity bought by households in the UK is supplied by the ‘Big Six’ energy firms, British Gas, Scottish and Southern Energy (SSE), Scottis",
-   "parts": [
-    {
-     "letter": "",
-     "text": "38 The UK household energy market Extract 1 Price cuts by the ‘Big Six’ energy companies 99% of all gas and electricity bought by households in the UK is supplied by the ‘Big Six’ energy firms, British Gas, Scottish and Southern Energy (SSE), Scottis",
-     "marks": null
-    }
-   ],
+   "stem": "The UK household energy market Extract 1 Price cuts by the ‘Big Six’ energy companies 99% of all gas and electricity bought by households in the UK is supplied by the ‘Big Six’ energy firms, British Gas, Scottish and Southern Energy (SSE), Scottish Power, E.ON, EDF Energy and npower. The combined profits of the ‘Big Six’ reached £15 billion in 2011, up £2 billion on the previous year, with an average profit per customer of £80 a year.",
+   "parts": [],
    "marks_total": 8,
    "years": [
     2011
@@ -860,14 +592,8 @@
   {
    "question_no": 39,
    "paper_section": "B",
-   "stem": "39 Government intervention in markets Number of UK Private Finance Initiative (PFI) projects per year Value of UK Private Finance Initiative (PFI) projects per year Number of projects Capital value (£billions) 70 7 60 6 50 5 40 4 30 3 20 2 10 1 0 0 1",
-   "parts": [
-    {
-     "letter": "",
-     "text": "39 Government intervention in markets Number of UK Private Finance Initiative (PFI) projects per year Value of UK Private Finance Initiative (PFI) projects per year Number of projects Capital value (£billions) 70 7 60 6 50 5 40 4 30 3 20 2 10 1 0 0 1",
-     "marks": null
-    }
-   ],
+   "stem": "Government intervention in markets Number of UK Private Finance Initiative (PFI) projects per year Value of UK Private Finance Initiative (PFI) projects per year Number of projects Capital value (£billions) 70 7 60 6 50 5 40 4 30 3 20 2 10 1 0 0 1992 1995 2000 2005 2010 Figure 1 1992 1995 2000 2005 2010 Figure 2 Extract 1 The private finance initiative is divisive The private finance initiative (PFI) introduced in the UK in 1992 has delivered 700 major items of British infrastructure and services, raising £70 billion of capital for major projects such as new hospitals, schools, prisons and new roads. These services are being provided now, to be paid for by taxpayers in the future. In the PFI model, the private sector takes the risk – that is, it is intended that the PFI firm pays fines or the losses if the project is delivered late or over budget, or fails to perform once up and running. There is some proof that PFI works: for example, the Olympic Delivery Authority completed construction of the venues for the 2012 Games under budget. However, if the costs of the project go above the contracted amount, the private sector pays the difference. For example, McAlpine lost £100 million on the Dudley hospital project in the West Midlands. Some economists are asking whether PFI is proving value for money. Private sector borrowing costs more than government borrowing. These higher interest rates add to the capital cost of PFI projects. Payment for these PFI projects – including their running and maintenance – will cost taxpayers £240 billion up to 2050. London’s Jubilee line underground extension went way over budget and the tax payer had to meet much of the cost because of the collapse of contractor Metronet. FireControl, a PFI to replace England’s 46 emergency call centres with nine regional sites, had technical problems. This meant the scheme was cancelled and £342 million of taxpayers’ money is committed to paying rent on eight empty sites that will never be used. Once",
+   "parts": [],
    "marks_total": 8,
    "years": [
     1992,
@@ -881,30 +607,18 @@
   {
    "question_no": 41,
    "paper_section": "B",
-   "stem": "41 Extract A Energy price cap to fix ‘broken’ market in UK The Prime Minister recently said that the regulator Ofgem (Office of Gas and Electricity Markets) should limit electricity and gas suppliers’ most expensive tariffs. Under the planned new leg",
-   "parts": [
-    {
-     "letter": "",
-     "text": "41 Extract A Energy price cap to fix ‘broken’ market in UK The Prime Minister recently said that the regulator Ofgem (Office of Gas and Electricity Markets) should limit electricity and gas suppliers’ most expensive tariffs. Under the planned new leg",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Extract A Energy price cap to fix ‘broken’ market in UK The Prime Minister recently said that the regulator Ofgem (Office of Gas and Electricity Markets) should limit electricity and gas suppliers’ most expensive tariffs. Under the planned new legislation, the energy bills of 11 million households will be capped for as long as five years. The government claimed this cap could save households up to £100 a year. This legislation would force Ofgem to change the licence conditions for energy suppliers so that they are required to cap electricity and gas prices. The measure will apply to anyone on a standard variable tariff, the expensive plans that customers are moved to when cheaper, fixed-price deals end. Ofgem will need to consult energy companies on how the cap is calculated, the government said. The Prime Minister repeated her claim that she had to act because the ‘market is broken’, a charge the big energy companies reject. “I have been clear that our broken energy market has to change – it has to offer fairer prices for millions of loyal customers who have been paying hundreds of pounds too much,” she said. However, Michael Lewis, chief executive of E.ON said “the government must guard against any unintended consequences that undermine customer service and push up prices as a whole. A price cap will not be good for customers. It will reduce competition and innovation”. Smaller suppliers such as First Utility said the Big Six had only themselves to blame for the cap, because they had kept millions of people on standard variable tariffs. 5 10 15 20\nFigure 2: The monthly rental cost of a telephone landline BT Retail 20 19 18 17 16 15 Price 14 (£) 13 12 11 10 9 8 7 0 Virgin Media Orange/EE Wholesale Line Rental* 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 *Wholesale line rental – the rental price BT Openreach charges telephone service providers",
+   "parts": [],
+   "marks_total": 8,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 42,
    "paper_section": "B",
-   "stem": "42 Extract B BT profit rises BT Group, which includes BT Openreach and BT Retail, reported a rise in profit as revenue increased following the integration of the consumer mobile business, EE. BT finalised the takeover of EE in August 2016, and the in",
-   "parts": [
-    {
-     "letter": "",
-     "text": "42 Extract B BT profit rises BT Group, which includes BT Openreach and BT Retail, reported a rise in profit as revenue increased following the integration of the consumer mobile business, EE. BT finalised the takeover of EE in August 2016, and the in",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Extract B BT profit rises BT Group, which includes BT Openreach and BT Retail, reported a rise in profit as revenue increased following the integration of the consumer mobile business, EE. BT finalised the takeover of EE in August 2016, and the integration has resulted in BT controlling 35% of the mobile consumer market. The profit of the UK-based telecommunication group in its second quarter 2017 rose to £566 million. BT Group chief executive Gavin Patterson said: “We will operate a multi-brand strategy with UK customers being able to choose a mix of BT, EE or Plusnet services, depending on which suits them best. The acquisition enables us to offer great value bundles of services and customers are set to be the winners as we compete for their business”. 5 10 and http://home.bt.com/ news/bt-life/bt-to-retain-ee-brand-as-acquisition-confirmed-11364037422234) Extract C BT to slash landline charges for 1 million customers Rental charges for landline-only customers – households with a telephone-only contract but no BT broadband – will fall from £18.99 to £11.99 per month after the regulator attacked existing deals as ‘poor value for money’. This rental reduction will save a million landline-only customers £84 a year. The regulator Ofcom (Office of Communications) said it stepped in because these bills for landline-only customers – nearly two-thirds of whom are over 65 – have “soared” in recent years. This is despite BT and other landline providers benefiting from significant cuts in the wholesale line rental cost of providing the service by BT Openreach. Many landline-only customers are elderly, and have been with BT for decades. Ofcom has focused on BT because it accounts for two-thirds of the UK’s 1.5m landline-only customers. A spokesperson for Ofcom said “This position [of dominance] has allowed BT to increase prices without much risk of losing customers, and other providers have followed BT’s pricing lead. We expect BT’s price cut to mean other providers will follo",
+   "parts": [],
+   "marks_total": 8,
    "years": [
     2016
    ],
@@ -913,44 +627,34 @@
   {
    "question_no": 43,
    "paper_section": "B",
-   "stem": "43 The UK Banking Sector Extract 1 RBS fined £28 million for sharing price data Royal Bank of Scotland (RBS) was fined £28.6 million in March 2010 for breaking competition law in the first big case brought against a financial services company, and on",
-   "parts": [
-    {
-     "letter": "",
-     "text": "43 The UK Banking Sector Extract 1 RBS fined £28 million for sharing price data Royal Bank of Scotland (RBS) was fined £28.6 million in March 2010 for breaking competition law in the first big case brought against a financial services company, and on",
-     "marks": null
-    }
-   ],
+   "stem": "The UK Banking Sector Extract 1 RBS fined £28 million for sharing price data Royal Bank of Scotland (RBS) was fined £28.6 million in March 2010 for breaking competition law in the first big case brought against a financial services company, and one of the largest against a company for anti-competitive behaviour. RBS admitted that staff involved in making loans to big law and accounting firms had illegally given pricing data to corresponding staff at Barclays. Barclays had used the information provided by RBS to determine the pricing on its own loans before it reported the lawbreaking to the authorities in 2008. RBS had provided Barclays with broad information about the loan market, as well as specific details of the proposed pricing structure for two new loan facilities. These disclosures took place at a number of social, client and industry events and through telephone conversations between October 2007 and March 2008. 5 10 The breach in competition laws occurred before RBS was bailed out by the government, and it is now 70% owned by taxpayers. RBS said yesterday that it was a “deeply regrettable and isolated case”. No action is to be taken against Barclays, as a reward for having acted as an informant within the industry, voluntarily disclosing its part in the affair to the competition authorities.\n102 15 Extract 2 Fresh bonus fears as bank profits rise The UK’s five biggest banks – HSBC, Barclays, Lloyds Banking Group, Royal Bank of Scotland and Standard Chartered – have revealed that they made combined profits of £8.4bn in the first half of 2010. This performance is likely to be taken as proof that UK banks have recovered from the credit crisis and benefited from staffing reductions. However, there are concerns that these higher profits will lead to executives claiming greatly increased pay packages. The banks’ share prices have jumped this year – RBS is up more than 70%, Lloyds is up nearly 37% – which could trigger the end-of-year bonuses to senior banking s",
+   "parts": [],
    "marks_total": 8,
    "years": [
+    2007,
     2008,
     2010
    ],
-   "year_label": "2008、2010"
+   "year_label": "2007–2010"
   },
   {
    "question_no": 44,
    "paper_section": "B",
-   "stem": "44 Chocolate Manufacturing and Retailing Extract 1 Profits rise at Thorntons Mike Davies, Thorntons’ chief executive of the UK’s remaining large chocolate manufacturer, reported 25% higher profit, despite a small fall in total sales. As well as from",
-   "parts": [
-    {
-     "letter": "",
-     "text": "44 Chocolate Manufacturing and Retailing Extract 1 Profits rise at Thorntons Mike Davies, Thorntons’ chief executive of the UK’s remaining large chocolate manufacturer, reported 25% higher profit, despite a small fall in total sales. As well as from",
-     "marks": null
-    }
-   ],
+   "stem": "Chocolate Manufacturing and Retailing Extract 1 Profits rise at Thorntons Mike Davies, Thorntons’ chief executive of the UK’s remaining large chocolate manufacturer, reported 25% higher profit, despite a small fall in total sales. As well as from its own shops, Thorntons sells chocolates through its website and to other retailers, such as supermarkets. Sales to other retailers rose by 6.5% to £34.6 million in the 26 weeks to 9 January 2010. In boxed chocolate, Thorntons’ sales have grown 82% in the past two years, compared with a 7% decline recorded by Cadbury. The company hopes that a new range of products will help it to become profitable in the second half of the year, which includes the summer months. Thorntons usually records a loss in the second half of the year, because customers eat less chocolate in warmer weather. 5 10 Source: http://business.timesonline.co.uk/tol/business/industry_sectors/retailing/article7031407.ece The Times February 18, 2010 ‘Thorntons plays hard ball on the high street as profits rise’ Marcus Leroux 106 38819A_GCE_Economics_June_2011.i19 19 17/11/2010 14:30:35 Extract 2 Kraft takes over Cadbury to become world’s biggest confectioner Kraft’s offer to buy Cadbury was accepted by Cadbury’s board on 19 January 2010. Kraft, the US food giant, will pay £11.7 billion for Cadbury in cash and shares, some 50% more than the firm’s value before the bidding started in September. Kraft’s acquisition may be a good deal for both companies. Kraft has little presence in Britain’s confectionery market, where Cadbury is strong, but it has thriving businesses in mainland Europe and Russia where Cadbury has made minimal progress. Cadbury is strong in India and various Commonwealth countries, and has a booming chewing-gum business, particularly in Europe and Latin America, an area where Kraft has little expertise. Between them they can make up lost ground in China, where Mars holds the upper hand. The deal is also set to yield cost savings of £414m a year",
+   "parts": [],
    "marks_total": 4,
    "years": [
     1993,
     2005,
+    2010,
     2011
    ],
-   "year_label": "2005、2011"
+   "year_label": "2005–2011"
   },
   {
    "question_no": 45,
    "paper_section": "B",
-   "stem": "45 (a) Using examples from the data, explain what is meant by a ‘shut-down point’ (Extract 1 line 4). (4) (b) Using the data in Extract 1 and an appropriate diagram, discuss why Jessops was making a loss before it went into administration. (8) 75 (To",
+   "stem": "Iberia and BA merger Extract 1 Uniting in the sky – Iberia and BA at last agree to get together to sort out their problems Like two drowning men, Iberia and British Airways (BA) have long seen each other as potential means of staying afloat. The rate at which the airlines have been sinking at last forced them into each other’s arms on November 12th 2009, when a merger was agreed. BA made big pre-tax losses in the year to the end of March as it suffered from the credit crisis and the global economic slump. Iberia actually managed a small profit in 2008. Just as the terms of the merger were agreed Iberia announced a loss in the latest quarter, which includes the usually profitable summer months. BA said that it had lost £292m in the first half of the year, which includes the summer period. These airlines are not alone in their concerns. The total losses for the world’s airlines this year are estimated to be £17.6 billion. By agreeing to merge, the two firms will join the trend for big European airlines to get bigger. This has become an attractive means to make substantial cost savings as they compete against low-cost rivals and try to cope with a dramatic fall in numbers of the profit-making business passengers. The two companies estimate that within five years the new group will save some £429m a year by cutting overlapping routes, and by combining maintenance, office functions and business-class lounges. They may also have more buying power when it comes to negotiations to buy new planes from Boeing and Airbus. The deal will put the firms back into the big leagues of European aviation. Their combined revenues will put them closer to Air France-KLM, the product of a similar deal in 2004 and Germany’s Lufthansa, which has expanded its operations with a series of smaller takeovers of Swiss and Austrian airlines since 2005. Iberia and BA will combine their businesses but maintain separate corporate operations. This will allow them to maintain their roles as the national",
    "parts": [
     {
      "letter": "(a)",
@@ -966,25 +670,21 @@
    "marks_total": 8,
    "years": [
     2004,
+    2005,
     2008
    ],
-   "year_label": "2004、2008"
+   "year_label": "2004–2008"
   },
   {
    "question_no": 46,
    "paper_section": "B",
-   "stem": "46 Newspapers online Extract 1 Did you pay to read this? Until recently, there were two types of newspaper website: those that made you pay to read many of the articles (The New York Times, The Wall Street Journal and the Financial Times) and those t",
-   "parts": [
-    {
-     "letter": "",
-     "text": "46 Newspapers online Extract 1 Did you pay to read this? Until recently, there were two types of newspaper website: those that made you pay to read many of the articles (The New York Times, The Wall Street Journal and the Financial Times) and those t",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Newspapers online Extract 1 Did you pay to read this? Until recently, there were two types of newspaper website: those that made you pay to read many of the articles (The New York Times, The Wall Street Journal and the Financial Times) and those that didn’t. That is changing. The New York Times has announced that almost all its online material would now be free. FT.com has moved to a system of free access for occasional visitors. The theory is that increased advertising revenue will replace subscription revenue. Online advertisers are charged only 20% of the print edition equivalent, and the placing of adverts is tailored to readers’ profiles. The big question is whether online advertising makes more money than subscriptions. Research by the University of Chicago Business School on what the profit-maximising price would have been for online access suggests that washingtonpost.com would probably have made more money by charging a few dollars a month back in 2001 or 2002, when it offered free access. But by 2004, as the online advertising market improved, charging for access no longer increased total revenues. 5 10 Source: adapted from FT.com 20 October 2007 Undercover Economist: Did you pay to read this? Tim Harford. Extract 2 More bad news for the newspaper business The decision to give away newspaper content free online is increasingly viewed as one of the world’s worst-ever business decisions. But any newspaper firm which wants to undo this error has a problem. If one newspaper starts charging, readers may migrate to those that remain free. If, on the other hand, a lot of papers begin charging at the same time, readers might be pushed into paying. This plan has always seemed optimistic. A study released this week suggests it may be completely wrong. Oliver & Ohlbaum, a media consultancy, asked people what newspaper they tended to read and whether they subscribed to it (most get their papers from shops). Then they asked readers about where they went for news on the",
+   "parts": [],
+   "marks_total": 12,
    "years": [
     2001,
     2005,
+    2007,
     2009
    ],
    "year_label": "2001–2009"
@@ -992,14 +692,8 @@
   {
    "question_no": 47,
    "paper_section": "B",
-   "stem": "47 The German Electricity Market Extract 1 Electricity prices in Germany On 22 April 2009, just days after Germany’s competition regulator said it had started an investigation into electricity generating companies, RWE, Germany’s second largest elect",
-   "parts": [
-    {
-     "letter": "",
-     "text": "47 The German Electricity Market Extract 1 Electricity prices in Germany On 22 April 2009, just days after Germany’s competition regulator said it had started an investigation into electricity generating companies, RWE, Germany’s second largest elect",
-     "marks": null
-    }
-   ],
+   "stem": "The German Electricity Market Extract 1 Electricity prices in Germany On 22 April 2009, just days after Germany’s competition regulator said it had started an investigation into electricity generating companies, RWE, Germany’s second largest electricity generating company, predicted that its profits are likely to go up in 2010 and 2011. The regulator is trying to work out why energy prices in Germany are high, and in some cases rising, even though oil and gas prices have fallen sharply. It suspects electricity generating companies may have been keeping prices artificially high by, for instance, shutting power stations simultaneously to limit supplies. Finding evidence of anti-competitive behaviour may be difficult, and proving it even more so. However, it will be clear to the regulator that Germany’s electricity market is not working efficiently. An attempt to liberalise the market over the past decade seems only to have worsened many of its problems. The first sign that the market is not working is in Germany’s electricity prices, which are among the highest in Europe, even though it has an abundance of cheap coal. Moreover, Germany’s electricity prices have remained persistently high even at a time when they would be expected to fall. Analysts at Credit Suisse, an investment bank, estimate that the slowing economy should reduce electricity demand by about 5%. Coal prices have dropped by 50% from 2008. Yet there is little sign that either falling demand or lower input costs are leading to cheaper electricity. The main reason Germany’s electricity market is not working well is the lack of competition. The biggest four electricity generating companies in Germany produce more than 80% of its electricity. The top two, E.ON and RWE, produce more than 60%. Liberalisation has, if anything, reduced competition. Germany had eight big generating companies in 1997, but that number has since fallen to four because of mergers and acquisitions. A second problem is that Germany’s",
+   "parts": [],
    "marks_total": 16,
    "years": [
     1997,
@@ -1013,14 +707,8 @@
   {
    "question_no": 48,
    "paper_section": "B",
-   "stem": "48 Extract 2 Apple: the only way is down? If Apple’s revenue was compared to a country’s GDP, it would be only slightly smaller than that of Denmark. Impressive though this may be, Apple’s record-breaking profits are under threat if Chinese growth sl",
-   "parts": [
-    {
-     "letter": "",
-     "text": "48 Extract 2 Apple: the only way is down? If Apple’s revenue was compared to a country’s GDP, it would be only slightly smaller than that of Denmark. Impressive though this may be, Apple’s record-breaking profits are under threat if Chinese growth sl",
-     "marks": null
-    }
-   ],
+   "stem": "Extract 2 Apple: the only way is down? If Apple’s revenue was compared to a country’s GDP, it would be only slightly smaller than that of Denmark. Impressive though this may be, Apple’s record-breaking profits are under threat if Chinese growth slows down. To date, Apple has sold more iPhones in China than in the US. This quarter’s recent profits – $18 billion for the first quarter of 2015 – reflect Apple’s ability to maintain profit margins even while selling phones in China at reduced prices in order to enter that market. The iPhone and iPad are superb devices, but they are not so radically different from those made by rivals. It is economies of scale that preserve Apple’s position, while others struggle to innovate, design and produce in such numbers. Competitors envy those profit margins, and talk about ‘democratising’ technology, which means bringing prices down to make equally beautiful devices attainable for all. It is, for now at least, a very optimistic view. That’s largely because the iPhone combines the ‘cool’ factor with superior design and, unless Apple’s image is ruined, it will continue to be more attractive to millions of consumers than any other phone. No other manufacturer, whether South Korea’s Samsung or China’s Xiaomi, has managed to break into the high-cost, high-margin market in the same way as Apple. The same is true with the iPad, and the same is likely to go for the Apple Watch. What, however, happens next? No company has ever sustained such world-beating performance for years on end, and when it comes to technology new trends come and go from various companies all the time. Statistics suggest Apple’s sales and profits are likely to be affected by the global slowdown in growth, most particularly that of China, and turbulence in world markets. But there are two key things to consider: first, there is a new technology landscape that makes monopolies more likely than ever. We are all likely to use one search engine online. We are similarly loy",
+   "parts": [],
    "marks_total": 12,
    "years": [],
    "year_label": null
@@ -1028,14 +716,8 @@
   {
    "question_no": 49,
    "paper_section": "B",
-   "stem": "Question 49 The German economy Figure 1: German government budget balance, percentage of GDP, 2010 to 2019 1.9 2 0 –6 1.2 1.5 –0.1 –1 % of GDP –2 –4 0.6 0 0.9 1.2 –4.2 2010 2012 2014 2016 2018 2020 (Source adapted from: The Economist Nov 14th 2019) F",
-   "parts": [
-    {
-     "letter": "",
-     "text": "Question 49 The German economy Figure 1: German government budget balance, percentage of GDP, 2010 to 2019 1.9 2 0 –6 1.2 1.5 –0.1 –1 % of GDP –2 –4 0.6 0 0.9 1.2 –4.2 2010 2012 2014 2016 2018 2020 (Source adapted from: The Economist Nov 14th 2019) F",
-     "marks": null
-    }
-   ],
+   "stem": "The German economy Figure 1: German government budget balance, percentage of GDP, 2010 to 2019 1.9 2 0 –6 1.2 1.5 –0.1 –1 % of GDP –2 –4 0.6 0 0.9 1.2 –4.2 2010 2012 2014 2016 2018 2020 (Source adapted from: The Economist Nov 14th 2019) Figure 2: German national debt, percentage of GDP, 2010 to 2019 85 80 75 70 % of GDP 65 60 55 0 2010 2012 2014 2016 2018 (Source adapted from: The Economist Nov 14th 2019) 126 2020 Figure 3: Annual percentage change in real GDP, Germany and average of developed economies, 2005 to 2021 (forecasted data for 2020 and 2021) 4 2 0 % –2 –4 –6 2005 2010 2015 Germany 2020 Average of developed economies (Source adapted from: IMF and German Federal Statistical Office) Figure 4: Unemployment rate in Germany, percentage of labour force, 2005 to 2020 (2020 figure is forecasted) 12.5 11.7% 10.8% 10.0 9% 7.5 7.7% 7.1% % 6.8% 6.9% 6.7% 6.4% 6.1% 5.7% 5.0 6.1% 5.2% 5% 19 8.1% 18 7.8% 2.5 (Source adapted from: bundesagentur für arbeit.de and https://www.ft.com/ content/5486b247-c73e-4887-a2b2-528b23e301a6) 127 20 20 20 20 17 20 16 20 15 20 14 20 13 20 12 20 11 20 10 20 09 20 08 20 07 20 06 20 20 05 0 Extract C Why Germany keeps to budget rules despite a slowdown in growth Germany’s economic boom is over, as it has entered recession. During the last ten years of economic growth well over 4 million jobs were created. The fear of recession has revived a debate in Germany: should the government spend more to stimulate growth? It is written into the German constitution that the fiscal deficit cannot be greater than 0.35% of GDP, once the effects of the economic cycle have been removed. Germany’s budget has been in surplus since 2014 and the government is always reluctant to increase spending which would create a deficit. In 2018, aided by booming employment and low interest costs on existing debt, the budget ran to a surplus 1.9% of GDP. 5 10 Germany’s main trading partners have long been angered by German fiscal policy. The French President criticised G",
+   "parts": [],
    "marks_total": 12,
    "years": [
     2005,
@@ -1054,7 +736,7 @@
   {
    "question_no": 50,
    "paper_section": "B",
-   "stem": "50 (b) Examine the likely effect of a further slowdown in growth in China on the profits of Apple. Use a cost and revenue diagram to support your answer. (8) 51 (Total for Quest",
+   "stem": "The UK economy Figure 3: GDP per hour worked, nominal values at PPPs, percentage above or below UK level, 2018 Japan Italy US France Germany -10 0 10 20 Percentages 30 40 (Source adapted from: ONS.gov.uk) 133 Figure 4: UK index of output per hour worked, base year 2016 = 100 130 120 110 100 Index 90 80 70 60 50 2000 2005 2010 2015 2018 Key Productivity if pre-crisis trend had continued Actual UK productivity (Source adapted from: ONS.gov.uk) 134 Figure 5: Proportion of adults with low literacy and/or numeracy skills, by age, selected countries Aged 16-24 Aged 55-65 Italy US England Spain N. Ireland France Canada Germany Japan S Korea 0 10 20 30 40 50 60 (Source adapted from: OECD.org) (Figures 3, 4 and 5 Source: FT.com 2016 data published https://www.ft.com/content/6ada0002‑9a57‑11e8‑9702‑5946bae86e6d 2018) 135 Extract D The end of the High Street? Homebase, the UK’s second‑largest do‑it‑yourself (DIY) retailer, made £20–40 million a year profit up to 2016. The Australian conglomerate Wesfarmers bought Homebase for £340 million in 2016, and began to rebrand 24 stores under its own name. It scaled back on curtain, cushion and other homeware sales in favour of power tools and building materials. In 2018 Wesfarmers sold the DIY chain for £1, in the face of “extremely challenging” market conditions and excess store space. The chain was bought by restructuring specialist Hilco, which had also rescued the music chain HMV in 2013, and the stores have gone back to using the Homebase name. Over 70% of Homebase stores are currently losing money and the new owner wants to exit loss‑making stores and agree to rent reductions, as sales fell 10% in 2018. Homebase has gone back to popular products and brands dropped by its previous owner Wesfarmers. The closures will add to the mounting job losses on Britain’s high streets. About 25 000 jobs have gone in the first seven months of 2018, according to analysis by an economics thinktank. A further 8 300 jobs are under threat at suppli",
    "parts": [
     {
      "letter": "(b)",
@@ -1077,14 +759,8 @@
   {
    "question_no": 51,
    "paper_section": "B",
-   "stem": "Question 51 Indonesia Figure 4: World coal prices, 2006–2016, US dollars per tonne 250 200 150 $ per tonne 100 50 0 2006 08 10 12 14",
-   "parts": [
-    {
-     "letter": "",
-     "text": "Question 51 Indonesia Figure 4: World coal prices, 2006–2016, US dollars per tonne 250 200 150 $ per tonne 100 50 0 2006 08 10 12 14",
-     "marks": null
-    }
-   ],
+   "stem": "Indonesia Figure 4: World coal prices, 2006–2016, US dollars per tonne 250 200 150 $ per tonne 100 50 0 2006 08 10 12 14",
+   "parts": [],
    "marks_total": 8,
    "years": [
     2006
@@ -1094,15 +770,9 @@
   {
    "question_no": 53,
    "paper_section": "B",
-   "stem": "53 Extract 1 Predatory pricing of petrol Supermarket price wars are putting Britain’s small petrol stations out of business at a rate of one a day. Sainsbury’s, Tesco, Asda and Morrisons have embarked on a war to attract hard-hit consumers, and the p",
-   "parts": [
-    {
-     "letter": "",
-     "text": "53 Extract 1 Predatory pricing of petrol Supermarket price wars are putting Britain’s small petrol stations out of business at a rate of one a day. Sainsbury’s, Tesco, Asda and Morrisons have embarked on a war to attract hard-hit consumers, and the p",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Extract 1 Predatory pricing of petrol Supermarket price wars are putting Britain’s small petrol stations out of business at a rate of one a day. Sainsbury’s, Tesco, Asda and Morrisons have embarked on a war to attract hard-hit consumers, and the price of fuel has been central to their campaign. Morrisons is offering loyalty points on its new fuel card while Asda has launched a price comparison app for mobile phones to convince shoppers it has the cheapest fuel. Both Sainsbury’s and Tesco have offered money-off vouchers for petrol customers. The Retail Motor Industry Federation (RMI), a trade association representing the interests of 6 000 small petrol stations, is hoping that the inquiry by the Competition and Markets Authority (CMA) will support its members, who believe that unfair and predatory pricing by the supermarkets and some major oil companies is making it impossible for them to compete. There are now about 8 000 small petrol retailers compared with 21 000 two decades ago and 40 000 in 1966. It predicts that in five years there will be very few independent petrol retailers left. 5 10 The CMA inquiry comes at a time when the supermarkets have proved particularly effective at building up a huge stake in the petrol market. In 2015, supermarkets accounted for 50% of total fuel sales from just 1 316 sites compared with 37.4 % in 2010. The CMA said the fuel market for Britain’s 33 million motorists is worth around £32 billion a year, and accounts for 5p in every £1 of household expenditure. 15 Households are keen to save even one or two pence a litre, particularly those families whose livelihoods depend on the use of a car. 20 The RMI has been gathering evidence from its members to support the argument that the supermarkets have been involved in unfair pricing. Small garages typically make only 5p in profit on a litre of petrol, while major supermarkets were using tactics described as ‘loss leading’. It is also blaming the major oil companies for unfair dual pric",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2010,
     2015

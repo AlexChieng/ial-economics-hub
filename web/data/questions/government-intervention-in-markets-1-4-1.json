@@ -12,7 +12,7 @@
     {
      "letter": "(a)",
      "text": "",
-     "marks": null
+     "marks": 1
     },
     {
      "letter": "(b)",
@@ -29,14 +29,8 @@
   {
    "question_no": 2,
    "paper_section": "A",
-   "stem": "2 In 2010 the Scottish Government proposed a legal minimum price per unit of alcoholic drink. Other things being equal, a minimum price set above the market equilibrium price is likely to cause (1) A an excess supply B a fall in price C an increase i",
-   "parts": [
-    {
-     "letter": "",
-     "text": "2 In 2010 the Scottish Government proposed a legal minimum price per unit of alcoholic drink. Other things being equal, a minimum price set above the market equilibrium price is likely to cause (1) A an excess supply B a fall in price C an increase i",
-     "marks": null
-    }
-   ],
+   "stem": "In 2010 the Scottish Government proposed a legal minimum price per unit of alcoholic drink. Other things being equal, a minimum price set above the market equilibrium price is likely to cause (1) A an excess supply B a fall in price C an increase in consumption D no effect in the market Answer Explanation (3) ( ) 2",
+   "parts": [],
    "marks_total": 4,
    "years": [
     2010
@@ -46,14 +40,8 @@
   {
    "question_no": 3,
    "paper_section": "A",
-   "stem": "3 Which of the following methods of government intervention could help correct market failure? (1) A State provision of healthcare B Taxation of goods which yield high external benefits C Abolition of the tradable pollution permit scheme D Provision",
-   "parts": [
-    {
-     "letter": "",
-     "text": "3 Which of the following methods of government intervention could help correct market failure? (1) A State provision of healthcare B Taxation of goods which yield high external benefits C Abolition of the tradable pollution permit scheme D Provision",
-     "marks": null
-    }
-   ],
+   "stem": "Which of the following methods of government intervention could help correct market failure? (1) A State provision of healthcare B Taxation of goods which yield high external benefits C Abolition of the tradable pollution permit scheme D Provision of subsidies to goods which yield high external costs. Answer Explanation (3) ( ) 3",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -61,14 +49,8 @@
   {
    "question_no": 4,
    "paper_section": "A",
-   "stem": "4 Which of the following forms of government intervention could help to solve the free rider problem? (1) A Provision of public goods B Taxation on the consumption of public goods C Banning the consumption of luxury goods D Granting of subsidies to g",
-   "parts": [
-    {
-     "letter": "",
-     "text": "4 Which of the following forms of government intervention could help to solve the free rider problem? (1) A Provision of public goods B Taxation on the consumption of public goods C Banning the consumption of luxury goods D Granting of subsidies to g",
-     "marks": null
-    }
-   ],
+   "stem": "Which of the following forms of government intervention could help to solve the free rider problem? (1) A Provision of public goods B Taxation on the consumption of public goods C Banning the consumption of luxury goods D Granting of subsidies to goods which yield high external costs. Answer Explanation (3) ( ) 4",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -76,14 +58,8 @@
   {
    "question_no": 5,
    "paper_section": "A",
-   "stem": "5 Which of the following forms of government intervention could correct market failure? (1) A Rationing of public goods B Taxation of goods which yield high external benefits C Banning the consumption of luxury goods D Granting of subsidies to goods",
-   "parts": [
-    {
-     "letter": "",
-     "text": "5 Which of the following forms of government intervention could correct market failure? (1) A Rationing of public goods B Taxation of goods which yield high external benefits C Banning the consumption of luxury goods D Granting of subsidies to goods",
-     "marks": null
-    }
-   ],
+   "stem": "Which of the following forms of government intervention could correct market failure? (1) A Rationing of public goods B Taxation of goods which yield high external benefits C Banning the consumption of luxury goods D Granting of subsidies to goods which yield high external benefits. Answer Explanation (3) ( ) 5",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -91,14 +67,8 @@
   {
    "question_no": 6,
    "paper_section": "A",
-   "stem": "6 Price per tonne £ X P2 Y Z P1 S W D 0 Q3 Q1 Q2 Q4 Quantity of barley (tonnes) The diagram shows the European Union (EU) barley market, where a minimum price scheme operates. The EU guarantees to purchase any surplus output at the minimum price. Ini",
-   "parts": [
-    {
-     "letter": "",
-     "text": "6 Price per tonne £ X P2 Y Z P1 S W D 0 Q3 Q1 Q2 Q4 Quantity of barley (tonnes) The diagram shows the European Union (EU) barley market, where a minimum price scheme operates. The EU guarantees to purchase any surplus output at the minimum price. Ini",
-     "marks": null
-    }
-   ],
+   "stem": "Price per tonne £ X P2 Y Z P1 S W D 0 Q3 Q1 Q2 Q4 Quantity of barley (tonnes) The diagram shows the European Union (EU) barley market, where a minimum price scheme operates. The EU guarantees to purchase any surplus output at the minimum price. Initially the minimum price is at 0P1 and the EU purchases Q1Q2 of barley. If the minimum price is increased to 0P2 which of the following is correct? (1) A Producer surplus decreases B Excess demand for barley increases C EU spending on the minimum price scheme for barley increases D Output of barley decreases. Answer Explanation (3) END OF SECTION A 6 ( ) SECTION B Read all figures/extracts before answering. Write your answers in the spaces provided.",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -106,15 +76,9 @@
   {
    "question_no": 5,
    "paper_section": "B",
-   "stem": "5 However, funding higher education continues to be a major issue. English universities charge some of the world’s highest fees. Interest rates on student loans are now 6.3%. There are a large number of courses where graduates are likely to earn less",
-   "parts": [
-    {
-     "letter": "",
-     "text": "5 However, funding higher education continues to be a major issue. English universities charge some of the world’s highest fees. Interest rates on student loans are now 6.3%. There are a large number of courses where graduates are likely to earn less",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "However, funding higher education continues to be a major issue. English universities charge some of the world’s highest fees. Interest rates on student loans are now 6.3%. There are a large number of courses where graduates are likely to earn less than non-graduates, despite an average of £50 000 of debt. The Department for Education estimates that 45% of the value of loans will not be repaid. Outstanding student loans in England totalled more than £100 billion in 2018. By 2023 total outstanding student loans are forecast to rise to £120 billion. One option for revising student fees could be to charge higher fees for courses that are more expensive to teach or that have a better chance of higher earnings. That would make Science or Mathematics degrees more expensive to study than English or Philosophy. 10 15 At most universities the level of fees is likely to be the same flat rate of £9 250 per year. However, science-based courses need more expensive equipment and courses such as medicine require more teaching time and personal instruction. Tuition fees were introduced in 1998 at £1 000 per year. They are currently £9 250. Economists estimate that the price elasticity of demand for higher education is about –0.5. Charging £9 250 a year for an undergraduate degree makes England very expensive by international standards. Scotland has no fees for Scottish students, and fees in Wales and Northern Ireland are significantly lower. Much of Europe has low or no fees and Germany, which used to charge fees, has abolished them, replacing them with a graduate tax. 20",
+   "parts": [],
+   "marks_total": 4,
    "years": [
     1998,
     2018
@@ -124,14 +88,8 @@
   {
    "question_no": 7,
    "paper_section": "B",
-   "stem": "Question 7 The market for higher education in the UK Figure 1: Average graduate earnings, according to subject studied, compared to average non-graduate earnings (per cent) 2018 selected subjects. Economics Medicine Architecture Business Law Psycholo",
-   "parts": [
-    {
-     "letter": "",
-     "text": "Question 7 The market for higher education in the UK Figure 1: Average graduate earnings, according to subject studied, compared to average non-graduate earnings (per cent) 2018 selected subjects. Economics Medicine Architecture Business Law Psycholo",
-     "marks": null
-    }
-   ],
+   "stem": "The market for higher education in the UK Figure 1: Average graduate earnings, according to subject studied, compared to average non-graduate earnings (per cent) 2018 selected subjects. Economics Medicine Architecture Business Law Psychology Philosophy English Agriculture Creative arts Top 5 Bottom 5 –20% 0% 20% 40%\nFigure 2: Student loans outstanding at the end of financial years 2013 to 2018 in England 120 000 100 000 £ million 80 000 60 000 40 000 20 000 0 45 418 2013 53 668 2014 63 776 2015 74 960 2016 87 629 2017 102 357 2018 Financial year",
+   "parts": [],
    "marks_total": 20,
    "years": [
     2013,
@@ -146,14 +104,8 @@
   {
    "question_no": 8,
    "paper_section": "B",
-   "stem": "8 Extract A Rethinking tuition fees The value of a degree is significant. The latest data shows that the median university graduate income was £10 000 more than the average non-graduate income in 2018. This ‘graduate premium’ means graduates will con",
-   "parts": [
-    {
-     "letter": "",
-     "text": "8 Extract A Rethinking tuition fees The value of a degree is significant. The latest data shows that the median university graduate income was £10 000 more than the average non-graduate income in 2018. This ‘graduate premium’ means graduates will con",
-     "marks": null
-    }
-   ],
+   "stem": "Extract A Rethinking tuition fees The value of a degree is significant. The latest data shows that the median university graduate income was £10 000 more than the average non-graduate income in 2018. This ‘graduate premium’ means graduates will contribute significantly to the economy. In addition, the government will benefit greatly from additional tax revenues.",
+   "parts": [],
    "marks_total": 20,
    "years": [
     2015,
@@ -168,26 +120,20 @@
   {
    "question_no": 9,
    "paper_section": "B",
-   "stem": "9 Extract B Low-income university students twice as likely to drop out than high-income ones The number of students from low-income areas who drop out of university before finishing their degree is at its highest in five years, indicating a considera",
-   "parts": [
-    {
-     "letter": "",
-     "text": "9 Extract B Low-income university students twice as likely to drop out than high-income ones The number of students from low-income areas who drop out of university before finishing their degree is at its highest in five years, indicating a considera",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Extract B Low-income university students twice as likely to drop out than high-income ones The number of students from low-income areas who drop out of university before finishing their degree is at its highest in five years, indicating a considerable waste of scarce educational resources. This news comes at the same time as a drive to recruit students from poorer backgrounds, with universities spending a total of £725 million on access initiatives in the past academic year alone. A number of top universities have started to lower their A level grade offers to students from low-income areas, in an attempt to encourage them to apply. However, there is a danger with ‘enticing’ disadvantaged students through lower grade offers, if universities are not going to provide ongoing support for them once they begin their courses. 5",
+   "parts": [],
+   "marks_total": 12,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 10,
    "paper_section": "B",
-   "stem": "10 The latest figures show that 9% of disadvantaged undergraduates do not continue in higher education beyond their first year. In comparison, the average drop-out rate among students from the high-income backgrounds was less than 5%. The gap continu",
+   "stem": "The latest figures show that 9% of disadvantaged undergraduates do not continue in higher education beyond their first year. In comparison, the average drop-out rate among students from the high-income backgrounds was less than 5%. The gap continues to widen. A report, published by the Office for Fair Access, concluded that: ‘The significance of this for students is huge. Higher education can be a transformational experience that opens doors to rewarding careers and social mobility, but this is only the case if students achieve successful outcomes.’ 10 15",
    "parts": [
     {
      "letter": "(a)",
-     "text": "10 Some energy analysts have warned the Government against taking a highly interventionist approach that could undermine the energy market and leave customers paying higher prices in the future. (Source: adapted from http://www.telegraph.co.uk/business/2017/03/22/ governments-pledge-cut-energy-prices-risks-leaving-consumers/) Extract C The economics of climate change Rising carbon dioxide emissions result from the increase in the use of coal, gas and oil in transport and for energy production. In addition, deforestation, food production and processing methods make the problem worse. These carbon emissions are causing a rise in global average temperatures, known as climate change. Climate change could cause hundreds of millions of people to suffer hunger, water shortages and coastal flooding. Three elements of policy are required for an effective global response to reduce carbon emissions",
+     "text": "10 Some energy analysts have warned the Government against taking a highly interventionist approach that could undermine the energy market and leave customers paying higher prices in the future. (Source: adapted from http://www.telegraph.co.uk/business/2017/03/22/ governments-pledge-cut-energy-prices-risks-leaving-consumers/) Extract C The economics of climate change Rising carbon dioxide emissions result from the increase in the use of coal, gas and oil in transport and for energy production. In addition, deforestation, food production and processing methods make the problem worse. These carbon emissions are causing a rise in global average temperatures, known as climate change. Climate change could cause hundreds of millions of people to suffer hunger, water shortages and coastal flooding. Three elements of policy are required for an effective global response to reduce carbon emissions. The first is the pricing of carbon, implemented through tax, trading pollution permits or regulation. The second policy is to support innovation and the deployment of low-carbon technologies. And the third is action to remove barriers to energy efficiency, and to inform, educate and persuade individuals about what they can do to respond to climate change. 27 5 10 The UK Government is considering introducing a maximum price for energy. (a) Discuss the likely microeconomic effects of this decision on energy producers and consumers. Include a supply and demand diagram in your answer. (15) 28 29 30",
      "marks": 15
     }
    ],
@@ -200,48 +146,31 @@
   {
    "question_no": 11,
    "paper_section": "B",
-   "stem": "Question 11 The market for housing Figure 1 – Estimates of the price elasticity of supply of new housing, selected countries 2.5 2.0 1.5 Price elasticity of supply 1.0 0.5 USA Finland Great Britain Netherlands 0.0 , “The Price Responsiveness of Housi",
-   "parts": [
-    {
-     "letter": "",
-     "text": "Question 11 The market for housing Figure 1 – Estimates of the price elasticity of supply of new housing, selected countries 2.5 2.0 1.5 Price elasticity of supply 1.0 0.5 USA Finland Great Britain Netherlands 0.0 , “The Price Responsiveness of Housi",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "The market for housing Figure 1 – Estimates of the price elasticity of supply of new housing, selected countries 2.5 2.0 1.5 Price elasticity of supply 1.0 0.5 USA Finland Great Britain Netherlands 0.0 , “The Price Responsiveness of Housing Supply in OECD Countries”, Figure 3, OECD Economics Department Working Papers, No. 837, OECD Publishing. http://dx.doi.org/10.1787/5kgk9qhrnn33-en) Figure 2 – Index of UK house prices (1993 = 100) 400 Index 375 350 325 300 275 250 225 200 Q3 Q1 Q3 Q1 Q3 Q1 Q3 Q1 Q3 Q1 Q3 Q1 Q3 Q1 Q3 Q1 2007 2008 2008 2009 2009 2010 2010 2011 2011 2012 2012 2013 2013 2014 2014 2015",
+   "parts": [],
+   "marks_total": 12,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 12,
    "paper_section": "B",
-   "stem": "12 Shortage Figures from 2016 are forecast 25 Extract A Uranium: the unloved metal Uranium is a fuel source for nuclear energy production. The price of uranium has fallen to a 13-year low. Uranium is a relatively common metal but locating it in the r",
-   "parts": [
-    {
-     "letter": "",
-     "text": "12 Shortage Figures from 2016 are forecast 25 Extract A Uranium: the unloved metal Uranium is a fuel source for nuclear energy production. The price of uranium has fallen to a 13-year low. Uranium is a relatively common metal but locating it in the r",
-     "marks": null
-    }
-   ],
+   "stem": "Shortage Figures from 2016 are forecast 25 Extract A Uranium: the unloved metal Uranium is a fuel source for nuclear energy production. The price of uranium has fallen to a 13-year low. Uranium is a relatively common metal but locating it in the right concentrations can be difficult. Australia has the biggest known resource of uranium, followed by Kazakhstan. Kazakhstan’s production has increased significantly since 2007, accounting for a large proportion of the surplus of this metal. Given the large stockpiles of uranium some firms have ceased production. The biggest impact on the uranium market has been the devastating accident at the nuclear power station in Fukushima, Japan, in 2011. The accident caused a leak of radiation. The accident reduced confidence in the entire nuclear industry, as high doses of radiation leaks increase the risk of cancer. In addition the high cost of safely storing radioactive waste has delayed the building of new nuclear power stations. Japan initially closed all of its 50 nuclear power stations which reduced the demand for uranium. But it has since concluded that nuclear power must be part of its mix of energy suppliers. 5 10 Despite this setback in 2016 work started on a new uranium mine in Spain to meet the expected rise in demand for the metal. Uranium is a controlled material, so mining companies have to comply with many regulations before opening a new mine. When it opens in 2018, this will be the only uranium mine in Europe, producing 2.2 million kilos a year. It has been in development for more than a decade. 15 Most developed countries, with the notable exception of Germany, have concluded that nuclear power is an essential part of their energy supply. The US and UK are committed to building new nuclear power stations, the latter providing a £30 billion subsidy to build a new nuclear plant at Hinkley Point. China is also building a further 60 nuclear power stations. 20 Supporters of nuclear power say it provides a reliable sou",
+   "parts": [],
    "marks_total": 14,
    "years": [
+    2007,
     2011,
     2016,
     2018
    ],
-   "year_label": "2011–2018"
+   "year_label": "2007–2018"
   },
   {
    "question_no": 13,
    "paper_section": "B",
-   "stem": "13 Proposals for a tidal barrage in the Severn Estuary Figure 1 The proposed tidal barrage between Cardiff and Weston-Super-Mare M4 Port Talbot Cardiff Barry r ve e S Bristol Channel n t Es ua ry M5 Bristol Weston Super-Mare Barrage Bridgewater Figur",
-   "parts": [
-    {
-     "letter": "",
-     "text": "13 Proposals for a tidal barrage in the Severn Estuary Figure 1 The proposed tidal barrage between Cardiff and Weston-Super-Mare M4 Port Talbot Cardiff Barry r ve e S Bristol Channel n t Es ua ry M5 Bristol Weston Super-Mare Barrage Bridgewater Figur",
-     "marks": null
-    }
-   ],
+   "stem": "Proposals for a tidal barrage in the Severn Estuary Figure 1 The proposed tidal barrage between Cardiff and Weston-Super-Mare M4 Port Talbot Cardiff Barry r ve e S Bristol Channel n t Es ua ry M5 Bristol Weston Super-Mare Barrage Bridgewater Figure 2 The proposed Severn Barrage",
+   "parts": [],
    "marks_total": 14,
    "years": [],
    "year_label": null
@@ -249,30 +178,18 @@
   {
    "question_no": 15,
    "paper_section": "B",
-   "stem": "15 With reference to Extract 2, discuss the likely economic impact if the UK government prevents fishing in 30% of the UK’s coastal waters. (10) 71 /,:( !,4 = 5:&,* 15 10 )4'50 72",
-   "parts": [
-    {
-     "letter": "",
-     "text": "15 With reference to Extract 2, discuss the likely economic impact if the UK government prevents fishing in 30% of the UK’s coastal waters. (10) 71 /,:( !,4 = 5:&,* 15 10 )4'50 72",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "With reference to Extract 2, discuss the likely economic impact if the UK government prevents fishing in 30% of the UK’s coastal waters. (10) 71 /,:( !,4 = 5:&,* 15 10 )4'50 72",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 16,
    "paper_section": "B",
-   "stem": "16 Figure 2: Percentage of NHS patients in England waiting over 18 weeks for non-emergency treatment 12% 10% 8% 10.1% Jan 2017 5.7% Jan 2013 6% 4% 2% 0% Jan 2013 Jan 2014 Jan 2015 Jan 2016 Jan 2017 Extract A Hospitals already full National Health Ser",
-   "parts": [
-    {
-     "letter": "",
-     "text": "16 Figure 2: Percentage of NHS patients in England waiting over 18 weeks for non-emergency treatment 12% 10% 8% 10.1% Jan 2017 5.7% Jan 2013 6% 4% 2% 0% Jan 2013 Jan 2014 Jan 2015 Jan 2016 Jan 2017 Extract A Hospitals already full National Health Ser",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Figure 2: Percentage of NHS patients in England waiting over 18 weeks for non-emergency treatment 12% 10% 8% 10.1% Jan 2017 5.7% Jan 2013 6% 4% 2% 0% Jan 2013 Jan 2014 Jan 2015 Jan 2016 Jan 2017 Extract A Hospitals already full National Health Service (NHS) managers’ warned that bed occupancy rates are approaching 99% in some parts of the country, compared with recommended levels of 85%. In 2017 the number of patients waiting for non-urgent treatment passed the four million mark, the highest figure for almost a decade. 5 The chief executive of the NHS suggested that waiting list targets for routine operations such as hip and knee replacements would have to be sacrificed in order to protect other services, including accident and emergency (A&E) and cancer care. However, the government has insisted waiting time targets must still be met. Recently the Chancellor awarded the NHS £2.8 billion over three years, including £1.6 billion in 2018 - less than the £4 billion which NHS officials had asked for to keep up with an ageing population and new medical technologies. NHS managers said there was now very little spare capacity in the system, warning of shortages of paramedics, doctors, A&E consultants and nurses. 17",
+   "parts": [],
+   "marks_total": 12,
    "years": [
     2010,
     2017,
@@ -283,46 +200,27 @@
   {
    "question_no": 17,
    "paper_section": "B",
-   "stem": "17 Rising Food Prices 8 2 2  Figure 1 Food and Agricultural Organisation (FAO) Food Price Indices, 000– 00 250 Nominal 200 Real 150 8 7 2 2 2 2 2 2 2 2 2 000 001 00 003 004 005 006 00 00 100 Source: ftp://ftp.fao.org/docrep/fao/meeting/013/k2414e.pd",
-   "parts": [
-    {
-     "letter": "",
-     "text": "17 Rising Food Prices 8 2 2  Figure 1 Food and Agricultural Organisation (FAO) Food Price Indices, 000– 00 250 Nominal 200 Real 150 8 7 2 2 2 2 2 2 2 2 2 000 001 00 003 004 005 006 00 00 100 Source: ftp://ftp.fao.org/docrep/fao/meeting/013/k2414e.pd",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Rising Food Prices 8 2 2  Figure 1 Food and Agricultural Organisation (FAO) Food Price Indices, 000– 00 250 Nominal 200 Real 150 8 7 2 2 2 2 2 2 2 2 2 000 001 00 003 004 005 006 00 00 100 Source: ftp://ftp.fao.org/docrep/fao/meeting/013/k2414e.pdf Extract 1 Food Prices The UK faces a major food crisis unless urgent steps are taken to support its agricultural sector, warns a report by Chatham House, an influential research organisation. The report suggests that UK consumers must expect to pay significantly more for food to ensure long term security. It warns that developed countries have tended to take their food supply for granted and that recent sharp rises in commodity prices will occur more frequently in the future. 5 The rapid rise in food prices is linked to the growth in global population and rising incomes in the developing world, along with increased costs of agricultural production. The report warns of the limited availability of land for agricultural expansion in the UK and recommends a discussion of using intensive farming methods and genetically modified crops to increase output. However, this could reduce quality and bio-diversity while increasing the risk of crop diseases. 78 10 The UK produces just 48% of the food it consumes. Around 30% comes from the rest of Europe and the remaining 22% from non-European countries. A crisis could develop through some form of external shock, such as animal or crop disease, or extreme weather events leading to a shortage of affordable food. It is households on low incomes which are hit the hardest by rising food prices. The report calls for government funding to expand agricultural production, innovation and skills. This includes guaranteed minimum prices to encourage more domestic agricultural production. The report also indicates the need for consumer attitudes to change. Around one third of all food purchased is thrown away, some 6.7 million tonnes a year, most of which is edible. Source: ‘Britain must revive farm",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 24,
    "paper_section": "B",
-   "stem": "",
-   "parts": [
-    {
-     "letter": "",
-     "text": "",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "24",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
-   "year_label": null,
-   "diagram": true
+   "year_label": null
   },
   {
    "question_no": 25,
    "paper_section": "B",
-   "stem": "25 The only country with comparable fees is the United States. Top private colleges can charge more than the equivalent of £30 000 per year while state colleges can charge local students less than fees in England. Despite this, student numbers at Eng",
-   "parts": [
-    {
-     "letter": "",
-     "text": "25 The only country with comparable fees is the United States. Top private colleges can charge more than the equivalent of £30 000 per year while state colleges can charge local students less than fees in England. Despite this, student numbers at Eng",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "The only country with comparable fees is the United States. Top private colleges can charge more than the equivalent of £30 000 per year while state colleges can charge local students less than fees in England. Despite this, student numbers at English universities have continued to increase from 450 000 in 1998 to over 700 000 in 2018. Students from all backgrounds are more likely to go to university than ever before.",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     1998,
     2018
@@ -332,15 +230,9 @@
   {
    "question_no": 30,
    "paper_section": "B",
-   "stem": "30 However, applicants from low-income areas are much less likely to go to university than applicants from high-income areas. The Universities and Colleges Admissions Service (UCAS) found that in the most deprived 10% of postal areas about 20% of you",
-   "parts": [
-    {
-     "letter": "",
-     "text": "30 However, applicants from low-income areas are much less likely to go to university than applicants from high-income areas. The Universities and Colleges Admissions Service (UCAS) found that in the most deprived 10% of postal areas about 20% of you",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "However, applicants from low-income areas are much less likely to go to university than applicants from high-income areas. The Universities and Colleges Admissions Service (UCAS) found that in the most deprived 10% of postal areas about 20% of young people went to university in 2018, compared with 50% in the highest income areas. Research by University College London revealed that even when candidates from low-income areas had the same exam results, they were much less likely to apply to university than candidates from high-income areas. 35",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2018
    ],
@@ -364,62 +256,36 @@
   {
    "question_no": 36,
    "paper_section": "B",
-   "stem": "",
-   "parts": [
-    {
-     "letter": "",
-     "text": "",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "36",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
-   "year_label": null,
-   "diagram": true
+   "year_label": null
   },
   {
    "question_no": 37,
    "paper_section": "B",
-   "stem": "37 Extract A Government intervention on tobacco There was a time when smoking was fashionable. Television and magazine advertisements glorified smoking. Everyone from your dad to your doctor smoked in all places – cars, restaurants and even hospitals",
-   "parts": [
-    {
-     "letter": "",
-     "text": "37 Extract A Government intervention on tobacco There was a time when smoking was fashionable. Television and magazine advertisements glorified smoking. Everyone from your dad to your doctor smoked in all places – cars, restaurants and even hospitals",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Extract A Government intervention on tobacco There was a time when smoking was fashionable. Television and magazine advertisements glorified smoking. Everyone from your dad to your doctor smoked in all places – cars, restaurants and even hospitals. Tobacco is still the single biggest cause of cancer in the world and the leading cause of preventable deaths. Nearly 80% of the 1 billion smokers worldwide live in low- and middle-income countries. 5 Bans on tobacco advertising, promotion and sponsorship can reduce tobacco consumption. Comprehensive smoking bans covering indoor workplaces, public places and public transport have been introduced in 48 countries. Tobacco taxes are the most cost-effective way to reduce tobacco use, especially among the young and people in low-income groups. A tax increase that raises tobacco prices by 10% decreases tobacco consumption by 4% in high-income countries and 5% in low- and middle-income countries. However, some 8 million people are expected to die each year by 2030 – because they have smoked tobacco or have been exposed to passive smoking. The use of alternative products such as electronic cigarettes (e-cigarettes) are gaining in popularity but information about their effects is uncertain. Little research has yet been done about the long-term health effects of e-cigarettes and the nicotine dispensed by e-cigarettes is highly addictive. The illegal tobacco market still counts for 1 in every 10 cigarettes consumed globally. In addition, tobacco companies still spend tens of billions of dollars each year on advertising and promoting tobacco products and sponsoring events. They continuously challenge the regulatory measures governments are taking.\n38 10 15 20 Extract B Free market approach Are free markets incompatible with good health? If the solution to every problem involves banning advertising, raising prices and restricting availability, you might easily conclude that the free market is the disease and government regulation is",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 42,
    "paper_section": "B",
-   "stem": "",
-   "parts": [
-    {
-     "letter": "",
-     "text": "",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "42",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
-   "year_label": null,
-   "diagram": true
+   "year_label": null
   },
   {
    "question_no": 43,
    "paper_section": "B",
-   "stem": "43 Extract A Problems facing UK first time buyers Over a third of aspiring first time buyers in the UK have given up hope of ever being able to save for a deposit to buy a property, new research has found. A deposit is the minimum amount that must be",
-   "parts": [
-    {
-     "letter": "",
-     "text": "43 Extract A Problems facing UK first time buyers Over a third of aspiring first time buyers in the UK have given up hope of ever being able to save for a deposit to buy a property, new research has found. A deposit is the minimum amount that must be",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Extract A Problems facing UK first time buyers Over a third of aspiring first time buyers in the UK have given up hope of ever being able to save for a deposit to buy a property, new research has found. A deposit is the minimum amount that must be paid upfront when buying a property, which is a proportion of the price of the property. The UK Government has a Help to Buy scheme designed to help people buy a home. The government subsidises the mortgage (loan) needed to buy a property, so buyers require a smaller amount saved as a deposit. Under this scheme, first time buyers need as little as a 5% deposit to qualify for a mortgage. This is due to end in the first few months of 2017. The research from mortgage insurer Genworth says this will mean a return to 20% deposits, which would see the average time needed to save for a deposit rise from three years to over 10 years. “Trying to buy your first home in the current climate is like chasing a runaway train. Even with good salaries that could comfortably support a mortgage, thousands of aspiring first time buyers can only save modest sums, especially those who are already paying rent. This deposit trap is why many feel they are left with the all or nothing choice of borrowing from family or waving goodbye to ever owning a home,” said Simon Crone, a vice president at Genworth. “Help to Buy has significantly improved access to mortgages with deposits that are actually realistic to save. The numbers using the scheme may be modest, but it has made significant inroads in the short-term to boost access at the lower end of the property market,” he pointed out. 5 10 15 20\nExtract B Housing and flood defences A radical new approach to housing and a £2.3 billion of investment in flood defences were announced as part of the UK Government’s new National Infrastructure Plan 2014. One key proposal is for the government to plan, build and sell homes. An initial programme on a government-owned former airfield near Cambridge will see",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
@@ -441,30 +307,20 @@
   {
    "question_no": 53,
    "paper_section": "B",
-   "stem": "53 Aug–2014 Jul–2014 Jun–2014 May–2014 Apr–2014 Mar–2014 Feb–2014 Jan–2014 Dec–2013 Nov–2013 Oct –2013 Sep–2013 140 135 130 125 120 115 110 105 100 95 90 85 80 0 Figure 2 Mining companies: cost of producing one tonne of iron ore 0 US dollars per tonn",
-   "parts": [
-    {
-     "letter": "",
-     "text": "53 Aug–2014 Jul–2014 Jun–2014 May–2014 Apr–2014 Mar–2014 Feb–2014 Jan–2014 Dec–2013 Nov–2013 Oct –2013 Sep–2013 140 135 130 125 120 115 110 105 100 95 90 85 80 0 Figure 2 Mining companies: cost of producing one tonne of iron ore 0 US dollars per tonn",
-     "marks": null
-    }
+   "stem": "Aug–2014 Jul–2014 Jun–2014 May–2014 Apr–2014 Mar–2014 Feb–2014 Jan–2014 Dec–2013 Nov–2013 Oct –2013 Sep–2013 140 135 130 125 120 115 110 105 100 95 90 85 80 0 Figure 2 Mining companies: cost of producing one tonne of iron ore 0 US dollars per tonne 20 40 60 80 100 Gindalbie Metals Grange Resources Atlas Iron Arrium BC Iron Mount Gibson Iron Fortescue Vale (Brazil) Roy Hill BHP Billiton Rio Tinto\nExtract 1 Falling iron ore prices The price of iron ore has fallen dramatically since September 2013 following a significant increase in production from the world’s four largest miners of the commodity, Rio Tinto, BHP Billiton, Vale and Fortescue. This has come at a time of falling consumption of iron ore from China, the world’s biggest customer. Iron ore is a key raw material in the production of steel. The slump in iron ore prices is forcing high-cost iron ore producers to close down operations. Stockpiles of iron ore at Chinese steel mills are at record levels. Despite the fall in price, BHP Billiton has announced plans to increase annual production capacity of iron ore by 30% to 290 million tonnes by 2017. This follows Rio Tinto’s plans to increase annual production capacity by 24% to 360 million tonnes by 2015. Both companies have managed to increase efficiency and cut production costs, but this has not prevented their share prices from falling. They are confident that long term demand for iron ore will grow from India, China and other Asian countries.\n54 5 10 Extract 2 Tax on Australian iron ore The Australian Government has criticised the mining companies’ policy of increasing iron ore production that further reduces its price. Most of Rio Tinto’s and BHP Billiton’s iron ore is mined in Western Australia. Every $1 per tonne fall in the iron ore price causes a $300 million fall in the Australian Government’s indirect tax revenue from sales of iron ore. The Government warned that it may be forced to raise taxes on each tonne of iron ore extracted. 5\nExtract 3 Emis",
+   "parts": [],
+   "marks_total": 0,
+   "years": [
+    2013
    ],
-   "marks_total": null,
-   "years": [],
-   "year_label": null
+   "year_label": "2013"
   },
   {
    "question_no": 59,
    "paper_section": "B",
-   "stem": "59 Extract 1 Benefits and costs of the tidal barrage Plans for an 11 mile tidal power barrage across the Severn Estuary have been proposed by private consortium Corlan Hafren. The scheme would generate around 5% of the UK’s electricity needs and be f",
-   "parts": [
-    {
-     "letter": "",
-     "text": "59 Extract 1 Benefits and costs of the tidal barrage Plans for an 11 mile tidal power barrage across the Severn Estuary have been proposed by private consortium Corlan Hafren. The scheme would generate around 5% of the UK’s electricity needs and be f",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Extract 1 Benefits and costs of the tidal barrage Plans for an 11 mile tidal power barrage across the Severn Estuary have been proposed by private consortium Corlan Hafren. The scheme would generate around 5% of the UK’s electricity needs and be funded by overseas investors. No UK government subsidy would be involved in funding the huge £34 billion cost of the scheme. However, consumers will be expected to pay higher prices for the electricity generated from this renewable energy source (to cover increased production costs) compared to non-renewable energy supplies such as gas and coal. The Severn Estuary has the world’s second largest tidal range of almost 14 metres. Harnessing this energy would make a significant contribution to the government’s target of generating 20% of the nation’s energy from renewable sources by 2020. A tidal barrage, once complete, is carbon neutral. It would help diversify the UK’s energy supply and operate for at least 120 years. This compares favourably with the lifespan of nuclear power plants (35 years) and wind turbines (25 years). These forms of renewable energy receive substantial government subsidies and planning restrictions are relaxed to promote their development. 5 10 15 More than 30 000 local jobs would be created from the scheme. This includes constructing road and rail links on top of the barrage to improve the transport infrastructure in the region. A factory to build the 200 giant turbines required for the tidal barrage and a deep water dock facility is also planned in Port Talbot. The tidal barrage would also help reduce flooding along the river Severn floodplain. In 2007 severe flooding in the area led to £3.2 billion of damage. However, the tidal barrage will have a significant impact on wildlife and their habitats. The Royal Society for the Protection of Birds believes that the barrage would destroy huge areas of estuary marsh and mudflats used by 70 000 birds. It would also block the migration routes of fish including",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2007
    ],
@@ -473,30 +329,18 @@
   {
    "question_no": 80,
    "paper_section": "B",
-   "stem": "80 END OF SECTION B 81 /,:( !,4 = 5:&,* 17 12 )4'50 SECTION C Write your answers in the spaces provided. 18 ‘Tradable permits are less effective than taxation in reducing carbon emissions.’ To what extent do you agree with this statement? (Tota",
-   "parts": [
-    {
-     "letter": "",
-     "text": "80 END OF SECTION B 81 /,:( !,4 = 5:&,* 17 12 )4'50 SECTION C Write your answers in the spaces provided. 18 ‘Tradable permits are less effective than taxation in reducing carbon emissions.’ To what extent do you agree with this statement? (Tota",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "END OF SECTION B 81 /,:( !,4 = 5:&,* 17 12 )4'50 SECTION C Write your answers in the spaces provided. 18 ‘Tradable permits are less effective than taxation in reducing carbon emissions.’ To what extent do you agree with this statement? ( ) 82",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 83,
    "paper_section": "B",
-   "stem": "83 END OF SECTION C 84",
-   "parts": [
-    {
-     "letter": "",
-     "text": "83 END OF SECTION C 84",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "END OF SECTION C 84",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   }

@@ -7,12 +7,12 @@
   {
    "question_no": 1,
    "paper_section": "A",
-   "stem": "1 British pound to US dollar exchange rate (value of one pound in dollars), June 2017 to June 2019. 1.40 Value of one pound in dollars 1.35 1.30 1.25 1.20 1st Jan 2018 1st Jan 2019 (Source adapted from: https://www.xe.com/currencycharts/?from=GBP&to=",
+   "stem": "British pound to US dollar exchange rate (value of one pound in dollars), June 2017 to June 2019. 1.40 Value of one pound in dollars 1.35 1.30 1.25 1.20 1",
    "parts": [
     {
      "letter": "(a)",
      "text": "st Jan 2018 1st Jan 2019 (Source adapted from: https://www.xe.com/currencycharts/?from=GBP&to=USD&view=2Y) (a) Which one of the following has been the overall change in the British pound to US dollar exchange rate",
-     "marks": null
+     "marks": 1
     },
     {
      "letter": "(b)",
@@ -79,7 +79,7 @@
    "parts": [
     {
      "letter": "(a)",
-     "text": "4 Figure 1 shows data on the UK’s balance of trade. Figure 1 – UK’s balance of trade January 2013 to January 2015 £ billion, seasonally adjusted 10 8 6 4 2 0 -2 -4 -6 -8 -10 -12 2015 Jan 2014 Dec 2014 Nov 2014 Oct 2014 Sep 2014 Aug 2014 Jul 2014 Jun 2014 May 2014 Apr 2014 Mar 2014 Feb 2014 Jan 2013 Dec 2013 Nov 2013 Oct 2013 Sep 2013 Aug 2013 Jul 2013 Jun 2013 May 2013 Apr 2013 Mar 2013 Feb 2013 Jan Balance of Trade in Goods Balance of Total UK Trade Balance of Trade in Services (Source: http://www.ons.gov.uk/ons/rel/uktrade/uk-trade/january-2015/ summ-uk-trade--january-2015.html) (a) Which one of the following can be inferred from Figure 1 in the period shown? (1) A The total UK trade deficit was the largest in June 2013 B The trade in goods was always in surplus between January 2013 and January 2015 C The total UK trade deficit was the smallest in January 2014 D The trade in goods defi",
+     "text": "4 Figure 1 shows data on the UK’s balance of trade. Figure 1 – UK’s balance of trade January 2013 to January 2015 £ billion, seasonally adjusted 10 8 6 4 2 0 -2 -4 -6 -8 -10 -12 2015 Jan 2014 Dec 2014 Nov 2014 Oct 2014 Sep 2014 Aug 2014 Jul 2014 Jun 2014 May 2014 Apr 2014 Mar 2014 Feb 2014 Jan 2013 Dec 2013 Nov 2013 Oct 2013 Sep 2013 Aug 2013 Jul 2013 Jun 2013 May 2013 Apr 2013 Mar 2013 Feb 2013 Jan Balance of Trade in Goods Balance of Total UK Trade Balance of Trade in Services (Source: http://www.ons.gov.uk/ons/rel/uktrade/uk-trade/january-2015/ summ-uk-trade--january-2015.html) (a) Which one of the following can be inferred from Figure 1 in the period shown? (1) A The total UK trade deficit was the largest in June 2013 B The trade in goods was always in surplus between January 2013 and January 2015 C The total UK trade deficit was the smallest in January 2014 D The trade in goods deficit was the smallest in June 2013",
      "marks": 1
     }
    ],
@@ -94,12 +94,12 @@
   {
    "question_no": 5,
    "paper_section": "A",
-   "stem": "5 (b) Explain the term ‘current account of the balance of payments’. (2) (c) Using the chart on page 6, which one of the following may be inferred about the United States balance of payments? (1) A The current account deficit decreased between 2001 a",
+   "stem": "The chart below shows the annual percentage change in the value of US exports and imports. Throughout this period, the USA has run a trade deficit. Annual percentage change in the value of US exports and imports (nominal values), July 2011–January 2013",
    "parts": [
     {
      "letter": "(b)",
      "text": "",
-     "marks": null
+     "marks": 4
     },
     {
      "letter": "(c)",
@@ -110,9 +110,11 @@
    "marks_total": 2,
    "years": [
     2001,
-    2006
+    2006,
+    2011,
+    2013
    ],
-   "year_label": "2001、2006"
+   "year_label": "2001–2013"
   },
   {
    "question_no": 7,
@@ -134,15 +136,9 @@
   {
    "question_no": 10,
    "paper_section": "A",
-   "stem": "10 SECTION B Read all extracts/figures before answering. Write your answers in the spaces provided.",
-   "parts": [
-    {
-     "letter": "",
-     "text": "10 SECTION B Read all extracts/figures before answering. Write your answers in the spaces provided.",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "SECTION B Read all extracts/figures before answering. Write your answers in the spaces provided.",
+   "parts": [],
+   "marks_total": 5,
    "years": [],
    "year_label": null
   },
@@ -174,21 +170,15 @@
    "question_no": 20,
    "paper_section": "A",
    "stem": "20 Exports",
-   "parts": [
-    {
-     "letter": "",
-     "text": "20 Exports",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 5,
    "paper_section": "B",
-   "stem": "5 However, a number of concerns remain, particularly in relation to the UK’s current account deficit, which reached a record high of 6% of GDP in the third quarter of 2014. This was primarily a result of a sharp decline in the rate of return on UK in",
+   "stem": "However, a number of concerns remain, particularly in relation to the UK’s current account deficit, which reached a record high of 6% of GDP in the third quarter of 2014. This was primarily a result of a sharp decline in the rate of return on UK investments overseas. Low export growth meant that the UK’s trade deficit persisted. 10 In 2012, the Chancellor had announced a target for the UK to export £1 trillion of goods and services by 2020, which would require an annual growth rate of 8%. However, the annual growth in UK exports had reached just 2.7%. The Office for Budget Responsibility (OBR) forecast that UK exports will only reach £630 billion by 2020 – a third lower than the government’s target. 15 Exports in services continued to grow in 2015, but the UK’s goods industries were struggling. It was particularly concerning that data showed output in the UK’s construction and manufacturing industries falling. Indeed, the output of the manufacturing sector remained 6.3% below its pre-recession peak. Households, meanwhile, are set to become even more indebted over the coming years. It is projected that the household gross debt to income ratio will rise by 26 percentage points between 2015 to 2020, returning to levels last seen before the Global Financial Crisis. The economy did not appear to be rebalancing away from consumer driven growth towards export-led growth, making another recession almost inevitable.",
    "parts": [
     {
      "letter": "(a)",
@@ -199,21 +189,16 @@
    "marks_total": 4,
    "years": [
     2012,
-    2015
+    2015,
+    2020
    ],
-   "year_label": "2012、2015"
+   "year_label": "2012–2020"
   },
   {
    "question_no": 6,
    "paper_section": "B",
-   "stem": "Question 6 UK government budget and household consumption Figure 1: UK government spending and tax revenue as % of GDP, 1980–2018 50 % of GDP 45 40 35 30 25 0 1980 1990 2000 2010 2018 Government spending Government tax revenue , http://cdn.obr.uk/EFO",
-   "parts": [
-    {
-     "letter": "",
-     "text": "Question 6 UK government budget and household consumption Figure 1: UK government spending and tax revenue as % of GDP, 1980–2018 50 % of GDP 45 40 35 30 25 0 1980 1990 2000 2010 2018 Government spending Government tax revenue , http://cdn.obr.uk/EFO",
-     "marks": null
-    }
-   ],
+   "stem": "UK government budget and household consumption Figure 1: UK government spending and tax revenue as % of GDP, 1980–2018 50 % of GDP 45 40 35 30 25 0 1980 1990 2000 2010 2018 Government spending Government tax revenue , http://cdn.obr.uk/EFOMaRch_2018.pdf © Crown copyright 2018)",
+   "parts": [],
    "marks_total": 5,
    "years": [
     1990,
@@ -226,14 +211,8 @@
   {
    "question_no": 7,
    "paper_section": "B",
-   "stem": "Question 7 UK inflation and economic growth Figure 1: UK inflation rate as measured by annual percentage changes in the Consumer Price Index (CPI), January 2014 to January 2018 3.5 % 3.0 2.5 2.0 1.5 1.0 0.5 15 Jan 2018 Jan 2017 Jan 2016 Jan 2015 -0.5",
-   "parts": [
-    {
-     "letter": "",
-     "text": "Question 7 UK inflation and economic growth Figure 1: UK inflation rate as measured by annual percentage changes in the Consumer Price Index (CPI), January 2014 to January 2018 3.5 % 3.0 2.5 2.0 1.5 1.0 0.5 15 Jan 2018 Jan 2017 Jan 2016 Jan 2015 -0.5",
-     "marks": null
-    }
-   ],
+   "stem": "UK inflation and economic growth Figure 1: UK inflation rate as measured by annual percentage changes in the Consumer Price Index (CPI), January 2014 to January 2018 3.5 % 3.0 2.5 2.0 1.5 1.0 0.5 15 Jan 2018 Jan 2017 Jan 2016 Jan 2015 -0.5 Jan 2014 0.0 Figure 2: Selected changes to the CPI basket of goods and services, 2017 IN OUT Non-dairy milk Apple cider Jigsaw puzzles Menthol cigarettes Child scooters Child swings Cycling helmets Basic mobile phones Figure 3: UK exports, £ billions per month, January 2014 to January 2018 52 50 £ billions 48 46 44 42 40 Jan 2018 Jan 2017 Jan 2016 Jan 2015 Jan 2014 0 Figure 4: Annual percentage change in real Gross Domestic Product (GDP), 2014-2017 2014 2015 2016 2017 United Kingdom 3.1 2.2 1.8 2.0 Developing countries (average) 4.7 4.2 4.1 4.5",
+   "parts": [],
    "marks_total": 4,
    "years": [
     2014,
@@ -247,14 +226,8 @@
   {
    "question_no": 8,
    "paper_section": "B",
-   "stem": "Question 8 The Eurozone economy Figure 1: Exchange rate of the euro (€) to the British pound (£) 1.00 0.95 0.90 price of one euro in pounds 0.85 0.80 0.75 0.70 0 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 Year (Source: https://www.ecb.europa.e",
-   "parts": [
-    {
-     "letter": "",
-     "text": "Question 8 The Eurozone economy Figure 1: Exchange rate of the euro (€) to the British pound (£) 1.00 0.95 0.90 price of one euro in pounds 0.85 0.80 0.75 0.70 0 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 Year (Source: https://www.ecb.europa.e",
-     "marks": null
-    }
-   ],
+   "stem": "The Eurozone economy Figure 1: Exchange rate of the euro (€) to the British pound (£) 1.00 0.95 0.90 price of one euro in pounds 0.85 0.80 0.75 0.70 0 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 Year\n20 Figure 2: Eurozone inflation rate as measured by the Consumer Prices Index (CPI) 3.25 3 2.75 2.5 2.25 Annual 2 percentage change 1.75 in prices 1.5 1.25 1 0.75 0.5 0.25 0 2011 2012 2013 2014 2015 Year",
+   "parts": [],
    "marks_total": 10,
    "years": [
     2011,
@@ -268,29 +241,17 @@
   {
    "question_no": 9,
    "paper_section": "B",
-   "stem": "Question 9 UK economic recovery Figure 1: Components of aggregate demand in selected countries 2014 Consumption Investment Government spending Exports Imports UK 66% 14% 21% –2% Germany 57% 17% 19% 6% France 57% 20% 25% –2% China 34% 49% 14% 3% Count",
-   "parts": [
-    {
-     "letter": "",
-     "text": "Question 9 UK economic recovery Figure 1: Components of aggregate demand in selected countries 2014 Consumption Investment Government spending Exports Imports UK 66% 14% 21% –2% Germany 57% 17% 19% 6% France 57% 20% 25% –2% China 34% 49% 14% 3% Count",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "UK economic recovery Figure 1: Components of aggregate demand in selected countries 2014 Consumption Investment Government spending Exports Imports UK 66% 14% 21% –2% Germany 57% 17% 19% 6% France 57% 20% 25% –2% China 34% 49% 14% 3% Country NB: Figures may not add up to 100% due to rounding calculations.",
+   "parts": [],
+   "marks_total": 8,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 10,
    "paper_section": "B",
-   "stem": "Question 10 UK incomes, inflation and monetary policy Figure 1 – UK average weekly household real income 700 680 660 £ 640 620 600 580 2006 2007 2008 2009 2010 2011 2012 2013 (Source: http://www.ons.gov.uk/ons/rel/family-spending/family-spending/ 201",
-   "parts": [
-    {
-     "letter": "",
-     "text": "Question 10 UK incomes, inflation and monetary policy Figure 1 – UK average weekly household real income 700 680 660 £ 640 620 600 580 2006 2007 2008 2009 2010 2011 2012 2013 (Source: http://www.ons.gov.uk/ons/rel/family-spending/family-spending/ 201",
-     "marks": null
-    }
-   ],
+   "stem": "UK incomes, inflation and monetary policy Figure 1 – UK average weekly household real income 700 680 660 £ 640 620 600 580 2006 2007 2008 2009 2010 2011 2012 2013\nFigure 2 – UK inflation rate as measured by percentage changes in the Consumer Price Index (CPI) 6.0 5.0 4.0 % 3.0 2.0 1.0 Oct 2014 Jul 2014 Apr 2014 Jan 2014 Oct 2013 Jul 2013 Apr 2013 Jan 2013 Oct 2012 Jul 2012 Apr 2012 Jan 2012 Oct 2011 Jul 2011 Apr 2011 Jan 2011 0.0",
+   "parts": [],
    "marks_total": 5,
    "years": [
     2006,
@@ -307,14 +268,8 @@
   {
    "question_no": 11,
    "paper_section": "B",
-   "stem": "11 Figure 2: UK real household consumption, quarterly, £ billions, 1997 to 2018 (Source: adapted from ONS, www.ons.gov.uk/economy/nationalaccounts/satelliteaccounts/ bulletins/consumertrends/apriltojune2018)",
-   "parts": [
-    {
-     "letter": "",
-     "text": "11 Figure 2: UK real household consumption, quarterly, £ billions, 1997 to 2018 (Source: adapted from ONS, www.ons.gov.uk/economy/nationalaccounts/satelliteaccounts/ bulletins/consumertrends/apriltojune2018)",
-     "marks": null
-    }
-   ],
+   "stem": "Figure 2: UK real household consumption, quarterly, £ billions, 1997 to 2018",
+   "parts": [],
    "marks_total": 12,
    "years": [
     2018
@@ -324,15 +279,9 @@
   {
    "question_no": 12,
    "paper_section": "B",
-   "stem": "12 Extract A UK household consumption Despite the slow growth in real household disposable incomes, consumer spending rose in 2017. Annual spending per person increased by £589, when compared with 2016. This may have reflected UK households’ delay in",
-   "parts": [
-    {
-     "letter": "",
-     "text": "12 Extract A UK household consumption Despite the slow growth in real household disposable incomes, consumer spending rose in 2017. Annual spending per person increased by £589, when compared with 2016. This may have reflected UK households’ delay in",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Extract A UK household consumption Despite the slow growth in real household disposable incomes, consumer spending rose in 2017. Annual spending per person increased by £589, when compared with 2016. This may have reflected UK households’ delay in adjusting to the increase in inflation that was associated with the fall in the exchange rate of the British pound. The increase in consumption has also been driven by low interest rates. In 2017 UK house prices increased by an average of 5.1%. UK consumers have financed most of their spending by borrowing on credit cards in order to maintain their living standards. In 2017 borrowing on credit cards rose by 9.6%, the second-highest level since before the financial crisis. This has increased the Bank of England’s concerns about the sustainability of borrowing, given the slow growth in real incomes. The Bank has also indicated that the base interest rate was likely to rise faster than previously expected. More expensive credit could therefore constrain the ability of households to spend. 5 10\nExtract B Reduction of the UK’s budget deficit Since 2010 many economists have believed that the biggest problem facing the government was the rising budget deficit. In late 2017, the UK’s Chancellor of the Exchequer announced that the government would continue with its plans to decrease its budget deficit. To address this issue, the government further reduced welfare payments and introduced extra spending cuts in the public sector. The UK government had estimated that the fall in UK productivity since the financial crisis was only temporary. However, it has now accepted that this fall in the level of productivity is a long-term issue. Subsequently, the UK’s forecast long-term trend rate of growth was reduced. Slower growth means lower tax receipts, higher spending and a bigger budget deficit. Some economists have suggested that the government should not pursue additional reductions in the budget deficit. They have also claimed that t",
+   "parts": [],
+   "marks_total": 20,
    "years": [
     2007,
     2008,
@@ -349,30 +298,20 @@
   {
    "question_no": 14,
    "paper_section": "B",
-   "stem": "",
-   "parts": [
-    {
-     "letter": "",
-     "text": "",
-     "marks": null
-    }
+   "stem": "Balance of payments, Inflation and Investment Figure 1 Oil price (Brent Crude Oil), US dollars per barrel from January 2005 to March 2012",
+   "parts": [],
+   "marks_total": 5,
+   "years": [
+    2005,
+    2012
    ],
-   "marks_total": null,
-   "years": [],
-   "year_label": null,
-   "diagram": true
+   "year_label": "2005、2012"
   },
   {
    "question_no": 16,
    "paper_section": "B",
-   "stem": "16 Extract A Rising inflation After January 2017, the inflation rate, as measured by the Consumer Price Index (CPI), in the UK has exceeded the Bank of England’s 2% target. Sharp increases in food prices as a result of the fall in the exchange rate o",
-   "parts": [
-    {
-     "letter": "",
-     "text": "16 Extract A Rising inflation After January 2017, the inflation rate, as measured by the Consumer Price Index (CPI), in the UK has exceeded the Bank of England’s 2% target. Sharp increases in food prices as a result of the fall in the exchange rate o",
-     "marks": null
-    }
-   ],
+   "stem": "Extract A Rising inflation After January 2017, the inflation rate, as measured by the Consumer Price Index (CPI), in the UK has exceeded the Bank of England’s 2% target. Sharp increases in food prices as a result of the fall in the exchange rate of the pound have contributed to rising inflation. Between January and September 2017, food prices have increased by 3.5 percentage points. The Office for National Statistics (ONS) has identified that the rapid increase in food prices affected people on low fixed incomes the most. It leaves them with very little money to spend on relatively more expensive items. Moreover, the Bank of England has observed a rise in the size of personal debt relative to income. In order to maintain their standard of living, many consumers on low fixed incomes are using their credit cards and taking out short-term loans to fund their spending. Inflation rose to over 3% at the end of 2017 leading to the Monetary Policy Committee increasing the base rate of interest by 0.25 percentage points to 0.5% in November 2017. Wage growth has been lagging behind price rises and this is expected to continue. Basic wage increases are expected to be only around 1%. This has heaped considerable pressure on households. The ONS has updated the shopping basket that is used in the measurement of UK inflation, to reflect the lifestyle of households in the country. Technological advancements, changes in consumer tastes and a move towards health, fitness and gluten-free products have made it essential to revise the 2017 basket.\n17 5 10 15 20 Extract B Economic growth and living standards Economic growth is expected to accelerate again as foreign demand for UK exports increases due to the global economic recovery. According to some economists, consumer spending is no longer the engine of growth for the UK. The increase in exports, which is largely due to the fall in the exchange rate of the pound, is expected to be the most significant driver of the UK’s economic gr",
+   "parts": [],
    "marks_total": 12,
    "years": [
     2007,
@@ -384,15 +323,9 @@
   {
    "question_no": 17,
    "paper_section": "B",
-   "stem": "17 Public finances Extract 1 Some initial reactions to the 2009 Pre-Budget Report No Chancellor would wish to publish a forecast showing that the government will need to borrow £178 billion in 2009/10. But when you consider that the economy has shrun",
-   "parts": [
-    {
-     "letter": "",
-     "text": "17 Public finances Extract 1 Some initial reactions to the 2009 Pre-Budget Report No Chancellor would wish to publish a forecast showing that the government will need to borrow £178 billion in 2009/10. But when you consider that the economy has shrun",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Public finances Extract 1 Some initial reactions to the 2009 Pre-Budget Report No Chancellor would wish to publish a forecast showing that the government will need to borrow £178 billion in 2009/10. But when you consider that the economy has shrunk more in the last six months than the Chancellor, Alistair Darling, predicted in Spring 2009, an increase of just £3 billion in the forecast deficit from £175 billion actually looks like good news. 5 Far from reducing the fiscal deficit immediately, the Chancellor has actually announced a modest increase in the fiscal deficit over the next three years. The Chancellor increased planned spending by around £15 billion in total over 2011/12 and 2012/13, while recovering only £9 billion through new tax increases. The Chancellor said that the extra spending would allow modest real increases in spending on ‘frontline’ schools and no real cuts in the ‘frontline’ National Health Service plus no cuts in police numbers. But this will leave remaining public services, such as housing, transport and higher education, facing severe real cuts. By 2015, the planned spending increases become less generous while the planned tax increases continue to bring in more revenue. Source: adapted from The Institute for Fiscal Studies, the article ‘Some initial reactions to the 2009 Pre-Budget Report’, 9th December 2009 http://www.ifs.org.uk/pr/pbr09.pdf. Figure 1 Changes in UK GDP and Components of Aggregate Demand in real terms (£ millions) 2008 Percentage 2009 Change Consumption 852,918 826,436 –3% Investment 232,202 199,962 –14% Government Spending 282,681 288,133 2% Stocks 866 –15,644 –1906% Exports 361,535 321,155 –11% Imports 401,137 349,189 –13% Exports–Imports –39,602 –28,034 29% 1,330,088 1,266,533 –5% GDP Source: adapted from http://www.bankofengland.co.uk/publications/inflationreport/ir09nov.pdf and data from Daiwa Capital Markets, 6th January 2010. 72 10 15 Figure 2 Value of £1 sterling, expressed in Euros and Dollars, annual averages EUR",
+   "parts": [],
+   "marks_total": 34,
    "years": [
     2004,
     2005,
@@ -400,6 +333,7 @@
     2007,
     2008,
     2009,
+    2010,
     2012
    ],
    "year_label": "2004–2012"
@@ -407,14 +341,8 @@
   {
    "question_no": 18,
    "paper_section": "B",
-   "stem": "18 Inflation of average consumer prices (percentage 15 change) 1980 12 9 1990 6 1985 2010 3 2005 1995 2000 0 0 1 2 3 4 5 6 7 8 9 10 11 12 13 unemployment rate (percentage of total labour force) *The 2010 figure is predicted Source: http://www.imf.org",
-   "parts": [
-    {
-     "letter": "",
-     "text": "18 Inflation of average consumer prices (percentage 15 change) 1980 12 9 1990 6 1985 2010 3 2005 1995 2000 0 0 1 2 3 4 5 6 7 8 9 10 11 12 13 unemployment rate (percentage of total labour force) *The 2010 figure is predicted Source: http://www.imf.org",
-     "marks": null
-    }
-   ],
+   "stem": "Inflation of average consumer prices (percentage 15 change) 1980 12 9 1990 6 1985 2010 3 2005 1995 2000 0 0 1 2 3 4 5 6 7 8 9 10 11 12 13 unemployment rate (percentage of total labour force) *The 2010 figure is predicted Source: http://www.imf.org/external/pubs/ft/weo/2010/02/weodata/index.aspx Figure 3 United Kingdom Unemployment rate by duration (annual data from the Labour Force Survey) Date Unemployed for less than one year % Unemployed for more than one year % Total % 2004 3.8 1.0 4.8 2005 3.9 1.0 4.9 2006 4.2 1.2 5.4 2007 4.1 1.3 5.4 2008 4.3 1.4 5.7 2009 5.8 2.0 7.8 Source: http://www.bankofengland.co.uk/publications/inflationreport/ir10feb3.xls 69",
+   "parts": [],
    "marks_total": 6,
    "years": [
     1990,
@@ -433,31 +361,18 @@
   {
    "question_no": 19,
    "paper_section": "B",
-   "stem": "",
-   "parts": [
-    {
-     "letter": "",
-     "text": "",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "19",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
-   "year_label": null,
-   "diagram": true
+   "year_label": null
   },
   {
    "question_no": 20,
    "paper_section": "B",
-   "stem": "20 Fundamental to this problem is the UK’s low productivity, which in 2015 remains around 20 percentage points below the average for the rest of the G7. It is vital that the government tackles this problem, particularly in the sectors that are curren",
-   "parts": [
-    {
-     "letter": "",
-     "text": "20 Fundamental to this problem is the UK’s low productivity, which in 2015 remains around 20 percentage points below the average for the rest of the G7. It is vital that the government tackles this problem, particularly in the sectors that are curren",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Fundamental to this problem is the UK’s low productivity, which in 2015 remains around 20 percentage points below the average for the rest of the G7. It is vital that the government tackles this problem, particularly in the sectors that are currently facing difficulties. This will require relaxing the planning system to promote more house-building, the removal of burdens on UK manufacturers such as carbon taxes, finally getting shale gas exploration going, and reforming apprenticeships to rapidly improve skills in construction, manufacturing and technology. 25 28",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2015
    ],
@@ -466,15 +381,9 @@
   {
    "question_no": 21,
    "paper_section": "B",
-   "stem": "21 Extract A European Central Bank disappoints markets with weaker than expected stimulus Mario Draghi, president of the European Central Bank (ECB), surprised financial markets in November 2015 with a less ambitious package of monetary stimulus than",
-   "parts": [
-    {
-     "letter": "",
-     "text": "21 Extract A European Central Bank disappoints markets with weaker than expected stimulus Mario Draghi, president of the European Central Bank (ECB), surprised financial markets in November 2015 with a less ambitious package of monetary stimulus than",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Extract A European Central Bank disappoints markets with weaker than expected stimulus Mario Draghi, president of the European Central Bank (ECB), surprised financial markets in November 2015 with a less ambitious package of monetary stimulus than many had anticipated. The ECB cut its base interest rate by 0.1% to minus 0.3% in order to encourage private banks to lend funds to companies and households rather than deposit them at the central bank. The central bank agreed to extend its €60 billion (£45 billion) monthly bond-buying quantitative easing (QE) programme for a further six months. The ECB’s €1.1 trillion QE scheme had originally been due to end in September 2016. 5 “We are doing more because it works,” Mr Draghi said. Yet the ECB did not increase the size of its monthly asset purchases and also disappointed those expecting that it would cut interest rates more aggressively. 10 The euro rose almost 3% against the dollar to $1.08 after the announcement. Italian and Spanish bond yields both jumped by 0.27% to 1.62% and 1.72% respectively. The ECB’s economists reduced their inflation forecasts for the next two years. They now predict consumer prices in the Eurozone rising by just 1% in 2016 and 1.6% in 2017 – still below the central bank’s ceiling of 2%. In November 2015, the inflation rate was just 0.1% and core inflation, excluding volatile items such as fuel and food, dropped to 0.9%. Mr Draghi stressed again that monetary policy alone could not restore the Eurozone to economic health. He called for looser fiscal policy among member states to support aggregate demand and more rapid implementation of supply-side reforms. “In order to reap the full benefits from our monetary policy measures, other policy areas must contribute decisively,” he said.\n22 15 20",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2015,
     2016,
@@ -485,30 +394,18 @@
   {
    "question_no": 25,
    "paper_section": "B",
-   "stem": "25 However, there are hints that things might start to change as the lower exchange rate and other factors have an impact on strategic decisions. Many manufacturers are discussing bringing parts of their production home because of high wage inflation",
-   "parts": [
-    {
-     "letter": "",
-     "text": "25 However, there are hints that things might start to change as the lower exchange rate and other factors have an impact on strategic decisions. Many manufacturers are discussing bringing parts of their production home because of high wage inflation",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "However, there are hints that things might start to change as the lower exchange rate and other factors have an impact on strategic decisions. Many manufacturers are discussing bringing parts of their production home because of high wage inflation in emerging markets, the desire for more responsive supply chains and lower shipping costs. 30",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 26,
    "paper_section": "B",
-   "stem": "26 Figure 2: Nominal GDP per capita at Purchasing Power Parities (PPPs) (the base year 2000=100) 150 140 130 120 110 100 90 0 2000 2002 France 2004 2006 Germany 2008 2010 2012 2014 United Kingdom",
-   "parts": [
-    {
-     "letter": "",
-     "text": "26 Figure 2: Nominal GDP per capita at Purchasing Power Parities (PPPs) (the base year 2000=100) 150 140 130 120 110 100 90 0 2000 2002 France 2004 2006 Germany 2008 2010 2012 2014 United Kingdom",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Figure 2: Nominal GDP per capita at Purchasing Power Parities (PPPs) (the base year 2000=100) 150 140 130 120 110 100 90 0 2000 2002 France 2004 2006 Germany 2008 2010 2012 2014 United Kingdom",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2000,
     2002,
@@ -524,15 +421,9 @@
   {
    "question_no": 27,
    "paper_section": "B",
-   "stem": "27 Extract A The UK economy – a strange recovery At the Autumn Statement in November 2015, the Chancellor of the Exchequer had good reason to cheer his economic record. The UK economy appeared to have returned towards its long-term trend in the rate",
-   "parts": [
-    {
-     "letter": "",
-     "text": "27 Extract A The UK economy – a strange recovery At the Autumn Statement in November 2015, the Chancellor of the Exchequer had good reason to cheer his economic record. The UK economy appeared to have returned towards its long-term trend in the rate",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Extract A The UK economy – a strange recovery At the Autumn Statement in November 2015, the Chancellor of the Exchequer had good reason to cheer his economic record. The UK economy appeared to have returned towards its long-term trend in the rate of economic growth. GDP growth has remained strong, with output rising at the highest rate in the G7 group of seven major industrialised countries. Unemployment continued to drop and business investment grew by 5%.",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2015
    ],
@@ -571,31 +462,18 @@
   {
    "question_no": 32,
    "paper_section": "B",
-   "stem": "",
-   "parts": [
-    {
-     "letter": "",
-     "text": "",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "32",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
-   "year_label": null,
-   "diagram": true
+   "year_label": null
   },
   {
    "question_no": 33,
    "paper_section": "B",
-   "stem": "33 Extract A Britons should not fear rise in interest rates The Monetary Policy Committee (MPC) of the Bank of England is prepared to raise interest rates “in the near future” if inflation increases, one of its senior policymakers has warned. Kristin",
-   "parts": [
-    {
-     "letter": "",
-     "text": "33 Extract A Britons should not fear rise in interest rates The Monetary Policy Committee (MPC) of the Bank of England is prepared to raise interest rates “in the near future” if inflation increases, one of its senior policymakers has warned. Kristin",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Extract A Britons should not fear rise in interest rates The Monetary Policy Committee (MPC) of the Bank of England is prepared to raise interest rates “in the near future” if inflation increases, one of its senior policymakers has warned. Kristin Forbes, a member of the MPC, said a rise in borrowing costs would also be necessary should household debt reach unhealthy levels. However, she stressed that this was not yet a cause for concern. 5 With the UK’s base rate of interest at 0.5% and inflation at a record low and expected to be negative, the MPC is currently under no pressure to raise interest rates, despite Britain’s economic recovery. UK inflation is being driven lower by the slump in global oil prices, which have roughly halved since summer 2014, and the Bank’s governor Mark Carney warned earlier this month that a strong domestic economy would translate into higher UK inflation over the medium term. “The most likely next move in monetary policy is an increase in interest rates. The message is clear,” Carney said. Forbes said that “even the more lagged effects of the rise in the value of the pound will likely peak in the first part of this year and also gradually fade. Inflation will then most likely bounce back. 10 15 “Since interest rates take well over a year to be fully effective, they should be adjusted to respond to inflationary risks at that time horizon – when all of these effects have diminished – rather than respond to today’s inflation.”\nExtract B Deflation is bad news The problem with deflation is that once you have it you can’t get rid of it. Central banks know what to do about inflation but they do not have the policy tools to deal with deflation when interest rates are almost as low as they can go. Just look at Japan, which had deflation in nine separate years from 1999-2012, with two additional years at zero, averaging minus 0.3%. The highest in any single year was minus 1.3% in 2013. 5 In the European Union (EU) in 2008, at the start of the",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     1999,
     2008,
@@ -607,15 +485,9 @@
   {
    "question_no": 36,
    "paper_section": "B",
-   "stem": "36 Extract 1 Warning over rising household debt Britain risks becoming dependent on rising consumption fuelled by household debt as factory output and exports fall, MPs have been told. SNP economics spokesman Stewart Hosie issued the warning after fi",
-   "parts": [
-    {
-     "letter": "",
-     "text": "36 Extract 1 Warning over rising household debt Britain risks becoming dependent on rising consumption fuelled by household debt as factory output and exports fall, MPs have been told. SNP economics spokesman Stewart Hosie issued the warning after fi",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Extract 1 Warning over rising household debt Britain risks becoming dependent on rising consumption fuelled by household debt as factory output and exports fall, MPs have been told. SNP economics spokesman Stewart Hosie issued the warning after figures showed that household debt has increased substantially since summer 2015 while manufacturing output turned in its worst performance since 2013. 5 Mr Hosie said Chancellor George Osborne was failing to keep his promise to make exports a significant contributor to growth in order to rebalance the economy away from household consumption. The rising debt figures, with average family debt now at £13 520, are inconsistent with a rebalanced economy, he suggested. These figures are being further fuelled by low interest rates and rising incomes. Mr Hosie said: “The key thing about the impact of trade and exports on GDP is that it is negative. As we saw in the reports yesterday, because industrial output is down and exports are likely to continue to fall, we are going to continue to see or need a dependence on household consumption and a rise in household debt which would be inconsistent with a properly rebalanced economy.” Mr Hosie said that many jobs depend on thriving manufacturing exports and he criticised the Chancellor for setting an “unachievable” target of doubling exports to £1 trillion by 2020. Instead, exports fell from £521 billion in 2013 to £513 billion the following year, and the independent Office for Budget Responsibility said Mr Osborne’s target would be missed by £350 billion. 10 15 20 Mr Hosie said encouraging more innovation would prove key in boosting manufacturing – which still accounts for 44% of all UK exports. “That is as much a part of building a larger, more productive and faster growing manufacturing base as it is important in its own right.” 25 Mr Hosie criticised plans to change the funding model of the Government’s innovation agency, Innovation UK. He said £165 million of grants for innovation wi",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2013,
     2014
@@ -625,21 +497,16 @@
   {
    "question_no": 41,
    "paper_section": "B",
-   "stem": "41 Figure 3 Main reason for immigrating to UK, year ending March 2014 Other/No Reason, 13% Work, 41% Formal study, 31% Family, 15% (Source: © ONS Migration Statistics Quarterly Report, August 2014, http://www.ons.gov.uk/ons/dcp171778_375307.pdf ) Ext",
-   "parts": [
-    {
-     "letter": "",
-     "text": "41 Figure 3 Main reason for immigrating to UK, year ending March 2014 Other/No Reason, 13% Work, 41% Formal study, 31% Family, 15% (Source: © ONS Migration Statistics Quarterly Report, August 2014, http://www.ons.gov.uk/ons/dcp171778_375307.pdf ) Ext",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Figure 3 Main reason for immigrating to UK, year ending March 2014 Other/No Reason, 13% Work, 41% Formal study, 31% Family, 15%\nExtract 1 Migration trends • Net long-term migration to the UK was estimated to be 244 000 in the year ending March 2014, an increase from 175 000 in the previous 12 months. • 560 000 people immigrated to the UK in the year ending March 2014, an increase from 492 000 in the previous 12 months. • An estimated 316 000 people emigrated from the UK in the year ending March 2014. Long-term emigration has been relatively stable since 2010. • There was an increase in immigration for work (up 38 000 to 228 000).\n42 5 Extract 2 Trade deficit widens The UK’s trade position deteriorated unexpectedly in July 2014 after imports increased more than exports, frustrating the Coalition Government’s ambitions to rebalance the economy. The trade in goods deficit widened to £10.2 billion from £9.4 billion in June 2014. It almost matched the largest monthly deficit on record. The broader trade in goods and services deficit also widened in July 2014, to £3.3 billion from £2.5 billion in June 2014. The Office for National Statistics data showed a larger goods deficit in July 2014 driven by a £1.3 billion rise in imports to £34.2 billion, outpacing a £0.5 billion increase in exports to £24 billion. In 2012, the Government set a target of doubling UK exports to £1 trillion by 2020 as part of a broader ambition to rebalance the economy away from consumer spending and towards manufacturing and exports. However, exports increased by just 2.1% in 2013 to £505.6 billion, and this target is looking increasingly challenging. With the eurozone economy remaining weak and ongoing unrest in Eastern Europe and the Middle East, export growth is likely to remain low in the short term. Exchange rates are of particular concern for UK trade, according to Martin Beck, a senior economic advisor: “With around 45% of UK manufactured goods exported, overseas sales are key for contin",
+   "parts": [],
+   "marks_total": 0,
    "years": [
+    2010,
     2012,
     2013,
     2014
    ],
-   "year_label": "2012–2014"
+   "year_label": "2010–2014"
   },
   {
    "question_no": 46,
@@ -659,11 +526,11 @@
   {
    "question_no": 47,
    "paper_section": "B",
-   "stem": "47 (c) Explain two likely effects of ‘the recent fall in the value of sterling’ (Extract 2, lines 17-18) on the UK economy. (8) 48 (Total for Question 12 = 26 marks) 49 13  &*@ 6<) *< .5,",
+   "stem": "47 (c) Explain two likely effects of ‘the recent fall in the value of sterling’ (Extract 2, lines 17-18) on the UK economy. (8) 48 (Total for Question 12 = 26 marks) 49 13 \u0014 &*@ 6<) *<\u001b .5,",
    "parts": [
     {
      "letter": "(c)",
-     "text": "47 (c) Explain two likely effects of ‘the recent fall in the value of sterling’ (Extract 2, lines 17-18) on the UK economy. (8) 48 (Total for Question 12 = 26 marks) 49 13  &*@ 6<) *< .5, ?<&@&<C * <$ (* , .C) *<6 &#?5 -  ?6&* 66 &*@ 6<) *< /;* < >D-D .5& 60\n74JA \" *GG6 EEMMM:G*\")JA!,1: 40E1\"MBE!G /4)EIQ5HEB\"6E5#EJ.+M4A.\"AB+/\"BB+6A4!J G,L\"+41B8 50 &#?5 = 5, ?<&@&<C . 5 $,?5 A,5' /0 6&* >DD7\nC 4J1GA,\"B\nA1 \" \"A01O G/O 1! 1! 61 74JA \" *GG6 EEMMM:G*\")JA!,1: 40E1\"MBE!G /4)EIQ5HEB\"6E5#EJ.+M4A.\"AB+/\"BB+6A4!J G,L\"+41B8 &#?5 \" ?55 *< ,?*< , <$  46 (* , .C) *<6 6  .",
+     "text": "47 (c) Explain two likely effects of ‘the recent fall in the value of sterling’ (Extract 2, lines 17-18) on the UK economy. (8) 48 (Total for Question 12 = 26 marks) 49 13  &*@ 6<) *< .5, ?<&@&<C * <$ (* , .C) *<6 &#?5 -  ?6&* 66 &*@ 6<) *< /;* < >D-D .5& 60\n74JA \" *GG6 EEMMM:G*\")JA!,1: 40E1\"MBE!G /4)EIQ5HEB\"6E5#EJ.+M4A.\"AB+/\"BB+6A4!J G,L\"+41B8 50 &#?5 = 5, ?<&@&<C . 5 $,?5 A,5' /0 6&* >DD7\nC 4J1GA,\"B\nA1 \" \"A01O G/O 1! 1! 61 74JA \" *GG6 EEMMM:G*\")JA!,1: 40E1\"MBE!G /4)EIQ5HEB\"6E5#EJ.+M4A.\"AB+/\"BB+6A4!J G,L\"+41B8 &#?5 \" ?55 *< ,?*< , <$  46 (* , .C) *<6 6  . 5 *<# ,  < ?55 *< )5' < .5& 6  5 1 ,  IQQI $I:5 IQQH $5:C IQQ( $I:Q IQQ' $5:# IQQD $I:# IQQC $I:I IQQ# $Q:2 IQQ2 $5:( IQ5Q $I:C IQ55 $5:' IQ5I $H:# 74JA \"B *GG6 EEMMM:41B:)4L:J.E41BEA\"/E 46EJ1,G\"!+.,1)!40+ /1 \"+4&+6O0\"1GBEIQ5HE,1!\"N:*G0/ 1! *GG6 EEMMM:G*\")JA!,1: 40E JB,1\"BBEIQ55EB\"6EIQEJ.+6A4!J G,L,GO+&//B+ \"*,1!+ 406\"G,G4AB8 51 B<5< - 5, ?<&@&<C #.  <A *  * <$ ,<$ 5 7 *<&,*6 A& *6 <, (5# 6< &* >D C 56 \"\"6 A\" \"BB,41 1! B/4M A\" 4L\"AO *L\" M,!\"1\"! A,G,1@B 6A4!J G,L,GO )6 M,G* G*\" 4G*\"A A, * C 1G,41B G4 ,GB /A)\"BG B,1 \" 522(  4A!,1) G4 4&&, ,/ &,)JA\"B: G &A40 G*\" &&, \" &4A G,41/ GG,BG, B 78 B*4M\"! G*G G*\" 4JG6JG 6\"A *4JA &A40  M4A.\"AB ,1 IQ5I MB I9 !4M1 41 ,GB 6A\"+B/J06 /\"L\"/B ,1 IQQC 1! 5D9 \"/4M G*\" L\"A)\" 4& 4G*\"A /\"!,1) ,1!JBGA,/,B\"! 1G,41B: ' *\"  B,! G*G 4JG6JG 6\"A *4JA M4A.\"! ,1 A,G,1 MB I29 /4M\"A G*1 ,1 G*\"  1! I(9 /4M\"A G*1 ,1 \"A01O 1! A1 \": 1! 1! G/O *! B/,)*G/O *,)*\"A 6A4!J G,L,GO G*1 G*\"  1! 41/O 41\" C 1G,41 $ 61 $ *!  M4AB\" A\" 4A!: A,G,1@B )A4BB !40\"BG, 6A4!J G ,B BG,// \"/4M ,GB 6\". A\" *\"! ,1 IQQ# JG !\"B6,G\" G*\" !\"\"6\"BG A\" \"BB,41 4& 04!\"A1 G,0\"B G*\" B*.\"+4JG ,1 G*\" / 4JA 0A.\"G MB /\"BB B\"L\"A\" G*1 ,1 G*\" !4M1GJA1B 4& G*\" 52#QB 1! 522QB: *\" 40 ,1G,41 4& M\". 4JG6JG",
      "marks": 8
     }
    ],
@@ -674,15 +541,9 @@
   {
    "question_no": 56,
    "paper_section": "B",
-   "stem": "56 Extract 1 The deficit on the current account of the balance of payments continues into the first quarter of 2012 When sterling’s exchange rate fell 25% between mid-2007 and early 2009, economists thought that this would reduce the deficit in the t",
-   "parts": [
-    {
-     "letter": "",
-     "text": "56 Extract 1 The deficit on the current account of the balance of payments continues into the first quarter of 2012 When sterling’s exchange rate fell 25% between mid-2007 and early 2009, economists thought that this would reduce the deficit in the t",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Extract 1 The deficit on the current account of the balance of payments continues into the first quarter of 2012 When sterling’s exchange rate fell 25% between mid-2007 and early 2009, economists thought that this would reduce the deficit in the trade of goods and services on the current account of the balance payments and boost the UK’s economic growth. They were only half right. Exports of British goods have indeed recovered from the depths of recession – volumes are up 21% since 2009 – and a recent survey of manufacturers suggested activity expanding at a healthy pace. However the volume of goods imported has also increased, by 16% since 2009, and inflation has continued well above target. David Blanchflower, a former member of the Bank of England Monetary Policy Committee, said: “We underestimated the uplift to inflation from the depreciation … but we probably overestimated the positive effect of UK manufacturers replacing imports.” In a recent paper, two Bank of England economists tried to explain these inaccurate estimates. Perhaps, they suggested, after the long contraction of UK manufacturing, some goods are no longer made in the UK, so it is impossible to replace certain imports. British manufacturers have almost entirely abandoned some markets, particularly those for products that are labour intensive. In 1997, for example, UK producers made 16% and 22% respectively of all the leather goods and clothing sold in the country. In 2009, these market shares had fallen to 6% and 8%. Manufacturing goods in the UK also often necessitates importing raw materials, components and capital goods. This dependency on overseas suppliers is partly explained by the fact that many manufacturers agreed long-term supply contracts with cheaper overseas suppliers before the depreciation of sterling. 5 10 15 20 The Bank of England economists also noted there is still a large price differential with countries such as China and India, even after sterling’s depreciation. Furthermore",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     1997,
     2009
@@ -692,15 +553,9 @@
   {
    "question_no": 57,
    "paper_section": "B",
-   "stem": "57 Extract 2 Business Investment and Corporation tax Business investment as a share of GDP fell from nearly 13% in 2000 to below 8% in 2011 and surveys of business confidence are pessimistic. The previous government reduced corporation tax – a tax on",
-   "parts": [
-    {
-     "letter": "",
-     "text": "57 Extract 2 Business Investment and Corporation tax Business investment as a share of GDP fell from nearly 13% in 2000 to below 8% in 2011 and surveys of business confidence are pessimistic. The previous government reduced corporation tax – a tax on",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Extract 2 Business Investment and Corporation tax Business investment as a share of GDP fell from nearly 13% in 2000 to below 8% in 2011 and surveys of business confidence are pessimistic. The previous government reduced corporation tax – a tax on company profits – from 30% to 28% in 2008. The current Chancellor is gradually reducing it further to 21% by 2014, which he hopes will increase investment by between 5% and 10% per annum during 2013–16. Figure 2 Main corporation tax rate (%) planned for 2014 (selected G20 and G7 countries) % corporation tax 58",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2000,
     2008,
@@ -715,7 +570,7 @@
    "parts": [
     {
      "letter": "(b)",
-     "text": "59 (b) Explain two likely costs to the UK economy of a sustained UK deficit in the trade of goods and services on the current account of the balance of payments. (8) 60 *(c) With reference to Extract 1, assess the likely effect of a fall in the sterling exchange rate on the UK’s deficit in the trade of goods and services. (12) 61 (Total for Question 14 = 24 marks) 62 ? 6<&,* 15  5,A<$ * <$ (* , C) *<6 &#?5 -\n(  #5,A<$ 3?5< 5 ,* 3?5< 5\n52G=  4D #=2/ D) +00+. +/ > ) +00+. +/ > FL336 &#?5 >  (* , C) *<6 ?55 *< ,?*< >DD+%-D /; &((&,*60 >DD+ >D-D = +0 (22 > *!F8' *1?8! = +0 > =H+ > &F8? '18E ?<,<( 5 &* #,, 6 * 6 5@& 6 %>+27 %\" 2! 02/ 5+0D = >D 4=2$D> 0 +H+ 0 >6 FL8@ E38! G== 0D D=0># => *'81 *318? ,<( ?55 *< ,?*< (* %-\"2D %=82\" ?55 *< ,?*< (",
+     "text": "59 (b) Explain two likely costs to the UK economy of a sustained UK deficit in the trade of goods and services on the current account of the balance of payments. (8) 60 *(c) With reference to Extract 1, assess the likely effect of a fall in the sterling exchange rate on the UK’s deficit in the trade of goods and services. (12) 61 (Total for Question 14 = 24 marks) 62 ? 6<&,* 15  5,A<$ * <$ (* , C) *<6 &#?5 -\n(  #5,A<$ 3?5< 5 ,* 3?5< 5\n52G=  4D #=2/ D) +00+. +/ > ) +00+. +/ > FL336 &#?5 >  (* , C) *<6 ?55 *< ,?*< >DD+%-D /; &((&,*60 >DD+ >D-D = +0 (22 > *!F8' *1?8! = +0 > =H+ > &F8? '18E ?<,<( 5 &* #,, 6 * 6 5@& 6 %>+27 %\" 2! 02/ 5+0D = >D 4=2$D> 0 +H+ 0 >6 FL8@ E38! G== 0D D=0># => *'81 *318? ,<( ?55 *< ,?*< (* %-\"2D %=82\" ?55 *< ,?*< (* 6 1 ,  %-271 %>2!1 52G=  4D #=2/ D) ##+ 2# D+20. DD+>D+> =2I0 24K=+()D6 63 B<5< - ,5 )*C <$ 5 ( 5  66&,* 6<5<6 *,A ) 202/K +> >D+.. >)2I+0( 20.K H =K .+/+D >+(0> 2# D) )24 *#2= = .0+0( 2# ((= (D /0 IK #=2/ D #+00 20>G/4D+20 0 (2H =0/ 0D >4 0 +0( D2 +0H >D/ 0D 0 J42=D>8 ) (2H =0/ 0D<> #.D+20=K #+>. 42.+K I+.. >D=D D2 = G +D> G ( D #++D8 ) #% #2= G ( D  >420>++.+DK #2= >D> D)D +0 2= = D2 /+0D+0 D) += .+H+0( >D0 = > )2G> )2. > I+.. )H D2 = G D) += >H+0(> 0 +0= > D) += 2==2I+0( #G=D) =8 2G> )2. D +> #2= >D D2 (=2I #=2/ 3@L7 2# +>42>. +02/ D2  = 2= 3?&7 2= CF83D=+..+20 K FL3&8 J42=D> = (=2I+0( GD 02D > >D=20(.K > D)2> 2# >2/ 2D) = G=24 0 2G0D=+ >8 )D +> /2= D) FL7 4.G> 4= +D+20 +0 D) 42G0 >+0 FLL! > /> D2  )H+0( H+=DG..K 02 +/4D 20 +/42=D>8 )+> )> 20D=+GD D2 D)  <> .=( >D H = = 2= D= +0 (22 > #++D +0 FL3L8 > D) 0- 2# 0(.0 <> 20 D=K 2.+K 2//+DD 5 6 >+ +0 /+0GD > D2 +D> .>D / D+0( +D<> 42>>+. :D)D 2/ >D+ >G>D+DGD > #2= >2/ +/42=D (22 > 0 > =H+ > = 02D H+.. ;8 =+D+0<> /0G#DG=+0( > +> >2 4. D D)D D) 202/K /K 02 .20( =  4. 2# = >420 +0( D2 (+0> +0 2/4 D+D+H 0 >>8 ) =  0D +>+20> 2# D)  D2 /+0D+0  = 2= .2I L8&7 > +0D = >D =D )H",
      "marks": 8
     }
    ],
@@ -749,18 +604,11 @@
   {
    "question_no": 78,
    "paper_section": "B",
-   "stem": "",
-   "parts": [
-    {
-     "letter": "",
-     "text": "",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "78",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
-   "year_label": null,
-   "diagram": true
+   "year_label": null
   }
  ]
 }

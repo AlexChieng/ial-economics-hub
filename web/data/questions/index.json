@@ -2,23 +2,23 @@
   "total_topics": 44,
   "skipped": [],
   "total_questions": 1129,
-  "with_year": 528,
+  "with_year": 560,
   "by_unit": {
     "Unit 2": {
       "count": 361,
-      "with_year": 200
+      "with_year": 214
     },
     "Unit 4": {
       "count": 169,
-      "with_year": 87
+      "with_year": 92
     },
     "Unit 3": {
       "count": 298,
-      "with_year": 130
+      "with_year": 137
     },
     "Unit 1": {
       "count": 301,
-      "with_year": 111
+      "with_year": 117
     }
   },
   "topics": [
@@ -27,28 +27,28 @@
       "section": "2.3.2",
       "topic": "Aggregate demand & aggregate supply",
       "count": 57,
-      "with_year": 28
+      "with_year": 29
     },
     {
       "slug": "balance-of-payments-2-1-4",
       "section": "2.3.1",
       "topic": "Balance of payments",
       "count": 40,
-      "with_year": 27
+      "with_year": 28
     },
     {
       "slug": "balance-of-payments-exchange-rates-international-competitiveness-4-1-7-4-1-8-4-1",
       "section": "4.3.3",
       "topic": "Balance of payments, exchange rates & international competitiveness",
       "count": 32,
-      "with_year": 15
+      "with_year": 16
     },
     {
       "slug": "business-growth-3-1-1-3-1-2-3-3-3",
       "section": "3.3.1",
       "topic": "Business growth",
       "count": 25,
-      "with_year": 19
+      "with_year": 20
     },
     {
       "slug": "business-objectives-3-2-1",
@@ -62,14 +62,14 @@
       "section": "2.3.6",
       "topic": "Conflicts between macroeconomic objectives",
       "count": 18,
-      "with_year": 9
+      "with_year": 10
     },
     {
       "slug": "consumer-producer-surplus-1-2-8",
       "section": "1.3.4",
       "topic": "Consumer & producer surplus",
       "count": 8,
-      "with_year": 2
+      "with_year": 3
     },
     {
       "slug": "contestability-3-4-7",
@@ -83,14 +83,14 @@
       "section": "2.3.6",
       "topic": "Demand-side policies",
       "count": 51,
-      "with_year": 32
+      "with_year": 33
     },
     {
       "slug": "economic-growth-2-1-1-2-5",
       "section": "2.3.1",
       "topic": "Economic growth",
       "count": 52,
-      "with_year": 30
+      "with_year": 32
     },
     {
       "slug": "efficiency-3-4-1",
@@ -118,7 +118,7 @@
       "section": "2.3.1",
       "topic": "Employment and unemployment",
       "count": 30,
-      "with_year": 11
+      "with_year": 13
     },
     {
       "slug": "externalities-1-3-2",
@@ -132,7 +132,7 @@
       "section": "4.3.1",
       "topic": "Globalisation, trade and terms of trade",
       "count": 17,
-      "with_year": 4
+      "with_year": 5
     },
     {
       "slug": "government-failure-1-4-2",
@@ -146,35 +146,35 @@
       "section": "3.3.5",
       "topic": "Government intervention (business)",
       "count": 42,
-      "with_year": 22
+      "with_year": 23
     },
     {
       "slug": "government-intervention-in-markets-1-4-1",
       "section": "1.3.6",
       "topic": "Government intervention in markets",
       "count": 30,
-      "with_year": 11
+      "with_year": 12
     },
     {
       "slug": "indirect-taxation-1-4-1",
       "section": "1.3.4",
       "topic": "Indirect taxes",
       "count": 22,
-      "with_year": 9
+      "with_year": 10
     },
     {
       "slug": "inflation-deflation-2-1-2",
       "section": "2.3.1",
       "topic": "Inflation and deflation",
       "count": 53,
-      "with_year": 27
+      "with_year": 30
     },
     {
       "slug": "labour-market-3-5",
       "section": "3.3.4",
       "topic": "Labour markets",
       "count": 31,
-      "with_year": 16
+      "with_year": 17
     },
     {
       "slug": "market-failure-1-3",
@@ -195,7 +195,7 @@
       "section": "3.3.3",
       "topic": "Monopoly",
       "count": 26,
-      "with_year": 9
+      "with_year": 10
     },
     {
       "slug": "monopsony-3-4-6",
@@ -209,14 +209,14 @@
       "section": "2.3.4",
       "topic": "National income and the multiplier",
       "count": 24,
-      "with_year": 12
+      "with_year": 14
     },
     {
       "slug": "oligopoly-3-4-4",
       "section": "3.3.3",
       "topic": "Oligopoly",
       "count": 41,
-      "with_year": 18
+      "with_year": 20
     },
     {
       "slug": "ppf-opportunity-cost-1-1-3-1-1-4",
@@ -251,7 +251,7 @@
       "section": "4.3.2",
       "topic": "Restrictions on free trade",
       "count": 10,
-      "with_year": 5
+      "with_year": 6
     },
     {
       "slug": "rational-irrational-behaviour-1-2-1-1-2-10",
@@ -265,14 +265,14 @@
       "section": "3.3.2",
       "topic": "Revenue, costs and profits",
       "count": 64,
-      "with_year": 31
+      "with_year": 32
     },
     {
       "slug": "role-of-the-state-in-the-macroeconomy-4-5",
       "section": "4.3.5",
       "topic": "Role of the state in the macroeconomy",
       "count": 39,
-      "with_year": 20
+      "with_year": 21
     },
     {
       "slug": "specialisation-1-1-5",
@@ -293,28 +293,28 @@
       "section": "1.3.2",
       "topic": "Demand and supply",
       "count": 31,
-      "with_year": 15
+      "with_year": 17
     },
     {
       "slug": "supply-side-policies-2-6-3",
       "section": "2.3.6",
       "topic": "Supply-side policies",
       "count": 36,
-      "with_year": 24
+      "with_year": 25
     },
     {
       "slug": "the-financial-sector-4-4",
       "section": "4.3.5",
       "topic": "The financial sector",
       "count": 11,
-      "with_year": 5
+      "with_year": 6
     },
     {
       "slug": "tradable-pollution-permits-1-4-1",
       "section": "1.3.6",
       "topic": "Tradable pollution permits",
       "count": 7,
-      "with_year": 2
+      "with_year": 3
     },
     {
       "slug": "trading-blocs-the-wto-4-1-5",

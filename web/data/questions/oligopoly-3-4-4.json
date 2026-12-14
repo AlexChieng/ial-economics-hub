@@ -7,14 +7,8 @@
   {
    "question_no": 1,
    "paper_section": "A",
-   "stem": "1 The following table shows global sales of PCs by company in 2015. Company Sales of PCs (million) Lenovo 57 182 HP 53 534 Dell 39 049 Apple 20 794 Acer Group 19 680 Others 86 461 Total 276 700 Calculate the five-firm concentration ratio. You are adv",
-   "parts": [
-    {
-     "letter": "",
-     "text": "1 The following table shows global sales of PCs by company in 2015. Company Sales of PCs (million) Lenovo 57 182 HP 53 534 Dell 39 049 Apple 20 794 Acer Group 19 680 Others 86 461 Total 276 700 Calculate the five-firm concentration ratio. You are adv",
-     "marks": null
-    }
-   ],
+   "stem": "The following table shows global sales of PCs by company in 2015. Company Sales of PCs (million) Lenovo 57 182 HP 53 534 Dell 39 049 Apple 20 794 Acer Group 19 680 Others 86 461 Total 276 700 Calculate the five-firm concentration ratio. You are advised to show your working. (2) ( ) 1",
+   "parts": [],
    "marks_total": 2,
    "years": [
     2015
@@ -29,12 +23,12 @@
     {
      "letter": "(a)",
      "text": "",
-     "marks": null
+     "marks": 1
     },
     {
      "letter": "(b)",
      "text": "The following table shows the sales (millions) of tablet computers in quarter 3, 2012 and quarter 3, 2013: Sales of tablets (millions) Manufacturer Quarter 3, 2012 Quarter 3, 2013 Apple 14",
-     "marks": null
+     "marks": 1
     },
     {
      "letter": "(c)",
@@ -49,14 +43,8 @@
   {
    "question_no": 3,
    "paper_section": "A",
-   "stem": "3 The following matrix shows the possible revenue outcomes (£ per day) for two firms tendering for contracts to supply in-service training programmes to local authorities. Assuming Hanna Ltd and Jax Ltd have colluded, and agreed a price that will giv",
-   "parts": [
-    {
-     "letter": "",
-     "text": "3 The following matrix shows the possible revenue outcomes (£ per day) for two firms tendering for contracts to supply in-service training programmes to local authorities. Assuming Hanna Ltd and Jax Ltd have colluded, and agreed a price that will giv",
-     "marks": null
-    }
-   ],
+   "stem": "The following matrix shows the possible revenue outcomes (£ per day) for two firms tendering for contracts to supply in-service training programmes to local authorities. Assuming Hanna Ltd and Jax Ltd have colluded, and agreed a price that will give each a revenue of £1000 per contract, what subsequent actions would lead to a revenue of just £800 per contract? (1) Hanna Ltd High price High price 1000 Low price 1200 Jax Ltd 1000 600 Low price 600 800 1200 800 A Both firms set a high price B Hanna Ltd sets a high price and Jax Ltd sets a low price C Jax Ltd sets a high price and Hanna Ltd sets a low price D Collusion breaks down E The firms engage in tacit collusion Answer Explanation (3) ( ) 4",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -64,15 +52,9 @@
   {
    "question_no": 4,
    "paper_section": "A",
-   "stem": "4 The diagram shows the market share of the cell [mobile] phone market in the USA. T-Mobile USA Other 2% 13% Verizon 34% Sprint 19% AT&T 32% In August 2014, after a failed attempt at a merger, a price war broke out between T-Mobile USA and Sprint. Un",
-   "parts": [
-    {
-     "letter": "",
-     "text": "4 The diagram shows the market share of the cell [mobile] phone market in the USA. T-Mobile USA Other 2% 13% Verizon 34% Sprint 19% AT&T 32% In August 2014, after a failed attempt at a merger, a price war broke out between T-Mobile USA and Sprint. Un",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "The diagram shows the market share of the cell [mobile] phone market in the USA. T-Mobile USA Other 2% 13% Verizon 34% Sprint 19% AT&T 32% In August 2014, after a failed attempt at a merger, a price war broke out between T-Mobile USA and Sprint. Under which market conditions are such price wars most likely to occur? (1) A Monopolistic competition in the short run B Monopolistic competition in the long run C Markets where there is a low concentration ratio D A low degree of interdependence between firms E Oligopoly Answer",
+   "parts": [],
+   "marks_total": 1,
    "years": [
     2014
    ],
@@ -81,29 +63,17 @@
   {
    "question_no": 5,
    "paper_section": "A",
-   "stem": "5 Explanation (3) (Total for Question 4 = 4 marks) 6 5 %P%E3 *0E4F .P% :E0 %# L 3%L 84:OL%EF %38Q L.% P%E-% 8FL 8* :E8#O L085> .% 48FL 302%3S E%F85 *8E L.0F :E0 05- :830 S 0F L8 1/2  05 E%F% #0F% 85840%F 8* F 3%  05 E%F% EE0%EF L8 %5LES",
-   "parts": [
-    {
-     "letter": "",
-     "text": "5 Explanation (3) (Total for Question 4 = 4 marks) 6 5 %P%E3 *0E4F .P% :E0 %# L 3%L 84:OL%EF %38Q L.% P%E-% 8FL 8* :E8#O L085> .% 48FL 302%3S E%F85 *8E L.0F :E0 05- :830 S 0F L8 1/2  05 E%F% #0F% 85840%F 8* F 3%  05 E%F% EE0%EF L8 %5LES",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "5 Explanation (3) (Total for Question 4 = 4 marks) 6 5 \u0013%P%E\u001a3 *0E4F .\u001aP% :E0 %# L\u001a 3%L 84:OL%EF %38Q L.% \u001aP%E\u001a-% 8FL 8* :E8#O L085> \u0014.% 48FL 302%3S E%\u001aF85 *8E L.0F :E0 05- :830 S 0F L8 1/2 \u0001 05 E%\u001aF% #0F% 85840%F 8* F \u001a3% \u0002 05 E%\u001aF% \u001aEE0%EF L8 %5LES",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 9,
    "paper_section": "A",
-   "stem": "9 Supermarkets selling freshly baked bread are operating in an oligopoly. They tend to keep prices stable for a popular, frequently compared product, an 800 gram white loaf. One reason for this might be (1) A supermarkets know that the pricing decisi",
-   "parts": [
-    {
-     "letter": "",
-     "text": "9 Supermarkets selling freshly baked bread are operating in an oligopoly. They tend to keep prices stable for a popular, frequently compared product, an 800 gram white loaf. One reason for this might be (1) A supermarkets know that the pricing decisi",
-     "marks": null
-    }
-   ],
+   "stem": "Supermarkets selling freshly baked bread are operating in an oligopoly. They tend to keep prices stable for a popular, frequently compared product, an 800 gram white loaf. One reason for this might be (1) A supermarkets know that the pricing decisions of one supermarket will impact on those of other supermarkets B supermarkets are independent and base their prices on costs alone C there is heavy regulation in the industry to prevent tacit collusion D supermarkets are unable to engage in non-price competition E if prices were cut by one supermarket then the others would leave prices unchanged Answer Explanation (3) ( ) 12 10 2 2LAQ KS5S I+# ''- # 4' -A A!-2* 78 A#'#AA#! I+#  @B 04 0 LB B#AN- #B I4 I+# 416#I-I-42 411-BB-42 4N#A 42 #A2B  4LI 6A- -2*: I +! A# #-N#! 4160-2IB  4LI I+# =6A#!I4AQ #+N-4LA> 4' #P-BI-2* '-A1B !#B-*2#! I4 #P 0L!# 2#O #2IA2IB 'A41 I+# 1A/#I: +- + +A I#A-BI- OB 0-/#0Q I4 +N# ##2 4 B#AN#!< -+.  A- #B #;L0 I4 1A*-20 4BI  -*+ 6A- #B -2 I+# B+4AI AL2  A- #B B#I  4N# N#A*# 4BIB -2 I+# B+4AI 2! 042* AL2  #N#2L# 1P-1-BI-42 6A- -2*  A- #B B#I #04O N#A*# NA- 0# 4BIB -2 I+# B+4AI AL2 2BO#A P602I-42 -:. : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : ::::::::::::::::::::::::::::::::::::",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -111,14 +81,8 @@
   {
    "question_no": 12,
    "paper_section": "A",
-   "stem": "12 The following matrix shows the possible revenue outcomes of two firms tendering building services to the government. Assuming Hanna Ltd and Jax Ltd have agreed a pricing strategy that will give each a revenue of £1000, what change in pricing strat",
-   "parts": [
-    {
-     "letter": "",
-     "text": "12 The following matrix shows the possible revenue outcomes of two firms tendering building services to the government. Assuming Hanna Ltd and Jax Ltd have agreed a pricing strategy that will give each a revenue of £1000, what change in pricing strat",
-     "marks": null
-    }
-   ],
+   "stem": "The following matrix shows the possible revenue outcomes of two firms tendering building services to the government. Assuming Hanna Ltd and Jax Ltd have agreed a pricing strategy that will give each a revenue of £1000, what change in pricing strategy would increase the revenue for Hanna Ltd? (1) Hanna Ltd High price £1000 High price £1000 Low price £1200 Jax Ltd Low price £1200 £600 £600 £800 £800 A Both firms set a high price B Hanna Ltd sets a high price and Jax Ltd sets a low price C Jax Ltd sets a high price and Hanna Ltd sets a low price D Both firms set a low price E The firms engage in tacit collusion Answer Explanation (3) ( ) 15",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -126,14 +90,8 @@
   {
    "question_no": 13,
    "paper_section": "A",
-   "stem": "13 Firms tendering for a private finance scheme from the government verbally agree with each other to fix a higher price than if there were independent bids. This is an example of: (1) A tacit collusion B overt collusion C symmetric information D mon",
-   "parts": [
-    {
-     "letter": "",
-     "text": "13 Firms tendering for a private finance scheme from the government verbally agree with each other to fix a higher price than if there were independent bids. This is an example of: (1) A tacit collusion B overt collusion C symmetric information D mon",
-     "marks": null
-    }
-   ],
+   "stem": "Firms tendering for a private finance scheme from the government verbally agree with each other to fix a higher price than if there were independent bids. This is an example of: (1) A tacit collusion B overt collusion C symmetric information D monopolistic competition E regulatory capture. Answer Explanation (3) ( ) 16",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -141,14 +99,8 @@
   {
    "question_no": 14,
    "paper_section": "A",
-   "stem": "14 The following pie chart shows market shares in the UK grocery industry in 2009. 12.4% Other supermarkets 4.0% Waitrose 30.7% Tesco 8.0% Co-operative/Somerfield 11.7% Morrisons 17.3% Asda 15.9% Sainsbury’s Source: adapted from http://www.tnsglobal.",
-   "parts": [
-    {
-     "letter": "",
-     "text": "14 The following pie chart shows market shares in the UK grocery industry in 2009. 12.4% Other supermarkets 4.0% Waitrose 30.7% Tesco 8.0% Co-operative/Somerfield 11.7% Morrisons 17.3% Asda 15.9% Sainsbury’s Source: adapted from http://www.tnsglobal.",
-     "marks": null
-    }
-   ],
+   "stem": "The following pie chart shows market shares in the UK grocery industry in 2009. 12.4% Other supermarkets 4.0% Waitrose 30.7% Tesco 8.0% Co-operative/Somerfield 11.7% Morrisons 17.3% Asda 15.9% Sainsbury’s Source: adapted from http://www.tnsglobal.com/news/news-56F59E8A99C8428989E9BE66187D5792.aspx Which of the following statements is true in the UK grocery market? (1) A It is monopolistically competitive B It has a low level of concentration C The four firm concentration ratio is 75.6 per cent D It is perfectly competitive E The three firm concentration ratio is 60.4 per cent. Answer Explanation (3) ( ) 17",
+   "parts": [],
    "marks_total": 4,
    "years": [
     2009
@@ -158,14 +110,8 @@
   {
    "question_no": 15,
    "paper_section": "A",
-   "stem": "15 Game theory can be used to illustrate which of the following examples of competitive behaviour? (1) A Price leadership in perfect competition B Revenue maximisation in monopolistic competition C Limit pricing in monopolistic competition D Tacit co",
-   "parts": [
-    {
-     "letter": "",
-     "text": "15 Game theory can be used to illustrate which of the following examples of competitive behaviour? (1) A Price leadership in perfect competition B Revenue maximisation in monopolistic competition C Limit pricing in monopolistic competition D Tacit co",
-     "marks": null
-    }
-   ],
+   "stem": "Game theory can be used to illustrate which of the following examples of competitive behaviour? (1) A Price leadership in perfect competition B Revenue maximisation in monopolistic competition C Limit pricing in monopolistic competition D Tacit collusion in oligopoly E Price discrimination by a monopolist. Answer Explanation (3) ( ) 18",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -173,14 +119,8 @@
   {
    "question_no": 16,
    "paper_section": "A",
-   "stem": "16 A firm might aim to maximise sales rather than profits in the short run because: (1) A it knows its marginal cost and marginal revenue B it is in a market with no other competitors C it wishes to deter the entry of new firms D supplies of raw mate",
-   "parts": [
-    {
-     "letter": "",
-     "text": "16 A firm might aim to maximise sales rather than profits in the short run because: (1) A it knows its marginal cost and marginal revenue B it is in a market with no other competitors C it wishes to deter the entry of new firms D supplies of raw mate",
-     "marks": null
-    }
-   ],
+   "stem": "A firm might aim to maximise sales rather than profits in the short run because: (1) A it knows its marginal cost and marginal revenue B it is in a market with no other competitors C it wishes to deter the entry of new firms D supplies of raw materials are limited E there are substantial barriers to entry in this industry. Answer Explanation (3) ( ) 19",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -188,14 +128,8 @@
   {
    "question_no": 17,
    "paper_section": "A",
-   "stem": "17 The following chart shows the percentage market shares of the US Airline Industry in 2006. US Airways, 7.7% Others, 19.3% American Airlines, 17.7% United Airlines, 14.9% Delta, 12.6% Southwest, 8.6% Northwest, 9.2% Continental, 10.0% (Source: Adap",
-   "parts": [
-    {
-     "letter": "",
-     "text": "17 The following chart shows the percentage market shares of the US Airline Industry in 2006. US Airways, 7.7% Others, 19.3% American Airlines, 17.7% United Airlines, 14.9% Delta, 12.6% Southwest, 8.6% Northwest, 9.2% Continental, 10.0% (Source: Adap",
-     "marks": null
-    }
-   ],
+   "stem": "The following chart shows the percentage market shares of the US Airline Industry in 2006. US Airways, 7.7% Others, 19.3% American Airlines, 17.7% United Airlines, 14.9% Delta, 12.6% Southwest, 8.6% Northwest, 9.2% Continental, 10.0%\nWhich of the following can be deduced from the above information? (1) A The four firm concentration ratio is 64.5 per cent B The US airline industry is monopolistically competitive C The US airline industry is highly concentrated D The US airline industry is a natural monopoly E There are low sunk costs in the US airline industry. Answer Explanation (3) ( ) 20",
+   "parts": [],
    "marks_total": 4,
    "years": [
     2006
@@ -205,14 +139,8 @@
   {
    "question_no": 18,
    "paper_section": "A",
-   "stem": "18 The grid below shows the possible pricing strategies of two ice-cream companies Juju and APJ. Assuming that demand is price inelastic, which of the following strategies shown in the grid would maximise the revenue of the two firms? (1) Juju’s pric",
-   "parts": [
-    {
-     "letter": "",
-     "text": "18 The grid below shows the possible pricing strategies of two ice-cream companies Juju and APJ. Assuming that demand is price inelastic, which of the following strategies shown in the grid would maximise the revenue of the two firms? (1) Juju’s pric",
-     "marks": null
-    }
-   ],
+   "stem": "The grid below shows the possible pricing strategies of two ice-cream companies Juju and APJ. Assuming that demand is price inelastic, which of the following strategies shown in the grid would maximise the revenue of the two firms? (1) Juju’s price APJ’s price High Low High A C Low B D A Both firms set a high price B APJ sets a high price and Juju a low price C Juju sets a high price and APJ a low price D Both firms set a low price E Both firms set a price to increase consumer surplus. Answer Explanation (3) ( ) END OF SECTION A",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -220,60 +148,36 @@
   {
    "question_no": 21,
    "paper_section": "A",
-   "stem": "21 SECTION B Read all extracts/figures before answering. Write your answers in the spaces provided.",
-   "parts": [
-    {
-     "letter": "",
-     "text": "21 SECTION B Read all extracts/figures before answering. Write your answers in the spaces provided.",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "SECTION B Read all extracts/figures before answering. Write your answers in the spaces provided.",
+   "parts": [],
+   "marks_total": 4,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 3,
    "paper_section": "B",
-   "stem": "3 Kenco 17 of which other Kenco",
-   "parts": [
-    {
-     "letter": "",
-     "text": "3 Kenco 17 of which other Kenco",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Kenco 17 of which other Kenco",
+   "parts": [],
+   "marks_total": 3,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 4,
    "paper_section": "B",
-   "stem": "4 Kenco Really Rich",
-   "parts": [
-    {
-     "letter": "",
-     "text": "4 Kenco Really Rich",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Kenco Really Rich",
+   "parts": [],
+   "marks_total": 1,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 5,
    "paper_section": "B",
-   "stem": "5 British Gas, which supplies both gas or electricity to half of UK households, cut its electricity prices by 5% in February 2012 but kept gas prices unchanged. This was quickly followed by SSE cutting 4.5% from its gas prices. British Gas had been e",
-   "parts": [
-    {
-     "letter": "",
-     "text": "5 British Gas, which supplies both gas or electricity to half of UK households, cut its electricity prices by 5% in February 2012 but kept gas prices unchanged. This was quickly followed by SSE cutting 4.5% from its gas prices. British Gas had been e",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "British Gas, which supplies both gas or electricity to half of UK households, cut its electricity prices by 5% in February 2012 but kept gas prices unchanged. This was quickly followed by SSE cutting 4.5% from its gas prices. British Gas had been expected to cut prices after another of the ‘Big Six’ energy providers, EDF Energy, announced it would be reducing gas prices by 5% with effect from 7 February 2012.",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2012
    ],
@@ -282,15 +186,9 @@
   {
    "question_no": 6,
    "paper_section": "B",
-   "stem": "6 April 2017 and https://www.asa.org.uk/news/tougher-new-food-anddrink-rules-come-into-effect-in-children-s-media.html 30 June 2017) 23 5 10 15 Extract B Taxing HFSS foods and subsidising healthy eating widens inequality Since low-income groups spend",
-   "parts": [
-    {
-     "letter": "",
-     "text": "6 April 2017 and https://www.asa.org.uk/news/tougher-new-food-anddrink-rules-come-into-effect-in-children-s-media.html 30 June 2017) 23 5 10 15 Extract B Taxing HFSS foods and subsidising healthy eating widens inequality Since low-income groups spend",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "April 2017 and https://www.asa.org.uk/news/tougher-new-food-anddrink-rules-come-into-effect-in-children-s-media.html 30 June 2017) 23 5 10 15 Extract B Taxing HFSS foods and subsidising healthy eating widens inequality Since low-income groups spend a higher proportion of their income on food and tend to eat less healthily, they are the main targets of taxes on products that are high in fat, salt or sugar (HFSS). Subsidies on healthy food are seen as an alternative policy approach to encourage healthy eating. While data on the impact of such policies are scarce, a recent study on the distributional impacts of HFSS taxes and healthy food subsidies found that these actually widened health and fiscal inequalities. The policies tend to be regressive and favour higher-income consumers. Taxes on unhealthy food increase prices which have a greater impact on low income groups rather than higher income groups. Lower income groups prefer to buy HFSS food. Subsidies encouraged all income groups to buy more fruit and vegetables. However, those on higher incomes proved more responsive and the average share of budget spent on healthy food actually increased for the higher income groups who were more likely to buy the subsidised healthy food and then spend the savings they had enjoyed on yet more healthy food. The diets of the higher income groups before the subsidy tended to be healthier. The choices of the higher income groups are more responsive to price changes. By contrast, lower income groups, if they responded to lower prices, often used the money saved to buy unhealthy items or something else entirely. The long-term benefits of a healthier diet are harder to grasp for consumers when information gaps exist. Often the immediate boost of a tasty treat is more appealing. Taxes and subsidies do not change that. Other strategies are needed to promote healthy eating, especially education. 5 10 15 20\nExtract C Tax on fatty foods in Denmark is an economic disaster Denmark introduc",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2017
    ],
@@ -299,7 +197,7 @@
   {
    "question_no": 10,
    "paper_section": "B",
-   "stem": "10 (a) With reference to Figure 1 and Extract A, explain what is meant by a ‘highly concentrated’ market for potato crisps (Extract A, lines 2–3). (5) 25 (b) In Extract A, lines 15–16, it was suggested that some firms may respond to the advertising b",
+   "stem": "Extract 3 Pressure on for motorway services operators with vast debts How to get today’s motorway users to spend money is a major problem that Roadchef and its rival operators Moto and Welcome Break have had to tackle. And with collectively hundreds of millions of pounds of debt on their balance sheets, the pressure is on. In 2007, Welcome Break, Britain’s second-biggest motorway services operator, was on the brink of exiting the industry as it desperately tried to rearrange its £376 million debt. Roadchef, its smaller rival, was also struggling. Like Welcome Break its credit rating had been downgraded and it was in danger of breaching its debt arrangements. Roadchef was bought by Israeli property company Delek Group. Welcome Break and Roadchef, along with Moto, still have vast debts, with servicing costs in the range of £15 million and £78 million a year. But why is there so much debt in these companies when motorists regard service stations as roadside goldmines for their owners because of ‘captive’ customers and high prices? One reason is the huge investment needed. Moto says its new service area at Wetherby, West Yorkshire, cost £24 million to build. There are also the high overheads caused by its many obligations. Service stations must be open 24 hours a day, 365 days a year. There is a legal requirement to provide free parking for at least two hours, toilets, hot food and drink. Yet they are still not allowed to market themselves as destinations in their own right, mainly because of fears that traffic building up on the slip roads could cause accidents on the motorways. And they are still not allowed to serve or sell alcohol, a high-margin product for retailers. Does it matter that the service stations are massively indebted? According to one commentator, ‘The attractive thing about these companies is that they generate a huge amount of cash. If you can use that to service the debt and still make a profit, what does it matter that you are not going to pay the",
    "parts": [
     {
      "letter": "(a)",
@@ -322,37 +220,25 @@
   {
    "question_no": 15,
    "paper_section": "B",
-   "stem": "15 Says Harris: “It also identified that Costa Express brings drivers into the forecourt. 57% of the people asked said that Costa Express increases the likelihood of them visiting a forecourt, with over a third saying they would go out of their way t",
-   "parts": [
-    {
-     "letter": "",
-     "text": "15 Says Harris: “It also identified that Costa Express brings drivers into the forecourt. 57% of the people asked said that Costa Express increases the likelihood of them visiting a forecourt, with over a third saying they would go out of their way t",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Says Harris: “It also identified that Costa Express brings drivers into the forecourt. 57% of the people asked said that Costa Express increases the likelihood of them visiting a forecourt, with over a third saying they would go out of their way to visit a site with Costa Express and 91% choosing Costa Express because ‘the coffee always tastes great’.” 20 Starbucks coffee is also available on many petrol station forecourts. Euro Garages is now extending its partnership with the use of Starbucks ‘On The Go’ machines. With 57 sites already boasting these machines, customers who are busy and on the move can now purchase their Starbucks beverages to take away. “Plans are in place to rollout the Starbucks On The Go machines throughout the 120 forecourt locations,” explains Salim Hasan, head of operations at Euro Garages. “The Starbucks On The Go offer now completes the forecourt consumers’ coffee experience and they can now choose whether they want to sit and enjoy their beverage in the comfort of a store, use the drive-through facility or simply pick up a drink while in the forecourt.” 25",
+   "parts": [],
+   "marks_total": 4,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 19,
    "paper_section": "B",
-   "stem": "Question 19 Markets for food and drinks high in fat, salt or sugar (HFSS) Figure 1: UK market share of potato crisps, 2017 Firm Walkers Brand Size All Walkers Market share of firm Price (£) 55.3% of which: Regular Standard 35 g 28.1% 0.45 Regular Max",
-   "parts": [
-    {
-     "letter": "",
-     "text": "Question 19 Markets for food and drinks high in fat, salt or sugar (HFSS) Figure 1: UK market share of potato crisps, 2017 Firm Walkers Brand Size All Walkers Market share of firm Price (£) 55.3% of which: Regular Standard 35 g 28.1% 0.45 Regular Max",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Markets for food and drinks high in fat, salt or sugar (HFSS) Figure 1: UK market share of potato crisps, 2017 Firm Walkers Brand Size All Walkers Market share of firm Price (£) 55.3% of which: Regular Standard 35 g 28.1% 0.45 Regular Max 50 g 7.4% 0.63 Sensations 40 g 2.0% 0.59 Doritos 40 g 4.7% 0.45 13.1% Other KP KP Tayto Golden Wonder Other Market share of product Other 50 g 0.52 22.7% 4.2% <40g 3.1% 0.38 40g+ 1.1% 0.72 17.8%",
+   "parts": [],
+   "marks_total": 9,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 20,
    "paper_section": "B",
-   "stem": "Question 20 Branded coffee shops Figure 1: Market share of UK branded coffee shops, 2015, percentages Others 29% Costa Coffee 31% Pret a Manger 5% Morrisons 6% Tesco 7% Starbucks 13% Caffè Nero 9%",
+   "stem": "Branded coffee shops Figure 1: Market share of UK branded coffee shops, 2015, percentages Others 29% Costa Coffee 31% Pret a Manger 5% Morrisons 6% Tesco 7% Starbucks 13% Caffè Nero 9%",
    "parts": [
     {
      "letter": "(a)",
@@ -367,14 +253,8 @@
   {
    "question_no": 21,
    "paper_section": "B",
-   "stem": "21 Theatre and cinema markets Extract A West End ticket prices reach all time high The price of West End theatre tickets in London has reached an all-time high. In the past year alone, up to January 2013, the average top-price ticket has risen by alm",
-   "parts": [
-    {
-     "letter": "",
-     "text": "21 Theatre and cinema markets Extract A West End ticket prices reach all time high The price of West End theatre tickets in London has reached an all-time high. In the past year alone, up to January 2013, the average top-price ticket has risen by alm",
-     "marks": null
-    }
-   ],
+   "stem": "Theatre and cinema markets Extract A West End ticket prices reach all time high The price of West End theatre tickets in London has reached an all-time high. In the past year alone, up to January 2013, the average top-price ticket has risen by almost £10 and now stands at £81.05. In January 2013, London theatres announced record numbers of people wanting to buy tickets for shows. Costs of running the theatres have also risen because there are restoration costs to pay and energy costs have increased. This rise in costs is despite some of the theatres in the West End receiving subsidies. 5\nExtract B Cineworld merger with Cinema City International (CCI) The UK’s biggest cinema chain by market share is to enter seven overseas markets through a £900m merger. Cineworld announced that it has agreed to merge with CCI which owns 100 multiplex cinemas in seven countries Bulgaria, Czech Republic, Hungary, Israel, Poland, Romania and Slovakia. The deal is expected to be promoted as a merger of equals although Cineworld is larger than its new partner. The planned merger with CCI follows a fall of 1% in the revenue earned by cinemas in the UK and Ireland in 2013 to £1.17bn. In 2013, Cineworld was ordered by competition regulators to sell three cinemas following its takeover of the Picturehouse chain. This underlined the difficulty of finding new growth opportunities in the company’s home market, which was one factor prompting a search for international expansion opportunities. 5 10 Cineworld’s UK-based rivals have also grown overseas, with Odeon UCI having a presence in seven countries, while Canadian-owned Vue Entertainment has cinemas in Portugal, Taiwan, Germany and Denmark. The combined group is to be run by CCI’s chief executive, although other senior management will be drawn from the ranks of both companies and the board will have more Cineworld board members.\n37 15 Extract C Cineworld investigation by Competition Commission (competition regulator) Cineworld had to sell",
+   "parts": [],
    "marks_total": 10,
    "years": [
     2013
@@ -384,63 +264,42 @@
   {
    "question_no": 22,
    "paper_section": "B",
-   "stem": "22 Extract A The effects of a total ban on advertising of HFSS foods Food and drinks which are high in fat, salt or sugar (HFSS) tend to be sold in highly concentrated markets. Tough new rules banning advertisements for HFSS products, such as those f",
-   "parts": [
-    {
-     "letter": "",
-     "text": "22 Extract A The effects of a total ban on advertising of HFSS foods Food and drinks which are high in fat, salt or sugar (HFSS) tend to be sold in highly concentrated markets. Tough new rules banning advertisements for HFSS products, such as those f",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Extract A The effects of a total ban on advertising of HFSS foods Food and drinks which are high in fat, salt or sugar (HFSS) tend to be sold in highly concentrated markets. Tough new rules banning advertisements for HFSS products, such as those for confectionery, fizzy drinks and potato crisps, come into effect in July 2017 as a means to reduce consumption. The rules apply to media targeted at under-16s and will mean a major reduction in the number of advertisements children see for HFSS products in posters near schools, in films targeted at children, on catch-up television and in social media if it is directed at children. There are three main factors that will determine the effectiveness of the intervention: first, whether advertising acts to expand the market share or steal rivals’ market share. Secondly, how firms in the market adapt their behaviour in response to the ban. Thirdly, what substitute products do consumers turn to if they opted out of the targeted market. Results from a recent survey in the UK suggest that the total quantity of crisps sold would fall by around 15% in the presence of an advertising ban, or by 10% if firms respond with price cuts, since the ban acts to make the market more competitive and firms respond to the ban by, on average, lowering their prices. The survey showed that following a ban, consumers are more likely to switch to another junk food than to a healthy food, which (in addition to the pricing response of firms) acts to partially offset any health gains from the policy. (Source: adapted from The Effects of Banning Advertising in Junk Food Markets, Dubois, Pierre; Griffith, Rachel, Review of Economic Studies Copyright © 2017, Oxford University Press https://academic.oup.com/ restud/article/3108825/The-Effects-of-Banning-Advertising-in-Junk-Food",
+   "parts": [],
+   "marks_total": 20,
    "years": [
     2010,
-    2015
+    2015,
+    2017
    ],
-   "year_label": "2010、2015"
+   "year_label": "2010–2017"
   },
   {
    "question_no": 23,
    "paper_section": "B",
-   "stem": "23 Motorway Service Areas (MSAs) in the UK Figure 1 Market share of MSA sites in the UK (103 sites) Other 13% Moto 39% Roadchef 21% Welcome Break 27% Extract 1 Letter concerning monopoly pricing at Motorway Service Areas I am writing to bring to your",
-   "parts": [
-    {
-     "letter": "",
-     "text": "23 Motorway Service Areas (MSAs) in the UK Figure 1 Market share of MSA sites in the UK (103 sites) Other 13% Moto 39% Roadchef 21% Welcome Break 27% Extract 1 Letter concerning monopoly pricing at Motorway Service Areas I am writing to bring to your",
-     "marks": null
-    }
-   ],
+   "stem": "Motorway Service Areas (MSAs) in the UK Figure 1 Market share of MSA sites in the UK (103 sites) Other 13% Moto 39% Roadchef 21% Welcome Break 27% Extract 1 Letter concerning monopoly pricing at Motorway Service Areas I am writing to bring to your attention the issue of petrol prices. Returning from Germany yesterday evening, I needed to buy petrol on the M25 and stopped at a service station, not wanting to add extra miles or risk getting lost by coming off the motorway. Normally the price is advertised in advance but in this particular case it wasn’t. I was horrified to see that I was being charged £1.47 which as you’ll know is more than 15 pence above the average rate across the country. I had no choice but to buy the petrol at this price. Everyone knows that petrol is more expensive at motorway services, but I am writing to ask you to consider putting a cap on the amount of profiteering by these firms selling petrol at inflated prices. In some European countries it is normal to see the price at a service station and the next two after that so you can make a choice as to where to stop and buy your petrol, but in this country it’s a complete monopoly. Letter to the Highways Agency November 2012 47 5 10 Extract 2 Pricing at Motorway Service Areas It’s no secret that Motorway Service Areas manage to provide the seemingly impossible combination of being both notoriously expensive and notoriously poor quality. This is usually attributed to the fact that they are seen to have a captive market and a monopoly on the motorway, often being the only easily accessible facilities for at least 15 miles, the minimum distance permitted between MSAs. However, the gap between MSAs often exceeds 50 miles. Before we start complaining about the prices of services, we should first work out what we’re comparing them to. While the obvious comparison would be a supermarket or high street shop, a more accurate one would be an airport or railway station – places which are also under fire fo",
+   "parts": [],
    "marks_total": 4,
-   "years": [],
-   "year_label": null
+   "years": [
+    2012
+   ],
+   "year_label": "2012"
   },
   {
    "question_no": 24,
    "paper_section": "B",
-   "stem": "24 Source: http://www.brandrepublic.com/InDepth/Features/790070-Insight-Coffee---Inst Extract 1 Changing Tastes The rise of the coffee shop has brought urban café culture to the UK. While consumers are connoisseurs of brewed and filter coffee on the",
-   "parts": [
-    {
-     "letter": "",
-     "text": "24 Source: http://www.brandrepublic.com/InDepth/Features/790070-Insight-Coffee---Inst Extract 1 Changing Tastes The rise of the coffee shop has brought urban café culture to the UK. While consumers are connoisseurs of brewed and filter coffee on the",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Source: http://www.brandrepublic.com/InDepth/Features/790070-Insight-Coffee---Inst Extract 1 Changing Tastes The rise of the coffee shop has brought urban café culture to the UK. While consumers are connoisseurs of brewed and filter coffee on the high street, they are, however, opting for convenience at home, where instant coffee still dominates. Amongst instant coffees, there is a growing willingness among consumers to trade up to premium and speciality varieties. Growing awareness of health, wellbeing and ethical trading are also affecting consumers’ purchasing decisions, and, therefore, the market. Instant coffee accounts for more than 80% of the total UK market for coffee. Nescafé leads the field, and last year announced a £17 million promotional investment in its instant range. Source: Ahttp://www.brandrepublic.com/InDepth/Features/790070-Insight-Coffee---Inst 114 5 10 Extract 2 Can instant coffee give Starbucks a boost? In the US, instant coffee is regarded as being cheap and tasteless. The global instant coffee market is worth $17.7 billion, just $700 million of which is sold in America. Instead, Americans drink brewed and filter coffee – 65 billion cups of it a year. Starbucks, best known as ‘the home of the $4 latte’, is gambling its luxury image by entering the instant coffee market with a new brand called Via, which can be sold through supermarkets and other outlets. At first, Via will come in packets of twelve individual servings, costing less than $1 per cup. This is much more than other instant coffees, but much less than a cup of coffee at one of Starbucks’ cafés. As John Quelch, a Harvard Business school professor said: “Instant, soluble coffee has long been an unspeakable wasteland. Conventional wisdom would be that no premium brand should go near it”. But Howard Shultz, the chief executive of Starbucks, believes that with a superior instant coffee, he can take a share of the consumers who currently drink brewed and filter coffee at home. Starbucks",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 26,
    "paper_section": "B",
-   "stem": "26 The chewing gum market Figure 1 Global market shares for chewing gum manufacturers Hershey’s (USA) 2% Others 17% Perfetti Van Melle (Italy) 6% Wrigley Company (USA) 35% Lotte (South Korea + Japan) 14% Cadbury Trebor Bassett (UK) 26% Extract 1 Brit",
-   "parts": [
-    {
-     "letter": "",
-     "text": "26 The chewing gum market Figure 1 Global market shares for chewing gum manufacturers Hershey’s (USA) 2% Others 17% Perfetti Van Melle (Italy) 6% Wrigley Company (USA) 35% Lotte (South Korea + Japan) 14% Cadbury Trebor Bassett (UK) 26% Extract 1 Brit",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "The chewing gum market Figure 1 Global market shares for chewing gum manufacturers Hershey’s (USA) 2% Others 17% Perfetti Van Melle (Italy) 6% Wrigley Company (USA) 35% Lotte (South Korea + Japan) 14% Cadbury Trebor Bassett (UK) 26% Extract 1 British designers create non-stick chewing gum that dissolves Chewing gum is a problem worldwide and has even been banned in some countries. Normal chewing gum is made from synthetic latex, which is resistant to the weather and is strongly adhesive. A piece of gum costs around 3 pence to make, but it costs an estimated 10 pence to scrape it off the pavement using freezing machines, corrosive chemicals or even high-pressure steam hoses. The UK Government currently spends £150 million each year removing chewing gum from the streets using chemicals. Recently a non-stick chewing gum that dissolves within just 24 hours has gone on sale in the US. The gum, developed in Britain, contains a special polymer which makes it far less sticky. ‘Rev7’ has the same taste and texture as normal chewing gum, but is water soluble and can be easily removed from clothes using soap and water. This ability to retain water also results in a longer lasting flavour which improves the experience for consumers. It is also more effective when used as a nicotine gum, designed to help smokers give up cigarettes, because it releases the nicotine in a more controlled way. Tests show that most of the gum can be removed by conventional street cleaning. Any gum washed into the drains will degrade into minerals, biodegradable products and inert materials. 59 5 10 15 Designer Terry Cosgrove, a scientist at Bristol University, said: “The motivation to invent the product came from seeing chewing gum on the streets in this country and in America. It’s everywhere. The materials developed can be used for lots of other uses such as anti-graffiti paint and bacterial protection. But because chewing gum is such an enormous problem at the moment we decided to target this as o",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2005,
     2006,
@@ -451,14 +310,8 @@
   {
    "question_no": 27,
    "paper_section": "B",
-   "stem": "27 Camera retailing Extract 1 Peter Jones reopens Jessops Jessops, the photography retailer, made a surprise return to the high street in March 2013 when Peter Jones, one of Britain’s best-known entrepreneurs on the BBC programme Dragons’ Den, relaun",
-   "parts": [
-    {
-     "letter": "",
-     "text": "27 Camera retailing Extract 1 Peter Jones reopens Jessops Jessops, the photography retailer, made a surprise return to the high street in March 2013 when Peter Jones, one of Britain’s best-known entrepreneurs on the BBC programme Dragons’ Den, relaun",
-     "marks": null
-    }
-   ],
+   "stem": "Camera retailing Extract 1 Peter Jones reopens Jessops Jessops, the photography retailer, made a surprise return to the high street in March 2013 when Peter Jones, one of Britain’s best-known entrepreneurs on the BBC programme Dragons’ Den, relaunched the chain 11 weeks after it collapsed. Jessops, which was founded in Leicester in 1935, reached shut-down point in January 2013. Jessops suffered both from consumers’ shift to buying cameras on the internet and their increased reliance on cameras built into mobile phones. Mr Jones became Chief Executive of Jessops after buying the firm from its administrators PricewaterhouseCoopers. Mr Jones made his money from the telecoms industry and operates some stores for Vodafone and has online retail investments. He has invested £4 million in Jessops and will reopen around 40 shops, far fewer than the 187 shops the retailer had before. “Britain’s high street is fighting back,” Mr Jones said as he reopened a refurbished flagship Oxford Street store, adding that shops could compete with online traders if prices are competitive. “Who would not want to buy a camera from expert and enthusiastic staff?” he said. Stores will feature areas to try out products before buying. Customers will be able to create photo albums and take photography courses through the Jessops Academy. Staff will also turn photos into calendars and posters while you wait. Mr Jones said companies such as Apple had proved that customers would spend time and money in a welcoming environment with quality staff in busy locations. “It is very Apple-ish. We have learnt from other retailers, I believe Jessops is an iconic British brand which can lead the retail resurgence on Britain’s high streets, powered by new innovations and world-leading, expert staff” he said. “Image is everything and, even in the mobile and tablet era, there’s no substitute for a quality camera when it comes to taking the perfect picture.” 65 5 10 15 20 Mr Jones has reduced fixed costs from £8 mi",
+   "parts": [],
    "marks_total": 16,
    "years": [
     2013
@@ -468,46 +321,34 @@
   {
    "question_no": 28,
    "paper_section": "B",
-   "stem": "",
-   "parts": [
-    {
-     "letter": "",
-     "text": "",
-     "marks": null
-    }
-   ],
+   "stem": "Egg farming, egg distribution, food manufacturing and supermarkets Extract 1 A letter from a chicken farmer Our problems started four years ago when the big egg packaging and distribution firms merged, purchasing nearly 70% of the eggs produced. I lost £40 000 last year and I could see the profits of Noble Foods [the UK's biggest egg distributor] increasing. There was no competition anymore and prices paid to egg farmers stayed low, while everything else, like the cost of chicken feed, was going up. New EU regulations preventing the housing of hens in conventional ‘battery’ cages have meant installing new cages, costing over £14 per hen. Many egg farmers like me are unable to absorb the costs of buying the new cages and some egg farmers have left the industry. 750 000 hens have been slaughtered across the UK. 5 Extract 2 The egg distribution business - profile of Noble Foods Limited Noble Foods, the UK’s largest egg packaging and distribution business, operates 160 vehicles from seven sites, 365 days a year, employing over 150 full-time drivers in temperature controlled vehicles. Eggs are collected from over 325 individual farm producers located throughout the UK and transferred to a packing centre, where they are sorted and boxed for delivery to customers. Pre-tax profits at Noble Foods increased by £1.4 million in 2011. 5 Extract 3 Increased costs of eggs for food manufacture Eggs – both in liquid and powdered form – are used in a variety of food products from biscuits and cakes to pasta and mayonnaise. The reduced supply of eggs, caused by the new EU regulations, is damaging the profits of some food manufacturers. Several of them are closing down their production lines because they cannot afford the soaring cost of eggs from distribution firms. However, they cannot raise their prices because supermarkets refuse to pass on any increase to consumers. 70 5 Extract 4 British farmers forced to pay the cost of supermarket price wars Farmers say they are being forced ou",
+   "parts": [],
    "marks_total": 16,
    "years": [
     2011
    ],
-   "year_label": "2011",
-   "diagram": true
+   "year_label": "2011"
   },
   {
    "question_no": 29,
    "paper_section": "B",
-   "stem": "29 Figure 2: Number of Starbucks coffee shops worldwide, 2003–2016 Number of coﬀee shops 30 000 25 085 25 000 23 043 21 366 19 767 20 000 16 680 16 63516 858 15 011 15 000 10 000 17 00318 066 12 440 8 569 10 241 7 225 5 000 0 2003 2004 2005 2006 2007",
-   "parts": [
-    {
-     "letter": "",
-     "text": "29 Figure 2: Number of Starbucks coffee shops worldwide, 2003–2016 Number of coﬀee shops 30 000 25 085 25 000 23 043 21 366 19 767 20 000 16 680 16 63516 858 15 011 15 000 10 000 17 00318 066 12 440 8 569 10 241 7 225 5 000 0 2003 2004 2005 2006 2007",
-     "marks": null
-    }
-   ],
+   "stem": "Figure 2: Number of Starbucks coffee shops worldwide, 2003–2016 Number of coﬀee shops 30 000 25 085 25 000 23 043 21 366 19 767 20 000 16 680 16 63516 858 15 011 15 000 10 000 17 00318 066 12 440 8 569 10 241 7 225 5 000 0 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016\nFigure 3: Price comparison in selected London coffee retailers, February 2017 Starbucks Costa Coﬀee Caﬀè Nero Greggs McDonald’s Espresso Double £2.00 £2.00 £1.70 £1.65 £0.99 Latte Medium £2.60 £2.50 £2.50 £1.80 £1.79 Latte Large £2.80 £2.70 £2.80 £2.10 £2.09 Coﬀee style 30 Extract A Starbucks in Britain – a loss-making business? Coffee shops are among the most profitable parts of the food and drink industry, and few are doing quite as well as Starbucks, a US-based transnational company. Starbucks may be complaining of adverse global market conditions but that did not stop the world’s biggest coffee chain from reporting record annual profits in 2016. It made a profit of almost US$4.2 billion for the year, up 16% on 2015. That was mainly the result of a strong performance in its biggest market, America, where revenue rose 11%. The fastest growth was in the China and Asia Pacific region, with revenue up 23%. Howard Schultz, the CEO of Starbucks, said its Chinese coffee shops were the most efficient and profitable. While Starbucks still makes most of its profit in the US, Mr Schultz has said expansion in China will secure its future for “decades to come” and announced plans to more than double the number of shops in China to 5 000 by 2021. However its British subsidiary, at first glance, appears to be doing less well. It has announced its first ever profit in Britain in 2015 – of just £1 million – despite opening its first coffee shop in the UK in 1998. It now has 849 UK outlets. The main reason why Starbucks has reported persistent losses in the UK is not due to a lack of demand for its coffee, but to minimise its tax bill. It is claimed that some of Starbucks’ revenue earned in",
+   "parts": [],
    "marks_total": 4,
    "years": [
     1998,
     2010,
     2011,
     2015,
-    2016
+    2016,
+    2017
    ],
-   "year_label": "2010–2016"
+   "year_label": "2010–2017"
   },
   {
    "question_no": 30,
    "paper_section": "B",
-   "stem": "30 (a) With reference to Figure 1, what can be deduced about the market structure of petrol retailing in the UK? (4) 43 *(b) Evaluate strategies that petrol retailing firms could use to increase profit. (16) 44",
+   "stem": "With reference to an industry of your choice, examine strategies firms might use to increase consumer loyalty. Use game theory to support your answer. (12) 80 81 ( ) 82 31  2*>  2 $(<392@\n$ &\"  &%\n&\n\"\n# ' ?929 + ($9  99 3 2'% 23 2 %/ *<\"# *', 9$9$*( $3 >$9$(\" *2 9# ' N#AQ Q#A I I+# #IA4-I 4I4A +4O I+#A# -B  1.4A !-B60Q LB#! Q I+# 1-2 12L' ILA#AB 4' AB I4 A-2* 2#O 14!#0B I4 I+#  1A/#I: 4A I+# 6BI IO4 Q#AB -I ##2  !-B10 ''-A LI I+-B Q#A I+# 6AI-#B O#A# -2 'L00 BO-2* *-2: #06#! Q *4N#A21#2I -0,4LIB 2! O-I+ !# I LA!#2B 0-*+I#2#! Q 2/AL6I Q +AQB0#A 2! #2#A0 4I4AB 7 8 A#  / 42 I+#-A '##I: 4A! I+# 4I+#A 1#1 #A 4' #IA4-I@B -* +A## -B I+A-N-2*: +# -**#BI -16 I 42 I+# 46#2-2* !Q OB 1!# Q  40/BO*#2 B0442 O+- + -B I4 # L-0I -2  2#O ' I4AQ -2 #22#BB##: +-B -B LB-2* B41# 42 #A2 '4A 04 0 12L' ILA#AB: LA46#@B 1A/#I,0#!-2* A1/#A -B I/-2* -1 I I+# +#AI 4' I+# 1#A- 2 1A/#I '4A I+# '-ABI I-1# -2 4N#A KS Q#AB: IB 40! 14N# -B .LBI 42# B-*2 4' A#/L6 -2  1A/#I 42 # !41-2I#! Q I+# -* +A## 2!  B100 400# I-42 4' 62#B# A-N0B: +# A# #BB-42 B#2I A B0#B -2 1#A-  '00-2* 'A41 5E:( 1-00-42 -2 KSSD I4 .LBI 4N#A 5S 1-00-42 -2 KSS3 7B## -*LA# K8: -2 # I+#2 B0#B +N# A-B#2: 0#B -2 # #1 #A KS5S O#A# #;L-N0#2I I4 2 22L0 AI# 4' 5K:D 1-00-42 AB I+# #BI 6#A'4A12 # B-2 # KSS% O-I+  6A#!- I#! 5S9 A-B# -2 KS55: 20QBIB 64-2I I4 2 -16A4N#1#2I -2 I+# A#!-IO4AI+-2#BB 4' LQ#AB O+- + -2 A#B#B I+# O-00-2*2#BB 4' 2/B I4 0#2!: 1#A- 2B A# LQ-2* -* #P6#2B-N# N#+- 0#B *-2: +# KSS% AB+ 004O#! +AQB0#A  2! 4A! I4 BIA#2*I+#2 12*#1#2I 2! 6LB+ I+A4L*+ +2*#B I+I +! 042* ##2 04 /#! Q L2-42B: 6 -IQ OB LI !ABI- 00Q 4A! 04B#! 5D ' I4A-#B 2! A#!L #! #1604Q## 2L1 #AB Q 4N#A )S9:\n2!42#! A2!B BL + B",
    "parts": [
     {
      "letter": "(a)",
@@ -522,25 +363,20 @@
   {
    "question_no": 32,
    "paper_section": "B",
-   "stem": "32 The UK Banking Sector Extract 1 RBS fined £28 million for sharing price data Royal Bank of Scotland (RBS) was fined £28.6 million in March 2010 for breaking competition law in the first big case brought against a financial services company, and on",
-   "parts": [
-    {
-     "letter": "",
-     "text": "32 The UK Banking Sector Extract 1 RBS fined £28 million for sharing price data Royal Bank of Scotland (RBS) was fined £28.6 million in March 2010 for breaking competition law in the first big case brought against a financial services company, and on",
-     "marks": null
-    }
-   ],
+   "stem": "The UK Banking Sector Extract 1 RBS fined £28 million for sharing price data Royal Bank of Scotland (RBS) was fined £28.6 million in March 2010 for breaking competition law in the first big case brought against a financial services company, and one of the largest against a company for anti-competitive behaviour. RBS admitted that staff involved in making loans to big law and accounting firms had illegally given pricing data to corresponding staff at Barclays. Barclays had used the information provided by RBS to determine the pricing on its own loans before it reported the lawbreaking to the authorities in 2008. RBS had provided Barclays with broad information about the loan market, as well as specific details of the proposed pricing structure for two new loan facilities. These disclosures took place at a number of social, client and industry events and through telephone conversations between October 2007 and March 2008. 5 10 The breach in competition laws occurred before RBS was bailed out by the government, and it is now 70% owned by taxpayers. RBS said yesterday that it was a “deeply regrettable and isolated case”. No action is to be taken against Barclays, as a reward for having acted as an informant within the industry, voluntarily disclosing its part in the affair to the competition authorities.\n89 15 Extract 2 Fresh bonus fears as bank profits rise The UK’s five biggest banks – HSBC, Barclays, Lloyds Banking Group, Royal Bank of Scotland and Standard Chartered – have revealed that they made combined profits of £8.4bn in the first half of 2010. This performance is likely to be taken as proof that UK banks have recovered from the credit crisis and benefited from staffing reductions. However, there are concerns that these higher profits will lead to executives claiming greatly increased pay packages. The banks’ share prices have jumped this year – RBS is up more than 70%, Lloyds is up nearly 37% – which could trigger the end-of-year bonuses to senior banking st",
+   "parts": [],
    "marks_total": 16,
    "years": [
+    2007,
     2008,
     2010
    ],
-   "year_label": "2008、2010"
+   "year_label": "2007–2010"
   },
   {
    "question_no": 33,
    "paper_section": "B",
-   "stem": "33 (b) With reference to Figure 3 and other information provided, discuss the price and non-price strategies that Starbucks may use to increase profitability. (12) 34 35",
+   "stem": "The global yogurt market Extract 1 Yoplait, a French yogurt firm, has plenty of potential buyers Five years ago the French Government was concerned over rumours that Danone, the world’s biggest maker of yogurts, would be bought out by the US giant, PepsiCo. The French prime minister put Danone on a list of companies to be kept under French ownership. Now, however, Yoplait – the world’s second-biggest yogurt firm – is on the market. PAI Partners, a French private-equity company, is selling 50% of the firm. The rest is held by Sodiaal, France’s biggest dairy co-operative. Once again, bidders are interested. Demand for yogurt is booming across the world. According to a recent study, it is the fastest-growing sector in the dairy industry. The Chinese have been converted to yogurt in part by the addition of small plastic spoons to pots. Even the United States of America is considered an emerging market when it comes to yogurt. The average French person eats 30kg of yogurt per year compared with only 10kg for Americans. Although Yoplait is lagging behind Danone in almost all countries, the two are equally placed in America where Yoplait has had a business arrangement with General Mills for 30 years to sell their yogurts. This has been a great success, but General Mills and Yoplait are currently in disagreement over terms for the renewal of their agreement. Ken Powell, the chief executive of General Mills, does not appear keen to take control of Yoplait, but this could change if Yoplait were to move to dissolve the relationship. The most likely buyer is Lactalis, a French firm that could take over Yoplait in partnership with Nestlé. It put in a $1.76 billion bid for the whole company in November 2010. Other possible buyers include Unilever, a big Anglo-Dutch firm, and America’s Kraft. A bid by PepsiCo cannot be ruled out. The maker of fizzy drinks and crisps wants to expand the healthier end of its range. Yoplait would be a perfect fit—as Danone would have been a few years",
    "parts": [
     {
      "letter": "(b)",
@@ -549,26 +385,23 @@
     }
    ],
    "marks_total": 12,
-   "years": [],
-   "year_label": null
+   "years": [
+    2010
+   ],
+   "year_label": "2010"
   },
   {
    "question_no": 34,
    "paper_section": "B",
-   "stem": "34 Chocolate Manufacturing and Retailing Extract 1 Profits rise at Thorntons Mike Davies, Thorntons’ chief executive of the UK’s remaining large chocolate manufacturer, reported 25% higher profit, despite a small fall in total sales. As well as from",
-   "parts": [
-    {
-     "letter": "",
-     "text": "34 Chocolate Manufacturing and Retailing Extract 1 Profits rise at Thorntons Mike Davies, Thorntons’ chief executive of the UK’s remaining large chocolate manufacturer, reported 25% higher profit, despite a small fall in total sales. As well as from",
-     "marks": null
-    }
-   ],
+   "stem": "Chocolate Manufacturing and Retailing Extract 1 Profits rise at Thorntons Mike Davies, Thorntons’ chief executive of the UK’s remaining large chocolate manufacturer, reported 25% higher profit, despite a small fall in total sales. As well as from its own shops, Thorntons sells chocolates through its website and to other retailers, such as supermarkets. Sales to other retailers rose by 6.5% to £34.6 million in the 26 weeks to 9 January 2010. In boxed chocolate, Thorntons’ sales have grown 82% in the past two years, compared with a 7% decline recorded by Cadbury. The company hopes that a new range of products will help it to become profitable in the second half of the year, which includes the summer months. Thorntons usually records a loss in the second half of the year, because customers eat less chocolate in warmer weather. Source: http://business.timesonline.co.uk/tol/business/industry_sectors/retailing/article7031407.ece The Times February 18, 2010 ‘Thorntons plays hard ball on the high street as profits rise’ Marcus Leroux 100 5 10 Extract 2 Kraft takes over Cadbury to become world’s biggest confectioner Kraft’s offer to buy Cadbury was accepted by Cadbury’s board on 19 January 2010. Kraft, the US food giant, will pay £11.7 billion for Cadbury in cash and shares, some 50% more than the firm’s value before the bidding started in September. Kraft’s acquisition may be a good deal for both companies. Kraft has little presence in Britain’s confectionery market, where Cadbury is strong, but it has thriving businesses in mainland Europe and Russia where Cadbury has made minimal progress. Cadbury is strong in India and various Commonwealth countries, and has a booming chewing-gum business, particularly in Europe and Latin America, an area where Kraft has little expertise. Between them they can make up lost ground in China, where Mars holds the upper hand. The deal is also set to yield cost savings of £414m a year for the combined firm, operating at a larger scale in emer",
+   "parts": [],
    "marks_total": 12,
    "years": [
     1993,
     2001,
     2005,
     2009,
+    2010,
     2011
    ],
    "year_label": "2001–2011"
@@ -576,14 +409,8 @@
   {
    "question_no": 35,
    "paper_section": "B",
-   "stem": "35 Evaluate price and non-price strategies newspaper organisations may pursue to increase profitability. (16) 106 107 (Total for Question 35 = 16 marks) 108",
-   "parts": [
-    {
-     "letter": "",
-     "text": "35 Evaluate price and non-price strategies newspaper organisations may pursue to increase profitability. (16) 106 107 (Total for Question 35 = 16 marks) 108",
-     "marks": null
-    }
-   ],
+   "stem": "Evaluate price and non-price strategies newspaper organisations may pursue to increase profitability. (16) 106 107 ( ) 108",
+   "parts": [],
    "marks_total": 16,
    "years": [],
    "year_label": null
@@ -591,15 +418,9 @@
   {
    "question_no": 36,
    "paper_section": "B",
-   "stem": "36 The German Electricity Market Extract 1 Electricity prices in Germany On 22 April 2009, just days after Germany’s competition regulator said it had started an investigation into electricity generating companies, RWE, Germany’s second largest elect",
-   "parts": [
-    {
-     "letter": "",
-     "text": "36 The German Electricity Market Extract 1 Electricity prices in Germany On 22 April 2009, just days after Germany’s competition regulator said it had started an investigation into electricity generating companies, RWE, Germany’s second largest elect",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "The German Electricity Market Extract 1 Electricity prices in Germany On 22 April 2009, just days after Germany’s competition regulator said it had started an investigation into electricity generating companies, RWE, Germany’s second largest electricity generating company, predicted that its profits are likely to go up in 2010 and 2011. The regulator is trying to work out why energy prices in Germany are high, and in some cases rising, even though oil and gas prices have fallen sharply. It suspects electricity generating companies may have been keeping prices artificially high by, for instance, shutting power stations simultaneously to limit supplies. Finding evidence of anti-competitive behaviour may be difficult, and proving it even more so. However, it will be clear to the regulator that Germany’s electricity market is not working efficiently. An attempt to liberalise the market over the past decade seems only to have worsened many of its problems. The first sign that the market is not working is in Germany’s electricity prices, which are among the highest in Europe, even though it has an abundance of cheap coal. Moreover, Germany’s electricity prices have remained persistently high even at a time when they would be expected to fall. Analysts at Credit Suisse, an investment bank, estimate that the slowing economy should reduce electricity demand by about 5%. Coal prices have dropped by 50% from 2008. Yet there is little sign that either falling demand or lower input costs are leading to cheaper electricity. The main reason Germany’s electricity market is not working well is the lack of competition. The biggest four electricity generating companies in Germany produce more than 80% of its electricity. The top two, E.ON and RWE, produce more than 60%. Liberalisation has, if anything, reduced competition. Germany had eight big generating companies in 1997, but that number has since fallen to four because of mergers and acquisitions. A second problem is that Germany’s",
+   "parts": [],
+   "marks_total": 20,
    "years": [
     1997,
     2008,
@@ -612,15 +433,9 @@
   {
    "question_no": 37,
    "paper_section": "B",
-   "stem": "37 The market for instant coffee Figure 1: UK Instant coffee market shares, 2007–8 Coffee brand Market share (%) Nescafé 51 of which Nescafé original 25 Nescafé Gold Blend 13 other Nescafé",
-   "parts": [
-    {
-     "letter": "",
-     "text": "37 The market for instant coffee Figure 1: UK Instant coffee market shares, 2007–8 Coffee brand Market share (%) Nescafé 51 of which Nescafé original 25 Nescafé Gold Blend 13 other Nescafé",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "The market for instant coffee Figure 1: UK Instant coffee market shares, 2007–8 Coffee brand Market share (%) Nescafé 51 of which Nescafé original 25 Nescafé Gold Blend 13 other Nescafé",
+   "parts": [],
+   "marks_total": 20,
    "years": [],
    "year_label": null
   },
@@ -631,7 +446,7 @@
    "parts": [
     {
      "letter": "(b)",
-     "text": "38 The Pharmaceutical Industry Figure 1: Global Pharmaceutical Companies by market capitalisation, March 2009, $bn $bn 0 50 100 150 Roche/Genentech* Roche Genentech Pfizer/Wyeth* Pfizer Wyeth 200 Johnson & Johnson Novartis Merck/Schering-Plough* Merck ScheringPlough GlaxoSmithKline Abbott Laboratories Sanofi-Aventis *Assuming deal goes ahead Extract 1 Merck’s manoeuvres In recent times there has been a series of mergers between pharmaceutical companies. Merck, a US company, has agreed to take over Schering-Plough; Pfizer is acquiring Wyeth; and Roche, a Swiss pharmaceutical company, is paying $46.8bn for 44% of Genentech, an American firm. Big drugs companies hope mergers and takeovers will solve their various problems: the lack of new blockbuster drugs coming through their research pipelines; competition from generic (non-brand name) drugs as patents expire, the global economic crisis,",
+     "text": "38 The Pharmaceutical Industry Figure 1: Global Pharmaceutical Companies by market capitalisation, March 2009, $bn $bn 0 50 100 150 Roche/Genentech* Roche Genentech Pfizer/Wyeth* Pfizer Wyeth 200 Johnson & Johnson Novartis Merck/Schering-Plough* Merck ScheringPlough GlaxoSmithKline Abbott Laboratories Sanofi-Aventis *Assuming deal goes ahead Extract 1 Merck’s manoeuvres In recent times there has been a series of mergers between pharmaceutical companies. Merck, a US company, has agreed to take over Schering-Plough; Pfizer is acquiring Wyeth; and Roche, a Swiss pharmaceutical company, is paying $46.8bn for 44% of Genentech, an American firm. Big drugs companies hope mergers and takeovers will solve their various problems: the lack of new blockbuster drugs coming through their research pipelines; competition from generic (non-brand name) drugs as patents expire, the global economic crisis, and an over-dependence on sales in America, where health-care reforms are likely to reduce profit margins. However, the evidence suggests that many of the supposed benefits of pharmaceutical mega-mergers fail to materialise: bigger firms are no better at innovation, and are often worse. But bosses are pressing ahead anyway. The main attraction of buying Schering-Plough is that Merck will double (to 18) the number of drugs it has in late-stage development. Merck will also strengthen its international and over-the-counter sales, both areas where Schering is strong (70% of its revenues come from outside America). In addition, Mr Clark promises that there will be cost savings of $3.5 billion a year after 2011. But this sounds unlikely, given that both companies are already cutting costs heavily. And if the two firms’ research teams are so complementary and do not overlap much, as Merck claims, who is going to get sacked? The deal does at least answer critics who complained that Merck was not acting as vigorously as competitors in buying rivals and moving into new markets. But it also represents a change in strategy for Merck, which unlike many of its competitors has stayed on the sidelines during the industry’s previous waves of mega-mergers. Instead, the company has always preferred",
      "marks": 4
     }
    ],
@@ -644,14 +459,8 @@
   {
    "question_no": 39,
    "paper_section": "B",
-   "stem": "39 In October 2017 Scania, the Volkswagen-owned truck maker, was fined €880 million (£771 million) by the European Commission for colluding with five other truck manufacturers over a 14-year period. The firms had agreed to coordinate prices after exp",
-   "parts": [
-    {
-     "letter": "",
-     "text": "39 In October 2017 Scania, the Volkswagen-owned truck maker, was fined €880 million (£771 million) by the European Commission for colluding with five other truck manufacturers over a 14-year period. The firms had agreed to coordinate prices after exp",
-     "marks": null
-    }
-   ],
+   "stem": "In October 2017 Scania, the Volkswagen-owned truck maker, was fined €880 million (£771 million) by the European Commission for colluding with five other truck manufacturers over a 14-year period. The firms had agreed to coordinate prices after experiencing additional costs of meeting emission regulations. With reference to an industry of your choice, evaluate why some firms engage in collusive behaviour. 125 126 127 128 129 ( ) END OF SECTION C 130",
+   "parts": [],
    "marks_total": 25,
    "years": [
     2017

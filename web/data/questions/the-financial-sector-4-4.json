@@ -7,12 +7,12 @@
   {
    "question_no": 1,
    "paper_section": "A",
-   "stem": "1 (a) Explain one role of financial markets. (2) (b) Explain one reason why the UK central bank used quantitative easing following the Global Financial Crisis of 2008. (2) (c) Which one of the following would be the most likely cause of market failur",
+   "stem": "SECTION B Read all extracts/figures before answering. Write your answers in the spaces provided.",
    "parts": [
     {
      "letter": "(b)",
      "text": "",
-     "marks": null
+     "marks": 1
     },
     {
      "letter": "(c)",
@@ -27,15 +27,9 @@
   {
    "question_no": 2,
    "paper_section": "B",
-   "stem": "Question 2 The UK economy since the financial crisis Figure 1: Pound sterling to US$ exchange rate, 2016-17 1.50 $ per £ UK votes to leave the EU 1.40 UK general election announced 1.30 Price of £1 in US dollars 1.20 1.10 (Source: adapted from https:",
-   "parts": [
-    {
-     "letter": "",
-     "text": "Question 2 The UK economy since the financial crisis Figure 1: Pound sterling to US$ exchange rate, 2016-17 1.50 $ per £ UK votes to leave the EU 1.40 UK general election announced 1.30 Price of £1 in US dollars 1.20 1.10 (Source: adapted from https:",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "The UK economy since the financial crisis Figure 1: Pound sterling to US$ exchange rate, 2016-17 1.50 $ per £ UK votes to leave the EU 1.40 UK general election announced 1.30 Price of £1 in US dollars 1.20 1.10",
+   "parts": [],
+   "marks_total": 11,
    "years": [
     2017
    ],
@@ -44,14 +38,8 @@
   {
    "question_no": 3,
    "paper_section": "B",
-   "stem": "Question 3 Globalisation and Inequality Figure 1: Proportion of population in absolute poverty (US$1.90-a-day 2011 PPP) 70 60 50 % 40 30 20 10 0 1990 1992 1994 1996 1998 2000 2002 2004 2006 2008 2010 2012 Year Key: Sub-Saharan Africa East Asia (Sourc",
-   "parts": [
-    {
-     "letter": "",
-     "text": "Question 3 Globalisation and Inequality Figure 1: Proportion of population in absolute poverty (US$1.90-a-day 2011 PPP) 70 60 50 % 40 30 20 10 0 1990 1992 1994 1996 1998 2000 2002 2004 2006 2008 2010 2012 Year Key: Sub-Saharan Africa East Asia (Sourc",
-     "marks": null
-    }
-   ],
+   "stem": "Globalisation and Inequality Figure 1: Proportion of population in absolute poverty (US$1.90-a-day 2011 PPP) 70 60 50 % 40 30 20 10 0 1990 1992 1994 1996 1998 2000 2002 2004 2006 2008 2010 2012 Year Key: Sub-Saharan Africa East Asia\n10 Extract A Lessons from globalisation The past 25 years have seen a freeing up of trade. Capital has been free to move around the world. Formerly closed economies in Asia have been opened up and tariffs cut. In emerging economies, a billion people have been taken out of absolute poverty, but relative poverty remains a problem. In many advanced economies globalisation has come to mean, according to the Governor of the Bank of England, “low wages, insecure employment, stateless corporations and striking inequalities”. His solution to these problems is threefold: an acceptance by economists that not everybody has gained from trade and technology; a better mix of monetary policy, fiscal policy and structural reform to boost growth; and more inclusive growth. In essence, this is the same conclusion that was reached in the past when there was a fear that market forces had to be moderated to prevent capitalism from destroying itself. The good news is that this moderation of capitalism included real policy changes: an extension of the right to vote, the growth of trade unions, the creation of welfare states, a move to more progressive tax policies, nationalisation of key sectors of the economy, and more activist demand management. The bad news is that this process took about 100 years and was not completed until the end of the Second World War. What’s more, protectionism seems to be on the increase as countries seek to protect themselves from inequalities caused by rapid globalisation.\n11 5 10 15 20 Extract B Tackling inequality Despite decades of substantial progress in boosting prosperity and reducing absolute poverty, the world continues to suffer from substantial inequalities. For example, the poorest children are four times less likel",
+   "parts": [],
    "marks_total": 15,
    "years": [
     2008
@@ -61,15 +49,9 @@
   {
    "question_no": 4,
    "paper_section": "B",
-   "stem": "4 The Global Financial Crisis Figure 1: Real GDP: % Change on Previous Year 10",
-   "parts": [
-    {
-     "letter": "",
-     "text": "4 The Global Financial Crisis Figure 1: Real GDP: % Change on Previous Year 10",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "The Global Financial Crisis Figure 1: Real GDP: % Change on Previous Year 10",
+   "parts": [],
+   "marks_total": 12,
    "years": [
     2007,
     2008,
@@ -96,46 +78,27 @@
   {
    "question_no": 8,
    "paper_section": "B",
-   "stem": "8 Figure 2: Value of World Exports and Imports: % Change on a Year Earlier FORECAST 10",
-   "parts": [
-    {
-     "letter": "",
-     "text": "8 Figure 2: Value of World Exports and Imports: % Change on a Year Earlier FORECAST 10",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Figure 2: Value of World Exports and Imports: % Change on a Year Earlier FORECAST 10",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 9,
    "paper_section": "B",
-   "stem": "",
-   "parts": [
-    {
-     "letter": "",
-     "text": "",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "9",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
-   "year_label": null,
-   "diagram": true
+   "year_label": null
   },
   {
    "question_no": 10,
    "paper_section": "B",
-   "stem": "10 The downturn has been sharpest in the countries which opened up most to world trade, especially East Asia’s tiger economies. Singapore’s exports are 186% of GDP; its economy shrank at an annualised rate of 17% in the last three months of 2008. Tai",
-   "parts": [
-    {
-     "letter": "",
-     "text": "10 The downturn has been sharpest in the countries which opened up most to world trade, especially East Asia’s tiger economies. Singapore’s exports are 186% of GDP; its economy shrank at an annualised rate of 17% in the last three months of 2008. Tai",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "The downturn has been sharpest in the countries which opened up most to world trade, especially East Asia’s tiger economies. Singapore’s exports are 186% of GDP; its economy shrank at an annualised rate of 17% in the last three months of 2008. Taiwan’s exports are 60% of its GDP and its economy may fall as much as 11% this year. The downturn will also hurt rich countries which specialise in manufacturing: the IMF forecasts a contraction of about 2%, but Germany and Japan, who are big exporters of capital goods, cars and electronics are expected to shrink by much more (see Figure 3). 15 In contrast, the biggest emerging economies are doing less badly so far. In India, where exports are only around 15% of GDP, growth is expected to be 5% for 2009 and China was still growing by 6.8% in 2008. There are several reasons why the banking system’s problems have affected trade so quickly. First, the global recession is more severe than most thought possible. Secondly, according to the World Bank, global supply chains mean that a downturn quickly spreads. The trade interdependence of economies has rapidly transmitted the recession around the globe. Another problem is that trade finance has dried up. Firms have found it difficult to get export credits, without which they cannot do business. 20 25 30 A further issue is that the world recession is leading to protectionism. Lamy identifies several types, including import tariffs and subsidies to support industries which have faced difficulties. Financial deglobalisation is hitting countries in a variety of ways. Foreign direct investment (FDI) fell by 21% in 2008 and is expected to fall a further 12%-15% in 2009. Rich countries seem to have suffered most so far. They have seen FDI falls of 33% on average and by 50% or more in Britain, Italy and Germany while Finland and Ireland have seen net outflows. FDI flows to developing countries were still growing in 2008, but by only 4%, after a rise of 20% in 2007. Flows to big South Ameri",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2007,
     2008,
@@ -161,15 +124,9 @@
   {
    "question_no": 17,
    "paper_section": "B",
-   "stem": "17 Extract 1: Globalisation in retreat? Between 2000 and 2008 the value of world trade in goods and services rose by 12% a year. Free trade has made the biggest contribution to more than 60 years of global prosperity. However, a golden age of global",
-   "parts": [
-    {
-     "letter": "",
-     "text": "17 Extract 1: Globalisation in retreat? Between 2000 and 2008 the value of world trade in goods and services rose by 12% a year. Free trade has made the biggest contribution to more than 60 years of global prosperity. However, a golden age of global",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Extract 1: Globalisation in retreat? Between 2000 and 2008 the value of world trade in goods and services rose by 12% a year. Free trade has made the biggest contribution to more than 60 years of global prosperity. However, a golden age of global trade has come to an abrupt end. The economic meltdown has popularised a new term: deglobalisation. For the first time for many years, trade and investment flows are declining, but is globalisation really ending? At the end of 2008, the International Monetary Fund (IMF) said the world economy would grow at 2.2% in 2009, but by March 2009 it expected negative growth of between 0.5% and 1% over the year. Moreover, this recession appears to be affecting most economies simultaneously. 5 Falling trade has been the transmission mechanism from the financial crisis to the world’s factories. In the second half of 2008 the value of trade fell: Pascal Lamy, the World Trade Organisation’s (WTO) director-general estimates that world trade dropped by 5% in November 2008, by a further 7% in December and another 7% in January 2009.",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2000,
     2008,
@@ -180,17 +137,13 @@
   {
    "question_no": 40,
    "paper_section": "B",
-   "stem": "40 Meanwhile, small countries that developed industries such as tourism, which grew as a result of globalisation, are also suffering. The WTO says international tourist numbers fell 1% in the second half of 2008, which may not sound bad, but this com",
-   "parts": [
-    {
-     "letter": "",
-     "text": "40 Meanwhile, small countries that developed industries such as tourism, which grew as a result of globalisation, are also suffering. The WTO says international tourist numbers fell 1% in the second half of 2008, which may not sound bad, but this com",
-     "marks": null
-    }
+   "stem": "Meanwhile, small countries that developed industries such as tourism, which grew as a result of globalisation, are also suffering. The WTO says international tourist numbers fell 1% in the second half of 2008, which may not sound bad, but this compares with growth of more than 5% per annum in the previous four years. In the Caribbean, visitors may fall by 33% this season: hotels are half empty, flights are being cancelled and fiscal deficits are rising. Source: adapted from The Economist, 21 February 2009 ‘Turning their backs on the world’ and The Sunday Times, 29 March 2009 ‘Export giants sink most as world trade slumps’ by David Smith. 19 45 *4 With reference to lines 26–34 of Extract 1, evaluate reasons why the banking crisis has hit world trade so severely. (12) 20 END OF SECTION B 21 ( )",
+   "parts": [],
+   "marks_total": 0,
+   "years": [
+    2009
    ],
-   "marks_total": null,
-   "years": [],
-   "year_label": null
+   "year_label": "2009"
   }
  ]
 }

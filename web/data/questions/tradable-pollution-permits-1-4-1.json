@@ -12,12 +12,12 @@
     {
      "letter": "(a)",
      "text": "nintended consequences C fills information gaps for businesses D means lower administrativ",
-     "marks": null
+     "marks": 1
     },
     {
      "letter": "(b)",
      "text": "e costs (Total for Question 1 = 5 marks) 1",
-     "marks": null
+     "marks": 1
     }
    ],
    "marks_total": 5,
@@ -27,14 +27,8 @@
   {
    "question_no": 2,
    "paper_section": "A",
-   "stem": "2 Tradable pollution permits would be more effective in reducing carbon dioxide emissions within the European Union (EU) if: (1) A There is an excess supply of pollution permits B Major polluting industries such as air travel are excluded from the ca",
-   "parts": [
-    {
-     "letter": "",
-     "text": "2 Tradable pollution permits would be more effective in reducing carbon dioxide emissions within the European Union (EU) if: (1) A There is an excess supply of pollution permits B Major polluting industries such as air travel are excluded from the ca",
-     "marks": null
-    }
-   ],
+   "stem": "Tradable pollution permits would be more effective in reducing carbon dioxide emissions within the European Union (EU) if: (1) A There is an excess supply of pollution permits B Major polluting industries such as air travel are excluded from the carbon trading system C It is difficult to monitor and prosecute firms for exceeding their pollution permits D The EU is prepared to decrease the supply of pollution permits if the price falls too low. Answer Explanation (3) ( ) 2",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -42,14 +36,8 @@
   {
    "question_no": 3,
    "paper_section": "A",
-   "stem": "3 The European Union Carbon Emissions Trading Scheme permitted the power, cement, steel, oil and paper industries to emit up to 1.9 billion tonnes of carbon dioxide in 2008. The purpose of the scheme is to: (1) A fine companies which pollute up to th",
-   "parts": [
-    {
-     "letter": "",
-     "text": "3 The European Union Carbon Emissions Trading Scheme permitted the power, cement, steel, oil and paper industries to emit up to 1.9 billion tonnes of carbon dioxide in 2008. The purpose of the scheme is to: (1) A fine companies which pollute up to th",
-     "marks": null
-    }
-   ],
+   "stem": "The European Union Carbon Emissions Trading Scheme permitted the power, cement, steel, oil and paper industries to emit up to 1.9 billion tonnes of carbon dioxide in 2008. The purpose of the scheme is to: (1) A fine companies which pollute up to their allowances B reduce market failure from the major carbon polluting industries C tax companies which pollute up to their allowances D prevent industries from buying and selling carbon permits between themselves Answer Explanation (3) ( ) END OF SECTION A",
+   "parts": [],
    "marks_total": 4,
    "years": [
     2008
@@ -59,60 +47,39 @@
   {
    "question_no": 4,
    "paper_section": "A",
-   "stem": "4 The price of coal Figure 1: The rising price of Australian coal 140 120 100 80 $ US/tonne 60 40 20 0 09 09 0 n2 Ja Ju n 0 e2 10 10 Ja 0 n2 0 e2 n Ju Ja 12 11 11 0 n2 Ju n 0 e2 0 n2 Ja Extract 1 Floods hit Australian supply of coal Severe floods hav",
-   "parts": [
-    {
-     "letter": "",
-     "text": "4 The price of coal Figure 1: The rising price of Australian coal 140 120 100 80 $ US/tonne 60 40 20 0 09 09 0 n2 Ja Ju n 0 e2 10 10 Ja 0 n2 0 e2 n Ju Ja 12 11 11 0 n2 Ju n 0 e2 0 n2 Ja Extract 1 Floods hit Australian supply of coal Severe floods hav",
-     "marks": null
-    }
+   "stem": "The price of coal Figure 1: The rising price of Australian coal 140 120 100 80 $ US/tonne 60 40 20 0 09 09 0 n2 Ja Ju n 0 e2 10 10 Ja 0 n2 0 e2 n Ju Ja 12 11 11 0 n2 Ju n 0 e2 0 n2 Ja Extract 1 Floods hit Australian supply of coal Severe floods have damaged many of Australia’s coal mines and railway lines, dramatically reducing the production and transportation of coal and increasing its price by up to 35% per tonne from November 2010 to January 2011. A vast area has been affected by the floods and the cost of pumping out the water and repairing the mines could run into hundreds of millions of dollars. The floods have also led to an increase in speculative buying of coal by stock market traders anticipating shortages.",
+   "parts": [],
+   "marks_total": 0,
+   "years": [
+    2010,
+    2011
    ],
-   "marks_total": null,
-   "years": [],
-   "year_label": null
+   "year_label": "2010–2011"
   },
   {
    "question_no": 5,
    "paper_section": "A",
-   "stem": "5 Despite the higher price of coal and reduced output, the revenues of the big Australian coal producers have remained the same. The increase in coal prices is expected to put pressure on electricity prices over the coming months. The UK generates ab",
-   "parts": [
-    {
-     "letter": "",
-     "text": "5 Despite the higher price of coal and reduced output, the revenues of the big Australian coal producers have remained the same. The increase in coal prices is expected to put pressure on electricity prices over the coming months. The UK generates ab",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Despite the higher price of coal and reduced output, the revenues of the big Australian coal producers have remained the same. The increase in coal prices is expected to put pressure on electricity prices over the coming months. The UK generates about one quarter of its electricity by burning coal, much of which is imported from overseas, including Australia. 4",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 7,
    "paper_section": "A",
-   "stem": "7 END OF SECTION B (Total for Question 4 = 14 marks) 8",
-   "parts": [
-    {
-     "letter": "",
-     "text": "7 END OF SECTION B (Total for Question 4 = 14 marks) 8",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "END OF SECTION B ( ) 8",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 10,
    "paper_section": "A",
-   "stem": "10 Extract 2 Carbon emissions trading scheme in Australia Around 500 of Australia’s biggest polluting companies will be forced into an emissions trading scheme in 2015, similar to that operating in the European Union. The Australian Government intend",
-   "parts": [
-    {
-     "letter": "",
-     "text": "10 Extract 2 Carbon emissions trading scheme in Australia Around 500 of Australia’s biggest polluting companies will be forced into an emissions trading scheme in 2015, similar to that operating in the European Union. The Australian Government intend",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Extract 2 Carbon emissions trading scheme in Australia Around 500 of Australia’s biggest polluting companies will be forced into an emissions trading scheme in 2015, similar to that operating in the European Union. The Australian Government intends to achieve a 5% cut in carbon emissions by 2020. Although Australia accounts for just 1.5% of global greenhouse gas emissions, its heavy reliance on coal fired power stations makes it one of the world’s biggest carbon polluters per head of population. It is also the world’s biggest exporter of coal. Initially, the companies in the scheme will receive 94.5% of their carbon permits for free, and then obtain government subsidies to purchase the other 5.5% of permits, so that no additional costs to the firms arise. Gradually over time, these subsidies will be removed. Emissions trading schemes have also attracted interest from China and South Korea. However, the scheme is a blow to the Australian mining industry which faces carbon costs of at least 25 billion Australian dollars by 2020. According to Anglo American Corporation, some 40 000 jobs are directly at risk and a further 100 000 indirectly. It also believes some mining investment projects will be cancelled, adding further to structural unemployment. Government training programmes and relocation subsidies may be required to improve the mobility of labour. 5 5 10 15",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2015
    ],

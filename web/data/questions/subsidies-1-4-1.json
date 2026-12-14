@@ -7,15 +7,9 @@
   {
    "question_no": 1,
    "paper_section": "A",
-   "stem": "1 The ‘Energy Company Obligation’ is the government’s term for its programme to make houses in the UK more energy efficient. In the diagram below, the government grants a subsidy to energy suppliers to install loft insulation. This shifts the market",
-   "parts": [
-    {
-     "letter": "",
-     "text": "1 The ‘Energy Company Obligation’ is the government’s term for its programme to make houses in the UK more energy efficient. In the diagram below, the government grants a subsidy to energy suppliers to install loft insulation. This shifts the market",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "The ‘Energy Company Obligation’ is the government’s term for its programme to make houses in the UK more energy efficient. In the diagram below, the government grants a subsidy to energy suppliers to install loft insulation. This shifts the market supply curve for loft insulation from Supply1 to Supply2. Price of loft insulation Supply1 P1 K P2 L P3 P4 O Supply2 J M Demand Q1 Q2 Quantity of loft insulation The total amount spent by the government on subsidies is represented by the area: (1) A OP1JQ2 B OP3LQ2 C P3P1JL D P4P2KM (Total for Question 1 = 1 mark) 1",
+   "parts": [],
+   "marks_total": 1,
    "years": [],
    "year_label": null
   },
@@ -27,7 +21,7 @@
     {
      "letter": "(a)",
      "text": "",
-     "marks": null
+     "marks": 1
     },
     {
      "letter": "(b)",
@@ -49,14 +43,8 @@
   {
    "question_no": 3,
    "paper_section": "A",
-   "stem": "3 Price S P2 Pe P1 K Z L Y M X S1 D P0 0 Qe Q1 Quantity The diagram shows the impact of a unit subsidy on the market for bus travel. Which one of the following is correct? (1) A The total cost of the subsidy is P1P2ZX B The producer surplus increases",
-   "parts": [
-    {
-     "letter": "",
-     "text": "3 Price S P2 Pe P1 K Z L Y M X S1 D P0 0 Qe Q1 Quantity The diagram shows the impact of a unit subsidy on the market for bus travel. Which one of the following is correct? (1) A The total cost of the subsidy is P1P2ZX B The producer surplus increases",
-     "marks": null
-    }
-   ],
+   "stem": "Price S P2 Pe P1 K Z L Y M X S1 D P0 0 Qe Q1 Quantity The diagram shows the impact of a unit subsidy on the market for bus travel. Which one of the following is correct? (1) A The total cost of the subsidy is P1P2ZX B The producer surplus increases to P0XYPe C The producer subsidy exceeds the consumer subsidy D The consumer surplus increases to P2P1XZ Answer Explanation (3) ( ) 3 4",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -64,14 +52,8 @@
   {
    "question_no": 7,
    "paper_section": "A",
-   "stem": "7 Price (£) S1 S2 10 8",
-   "parts": [
-    {
-     "letter": "",
-     "text": "7 Price (£) S1 S2 10 8",
-     "marks": null
-    }
-   ],
+   "stem": "Price (£) S1 S2 10 8",
+   "parts": [],
    "marks_total": 4,
    "years": [],
    "year_label": null
@@ -79,29 +61,17 @@
   {
    "question_no": 2,
    "paper_section": "B",
-   "stem": "2 Figure : The cost of travel by motor vehicle, rail and bus 7 2 006 119.0 146.6 136.3 1 . 29 001 114.8 120.2 116.6 111.5 2 1 6 100 100 100 100",
-   "parts": [
-    {
-     "letter": "",
-     "text": "2 Figure : The cost of travel by motor vehicle, rail and bus 7 2 006 119.0 146.6 136.3 1 . 29 001 114.8 120.2 116.6 111.5 2 1 6 100 100 100 100",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Figure : The cost of travel by motor vehicle, rail and bus 7 2 006 119.0 146.6 136.3 1 . 29 001 114.8 120.2 116.6 111.5 2 1 6 100 100 100 100",
+   "parts": [],
+   "marks_total": 5,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 8,
    "paper_section": "B",
-   "stem": "Question 8 The UK Rail Industry Figure 1: UK government subsidy to Northern, a train operating company in Northern England £ millions 290 287.9 285 280 277.0 275 0 2017 2018 (Source adapted from: https://www.theyworkforyou.com/wrans/?id=2018-10-18.18",
-   "parts": [
-    {
-     "letter": "",
-     "text": "Question 8 The UK Rail Industry Figure 1: UK government subsidy to Northern, a train operating company in Northern England £ millions 290 287.9 285 280 277.0 275 0 2017 2018 (Source adapted from: https://www.theyworkforyou.com/wrans/?id=2018-10-18.18",
-     "marks": null
-    }
-   ],
+   "stem": "The UK Rail Industry Figure 1: UK government subsidy to Northern, a train operating company in Northern England £ millions 290 287.9 285 280 277.0 275 0 2017 2018 (Source adapted from: https://www.theyworkforyou.com/wrans/?id=2018-10-18.181280.h) Figure 2: Rail passenger kilometres travelled per year in the UK, billions Passenger kilometres (billions) 70 65 billion (2018) 60 50 40 30 20 10 0 1985 1995 2005 2015 (Source adapted from: fullfact.org)",
+   "parts": [],
    "marks_total": 5,
    "years": [
     1995,
@@ -115,14 +85,8 @@
   {
    "question_no": 9,
    "paper_section": "B",
-   "stem": "9 Figure 3: Price of a single off-peak train journey, Edinburgh to Leeds Saturday 22nd December 2018 19:00 hours Adult Young Persons (16–25) Railcard £105.30 £69.50 Extract A The case for nationalisation Privatisation has not made the rail industry c",
-   "parts": [
-    {
-     "letter": "",
-     "text": "9 Figure 3: Price of a single off-peak train journey, Edinburgh to Leeds Saturday 22nd December 2018 19:00 hours Adult Young Persons (16–25) Railcard £105.30 £69.50 Extract A The case for nationalisation Privatisation has not made the rail industry c",
-     "marks": null
-    }
-   ],
+   "stem": "Figure 3: Price of a single off-peak train journey, Edinburgh to Leeds Saturday 22nd December 2018 19:00 hours Adult Young Persons (16–25) Railcard £105.30 £69.50 Extract A The case for nationalisation Privatisation has not made the rail industry cheaper to operate, despite the promise from one government source that it would see private companies bringing: “more competition, greater efficiency and a wider choice of services”. One reason, suggest the critics, is fragmentation. Instead of pushing British Rail into the private sector as a single supplier the government chose to break it into three components of track, train operators and rolling stock i.e. the trains and carriages. This has encouraged each part of the rail industry to prioritise its own profits rather than collaborating to improve the system. 5 Privatisation, meanwhile, never really worked. The rail network of 2 500 stations and 32 000 km of tracks was renationalised in 2001. This has encouraged the government’s transport secretary, a supporter of private sector involvement, to argue that the state Network Rail monopoly should be removed so that companies can bid to build new rail lines to upgrade the railway. 10 The privately-owned train operators are now the subject of fierce criticism, due to overcrowding and cancelled services. Private companies are supposed to compete to win a bid to be the train operator for a region for a short number of years. However in recent years the number of private companies bidding or renewing their contract as rail operators has fallen. In May 2018 the government rescued the East Coast line by renationalising it. The line had been run by the private rail operator Virgin Rail, which was suffering lower passenger numbers and revenue than forecast. 15 Some argue that there is a simple solution: reunite track and train in the only feasible manner, nationalisation. (Source adapted from: https://www.ft.com/content/d82848ca-f7ba-11e7-88f7-5465a6ce1a00) 10 20 Extract B Southe",
+   "parts": [],
    "marks_total": 14,
    "years": [
     2001,
@@ -134,14 +98,8 @@
   {
    "question_no": 10,
    "paper_section": "B",
-   "stem": "10 Evaluate the use of government subsidies to fish farms. Use an appropriate diagram in your answer. (14) 20 21 (Total for Question 10 = 14 marks) 22",
-   "parts": [
-    {
-     "letter": "",
-     "text": "10 Evaluate the use of government subsidies to fish farms. Use an appropriate diagram in your answer. (14) 20 21 (Total for Question 10 = 14 marks) 22",
-     "marks": null
-    }
-   ],
+   "stem": "Evaluate the use of government subsidies to fish farms. Use an appropriate diagram in your answer. (14) 20 21 ( ) 22",
+   "parts": [],
    "marks_total": 14,
    "years": [],
    "year_label": null
@@ -149,14 +107,8 @@
   {
    "question_no": 11,
    "paper_section": "B",
-   "stem": "11 The price of beef Figure 1 The price of beef and chicken for fast food restaurants 2009 – 2010 200 ground beef, high quality 150 US cents per pound in 100 weight chicken 50 ground beef, standard quality 0 M J J A S O N D J F M A 2009 2010 Extract",
-   "parts": [
-    {
-     "letter": "",
-     "text": "11 The price of beef Figure 1 The price of beef and chicken for fast food restaurants 2009 – 2010 200 ground beef, high quality 150 US cents per pound in 100 weight chicken 50 ground beef, standard quality 0 M J J A S O N D J F M A 2009 2010 Extract",
-     "marks": null
-    }
-   ],
+   "stem": "The price of beef Figure 1 The price of beef and chicken for fast food restaurants 2009 – 2010 200 ground beef, high quality 150 US cents per pound in 100 weight chicken 50 ground beef, standard quality 0 M J J A S O N D J F M A 2009 2010 Extract 1 Rising price of beef It is not a happy time in American fast food restaurants. Rising beef prices have reduced profit margins at the McDonalds, Burger King and Wendy chains. They have found it difficult to pass on higher beef prices to their customers through the sale of burgers such as the ‘Big Mac’ and ‘Whopper’. Instead, the fast food restaurants have responded by promoting sales of chicken burgers and fish fillets. 5 Beef prices have risen due to higher costs for cattle feed and severe drought conditions in Australia and New Zealand (the main suppliers of beef for American fast food restaurants). However, there is some good news. The fast food restaurants have benefited from the recession as consumers made savings by switching from eating at expensive restaurants to cheaper burger bars.\n23 10 Extract 2 Cattle farms damaging the rainforest Deforestation in Brazil releases an estimated 400 million tonnes of carbon dioxide into the atmosphere every year, making the country one of the biggest emitters of the gas in the world. An average of 7,330 square miles of rainforest has been lost each year since 1995. The destruction of rainforest has accelerated over the past few years due to soaring beef and soya prices. Farmers are burning more rainforest to turn land into cattle ranches and into fields for growing crops. However, the President of Brazil announced plans to reduce deforestation by subsidising sustainable development projects. These include replanting trees and creating eco-friendly tourism as alternative means of providing employment and income for local communities. The amount of funds made available has not been revealed. The proposals also include an increase in the policing of forested areas and severe penal",
+   "parts": [],
    "marks_total": 14,
    "years": [
     2009,
@@ -167,14 +119,8 @@
   {
    "question_no": 12,
    "paper_section": "B",
-   "stem": "12 Difficult times for house builders and first time buyers Figure 1 UK house prices, year on year % change 15 10 Nationwide 5 0 % Halifax –5 –10 –15 –20 2007 2008 2009 2010 Figure 2 Share prices of the seven largest UK house builders, percentage cha",
-   "parts": [
-    {
-     "letter": "",
-     "text": "12 Difficult times for house builders and first time buyers Figure 1 UK house prices, year on year % change 15 10 Nationwide 5 0 % Halifax –5 –10 –15 –20 2007 2008 2009 2010 Figure 2 Share prices of the seven largest UK house builders, percentage cha",
-     "marks": null
-    }
-   ],
+   "stem": "Difficult times for house builders and first time buyers Figure 1 UK house prices, year on year % change 15 10 Nationwide 5 0 % Halifax –5 –10 –15 –20 2007 2008 2009 2010 Figure 2 Share prices of the seven largest UK house builders, percentage change Company % change (Jan 1st–Nov 5th 2010) Berkeley Group +2.9 Redrow –16.2 Bovis Homes Group –18.8 Persimmon –23.0 Bellway –31.7 Barratt Developments –32.9 Taylor Wimpey –32.9",
+   "parts": [],
    "marks_total": 14,
    "years": [
     2007,
@@ -187,14 +133,8 @@
   {
    "question_no": 13,
    "paper_section": "B",
-   "stem": "13 Road congestion and road pricing in Great Britain Figure 1: Road transport statistics Number of licensed private cars (millions) Private cars vehicle traffic (billion vehicle km travelled) Public roads in use (km) 001 23.9 006 26.5 2 6 21.2 2 99 1",
-   "parts": [
-    {
-     "letter": "",
-     "text": "13 Road congestion and road pricing in Great Britain Figure 1: Road transport statistics Number of licensed private cars (millions) Private cars vehicle traffic (billion vehicle km travelled) Public roads in use (km) 001 23.9 006 26.5 2 6 21.2 2 99 1",
-     "marks": null
-    }
-   ],
+   "stem": "Road congestion and road pricing in Great Britain Figure 1: Road transport statistics Number of licensed private cars (millions) Private cars vehicle traffic (billion vehicle km travelled) Public roads in use (km) 001 23.9 006 26.5 2 6 21.2 2 99 1 359.9 382.8 402.4 387,000 391,000 398,000",
+   "parts": [],
    "marks_total": 10,
    "years": [],
    "year_label": null
@@ -202,15 +142,9 @@
   {
    "question_no": 28,
    "paper_section": "B",
-   "stem": "28 Figure 3 Affordability of UK property for first-time buyers Mortgage payments as a % of average take home pay for first-time buyers 60 50 40 % 30 20 10 0 2007 2008 2009 2010 Extract 1 Falling house prices There are fears of a housing market crash",
-   "parts": [
-    {
-     "letter": "",
-     "text": "28 Figure 3 Affordability of UK property for first-time buyers Mortgage payments as a % of average take home pay for first-time buyers 60 50 40 % 30 20 10 0 2007 2008 2009 2010 Extract 1 Falling house prices There are fears of a housing market crash",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Figure 3 Affordability of UK property for first-time buyers Mortgage payments as a % of average take home pay for first-time buyers 60 50 40 % 30 20 10 0 2007 2008 2009 2010 Extract 1 Falling house prices There are fears of a housing market crash following the largest ever recorded monthly fall in house prices in September 2010. According to Halifax Bank, over £6000 (3.6%) was wiped off the average house price. More than £1 billion has been knocked off the stock market value of Britain’s seven leading house building firms between January and November 2010, over a period when share prices generally have increased by nearly 20%. The fall in house prices has caused the supply of new housing to fall sharply. Builders’ profits and employment have suffered. Howard Archer, Chief economist at Global Insight, believes house prices will continue to fall by 10% in 2011. He added that a combination of factors was affecting house prices, including: high (and rising) unemployment, limited wage growth, deteriorating consumer confidence and difficulties in getting a mortgage. 29 5",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2007,
     2008,
@@ -223,30 +157,18 @@
   {
    "question_no": 34,
    "paper_section": "B",
-   "stem": "34 Extract 1 Case for a national road pricing scheme A national road pricing scheme could reduce congestion on Britain’s roads by fifty per cent according to a government report on ‘The future of Britain’s transport system’ published today. The Chair",
-   "parts": [
-    {
-     "letter": "",
-     "text": "34 Extract 1 Case for a national road pricing scheme A national road pricing scheme could reduce congestion on Britain’s roads by fifty per cent according to a government report on ‘The future of Britain’s transport system’ published today. The Chair",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Extract 1 Case for a national road pricing scheme A national road pricing scheme could reduce congestion on Britain’s roads by fifty per cent according to a government report on ‘The future of Britain’s transport system’ published today. The Chair of the report, Sir Rod Eddington, said charging motorists could reduce carbon emissions and save the economy up to £28 billion in wasted time delays by 2025. 5 It recommended that motorists pay more at peak times and in congested areas, up to £1.30 per mile. The funds raised could then be re-invested into improving the nation’s road and rail network, particularly in heavily congested areas. A national scheme would operate by installing satellite boxes in each car, with varying rates set at a ‘per mile’ basis for all roads depending on congestion and time of day. Sir Rod Eddington commented: ‘‘I am in no doubt that by setting prices to reflect both the congestion and environmental costs of travel, the transport system can be used more efficiently; it will support UK competitiveness and will contribute to reduced emissions. I believe there is no attractive alternative to road pricing. Without a widespread scheme by 2015, Britain will require very significantly more road transport infrastructure’’. 10 15 Extract 2\nCase against road pricing The government has postponed plans for a national road pricing scheme following an online petition with 1.8 million signatures objecting to it. The Minister for Transport, Ruth Kelly, stated that such a scheme raised concerns over privacy and fairness. Road pricing would affect motorists in different ways according to their income. There is also a huge cost involved and some uncertainty over the effectiveness of implementing a nationwide road pricing programme. Currently, more than a million motorists evade paying road tax. Instead, the government favours car-sharing lanes, a tax on workplace parking and converting hard shoulders on motorways into extra lanes. According to the Department",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 99,
    "paper_section": "B",
-   "stem": "99 Index 1996 = 100 Motoring (cars) Bus fares Rail fares Retail Price Index Average gross weekly household income (£ current prices) Bus travel (billion vehicle km travelled) 5.0 001 £541 5.2 2 99 1 6 £397",
-   "parts": [
-    {
-     "letter": "",
-     "text": "99 Index 1996 = 100 Motoring (cars) Bus fares Rail fares Retail Price Index Average gross weekly household income (£ current prices) Bus travel (billion vehicle km travelled) 5.0 001 £541 5.2 2 99 1 6 £397",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Index 1996 = 100 Motoring (cars) Bus fares Rail fares Retail Price Index Average gross weekly household income (£ current prices) Bus travel (billion vehicle km travelled) 5.0 001 £541 5.2 2 99 1 6 £397",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   }

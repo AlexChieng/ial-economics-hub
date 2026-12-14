@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { loadCompetitions } from "@/lib/loadData";
 import { Zh } from "@/components/Zh";
+import PageHero from "@/components/PageHero";
 
 const ICONS: Record<string, string> = {
   ieo: "🌏", nec: "🇺🇸", "john-locke": "✍️", marshall: "🎓", "res-yey": "🏛️", "lse-essay": "🇬🇧", hieec: "🎯",
@@ -17,22 +18,22 @@ function secLink(sec: string) {
 export default function CompetitionsPage() {
   const d = loadCompetitions();
   return (
-    <div className="container-x py-8">
-      <section className="fade-in">
-        <div className="flex flex-wrap items-end justify-between gap-3">
-          <div>
-            <h1 className="text-3xl font-extrabold">🏆 经济学比赛更新</h1>
-            <p className="mt-1.5 text-sm" style={{ color: "var(--harrow-muted)" }}>
-              每项赛事：适合年级 / 报名时间 / 赛制 / 备赛路径（自动关联复习章节与真题库）。
-            </p>
-          </div>
-          <div>
-            <span className="chip navy">{d.competitions.length} 项赛事</span>
-            <span className="chip yr">🎯 备赛路径联动复习手册</span>
-            <span className="chip wine">赛季前人工复核更新</span>
-          </div>
-        </div>
-      </section>
+    <div className="container-x py-6">
+      <PageHero
+        eyebrow="ECONOMICS COMPETITIONS · PREP PATHS"
+        title="Competition Centre"
+        zh="竞赛中心"
+        desc={
+          <>
+            Every major economics competition — age, entry dates, format and a prep path that links back to the booklet and question bank.{" "}
+            <Zh>每项赛事：适合年级 / 报名时间 / 赛制 / 备赛路径（自动关联复习章节与真题库）。</Zh>
+          </>
+        }
+        stats={[
+          <span key="n"><b>{d.competitions.length}</b> 项赛事</span>,
+          <span key="p">备赛路径联动复习手册</span>,
+        ]}
+      />
 
       <div className="mt-5 grid grid-cols-1 gap-4 lg:grid-cols-2">
         {d.competitions.map((c: any, i: number) => (

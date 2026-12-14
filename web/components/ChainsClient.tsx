@@ -1,0 +1,194 @@
+"use client";
+
+import { useEffect, useMemo, useState } from "react";
+import { Zh } from "@/components/Zh";
+import Diagram from "@/components/Diagram";
+import { GitBranch, CheckCircle2, RotateCcw, ChevronRight } from "lucide-react";
+
+type Chain = {
+  id: string;
+  title: { en: string; zh: string };
+  tags: string[];
+  diagram: any;
+  steps: { en: string; zh: string; dstate: string }[];
+};
+type Theme = { section: string; unit: string; title: { en: string; zh: string }; chains: Chain[] };
+
+const STEP_COLORS = ["#7d4ea0", "#7a6a1f", "#2b5f8a", "#2e7d4f", "#b4893c"];
+
+/** [[term]] → 点状下划线 */
+function Terms({ text }: { text: string }) {
+  const parts = text.split(/(\[\[[^\]]+\]\])/g);
+  return (
+    <>
+      {parts.map((p, i) => {
+        const m = p.match(/^\[\[([^\]]+)\]\]$/);
+        if (m) {
+          return (
+            <b key={i} style={{ borderBottom: "2px dotted var(--harrow-gold)", fontWeight: 600 }}>
+              {m[1]}
+            </b>
+          );
+        }
+        return <span key={i}>{p}</span>;
+      })}
+    </>
+  );
+}
+
+export default function ChainsClient({ themes }: { themes: Theme[] }) {
+  const [sec, setSec] = useState<string>(themes[0]?.section || "");
+  const [chainIdx, setChainIdx] = useState(0);
+  const [revealed, setRevealed] = useState(1);
+  const [done, setDone] = useState<Record<string, boolean>>({});
+
+  useEffect(() => {
+    setDone(JSON.parse(localStorage.getItem("ialChains") || "{}"));
+  }, []);
+
+  const theme = useMemo(() => themes.find((t) => t.section === sec) || themes[0], [themes, sec]);
+  const chain: Chain | undefined = theme?.chains[chainIdx];
+
+  useEffect(() => {
+    setChainIdx(0);
+    setRevealed(1);
+  }, [sec]);
+
+  const complete = () => {
+    if (!chain) return;
+    const next = { ...done, [chain.id]: true };
+    setDone(next);
+    localStorage.setItem("ialChains", JSON.stringify(next));
+  };
+
+  const nextChain = () => {
+    if (!theme) return;
+    if (chainIdx + 1 < theme.chains.length) {
+      setChainIdx((i) => i + 1);
+      setRevealed(1);
+    } else {
+      const idx = themes.indexOf(theme);
+      if (idx + 1 < themes.length) setSec(themes[idx + 1].section);
+    }
+  };
+
+  const allRevealed = chain ? revealed >= chain.steps.length : false;
+  const lastState = chain?.steps[revealed - 1]?.dstate;
+
+  return (
+    <div className="container-x py-6">
+      {/* 主题网格 */}
+      <div className="mb-4 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4">
+        {themes.map((t) => {
+          const doneN = t.chains.filter((c) => done[c.id]).length;
+          return (
+            <button
+              key={t.section}
+              onClick={() => { setSec(t.section); }}
+              className="rounded-xl border p-3 text-left transition-transform hover:-translate-y-0.5"
+              style={sec === t.section ? { borderColor: "var(--harrow-gold)", background: "#fdf9ee" } : { borderColor: "var(--harrow-line)", background: "#fff" }}
+            >
+              <div className="text-[13px] font-bold" style={{ color: "var(--harrow-navy)" }}>
+                {t.section} · {t.title.en.slice(0, 26)}
+              </div>
+              <div className="mt-1 flex items-center justify-between text-[11.5px]" style={{ color: "var(--harrow-muted)" }}>
+                <span>{t.chains.length} 条链</span>
+                <span style={{ color: "var(--harrow-green)" }}>已探索 {doneN}/{t.chains.length}</span>
+              </div>
+            </button>
+          );
+        })}
+      </div>
+
+      {theme && chain && (
+        <div className="grid grid-cols-1 gap-5 lg:grid-cols-[1fr_340px]">
+          <div>
+            <div className="card">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div className="flex items-center gap-2">
+                  <GitBranch size={16} style={{ color: "var(--harrow-gold)" }} />
+                  <b className="text-[15px]">{theme.section} · {theme.title.en} <Zh>{theme.title.zh}</Zh></b>
+                </div>
+                <select
+                  className="rounded-lg border bg-white px-2 py-1.5 text-[13px]"
+                  style={{ borderColor: "var(--harrow-line)" }}
+                  value={chainIdx}
+                  onChange={(e) => { setChainIdx(Number(e.target.value)); setRevealed(1); }}
+                >
+                  {theme.chains.map((c, i) => (
+                    <option key={c.id} value={i}>{c.title.en}{done[c.id] ? " ✓" : ""}</option>
+                  ))}
+                </select>
+              </div>
+              <h3 className="mt-2 text-xl font-extrabold" style={{ color: "var(--harrow-navy)" }}>
+                {chain.title.en} <Zh><span className="text-[0.7em] font-bold" style={{ color: "var(--harrow-gold)" }}>{chain.title.zh}</span></Zh>
+              </h3>
+              <div className="mt-1.5">
+                {chain.tags.map((t) => <span key={t} className="chip yr">{t}</span>)}
+              </div>
+
+              {/* 步骤链 */}
+              <div className="mt-4 space-y-0">
+                {chain.steps.map((st, i) => {
+                  if (i >= revealed) return null;
+                  return (
+                    <div key={i} className="fade-in flex gap-3">
+                      <div className="flex flex-col items-center">
+                        <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-[13px] font-bold text-white"
+                          style={{ background: STEP_COLORS[i % STEP_COLORS.length] }}>
+                          {i + 1}
+                        </span>
+                        {i < revealed - 1 && i < chain.steps.length - 1 && (
+                          <span className="my-0.5 w-0.5 flex-1" style={{ background: "#e3dac8" }} />
+                        )}
+                      </div>
+                      <div className="mb-3 flex-1 rounded-xl border p-3.5 text-[13.5px] leading-relaxed"
+                        style={{ borderColor: "var(--harrow-line)", background: `color-mix(in srgb, ${STEP_COLORS[i % STEP_COLORS.length]} 6%, #fff)` }}>
+                        <Terms text={st.en} />
+                        <Zh><div className="mt-1 text-[12.5px]" style={{ color: "var(--harrow-muted)" }}>{st.zh}</div></Zh>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+
+              {/* 操作区 */}
+              <div className="mt-3 flex flex-wrap items-center gap-2 border-t pt-3" style={{ borderColor: "var(--harrow-line)" }}>
+                {!allRevealed ? (
+                  <button className="btn navy" onClick={() => setRevealed((r) => Math.min(r + 1, chain.steps.length))}>
+                    展开下一步 Reveal next link
+                  </button>
+                ) : (
+                  <>
+                    <span className="flex items-center gap-1.5 text-[13.5px] font-bold" style={{ color: "var(--harrow-green)" }}>
+                      <CheckCircle2 size={16} /> Chain complete 链条完成
+                    </span>
+                    <button className="btn" onClick={complete} disabled={done[chain.id]}>
+                      {done[chain.id] ? "已记录 ✓" : "记录已探索"}
+                    </button>
+                    <button className="btn ghost" onClick={nextChain}>
+                      下一条链 <ChevronRight size={15} />
+                    </button>
+                    <button className="btn ghost" onClick={() => setRevealed(1)}>
+                      <RotateCcw size={13} /> Start again
+                    </button>
+                  </>
+                )}
+              </div>
+            </div>
+          </div>
+
+          {/* 图示区 */}
+          <div className="self-start lg:sticky lg:top-[74px]">
+            <Diagram spec={chain.diagram} state={lastState} hideToggle />
+          </div>
+        </div>
+      )}
+
+      <p className="mt-4 text-center text-xs" style={{ color: "var(--harrow-muted)" }}>
+        <GitBranch size={12} style={{ display: "inline", verticalAlign: "-2px" }} /> 因果链 = 论文 AO3 分析分的骨架：原因 → 展开 → 结果。先看题干，再逐段展开，最后复述一遍。
+        <span className="zh"> 已探索进度保存在本机。</span>
+      </p>
+    </div>
+  );
+}

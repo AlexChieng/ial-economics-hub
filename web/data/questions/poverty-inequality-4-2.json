@@ -7,7 +7,7 @@
   {
    "question_no": 1,
    "paper_section": "A",
-   "stem": "1 According to the charity Oxfam, the combined wealth of the 62 richest people in the world is the same as the wealth of the poorest half of the world’s population. The value of the combined wealth of the poorest half of the world’s population has fa",
+   "stem": "According to the charity Oxfam, the combined wealth of the 62 richest people in the world is the same as the wealth of the poorest half of the world’s population. The value of the combined wealth of the poorest half of the world’s population has fallen by 38% between 2010 and 2016. (Source: adapte",
    "parts": [
     {
      "letter": "(a)",
@@ -58,44 +58,26 @@
   {
    "question_no": 3,
    "paper_section": "A",
-   "stem": "3 SECTION B Read all extracts/figures before answering. Write your answers in the spaces provided.",
-   "parts": [
-    {
-     "letter": "",
-     "text": "3 SECTION B Read all extracts/figures before answering. Write your answers in the spaces provided.",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "SECTION B Read all extracts/figures before answering. Write your answers in the spaces provided.",
+   "parts": [],
+   "marks_total": 17,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 3,
    "paper_section": "B",
-   "stem": "Question 3 Globalisation and Inequality Figure 1: Proportion of population in absolute poverty (US$1.90-a-day 2011 PPP) 70 60 50 % 40 30 20 10 0 1990 1992 1994 1996 1998 2000 2002 2004 2006 2008 2010 2012 Year Key: Sub-Saharan Africa East Asia (Sourc",
-   "parts": [
-    {
-     "letter": "",
-     "text": "Question 3 Globalisation and Inequality Figure 1: Proportion of population in absolute poverty (US$1.90-a-day 2011 PPP) 70 60 50 % 40 30 20 10 0 1990 1992 1994 1996 1998 2000 2002 2004 2006 2008 2010 2012 Year Key: Sub-Saharan Africa East Asia (Sourc",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Globalisation and Inequality Figure 1: Proportion of population in absolute poverty (US$1.90-a-day 2011 PPP) 70 60 50 % 40 30 20 10 0 1990 1992 1994 1996 1998 2000 2002 2004 2006 2008 2010 2012 Year Key: Sub-Saharan Africa East Asia",
+   "parts": [],
+   "marks_total": 17,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 4,
    "paper_section": "B",
-   "stem": "4 Extract A Lessons from globalisation The past 25 years have seen a freeing up of trade. Capital has been free to move around the world. Formerly closed economies in Asia have been opened up and tariffs cut. In emerging economies, a billion people h",
-   "parts": [
-    {
-     "letter": "",
-     "text": "4 Extract A Lessons from globalisation The past 25 years have seen a freeing up of trade. Capital has been free to move around the world. Formerly closed economies in Asia have been opened up and tariffs cut. In emerging economies, a billion people h",
-     "marks": null
-    }
-   ],
+   "stem": "Extract A Lessons from globalisation The past 25 years have seen a freeing up of trade. Capital has been free to move around the world. Formerly closed economies in Asia have been opened up and tariffs cut. In emerging economies, a billion people have been taken out of absolute poverty, but relative poverty remains a problem. In many advanced economies globalisation has come to mean, according to the Governor of the Bank of England, “low wages, insecure employment, stateless corporations and striking inequalities”. His solution to these problems is threefold: an acceptance by economists that not everybody has gained from trade and technology; a better mix of monetary policy, fiscal policy and structural reform to boost growth; and more inclusive growth. In essence, this is the same conclusion that was reached in the past when there was a fear that market forces had to be moderated to prevent capitalism from destroying itself. The good news is that this moderation of capitalism included real policy changes: an extension of the right to vote, the growth of trade unions, the creation of welfare states, a move to more progressive tax policies, nationalisation of key sectors of the economy, and more activist demand management. The bad news is that this process took about 100 years and was not completed until the end of the Second World War. What’s more, protectionism seems to be on the increase as countries seek to protect themselves from inequalities caused by rapid globalisation.\n5 5 10 15 20 Extract B Tackling inequality Despite decades of substantial progress in boosting prosperity and reducing absolute poverty, the world continues to suffer from substantial inequalities. For example, the poorest children are four times less likely than the richest children to be enrolled in primary education across developing countries. Among the estimated 780 million illiterate adults worldwide, nearly two-thirds are women. Poor people face higher risks of malnutrition and death",
+   "parts": [],
    "marks_total": 8,
    "years": [
     2006,
@@ -111,15 +93,9 @@
   {
    "question_no": 6,
    "paper_section": "B",
-   "stem": "6 The Russian economy and membership of the World Trade Organisation (WTO) Figure 1 Index of real GDP in the G7* and Russia 1998-2012 (1998 = 100) 220 Russia 200 180 160 140 G7 average 120 100 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 2008 20",
-   "parts": [
-    {
-     "letter": "",
-     "text": "6 The Russian economy and membership of the World Trade Organisation (WTO) Figure 1 Index of real GDP in the G7* and Russia 1998-2012 (1998 = 100) 220 Russia 200 180 160 140 G7 average 120 100 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 2008 20",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "The Russian economy and membership of the World Trade Organisation (WTO) Figure 1 Index of real GDP in the G7* and Russia 1998-2012 (1998 = 100) 220 Russia 200 180 160 140 G7 average 120 100 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 * the USA, UK, France, Germany, Italy, Canada, and Japan Figure 2 Relative poverty* and inequality in Russia % of population living in relative poverty (left hand scale) 28 0.43 Gini coefficient (right hand scale) 2011 2010 2009 2008 2007 2006 0.39 2005 12 2004 0.40 2003 16 2002 0.41 2001 20 2000 0.42 1999 % 24 *a level of income set at 60% or less of median household income",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     1999,
     2000,
@@ -140,7 +116,7 @@
   {
    "question_no": 7,
    "paper_section": "B",
-   "stem": "7 (b) With reference to the information provided and your own knowledge, examine two factors that might explain the differing rates of decline in absolute poverty in East Asia and Sub-Saharan Africa. (8) 8",
+   "stem": "The Lion Kings Figure 1 External debt of selected African countries as a % of Gross Domestic Product (GDP), 1995-2009 150 125 % of GDP 100 75 50 25 0 1995 1996 1997 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 Burkina Faso Uganda Ghana Ethiopia Figure 2 The World’s Fastest-Growing Economies 2001-2010: Annual Average GDP Growth (%) Angola 11.1 China 9.5 China 10.5 India 8.2 Myanmar 10.3 Ethiopia 8.1 Nigeria 8.9 Mozambique 7.7 Ethiopia 8.4 Tanzania 7.2 Kazakhstan 8.2 Vietnam 7.2 Chad 7.9 Congo 7.0 Mozambique 7.9 Ghana 7.0 Cambodia 7.7 Zambia 6.9 Rwanda 7.6 Nigeria 6.8 (African countries in bold italics)",
    "parts": [
     {
      "letter": "(b)",
@@ -164,7 +140,7 @@
     },
     {
      "letter": "(b)",
-     "text": "9 In terms of income distribution and wealth distribution Brazil is one of the most unequal countries in the world. Its income Gini coefficient is 0.449 and it is ranked number 2 in the world for its wealth inequality. Evaluate possible economic causes of income and wealth inequalities within a country such as Brazil. (25) 48 49 50 51 52 (Total for Question 9 = 25 marks) 53 10 Over the past 25 years, income inequality has been increasing in many developed countries. For example, from 2007 to 2011 Spain’s Gini coefficient rose by 6.0 percentage points, and Ireland’s by 6.6 percentage points. Evaluate the factors which may have caused this increase in income inequality. Refer to a developed economy of your choice in your answer. (25) 54 55 (Total for Question 10 = 25 marks) 56 *11 Between 1986 and 2010, income inequality, as measured by the Gini coefficient, increased from 0.21 to 0.26 in",
+     "text": "9 In terms of income distribution and wealth distribution Brazil is one of the most unequal countries in the world. Its income Gini coefficient is 0.449 and it is ranked number 2 in the world for its wealth inequality. Evaluate possible economic causes of income and wealth inequalities within a country such as Brazil. (25) 48 49 50 51 52 (Total for Question 9 = 25 marks) 53 10 Over the past 25 years, income inequality has been increasing in many developed countries. For example, from 2007 to 2011 Spain’s Gini coefficient rose by 6.0 percentage points, and Ireland’s by 6.6 percentage points. Evaluate the factors which may have caused this increase in income inequality. Refer to a developed economy of your choice in your answer. (25) 54 55 (Total for Question 10 = 25 marks) 56 *11 Between 1986 and 2010, income inequality, as measured by the Gini coefficient, increased from 0.21 to 0.26 in Sweden; from 0.25 to 0.3 in Germany; and from 0.37 to 0.41 in the USA. (a) Assess possible causes of an increase in income inequality within a country. (20) (b) Evaluate ways by which income inequality and wealth inequality might be reduced in a developed country of your choice. (30) 57 58 59 60 61 62 63 64 65 66 67 (Total for Question 11 = 50 marks) 68 *12 (a) Assess the effect of globalisation on inequality in the world economy. (20) (b) Inequality within many developed countries is increasing. Evaluate the impact of policies designed to reduce inequality in a developed country of your choice. (30) 69 70 71 72 73 74 75 76 (Total for Question 12 = 50 marks) 77 *13 (a) Assess the causes of absolute poverty in a developing country of your choice. (20) (b) To what extent is reducing the number of people living in absolute poverty sufficient to achieve economic development? (30) 78 79 80 81 82 83 84 85 (Total for Question 13 = 50 marks) 86 14* Examine the causes of income and wealth inequality in the UK or any country of your choice. (20) 87 88 89 90 91 92 93",
      "marks": 20
     },
     {
@@ -184,15 +160,9 @@
   {
    "question_no": 13,
    "paper_section": "B",
-   "stem": "13 Extract 1 Economic prosperity Absolute poverty used to be widespread in Bolivia but in recent years its people have become more prosperous. Since 2006, when Evo Morales became President, the economy – a big exporter of gas and minerals – has almos",
-   "parts": [
-    {
-     "letter": "",
-     "text": "13 Extract 1 Economic prosperity Absolute poverty used to be widespread in Bolivia but in recent years its people have become more prosperous. Since 2006, when Evo Morales became President, the economy – a big exporter of gas and minerals – has almos",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Extract 1 Economic prosperity Absolute poverty used to be widespread in Bolivia but in recent years its people have become more prosperous. Since 2006, when Evo Morales became President, the economy – a big exporter of gas and minerals – has almost tripled in size. Mr Morales has benefited by being President during a time of high commodity prices, which have raised economic growth. He nationalised the energy sector by taking a greater stake in the companies that extract the nation’s gas and demanded a bigger share of the revenues. This has greatly increased the Government’s income, giving it the money to pay for social programmes such as cash payments to young mothers, improved pensions and infrastructure projects. Some $500 million a year has been spent on cash-transfer schemes for elderly people, schoolchildren and pregnant women, for example. Populist actions such as these have contributed to a substantial increase in consumer spending. Between 2005 and 2013, 2.6 million people joined the middle class, poverty rates halved and the Gini coefficient fell from 0.6 to 0.48. ‘When the money was concentrated in a few hands there was no consumption,’ explains Finance Minister Arce, observing that Bolivia’s national minimum wage has increased by 276% since 2006. (Sources: adapted from http://www.ft.com/reports/new-bolivia, 26 Oct 2015 and http://www.nytimes.com/2014/02/17/world/americas/turnaboutin-bolivia-as-economy-rises-from-instability.html?_r=0) 14 5 10 15 Extract 2 Agriculture The province of Santa Cruz is the powerhouse of Bolivian agriculture. It accounts for about 60% of national farming output, with soya contributing more than half of the province’s production. The potential for expansion in Santa Cruz, where much land is underused, has led some to see it as South America’s next agricultural frontier. Such hopes have only been strengthened by the fall in global oil and gas prices, which has forced energy-producing countries such as Bolivia to seek alternative a",
+   "parts": [],
+   "marks_total": 50,
    "years": [
     2005,
     2006,
@@ -236,15 +206,9 @@
   {
    "question_no": 26,
    "paper_section": "B",
-   "stem": "26 Figure 3 Oil price and Russia’s trade balance 140 60 120 50 100 40 US$ US$ 80 30 60 20 40 2007 2008 2009 2010 2011 2012 10 2013 Oil price Brent US$ per barrel (left axis) Trade balance (bn) US$ (right axis) Extract 1 Russia needs a plan for modern",
-   "parts": [
-    {
-     "letter": "",
-     "text": "26 Figure 3 Oil price and Russia’s trade balance 140 60 120 50 100 40 US$ US$ 80 30 60 20 40 2007 2008 2009 2010 2011 2012 10 2013 Oil price Brent US$ per barrel (left axis) Trade balance (bn) US$ (right axis) Extract 1 Russia needs a plan for modern",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Figure 3 Oil price and Russia’s trade balance 140 60 120 50 100 40 US$ US$ 80 30 60 20 40 2007 2008 2009 2010 2011 2012 10 2013 Oil price Brent US$ per barrel (left axis) Trade balance (bn) US$ (right axis) Extract 1 Russia needs a plan for modernising its economy Between 2000 and 2008 personal incomes in Russia doubled. The unemployment rate fell from around 12% to 7% in the same period. Russia acquired $500 billion of foreign currency reserves and the decline in population was halted. Russia’s economy is still not performing badly. Thanks to the high oil price, economic growth is likely to stay at 4% or a little less for the next few years – respectable by West European standards. The problem is that Russia’s rulers do not appear to have a plan for modernising the economy, which is alarmingly unbalanced. Oil and gas provide half the government’s revenue and almost 70% of export earnings. Output of oil and gas is static and few new fields are coming on stream. Even if the oil price stays high, Russia is heading for current account and budget deficits in the years ahead. 27 5 10 Extract 2 Russia’s entry to World Trade Organisation (WTO) ends 19 years of negotiations Russia’s entry into the WTO in August 2012 had been a long time in coming. Negotiations began soon after the breakup of the Soviet Union and the collapse of communism and have been rumbling on for the past 19 years. Russia’s membership of the WTO means that the last major economic power has joined the global trading system. The WTO will force Russia to lower its average tariffs from 9.5% to 6% by 2015. WTO membership will also make the government curb subsidies to some industries, including farming. Russia is hoping entry will provide the sort of boost enjoyed by China after it was admitted to the WTO in 2001. However, that looks unlikely for three reasons. The economic climate is much less favourable than it was in 2001, when the global economy was about to embark on its strongest period of growth since",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2000,
     2001,
@@ -276,15 +240,9 @@
   {
    "question_no": 32,
    "paper_section": "B",
-   "stem": "32 Figure 3 Forecast Annual Average GDP Growth (%), 2011-2015 (African countries in bold italics) Extract 1 Africa on the point of take-off The World Bank says Africa “could be on the brink of an economic takeoff much like China was thirty years ago”",
-   "parts": [
-    {
-     "letter": "",
-     "text": "32 Figure 3 Forecast Annual Average GDP Growth (%), 2011-2015 (African countries in bold italics) Extract 1 Africa on the point of take-off The World Bank says Africa “could be on the brink of an economic takeoff much like China was thirty years ago”",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Figure 3 Forecast Annual Average GDP Growth (%), 2011-2015 (African countries in bold italics) Extract 1 Africa on the point of take-off The World Bank says Africa “could be on the brink of an economic takeoff much like China was thirty years ago”. Jeffrey Sachs, one of the leading experts on developing countries, says the continent could become “the surprise winner of the coming decade”. The scale and extent of Africa’s economic boom is unprecedented: from 2001 - 2010 six out of the ten fastest growing countries were African. In eight of the last ten years, Africa’s lion states have grown faster than Asia’s tigers. The fastest-growing economy in the world in 2011 was Ghana at 13%, compared with barely 1% in most European countries and just over 1% in America. Thanks to external debt relief in Africa and the massive increase in borrowing in Europe, many European countries are now more indebted than African nations. New African billionaires and multi-millionaires are being created at an astonishing rate and the wealth is trickling down. Some 313 million people, 34% of the continent’s population, spend $2.20 a day, a 100% rise in less than 20 years, according to the African Development Bank Group (AfDB). Some African firms are now so big they are buying global rivals. South African Breweries has bought America’s Miller, to become SAB Miller, the world’s second largest brewer. The world’s leading multinationals are rushing to invest in Africa. For example, America’s Walmart, the world’s biggest retailer, recently spent $2.4 billion acquiring a majority stake in South African firm Massmart. Overall foreign investment in Africa has grown more than 600% in the last decade. Why is Africa suddenly shaking off decades of decline? Traditional industries of mining and agriculture are now more valuable and more productive. Africa has about half of the world’s gold deposits, 10% of its oil reserves, and a third of its diamonds, copper, platinum and “rare earth” minerals used in",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2000,
     2001,
@@ -296,30 +254,18 @@
   {
    "question_no": 47,
    "paper_section": "B",
-   "stem": "47 SECTION C Write your answers in the spaces provided.",
-   "parts": [
-    {
-     "letter": "",
-     "text": "47 SECTION C Write your answers in the spaces provided.",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "SECTION C Write your answers in the spaces provided.",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 94,
    "paper_section": "B",
-   "stem": "94 END OF SECTION C 95 (Total for Question 14 = 20 marks)",
-   "parts": [
-    {
-     "letter": "",
-     "text": "94 END OF SECTION C 95 (Total for Question 14 = 20 marks)",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "END OF SECTION C 95 ( )",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   }

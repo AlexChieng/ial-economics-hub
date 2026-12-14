@@ -34,7 +34,7 @@
     {
      "letter": "(a)",
      "text": "2 The table shows the selected economic data in 2014 for Vietnam and India. Gross National Income per capita (2011 PPPs) Human Development Index (HDI) value Vietna",
-     "marks": null
+     "marks": 1
     },
     {
      "letter": "(b)",
@@ -51,30 +51,18 @@
   {
    "question_no": 3,
    "paper_section": "A",
-   "stem": "3 SECTION B Read all extracts/figures before answering. Write your answers in the spaces provided.",
-   "parts": [
-    {
-     "letter": "",
-     "text": "3 SECTION B Read all extracts/figures before answering. Write your answers in the spaces provided.",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "SECTION B Read all extracts/figures before answering. Write your answers in the spaces provided.",
+   "parts": [],
+   "marks_total": 23,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 2,
    "paper_section": "B",
-   "stem": "2 Advanced economies* 4 2000 01 02 03 04 05 06 07 08 09† 10‡ *33 countries †Estimate ‡Forecast Source IMF Extract 1: The Impact of the World Recession on Sub-Saharan Africa The global recession was slow to hit Africa. Its banks and stock exchanges we",
-   "parts": [
-    {
-     "letter": "",
-     "text": "2 Advanced economies* 4 2000 01 02 03 04 05 06 07 08 09† 10‡ *33 countries †Estimate ‡Forecast Source IMF Extract 1: The Impact of the World Recession on Sub-Saharan Africa The global recession was slow to hit Africa. Its banks and stock exchanges we",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Advanced economies* 4 2000 01 02 03 04 05 06 07 08 09† 10‡ *33 countries †Estimate ‡Forecast Source IMF Extract 1: The Impact of the World Recession on Sub-Saharan Africa The global recession was slow to hit Africa. Its banks and stock exchanges were isolated enough from the wider capital markets to suffer few shocks. Foreign investment remained steady. Oil-rich countries such as Angola continued to boom. However, reduced demand for African exports in 2009, together with the shrinking of private investment flows, has hit the continent hard after a long period of unusually strong growth. It is estimated that countries south of the Sahara (Sub-Saharan Africa) on average grew by less than 2% in 2009. In many countries income has started to fall and unemployment to rise. Therefore, the confidence of Dominique Strauss-Kahn, the IMF’s head, who has been touring Africa, struck some as strange. He went out of his way to praise Africa’s central banks. He even said Africa’s economies were more dynamic than most of Asia’s. The main point, he said, was that Africa was recovering from the global crisis faster than expected. According to the IMF, Sub-Saharan Africa’s economy will grow overall by 4.5% in 2010. But this may be distorted by a large boost from oil and gold, as well as from the guaranteed aid which makes up half the budget in some countries. Kenya will struggle to grow by 3% in 2010 and even that depends on an upswing in tourism. Nearly every African country will grow more slowly than the 6% that many development economists consider is the minimum necessary to allow countries with rapidly increasing populations to maintain living standards. Source (for both figure 1 and extract 1): The Economist, 11 March 2010, http://www.economist.com/world/middle-east/displaystory.cfm?story_id=15679939 95 5 10 15 20 Extract 2: Emerging Economies and Sub-Saharan Africa As poor countries emerge from recession and the rich world struggles to recover, the BRIC countries – Brazil, Russia",
+   "parts": [],
+   "marks_total": 5,
    "years": [
     2008,
     2009,
@@ -85,15 +73,9 @@
   {
    "question_no": 3,
    "paper_section": "B",
-   "stem": "Question 3 Trade and aid in Rwanda Figure 1: Aid funding received by Rwanda (per capita, US dollars), 2008 to 2018 125 123 120 115 110 105 US dollars 100 95 90 85 83 80 0 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 (Source adapted from: data.wo",
-   "parts": [
-    {
-     "letter": "",
-     "text": "Question 3 Trade and aid in Rwanda Figure 1: Aid funding received by Rwanda (per capita, US dollars), 2008 to 2018 125 123 120 115 110 105 US dollars 100 95 90 85 83 80 0 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 (Source adapted from: data.wo",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Trade and aid in Rwanda Figure 1: Aid funding received by Rwanda (per capita, US dollars), 2008 to 2018 125 123 120 115 110 105 US dollars 100 95 90 85 83 80 0 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 (Source adapted from: data.worldbank.org) 4 2018 Figure 2: Population of Rwanda (millions), 2008 to 2018 12.5 12.0 11.5 11.0 Millions 10.5 10.0 9.5 0 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 (Source adapted from: https://tradingeconomics.com/rwanda/population) Figure 3: Rwanda real GDP annual percentage growth rate, 2008 to 2018 12 11 10 9 8 % 7 6 5 4 0 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 (Source adapted from: African Development Bank Statistics accessed April 2020) 5 2018 Extract A Rwandan tariffs on imports of used clothing In a market in Kigali, Rwanda’s capital, an auction is under way. Sellers offer crumpled T-shirts and faded jeans; traders argue over the best picks. Everything is second-hand. A Tommy Hilfiger shirt sells for 5 000 Rwandan francs ($5.82); a plain one for a tenth of that. Afterwards, a trader sorts through the purchases he will resell in his home village. The logos hint at their previous lives: Kent State University, a rotary club in Pennsylvania, Number One Dad. These auctions were once twice as busy, but in 2016 Rwanda’s government increased import tariffs on a kilo of used clothes from $0.20 to $2.50. Now many traders struggle to make a profit. The traders are not the only ones who are unhappy. Exporters in the US claim the tariffs are costing jobs there. In March, the US President warned that he would suspend Rwanda’s tariff-free access to US markets for its clothing exports after 60 days if it did not remove the tariff. Globally, about $4 billion of used clothes crossed borders in 2016. The share from China and South Korea is growing, but 70% still come from Europe and North America. Many go to Asia and eastern Europe, but Africa remains the largest market. The trade enables poor people to afford clothes a",
+   "parts": [],
+   "marks_total": 23,
    "years": [
     2000,
     2001,
@@ -108,36 +90,25 @@
     2015,
     2016,
     2017,
-    2018
+    2018,
+    2020
    ],
-   "year_label": "2000–2018"
+   "year_label": "2000–2020"
   },
   {
    "question_no": 4,
    "paper_section": "B",
-   "stem": "Question 4 Trade and Development Issues in Africa Figure 1: The Fairtrade scheme in the cocoa industry. How the additional revenue is spent by cocoa farmers. Improving business administration and infrastructure 44% Investing in farm equipment, traini",
-   "parts": [
-    {
-     "letter": "",
-     "text": "Question 4 Trade and Development Issues in Africa Figure 1: The Fairtrade scheme in the cocoa industry. How the additional revenue is spent by cocoa farmers. Improving business administration and infrastructure 44% Investing in farm equipment, traini",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Trade and Development Issues in Africa Figure 1: The Fairtrade scheme in the cocoa industry. How the additional revenue is spent by cocoa farmers. Improving business administration and infrastructure 44% Investing in farm equipment, training and funding 45% Supporting social services for the community 10% Other 1%",
+   "parts": [],
+   "marks_total": 21,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 5,
    "paper_section": "B",
-   "stem": "Question 5 Globalisation and Inequality Figure 1: Proportion of population in absolute poverty (US$1.90-a-day 2011 PPP) 70 60 50 % 40 30 20 10 0 1990 1992 1994 1996 1998 2000 2002 2004 2006 2008 2010 2012 Year Key: Sub-Saharan Africa East Asia (Sourc",
-   "parts": [
-    {
-     "letter": "",
-     "text": "Question 5 Globalisation and Inequality Figure 1: Proportion of population in absolute poverty (US$1.90-a-day 2011 PPP) 70 60 50 % 40 30 20 10 0 1990 1992 1994 1996 1998 2000 2002 2004 2006 2008 2010 2012 Year Key: Sub-Saharan Africa East Asia (Sourc",
-     "marks": null
-    }
-   ],
+   "stem": "Globalisation and Inequality Figure 1: Proportion of population in absolute poverty (US$1.90-a-day 2011 PPP) 70 60 50 % 40 30 20 10 0 1990 1992 1994 1996 1998 2000 2002 2004 2006 2008 2010 2012 Year Key: Sub-Saharan Africa East Asia\n30 Extract A Lessons from globalisation The past 25 years have seen a freeing up of trade. Capital has been free to move around the world. Formerly closed economies in Asia have been opened up and tariffs cut. In emerging economies, a billion people have been taken out of absolute poverty, but relative poverty remains a problem. In many advanced economies globalisation has come to mean, according to the Governor of the Bank of England, “low wages, insecure employment, stateless corporations and striking inequalities”. His solution to these problems is threefold: an acceptance by economists that not everybody has gained from trade and technology; a better mix of monetary policy, fiscal policy and structural reform to boost growth; and more inclusive growth. In essence, this is the same conclusion that was reached in the past when there was a fear that market forces had to be moderated to prevent capitalism from destroying itself. The good news is that this moderation of capitalism included real policy changes: an extension of the right to vote, the growth of trade unions, the creation of welfare states, a move to more progressive tax policies, nationalisation of key sectors of the economy, and more activist demand management. The bad news is that this process took about 100 years and was not completed until the end of the Second World War. What’s more, protectionism seems to be on the increase as countries seek to protect themselves from inequalities caused by rapid globalisation.\n31 5 10 15 20 Extract B Tackling inequality Despite decades of substantial progress in boosting prosperity and reducing absolute poverty, the world continues to suffer from substantial inequalities. For example, the poorest children are four times less likel",
+   "parts": [],
    "marks_total": 15,
    "years": [
     2008
@@ -147,14 +118,8 @@
   {
    "question_no": 6,
    "paper_section": "B",
-   "stem": "6 The East African Community (EAC) Burundi Kenya Rwanda Tanzania Uganda GDP (US$ bn) 2.47 37.23 7.10 28.25 19.80 Population (mn) 16.14 62.78 18.21 58.43 48.89 390 483.48 405 GDP per capita PPP (US$) 483 1 517 1 167 1 380 1 165 HDI 0.355 0.519 0.434 0",
-   "parts": [
-    {
-     "letter": "",
-     "text": "6 The East African Community (EAC) Burundi Kenya Rwanda Tanzania Uganda GDP (US$ bn) 2.47 37.23 7.10 28.25 19.80 Population (mn) 16.14 62.78 18.21 58.43 48.89 390 483.48 405 GDP per capita PPP (US$) 483 1 517 1 167 1 380 1 165 HDI 0.355 0.519 0.434 0",
-     "marks": null
-    }
-   ],
+   "stem": "The East African Community (EAC) Burundi Kenya Rwanda Tanzania Uganda GDP (US$ bn) 2.47 37.23 7.10 28.25 19.80 Population (mn) 16.14 62.78 18.21 58.43 48.89 390 483.48 405 GDP per capita PPP (US$) 483 1 517 1 167 1 380 1 165 HDI 0.355 0.519 0.434 0.476 0.456 IHDI no data 0.344 0.287 0.346 0.303 GDP per capita (US$) (Sources: www.tradingeconomics.com, United Nations) Figure 1 Economic indicators for the fi e EAC member countries, 2012 Extract A Burundi’s economic growth Burundi has maintained a stable macroeconomic environment and over recent years improved its performance in health, education and gender equality. However, in spite of this recent progress, Burundi’s economic growth has been modest compared to neighbouring countries in the EAC. Burundi is a small, land-locked country and is one of the most aid-dependent countries in the world. The country is vulnerable to external shocks, such as volatile food and energy prices, declining aid flows, and the adverse impact of climate change. These factors are made worse by the high proportion of current expenditure in the government budget, and a high level of tax exemptions – counting for as much as 3% of GDP. Coffee and tea make up almost 70% of Burundi’s total export earnings. This lack of export diversity makes it difficult to widen the tax revenue base and finance public investments.\n37 5 10 (billion dollars) 2.0 1.6 1985 2005 1995 2008 China Developing Asia 1.2 0.8 0.4 0 Euro area United States Rest of Africa Within EAC Figure 2 Value of EAC exports 1985–2008 (US$ billions) Extract B Trade in East Africa The EAC was established as a free trade area in 2000 by Kenya, Tanzania and Uganda, with Burundi and Rwanda joining in 2007. Its objectives are the promotion of free trade and the free movement of capital and labour among its members. In 2013, an agreement was signed outlining plans for launching a monetary union by 2024. Between 2000 and 2011, lower tariffs within the EAC boosted regional trade, offering the f",
+   "parts": [],
    "marks_total": 8,
    "years": [
     1995,
@@ -173,15 +138,9 @@
   {
    "question_no": 7,
    "paper_section": "B",
-   "stem": "7 Bolivia’s economy Figure 1 Selected economic variables, 2010–2014 Indicator 2010 2011 2012 2013 2014 Population (millions) 9.9 10.1 10.2 10.2 10.6 Real GDP growth (%) 4.1 5.2 5.2 6.8 5.4 Inflation rate (%) 2.5 9.9 4.5 5.7 5.8 Current account balanc",
-   "parts": [
-    {
-     "letter": "",
-     "text": "7 Bolivia’s economy Figure 1 Selected economic variables, 2010–2014 Indicator 2010 2011 2012 2013 2014 Population (millions) 9.9 10.1 10.2 10.2 10.6 Real GDP growth (%) 4.1 5.2 5.2 6.8 5.4 Inflation rate (%) 2.5 9.9 4.5 5.7 5.8 Current account balanc",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Bolivia’s economy Figure 1 Selected economic variables, 2010–2014 Indicator 2010 2011 2012 2013 2014 Population (millions) 9.9 10.1 10.2 10.2 10.6 Real GDP growth (%) 4.1 5.2 5.2 6.8 5.4 Inflation rate (%) 2.5 9.9 4.5 5.7 5.8 Current account balance (% of GDP) 4.4 2.2 7.3 3.4 0.0\nFigure 2 Agriculture, value added, % of GDP 2006 2014 Bolivia 13.9 13.0 Latin America and Caribbean (developing countries only) 5.1 5.0",
+   "parts": [],
+   "marks_total": 15,
    "years": [
     2006,
     2010,
@@ -195,7 +154,7 @@
   {
    "question_no": 8,
    "paper_section": "B",
-   "stem": "8 (b) With reference to the information provided, examine two likely benefits for the Rwandan economy of the growth in the country’s population. (8) 9 10 (c) With refere",
+   "stem": "China’s economy Figure 1 China’s human development index (HDI), 1990–2014 1.0 0.9 0.8 0.7 0.6 0.5 0.4 0.3 0.2 0.1 0.0 1990 1992 1994 1996 1998 2000 2002 2004 2006 2008 2010 2012 2014 Figure 2 China’s industry and services sectors, as a proportion of GDP, 1992–2014 50 45 40 % 35 30 0 1995 2000 2005 2010 Industry value added (% of GDP) Services value added (% of GDP)",
    "parts": [
     {
      "letter": "(b)",
@@ -224,14 +183,8 @@
   {
    "question_no": 9,
    "paper_section": "B",
-   "stem": "9 Ghana’s Economy Figure 1 GDP growth rate 2004–2013 (annual % change in GDP) 15 10 % 5 0 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 Ghana Sub-Saharan Africa (excluding South Africa)",
-   "parts": [
-    {
-     "letter": "",
-     "text": "9 Ghana’s Economy Figure 1 GDP growth rate 2004–2013 (annual % change in GDP) 15 10 % 5 0 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 Ghana Sub-Saharan Africa (excluding South Africa)",
-     "marks": null
-    }
-   ],
+   "stem": "Ghana’s Economy Figure 1 GDP growth rate 2004–2013 (annual % change in GDP) 15 10 % 5 0 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 Ghana Sub-Saharan Africa (excluding South Africa)",
+   "parts": [],
    "marks_total": 5,
    "years": [
     2004,
@@ -246,32 +199,21 @@
   {
    "question_no": 10,
    "paper_section": "B",
-   "stem": "10 However, the two largest African economies, Nigeria and South Africa, refused to sign the agreement. Nigeria’s manufacturers and trade unions are concerned about the potential negative impacts of becoming more open to imports from other African co",
-   "parts": [
-    {
-     "letter": "",
-     "text": "10 However, the two largest African economies, Nigeria and South Africa, refused to sign the agreement. Nigeria’s manufacturers and trade unions are concerned about the potential negative impacts of becoming more open to imports from other African co",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "However, the two largest African economies, Nigeria and South Africa, refused to sign the agreement. Nigeria’s manufacturers and trade unions are concerned about the potential negative impacts of becoming more open to imports from other African countries with lower labour costs. Greater interdependence can expose small economies to their partners’ recessions. After nearly 20 years of strong economic activity, sub‑Saharan Africa experienced the downside of integration in 2015. The collapse in commodity prices and the slowdown in economic activity in Nigeria and South Africa contributed to sub‑Saharan African growth slowing sharply. Since 2017 growth has begun to recover. The recovery is mixed, though, and it is unclear to what extent the slow recovery of the larger economies is still affecting the rest of sub‑Saharan Africa. (Source adapted from: https://www.imf.org/ and https://www.pulse.ng/) 20 15 20",
+   "parts": [],
+   "marks_total": 10,
    "years": [
-    2015
+    2015,
+    2017
    ],
-   "year_label": "2015"
+   "year_label": "2015、2017"
   },
   {
    "question_no": 12,
    "paper_section": "B",
-   "stem": "12 The Russian economy and membership of the World Trade Organisation (WTO) Figure 1 Index of real GDP in the G7* and Russia 1998-2012 (1998 = 100) 220 Russia 200 180 160 140 G7 average 120 100 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 2008 2",
-   "parts": [
-    {
-     "letter": "",
-     "text": "12 The Russian economy and membership of the World Trade Organisation (WTO) Figure 1 Index of real GDP in the G7* and Russia 1998-2012 (1998 = 100) 220 Russia 200 180 160 140 G7 average 120 100 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 2008 2",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "The Russian economy and membership of the World Trade Organisation (WTO) Figure 1 Index of real GDP in the G7* and Russia 1998-2012 (1998 = 100) 220 Russia 200 180 160 140 G7 average 120 100 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 * the USA, UK, France, Germany, Italy, Canada, and Japan Figure 2 Relative poverty* and inequality in Russia % of population living in relative poverty (left hand scale) 28 0.43 Gini coefficient (right hand scale) 2011 2010 2009 2008 2007 2006 0.39 2005 12 2004 0.40 2003 16 2002 0.41 2001 20 2000 0.42 1999 % 24 *a level of income set at 60% or less of median household income",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     1999,
     2000,
@@ -292,7 +234,7 @@
   {
    "question_no": 13,
    "paper_section": "B",
-   "stem": "13 (d) Discuss policies, other than import tariffs, that the Rwandan government could use to develop its manufacturing industries. (15) 14 15",
+   "stem": "The Lion Kings Figure 1 External debt of selected African countries as a % of Gross Domestic Product (GDP), 1995-2009 150 125 % of GDP 100 75 50 25 0 1995 1996 1997 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 Burkina Faso Uganda Ghana Ethiopia Figure 2 The World’s Fastest-Growing Economies 2001-2010: Annual Average GDP Growth (%) Angola 11.1 China 9.5 China 10.5 India 8.2 Myanmar 10.3 Ethiopia 8.1 Nigeria 8.9 Mozambique 7.7 Ethiopia 8.4 Tanzania 7.2 Kazakhstan 8.2 Vietnam 7.2 Chad 7.9 Congo 7.0 Mozambique 7.9 Ghana 7.0 Cambodia 7.7 Zambia 6.9 Rwanda 7.6 Nigeria 6.8 (African countries in bold italics)",
    "parts": [
     {
      "letter": "(d)",
@@ -307,46 +249,27 @@
   {
    "question_no": 14,
    "paper_section": "B",
-   "stem": "14 Brazil Figure 1 Brazil’s Gross Domestic Product (GDP) per capita (PPP) in US dollars ($) Figure 2 Population of Brazil (millions) (Source for Figure 1 and Figure 2: © Index Mundi) Figure 3 Annual Foreign Direct Investment in Brazil (billion US$) *",
-   "parts": [
-    {
-     "letter": "",
-     "text": "14 Brazil Figure 1 Brazil’s Gross Domestic Product (GDP) per capita (PPP) in US dollars ($) Figure 2 Population of Brazil (millions) (Source for Figure 1 and Figure 2: © Index Mundi) Figure 3 Annual Foreign Direct Investment in Brazil (billion US$) *",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Brazil Figure 1 Brazil’s Gross Domestic Product (GDP) per capita (PPP) in US dollars ($) Figure 2 Population of Brazil (millions) (Source for Figure 1 and Figure 2: © Index Mundi) Figure 3 Annual Foreign Direct Investment in Brazil (billion US$) *estimate",
+   "parts": [],
+   "marks_total": 27,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 17,
    "paper_section": "B",
-   "stem": "",
-   "parts": [
-    {
-     "letter": "",
-     "text": "",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "17",
+   "parts": [],
+   "marks_total": 50,
    "years": [],
-   "year_label": null,
-   "diagram": true
+   "year_label": null
   },
   {
    "question_no": 18,
    "paper_section": "B",
-   "stem": "18 Figure 2: Ivory Coast exports – relative share of main products (%), 2016 23% cocoa beans & cocoa products 54% oil 11% rubber 7% 5% 54% gold 5% 7% other 23% 11% Extract A Cheap cocoa is costing farmers dear The median annual income of cocoa farmer",
-   "parts": [
-    {
-     "letter": "",
-     "text": "18 Figure 2: Ivory Coast exports – relative share of main products (%), 2016 23% cocoa beans & cocoa products 54% oil 11% rubber 7% 5% 54% gold 5% 7% other 23% 11% Extract A Cheap cocoa is costing farmers dear The median annual income of cocoa farmer",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Figure 2: Ivory Coast exports – relative share of main products (%), 2016 23% cocoa beans & cocoa products 54% oil 11% rubber 7% 5% 54% gold 5% 7% other 23% 11% Extract A Cheap cocoa is costing farmers dear The median annual income of cocoa farmers in the west African country, Ivory Coast, is just US$2 600. Research suggests that an annual income of US$6 133 is needed for this country’s farmers to have a decent, living income. This situation is even worse for farmers who are not part of a Fairtrade scheme. 5 World cocoa prices fell by more than a third in 2017. Cocoa farmers have to accept all the risk from price volatility, putting a significant strain on their fragile incomes. On the other hand, cocoa processors and chocolate manufacturers are able to adapt or even make high profit and consumers continue to enjoy their chocolate. This is still happening despite considerable investment in agriculture to build a sustainable cocoa sector. The focus has been on raising productivity and diversifying crops. The average cocoa farm in the Ivory Coast produces only around half of the output that could be achieved with training and resources such as fertilisers, equipment and replanting. If farmers diversify into other crops, livestock or non‑farm activities, they lower the risk they face of fluctuating world cocoa prices. Even tripling farm output would not provide the average cocoa farmer with a living income. Diversification alone will not always make farms more profitable. If we want farmers to earn a living income, we must also be willing to pay farmers more. (Source adapted from: https://www.fairtrade.org.uk/Media‑Centre/Blog/2018/October/ Cheap‑cocoa‑is‑costing‑farmers‑dear) 19 10 15 Extract B Sub‑Saharan Africa is becoming more integrated After two years of negotiations, representatives of a large number of African countries signed the African Continental Free Trade Agreement (AfCFTA) in Kigali on March 21, 2018. This created a trading bloc of 1.2 billion people wit",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2017
    ],
@@ -400,31 +323,18 @@
   {
    "question_no": 29,
    "paper_section": "B",
-   "stem": "",
-   "parts": [
-    {
-     "letter": "",
-     "text": "",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "29",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
-   "year_label": null,
-   "diagram": true
+   "year_label": null
   },
   {
    "question_no": 41,
    "paper_section": "B",
-   "stem": "41 Extract 1 Economic prosperity Absolute poverty used to be widespread in Bolivia but in recent years its people have become more prosperous. Since 2006, when Evo Morales became President, the economy – a big exporter of gas and minerals – has almos",
-   "parts": [
-    {
-     "letter": "",
-     "text": "41 Extract 1 Economic prosperity Absolute poverty used to be widespread in Bolivia but in recent years its people have become more prosperous. Since 2006, when Evo Morales became President, the economy – a big exporter of gas and minerals – has almos",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Extract 1 Economic prosperity Absolute poverty used to be widespread in Bolivia but in recent years its people have become more prosperous. Since 2006, when Evo Morales became President, the economy – a big exporter of gas and minerals – has almost tripled in size. Mr Morales has benefited by being President during a time of high commodity prices, which have raised economic growth. He nationalised the energy sector by taking a greater stake in the companies that extract the nation’s gas and demanded a bigger share of the revenues. This has greatly increased the Government’s income, giving it the money to pay for social programmes such as cash payments to young mothers, improved pensions and infrastructure projects. Some $500 million a year has been spent on cash-transfer schemes for elderly people, schoolchildren and pregnant women, for example. Populist actions such as these have contributed to a substantial increase in consumer spending. Between 2005 and 2013, 2.6 million people joined the middle class, poverty rates halved and the Gini coefficient fell from 0.6 to 0.48. ‘When the money was concentrated in a few hands there was no consumption,’ explains Finance Minister Arce, observing that Bolivia’s national minimum wage has increased by 276% since 2006. (Sources: adapted from http://www.ft.com/reports/new-bolivia, 26 Oct 2015 and http://www.nytimes.com/2014/02/17/world/americas/turnaboutin-bolivia-as-economy-rises-from-instability.html?_r=0) 42 5 10 15 Extract 2 Agriculture The province of Santa Cruz is the powerhouse of Bolivian agriculture. It accounts for about 60% of national farming output, with soya contributing more than half of the province’s production. The potential for expansion in Santa Cruz, where much land is underused, has led some to see it as South America’s next agricultural frontier. Such hopes have only been strengthened by the fall in global oil and gas prices, which has forced energy-producing countries such as Bolivia to seek alternative a",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2005,
     2006,
@@ -438,15 +348,9 @@
   {
    "question_no": 50,
    "paper_section": "B",
-   "stem": "50 Figure 3 China’s real GDP growth, year-on-year percentage change, 1990–2015 15 6.9% 2015 10 5 0 1990 2000 2010 (Source: adapted from http://i.dailymail.co.uk/i/pix/2016/01/19/11/305438200 0000578-3406224-image-m-6_1453201350106.jpg)",
-   "parts": [
-    {
-     "letter": "",
-     "text": "50 Figure 3 China’s real GDP growth, year-on-year percentage change, 1990–2015 15 6.9% 2015 10 5 0 1990 2000 2010 (Source: adapted from http://i.dailymail.co.uk/i/pix/2016/01/19/11/305438200 0000578-3406224-image-m-6_1453201350106.jpg)",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Figure 3 China’s real GDP growth, year-on-year percentage change, 1990–2015 15 6.9% 2015 10 5 0 1990 2000 2010",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     1990,
     2000,
@@ -458,15 +362,9 @@
   {
    "question_no": 51,
    "paper_section": "B",
-   "stem": "51 Extract 1 China’s economic growth In 2015, China recorded a significant fall in its rate of economic growth to 6.9%, the weakest for 25 years. If any other major economy grew by nearly 7% a year, it would be seen as a triumph. However, it is being",
-   "parts": [
-    {
-     "letter": "",
-     "text": "51 Extract 1 China’s economic growth In 2015, China recorded a significant fall in its rate of economic growth to 6.9%, the weakest for 25 years. If any other major economy grew by nearly 7% a year, it would be seen as a triumph. However, it is being",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Extract 1 China’s economic growth In 2015, China recorded a significant fall in its rate of economic growth to 6.9%, the weakest for 25 years. If any other major economy grew by nearly 7% a year, it would be seen as a triumph. However, it is being seen as evidence of deep problems in the Chinese economy. With growing debt and too much housing and factory capacity, economists predict a tougher year ahead. Share prices have fallen and there is a danger of a house price crash. Fears over slowing momentum in China and the Government’s handling of the economy have combined with concerns over plunging oil and commodity prices to pull down global stock markets since the start of 2016. 5 During the economic slowdown, China’s economy has diverged along two tracks, with the manufacturing industries that powered it for so long being hit harder while services and household consumption are booming. Service industries last year managed to absorb job losses from manufacturing. In 2015, services made up 50.5% of GDP, considerably higher than the manufacturing sector. Consumption’s contribution to the economy also grew strongly, accounting for 66.4% of GDP, more than 15 percentage points higher than in 2014. 10 The trend to greater reliance on consumption rather than investment is one the Government has long said it wants to encourage. But as the rate of economic growth falls further, economists expect more companies to fail and unemployment to rise. Therefore, it is expected that the Chinese Government will adopt further expansionary economic policies in 2016. The Chinese Government has traditionally used budget deficits to fund infrastructure spending coupled with lower interest rates and measures to boost exports to revive growth. However, these policies appear increasingly ineffective. For example, higher spending on infrastructure in 2015 only led to a short-term increase in investment. Meanwhile, exports, which accounted for 34.9% of GDP in 2007 but only 22.6% as of 2014, are",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2007,
     2014,
@@ -478,15 +376,9 @@
   {
    "question_no": 54,
    "paper_section": "B",
-   "stem": "54 Figure 2 Ghana’s current account of the balance of payments as a proportion of GDP, 2005–2014 0 –2 –4 –2.5 –4 –5.1 –6 –6.5 % –8 –8.2 –10 –10.8 –12 –11.6 –14 –12.1 –12.3 –14.6 –16 2004 2006 2008 2010 2012 2014 Figure 3 Ghana’s government budget bal",
-   "parts": [
-    {
-     "letter": "",
-     "text": "54 Figure 2 Ghana’s current account of the balance of payments as a proportion of GDP, 2005–2014 0 –2 –4 –2.5 –4 –5.1 –6 –6.5 % –8 –8.2 –10 –10.8 –12 –11.6 –14 –12.1 –12.3 –14.6 –16 2004 2006 2008 2010 2012 2014 Figure 3 Ghana’s government budget bal",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Figure 2 Ghana’s current account of the balance of payments as a proportion of GDP, 2005–2014 0 –2 –4 –2.5 –4 –5.1 –6 –6.5 % –8 –8.2 –10 –10.8 –12 –11.6 –14 –12.1 –12.3 –14.6 –16 2004 2006 2008 2010 2012 2014 Figure 3 Ghana’s government budget balance as a proportion of GDP 2005–2014 0 –0.4 –5 –2.7 –4.2 –5 –7.5 –8.1 –10 –9.5 % –10.1 –11.8 –15 –20 –24.2 –25 2004 2006 2008 2010 2012 2014",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2004,
     2006,
@@ -500,7 +392,7 @@
   {
    "question_no": 55,
    "paper_section": "B",
-   "stem": "55 Figure 4 Exchange rate: US dollars per 1 Ghana cedi, July 2007 to September 2014 1.25 1.05 0.85 US$ 0.65 0.45 0.25 2008 2009 2010 2011 2013 2012 2014 Figure 5 Central Government expenditure, 2009-2014 (% of GDP) 2009 2010 2011 2012 2013 2014 24.8",
+   "stem": "Figure 4 Exchange rate: US dollars per 1 Ghana cedi, July 2007 to September 2014 1.25 1.05 0.85 US$ 0.65 0.45 0.25 2008 2009 2010 2011 2013 2012 2014 Figure 5 Central Government expenditure, 2009-2014 (% of GDP) 2009 2010 2011 2012 2013 2014 24.8 25.7 25.1 33.1 31.8 31.1 Wages and salaries 6.8 8.7 7.5 10.0 10.4 9.7 Interest payments 2.7 3.0 2.7 3.4 4.7 6.8 Transfers to other Government units 3.5 4.2 4.2 6.0 4.9 4.6 Capital expenditure 6.8 6.7 6.2 6.6 5.1 4.8 Other 5.0 3.1 4.5 7.1 6.7 5.2 Total Government expenditure of which:",
    "parts": [
     {
      "letter": "(a)",
@@ -524,15 +416,9 @@
   {
    "question_no": 56,
    "paper_section": "B",
-   "stem": "56 Extract 1 Ghana seeks International Monetary Fund (IMF) help after its currency depreciates by 40% Ghana, the country that was the prime example of the ‘Africa rising’ story of strong economic growth and improved governance, is to seek help from t",
-   "parts": [
-    {
-     "letter": "",
-     "text": "56 Extract 1 Ghana seeks International Monetary Fund (IMF) help after its currency depreciates by 40% Ghana, the country that was the prime example of the ‘Africa rising’ story of strong economic growth and improved governance, is to seek help from t",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Extract 1 Ghana seeks International Monetary Fund (IMF) help after its currency depreciates by 40% Ghana, the country that was the prime example of the ‘Africa rising’ story of strong economic growth and improved governance, is to seek help from the IMF. The reversal of fortunes underlines the challenges the continent still faces. The West African nation will turn to the IMF for financial assistance after its currency (the cedi) plunged by 40% in value against the US dollar, making the cedi the worst performing currency in the world in 2014. Ghana is the second sub-Saharan African country to turn to the IMF for help in 2014, after Zambia announced its intention to do so in June. Ghana’s request for a bailout is likely to shake some investors, as Ghana was seen as a model of economic and political development in the continent. In 2007 it became the first country in sub-Saharan Africa, apart from South Africa, to raise $750 million through the issue of 10-year government bonds. Although the continent still has some of the world’s fastest-growing economies, issues including conflict, strikes, overspending by the state and the slow pace of reforms have put a brake on expansion. The opening of talks with the IMF about a financial rescue is a policy reversal for John Mahama, Ghana’s president, who has long insisted that his country would resolve its economic problems using home-grown solutions. Critics said Mr Mahama’s government has been slow to cut public spending to bring down the double-digit fiscal deficit, although some of its policies have also been praised. For example, the President said that the Government had introduced new taxes to increase revenues. Further, to reduce the current account deficit, Mr Mahama plans to provide “stimulus and incentives” such as investment grants and the removal of export taxes to encourage agricultural businesses to produce foodstuffs domestically – including rice, sugar and poultry – that currently cost the country $1 billion per",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2007,
     2013,
@@ -544,15 +430,9 @@
   {
    "question_no": 74,
    "paper_section": "B",
-   "stem": "74 Figure 3 Oil price and Russia’s trade balance 140 60 120 50 100 40 US$ US$ 80 30 60 20 40 2007 2008 2009 2010 2011 2012 10 2013 Oil price Brent US$ per barrel (left axis) Trade balance (bn) US$ (right axis) Extract 1 Russia needs a plan for modern",
-   "parts": [
-    {
-     "letter": "",
-     "text": "74 Figure 3 Oil price and Russia’s trade balance 140 60 120 50 100 40 US$ US$ 80 30 60 20 40 2007 2008 2009 2010 2011 2012 10 2013 Oil price Brent US$ per barrel (left axis) Trade balance (bn) US$ (right axis) Extract 1 Russia needs a plan for modern",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Figure 3 Oil price and Russia’s trade balance 140 60 120 50 100 40 US$ US$ 80 30 60 20 40 2007 2008 2009 2010 2011 2012 10 2013 Oil price Brent US$ per barrel (left axis) Trade balance (bn) US$ (right axis) Extract 1 Russia needs a plan for modernising its economy Between 2000 and 2008 personal incomes in Russia doubled. The unemployment rate fell from around 12% to 7% in the same period. Russia acquired $500 billion of foreign currency reserves and the decline in population was halted. Russia’s economy is still not performing badly. Thanks to the high oil price, economic growth is likely to stay at 4% or a little less for the next few years – respectable by West European standards. The problem is that Russia’s rulers do not appear to have a plan for modernising the economy, which is alarmingly unbalanced. Oil and gas provide half the government’s revenue and almost 70% of export earnings. Output of oil and gas is static and few new fields are coming on stream. Even if the oil price stays high, Russia is heading for current account and budget deficits in the years ahead. 75 5 10 Extract 2 Russia’s entry to World Trade Organisation (WTO) ends 19 years of negotiations Russia’s entry into the WTO in August 2012 had been a long time in coming. Negotiations began soon after the breakup of the Soviet Union and the collapse of communism and have been rumbling on for the past 19 years. Russia’s membership of the WTO means that the last major economic power has joined the global trading system. The WTO will force Russia to lower its average tariffs from 9.5% to 6% by 2015. WTO membership will also make the government curb subsidies to some industries, including farming. Russia is hoping entry will provide the sort of boost enjoyed by China after it was admitted to the WTO in 2001. However, that looks unlikely for three reasons. The economic climate is much less favourable than it was in 2001, when the global economy was about to embark on its strongest period of growth since",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2000,
     2001,
@@ -569,15 +449,9 @@
   {
    "question_no": 79,
    "paper_section": "B",
-   "stem": "79 Figure 3 Forecast Annual Average GDP Growth (%), 2011-2015 (African countries in bold italics) Extract 1 Africa on the point of take-off The World Bank says Africa “could be on the brink of an economic takeoff much like China was thirty years ago”",
-   "parts": [
-    {
-     "letter": "",
-     "text": "79 Figure 3 Forecast Annual Average GDP Growth (%), 2011-2015 (African countries in bold italics) Extract 1 Africa on the point of take-off The World Bank says Africa “could be on the brink of an economic takeoff much like China was thirty years ago”",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Figure 3 Forecast Annual Average GDP Growth (%), 2011-2015 (African countries in bold italics) Extract 1 Africa on the point of take-off The World Bank says Africa “could be on the brink of an economic takeoff much like China was thirty years ago”. Jeffrey Sachs, one of the leading experts on developing countries, says the continent could become “the surprise winner of the coming decade”. The scale and extent of Africa’s economic boom is unprecedented: from 2001 - 2010 six out of the ten fastest growing countries were African. In eight of the last ten years, Africa’s lion states have grown faster than Asia’s tigers. The fastest-growing economy in the world in 2011 was Ghana at 13%, compared with barely 1% in most European countries and just over 1% in America. Thanks to external debt relief in Africa and the massive increase in borrowing in Europe, many European countries are now more indebted than African nations. New African billionaires and multi-millionaires are being created at an astonishing rate and the wealth is trickling down. Some 313 million people, 34% of the continent’s population, spend $2.20 a day, a 100% rise in less than 20 years, according to the African Development Bank Group (AfDB). Some African firms are now so big they are buying global rivals. South African Breweries has bought America’s Miller, to become SAB Miller, the world’s second largest brewer. The world’s leading multinationals are rushing to invest in Africa. For example, America’s Walmart, the world’s biggest retailer, recently spent $2.4 billion acquiring a majority stake in South African firm Massmart. Overall foreign investment in Africa has grown more than 600% in the last decade. Why is Africa suddenly shaking off decades of decline? Traditional industries of mining and agriculture are now more valuable and more productive. Africa has about half of the world’s gold deposits, 10% of its oil reserves, and a third of its diamonds, copper, platinum and “rare earth” minerals used in",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2000,
     2001,
@@ -589,15 +463,9 @@
   {
    "question_no": 88,
    "paper_section": "B",
-   "stem": "88 Extract 1 Brazil’s economy overtakes UK Brazil has claimed the UK’s spot as the world’s sixth largest economy after official figures showed its economy grew 2.7% in 2011 against the UK’s 0.8%. France remains in fifth place behind Germany, Japan, C",
-   "parts": [
-    {
-     "letter": "",
-     "text": "88 Extract 1 Brazil’s economy overtakes UK Brazil has claimed the UK’s spot as the world’s sixth largest economy after official figures showed its economy grew 2.7% in 2011 against the UK’s 0.8%. France remains in fifth place behind Germany, Japan, C",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Extract 1 Brazil’s economy overtakes UK Brazil has claimed the UK’s spot as the world’s sixth largest economy after official figures showed its economy grew 2.7% in 2011 against the UK’s 0.8%. France remains in fifth place behind Germany, Japan, China and the US. The per capita income of Brazilians remains less than a third of that enjoyed in the UK at approximately $11 900 (£7 400) per head, but the gap is narrowing all the time while developed economies largely stagnate. Brazil's dash for growth can be traced back to the mid-1990s when a series of privatisations ended the state's dominance of commercial life. China became a big customer, with a particular liking for soya beans and iron ore. The US also began to invest heavily in the country. Top of the list of economic attractions is agriculture and the processing of foodstuffs, which account for about a quarter of Brazilian GDP and 36% of exports. In the last 20 years it has become the world's largest producer of sugarcane, coffee and tropical fruits. It also has the world's largest commercial cattle herd (50% larger than that of the US) at 170 million animals, according to official figures. Oil is expected to become the next big commodity for export, especially if a way can be found to drill safely in the Atlantic's deep waters. Reserves are believed to equal those shared by Norway and the UK in the North Sea. President Lula da Silva brought in social policies to raise the incomes of Brazil's poorest people after his election in 2002. Dilma Rousseff, his successor, oversees a country where most people are considered middle class. Absolute poverty has dropped dramatically from 10% of the population in 2004 to 2.2% in 2009 and inequality, as measured by the Gini coefficient, has fallen to a 50-year low of 0.519. Key factors in these trends have been low inflation, consistent economic growth, social programmes and real increases in the minimum wage. Rousseff is a strong advocate of tackling corruption and increasin",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2002,
     2004,
@@ -651,7 +519,7 @@
     },
     {
      "letter": "(b)",
-     "text": "8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8",
+     "text": "8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888",
      "marks": 20
     },
     {

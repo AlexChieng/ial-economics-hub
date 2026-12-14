@@ -3,21 +3,24 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
+import { BookOpen, Layers, GitBranch, FileText, Compass, Target, Newspaper, Trophy, Menu, X } from "lucide-react";
 
 const LINKS = [
-  { href: "/", label: "复习手册", en: "Booklet" },
-  { href: "/flashcards/", label: "闪卡", en: "Flashcards" },
-  { href: "/papers/", label: "真题题库", en: "Papers" },
-  { href: "/strategies/", label: "复习策略", en: "Strategies" },
-  { href: "/exam-skills/", label: "考试技法", en: "Exam Skills" },
-  { href: "/news/", label: "新闻", en: "News" },
-  { href: "/competitions/", label: "竞赛", en: "Competitions" },
+  { href: "/", label: "复习手册", en: "Booklet", icon: BookOpen },
+  { href: "/flashcards/", label: "闪卡", en: "Flashcards", icon: Layers },
+  { href: "/chains/", label: "因果链", en: "Chains", icon: GitBranch },
+  { href: "/papers/", label: "真题题库", en: "Papers", icon: FileText },
+  { href: "/exam-skills/", label: "考试技法", en: "Exam Skills", icon: Target },
+  { href: "/strategies/", label: "复习策略", en: "Strategies", icon: Compass },
+  { href: "/news/", label: "新闻", en: "News", icon: Newspaper },
+  { href: "/competitions/", label: "竞赛", en: "Competitions", icon: Trophy },
 ];
 
 export default function Nav() {
   const pathname = usePathname();
   const [both, setBoth] = useState(false);
   const [prog, setProg] = useState(0);
+  const [menu, setMenu] = useState(false);
 
   useEffect(() => {
     const saved = localStorage.getItem("ialLang");
@@ -38,34 +41,38 @@ export default function Nav() {
 
   return (
     <header className="site-header">
-      <div className="container-x flex flex-wrap items-center justify-between gap-2 py-2.5">
+      <div className="container-x flex flex-wrap items-center justify-between gap-x-3 py-2.5">
         <Link href="/" className="flex items-center gap-2.5">
           <span className="flex h-9 w-9 items-center justify-center rounded-xl text-lg"
             style={{ background: "linear-gradient(135deg, var(--harrow-navy), #2a4257)", boxShadow: "var(--shadow-sm)" }}>
             🎓
           </span>
-          <span>
-            <span className="block text-[17px] font-bold leading-tight" style={{ color: "var(--harrow-navy)" }}>
+          <span className="hidden sm:block">
+            <span className="block text-[16px] font-bold leading-tight" style={{ color: "var(--harrow-navy)" }}>
               A-Level Economics Hub
             </span>
-            <span className="block text-[11px] leading-tight" style={{ color: "var(--harrow-muted)" }}>
+            <span className="block text-[10.5px] leading-tight" style={{ color: "var(--harrow-muted)" }}>
               Edexcel IAL · 中英双语 · 学习工具
             </span>
           </span>
         </Link>
-        <nav className="flex flex-wrap gap-0.5">
+
+        {/* 桌面导航 */}
+        <nav className="hidden items-center gap-0.5 lg:flex">
           {LINKS.map((l) => (
-            <Link key={l.href} href={l.href} className={"nav-link" + (pathname === l.href ? " on" : "")}>
+            <Link key={l.href} href={l.href} className={"nav-link flex items-center gap-1" + (pathname === l.href ? " on" : "")}>
+              <l.icon size={14} />
               {l.label}
             </Link>
           ))}
         </nav>
+
         <span className="hidden items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold lg:inline-flex"
           style={{ borderColor: "var(--harrow-line)", background: "#fff" }}>
           <span style={{ color: "var(--harrow-muted)" }}>进度</span>
           <span style={{ color: "var(--harrow-green)" }}>{prog}/23</span>
         </span>
-        {/* 参考站式分段语言切换 */}
+
         <span className="inline-flex overflow-hidden rounded-full border text-xs" style={{ borderColor: "var(--harrow-line)" }}>
           <button onClick={() => setLang(false)}
             className="px-2.5 py-1 font-semibold"
@@ -74,7 +81,30 @@ export default function Nav() {
             className="px-2.5 py-1 font-semibold"
             style={both ? { background: "var(--harrow-navy)", color: "#fff" } : { color: "var(--harrow-muted)" }}>EN+中文</button>
         </span>
+
+        <button className="rounded-lg border p-1.5 lg:hidden" style={{ borderColor: "var(--harrow-line)" }}
+          onClick={() => setMenu((v) => !v)} aria-label="菜单">
+          {menu ? <X size={18} /> : <Menu size={18} />}
+        </button>
       </div>
+
+      {menu && (
+        <nav className="border-t bg-white px-4 py-3 lg:hidden" style={{ borderColor: "var(--harrow-line)" }}>
+          <div className="grid grid-cols-2 gap-1.5">
+            {LINKS.map((l) => (
+              <Link key={l.href} href={l.href} onClick={() => setMenu(false)}
+                className={"flex items-center gap-1.5 rounded-lg px-3 py-2 text-[13.5px] font-medium " + (pathname === l.href ? "" : "")}
+                style={pathname === l.href ? { background: "var(--harrow-navy)", color: "#fff" } : { color: "var(--harrow-navy)" }}>
+                <l.icon size={14} />
+                {l.label}
+              </Link>
+            ))}
+          </div>
+          <div className="mt-2 flex items-center justify-between text-xs" style={{ color: "var(--harrow-muted)" }}>
+            <span>进度 {prog}/23</span>
+          </div>
+        </nav>
+      )}
     </header>
   );
 }

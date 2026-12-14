@@ -17,7 +17,7 @@
     {
      "letter": "(b)",
      "text": "",
-     "marks": null
+     "marks": 1
     },
     {
      "letter": "(c)",
@@ -56,7 +56,7 @@
   {
    "question_no": 3,
    "paper_section": "A",
-   "stem": "3 (b) Which one of the following policies is most likely to reduce the unemployment rate in the UK? (1) A A decrease in direct taxes on company profits B A decrease in quantitative easing C An increase in government payments to the unemployed D An in",
+   "stem": "The chart below shows the UK unemployment rate, seasonally adjusted, from 2008 to 2015 2015 2014 2013 2012 2011 2010 2009 2008 9.0 8.0 7.0 6.0 % of all 5.0 economically 4.0 active 3.0 2.0 1.0 0.0 Year\nWhich one of the following types of unemployment best explains the change in the data between 2008 and 2010? (1) A Cyclical B Frictional C Seasonal D Voluntary (Total for Question 3 = 1 mark) 5",
    "parts": [
     {
      "letter": "(b)",
@@ -85,7 +85,7 @@
     {
      "letter": "(a)",
      "text": "",
-     "marks": null
+     "marks": 1
     },
     {
      "letter": "(b)",
@@ -113,7 +113,7 @@
     {
      "letter": "(b)",
      "text": "",
-     "marks": null
+     "marks": 1
     },
     {
      "letter": "(c)",
@@ -131,15 +131,9 @@
   {
    "question_no": 6,
    "paper_section": "A",
-   "stem": "6 The chart below shows UK regional unemployment in December 2013, as measured by both the International Labour Organisation (ILO) measure of unemployment and the Claimant Count. UK regional unemployment, December 2013 (thousands) 400 350 ILO unemplo",
-   "parts": [
-    {
-     "letter": "",
-     "text": "6 The chart below shows UK regional unemployment in December 2013, as measured by both the International Labour Organisation (ILO) measure of unemployment and the Claimant Count. UK regional unemployment, December 2013 (thousands) 400 350 ILO unemplo",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "The chart below shows UK regional unemployment in December 2013, as measured by both the International Labour Organisation (ILO) measure of unemployment and the Claimant Count. UK regional unemployment, December 2013 (thousands) 400 350 ILO unemployment (thousands) 300 Claimant Count (thousands) 250 Thousands of people 200 150 100 50 0 North East North Yorkshire East West East of London West and The Midlands Midlands England Humber South East",
+   "parts": [],
+   "marks_total": 5,
    "years": [
     2013
    ],
@@ -153,7 +147,7 @@
     {
      "letter": "(a)",
      "text": "",
-     "marks": null
+     "marks": 12
     },
     {
      "letter": "(b)",
@@ -168,48 +162,31 @@
   {
    "question_no": 9,
    "paper_section": "A",
-   "stem": "9 SECTION B Read all extracts/figures before answering. Write your answers in the spaces provided.",
-   "parts": [
-    {
-     "letter": "",
-     "text": "9 SECTION B Read all extracts/figures before answering. Write your answers in the spaces provided.",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "SECTION B Read all extracts/figures before answering. Write your answers in the spaces provided.",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 1,
    "paper_section": "B",
-   "stem": "01 Jan",
-   "parts": [
-    {
-     "letter": "",
-     "text": "01 Jan",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "1 Number of unemployed persons, UK, as measured by the claimant count, thousands 960 943 940 920 924 900 Thousands 894 880 910 866 860 840 820 891 900 836 823 850 833 812 800 0 Oct Nov Dec Jan Feb Mar Apr May Jun Jul Aug Sep 2017 2017 2017 2018 2018",
+   "parts": [],
+   "marks_total": 4,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 2,
    "paper_section": "B",
-   "stem": "2 Millions 1.5 1 0.5 0 2010 2011 2012 ILO 2013 2014 2015 Claimant count 10 2016 Figure 2: Household savings*, 2010-2015 12 % 10 8 6 4 2 0 2010 2011 2012 2013 2014 2015 * Savings as a percentage of household disposable income Figure 3: UK average hous",
-   "parts": [
-    {
-     "letter": "",
-     "text": "2 Millions 1.5 1 0.5 0 2010 2011 2012 ILO 2013 2014 2015 Claimant count 10 2016 Figure 2: Household savings*, 2010-2015 12 % 10 8 6 4 2 0 2010 2011 2012 2013 2014 2015 * Savings as a percentage of household disposable income Figure 3: UK average hous",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Millions 1.5 1 0.5 0 2010 2011 2012 ILO 2013 2014 2015 Claimant count 10 2016 Figure 2: Household savings*, 2010-2015 12 % 10 8 6 4 2 0 2010 2011 2012 2013 2014 2015 * Savings as a percentage of household disposable income Figure 3: UK average house prices, 2005–2016 Price (£ ) thousands 220 200 180 160 140 0 2006 2008 2010 2012 2014\n11 2016 Extract A Soaring house prices House prices are still rising rapidly. The average UK house price was £214 000 in June 2016, according to the Office for National Statistics (ONS). This is £24 000 more than it was at its peak in September 2007, just before the economic downturn. First-time buyers have experienced the largest rise in house prices. Even the loss of consumer confidence over Britain’s vote to leave the EU did not stop house prices from rising – annual growth increased from 5.2% in July 2016 to 5.6% in August 2016. House price growth was the strongest in London, with annual average prices rising by 9.6%. However, in Wales average house prices actually fell by 0.5% during the same period. In its first post-Brexit referendum forecast, estate agency Countrywide said that house prices will fall by 1% across the UK in 2017, before rising by 2% in 2018. Real household income in the UK fell by 10.4% in the years following the financial crisis. This increased the difference between real income and house prices. In 1997, a house cost little more than twice the average income. By early 2015, the average price of a house was five times the average annual income. 5 10 15 The rate of home ownership for 25 to 34-year-olds has fallen to 35.8% over the last twenty-five years as houses became less affordable. First-time buyers have to wait longer to save up for a house deposit. Conversely, home ownership has risen to 78.6% among those aged 65 to 74.\nExtract B UK migration trends in the year ending June 2016 Inward migration levels are among the highest ever recorded with an estimated 650 000 people moving to the UK. This is an incr",
+   "parts": [],
+   "marks_total": 2,
    "years": [
     1997,
     2006,
+    2007,
     2008,
     2010,
     2011,
@@ -226,90 +203,54 @@
   {
    "question_no": 3,
    "paper_section": "B",
-   "stem": "03 Jan",
-   "parts": [
-    {
-     "letter": "",
-     "text": "03 Jan",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "3 (b) Which one of the following policies is most likely to reduce the unemployment rate in the UK? (1) A A decrease in direct taxes on company profits B A decrease in quantitative easing C An increase in government payments to the unemployed D An in",
+   "parts": [],
+   "marks_total": 1,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 4,
    "paper_section": "B",
-   "stem": "04 Jan",
-   "parts": [
-    {
-     "letter": "",
-     "text": "04 Jan",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "4 Between 2008 and 2014 the number of people in the UK looking to work longer hours and therefore receive more total pay increased from 76 482 to 142 788. Over the same period the unemployment rate fell to 5.7%. (Sources: https://www.gov.uk/governmen",
+   "parts": [],
+   "marks_total": 2,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 5,
    "paper_section": "B",
-   "stem": "05 Jan",
-   "parts": [
-    {
-     "letter": "",
-     "text": "05 Jan",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "5 The table below shows claimant count data for the UK. Number of Claimants August 2014 961 149 September 2014 923 240 October 2014 887 771 November 2014 848 085 December 2014 823 880 January 2015 852 934 February 2015 858 344 (a) Define the term ‘cl",
+   "parts": [],
+   "marks_total": 2,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 6,
    "paper_section": "B",
-   "stem": "06 Sep",
-   "parts": [
-    {
-     "letter": "",
-     "text": "06 Sep",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "6 The chart below shows UK regional unemployment in December 2013, as measured by both the International Labour Organisation (ILO) measure of unemployment and the Claimant Count. UK regional unemployment, December 2013 (thousands) 400 350 ILO unemplo",
+   "parts": [],
+   "marks_total": 5,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 7,
    "paper_section": "B",
-   "stem": "Question 7 The UK economy Figure 1: Unemployment – International Labour Organisation (ILO) and the claimant count, millions, 2010-2016 3 2.5",
-   "parts": [
-    {
-     "letter": "",
-     "text": "Question 7 The UK economy Figure 1: Unemployment – International Labour Organisation (ILO) and the claimant count, millions, 2010-2016 3 2.5",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "The UK economy Figure 1: Unemployment – International Labour Organisation (ILO) and the claimant count, millions, 2010-2016 3 2.5",
+   "parts": [],
+   "marks_total": 10,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 8,
    "paper_section": "B",
-   "stem": "8 UK wages, employment, migration and the trade deficit Figure 1 Real wage growth, per cent change on the same month a year ago 6 4 2 0 % -2 -4 -6 -8 2007 Jan 2007 May 2007 Sep 2008 Jan 2008 May 2008 Sep 2009 Jan 2009 May 2009 Sep 2010 Jan 2010 May 2",
-   "parts": [
-    {
-     "letter": "",
-     "text": "8 UK wages, employment, migration and the trade deficit Figure 1 Real wage growth, per cent change on the same month a year ago 6 4 2 0 % -2 -4 -6 -8 2007 Jan 2007 May 2007 Sep 2008 Jan 2008 May 2008 Sep 2009 Jan 2009 May 2009 Sep 2010 Jan 2010 May 2",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "UK wages, employment, migration and the trade deficit Figure 1 Real wage growth, per cent change on the same month a year ago 6 4 2 0 % -2 -4 -6 -8 2007 Jan 2007 May 2007 Sep 2008 Jan 2008 May 2008 Sep 2009 Jan 2009 May 2009 Sep 2010 Jan 2010 May 2010 Sep 2011 Jan 2011 May 2011 Sep 2012 Jan 2012 May 2012 Sep 2013 Jan 2013 May 2013 Sep 2014 Jan -10 Figure 2 UK employment rate, % of 16–64 age group Jan-Mar Apr-Jun Jul-Sep Oct-Dec Jan-Mar Apr-Jun Jul-Sep Oct-Dec Jan-Mar Apr-Jun Jul-Sep Oct-Dec Jan-Mar Apr-Jun Jul-Sep Oct-Dec Jan-Mar Apr-Jun Jul-Sep Oct-Dec Jan-Mar Apr-Jun Jul-Sep Oct-Dec Jan-Mar Apr-Jun Jul-Sep Oct-Dec Jan-Mar Apr-Jun Jul-Sep Oct-Dec 73.5 73.0 72.5 72.0 % 71.5 71.0 70.5 70.0 69.5 69.0 0 2007 2008 2009 2010 2011 2012 2013 2014",
+   "parts": [],
+   "marks_total": 20,
    "years": [
     2004,
     2005,
@@ -328,22 +269,16 @@
   {
    "question_no": 9,
    "paper_section": "B",
-   "stem": "9 Growth, Productivity and Unemployment Figure 1 UK Growth, percentage change in real GDP from previous quarter 1.0 0.5 0 –0.5 –1.0 –1.5 –2.0 –2.5 2006 07 08 09 10 11",
-   "parts": [
-    {
-     "letter": "",
-     "text": "9 Growth, Productivity and Unemployment Figure 1 UK Growth, percentage change in real GDP from previous quarter 1.0 0.5 0 –0.5 –1.0 –1.5 –2.0 –2.5 2006 07 08 09 10 11",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Growth, Productivity and Unemployment Figure 1 UK Growth, percentage change in real GDP from previous quarter 1.0 0.5 0 –0.5 –1.0 –1.5 –2.0 –2.5 2006 07 08 09 10 11",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 10,
    "paper_section": "B",
-   "stem": "10 (a) With reference to Figure 1, explain one reason why the claimant count and the ILO measure of unemployment differ. (4)",
+   "stem": "Extract 2 Government budget deficit Provisional estimates show that for the calendar year 2007 the UK recorded a government budget deficit of £39.4 billion, which was equivalent to 2.8 per cent of gross domestic product (GDP). Source: www.statistics.gov.uk 7 April 2008 Figure 3 Unemployment in the UK Million people 2.00 1.75 1.50 1.25 1.00 Jan",
    "parts": [
     {
      "letter": "(a)",
@@ -352,40 +287,33 @@
     }
    ],
    "marks_total": 4,
-   "years": [],
-   "year_label": null
-  },
-  {
-   "question_no": 11,
-   "paper_section": "B",
-   "stem": "11 Economic Growth and Unemployment Extract 1 The World Economy – a glimmer of hope? The worst of the economic downturn is over only in the sense that the pace of global decline has peaked. Thanks to expansionary – and unsustainable – fiscal and mone",
-   "parts": [
-    {
-     "letter": "",
-     "text": "11 Economic Growth and Unemployment Extract 1 The World Economy – a glimmer of hope? The worst of the economic downturn is over only in the sense that the pace of global decline has peaked. Thanks to expansionary – and unsustainable – fiscal and mone",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
-   "years": [],
-   "year_label": null
-  },
-  {
-   "question_no": 12,
-   "paper_section": "B",
-   "stem": "12 Extract 1 Exceptional effects on growth The 1% growth rate in real GDP in the third quarter of 2012 from the previous quarter was the strongest in five years. However, the economy is still no bigger than it was a year ago, and is 3% smaller than i",
-   "parts": [
-    {
-     "letter": "",
-     "text": "12 Extract 1 Exceptional effects on growth The 1% growth rate in real GDP in the third quarter of 2012 from the previous quarter was the strongest in five years. However, the economy is still no bigger than it was a year ago, and is 3% smaller than i",
-     "marks": null
-    }
-   ],
-   "marks_total": 10,
    "years": [
     2008
    ],
    "year_label": "2008"
+  },
+  {
+   "question_no": 11,
+   "paper_section": "B",
+   "stem": "Economic Growth and Unemployment Extract 1 The World Economy – a glimmer of hope? The worst of the economic downturn is over only in the sense that the pace of global decline has peaked. Thanks to expansionary – and unsustainable – fiscal and monetary policies, output growth will eventually become positive again. However, growth, when it comes, will be too feeble to stop unemployment and spare capacity rising. The increasing output gap will keep many individuals and firms dependant on the government. Consider what that means. Much of the rich world will see unemployment rates that reach double figures, and then stay there. Inflation will become negative thanks to falling fuel costs and record economic spare capacity, pushing down prices and wages. Government borrowing will soar because of falling growth, prolonged fiscal spending and the growing costs of bailing out the banks and other firms. Continuing high unemployment, years of falling investment and higher government borrowing will limit economies’ underlying potential. It is clear that rates of economic growth will be lower than the long-term trend for years to come. Source: adapted from The Economist 24 April 2009 http://www.economist.com/opinion/displaystory.cfm?story_id=13527685. Figure 1 UK Growth rates at a 30-year low % 1.5 1.0 0.5 0.0 -0.5 -1.0 -1.5 -2.0 -2.5 90 991 992 993 994 995 996 997 998 999 000 001 002 003 004 005 006 007 008 009 1 1 1 1 1 1 2 2 2 2 2 2 2 2 2 1 1 1 2",
+   "parts": [],
+   "marks_total": 21,
+   "years": [
+    2009
+   ],
+   "year_label": "2009"
+  },
+  {
+   "question_no": 12,
+   "paper_section": "B",
+   "stem": "Extract 1 Exceptional effects on growth The 1% growth rate in real GDP in the third quarter of 2012 from the previous quarter was the strongest in five years. However, the economy is still no bigger than it was a year ago, and is 3% smaller than it was before the financial crisis hit in 2008. One-off factors such as the Queen’s Diamond Jubilee and the London Olympics also improved the third quarter figure, which was better than the 0.6% economists predicted. 5 But few believed the better data signalled the start of a strong economic recovery. Employment is rising, real disposable incomes are recovering and retail sales are picking up. However, the global economy is slowing, the government plans to reduce its budget deficit further next year and confidence among businesses and households remains fragile. 10 (Source for Figure 1 and Extract 1: © The Financial Times Ltd 2013) Extract 2 UK unemployment and employment UK ILO unemployment is at 2.51 million, up 55% since 2007, a similar increase to the US and the eurozone, according to the OECD. That eurozone average disguises huge variations, however, from rises of well over 100% in Greece and Spain to a fall of 33% in Germany. In past recessions, the proportion of the unemployed out of work for more than 12 months in the UK has typically increased to 40–50%. This time it has reached only 35%. This has been partly attributed to the welfare-to-work policies of current and previous governments which try to push people quickly back into whatever jobs are available. The UK’s strength in creating jobs, taking the number employed back above the precrisis level, has been balanced by concern about the quality of those jobs – a lot of them self-employed, part-time or temporary – and a poorer productivity performance than the average for developed countries. (Source for Figure 1 and Extract 2: © stats.oecd.org) 29 5",
+   "parts": [],
+   "marks_total": 10,
+   "years": [
+    2007,
+    2008
+   ],
+   "year_label": "2007–2008"
   },
   {
    "question_no": 13,
@@ -420,34 +348,23 @@
   {
    "question_no": 18,
    "paper_section": "B",
-   "stem": "18 Figure 3 Main reason for immigrating to UK, year ending March 2014 Other/No Reason, 13% Work, 41% Formal study, 31% Family, 15% (Source: © ONS Migration Statistics Quarterly Report, August 2014, http://www.ons.gov.uk/ons/dcp171778_375307.pdf ) Ext",
-   "parts": [
-    {
-     "letter": "",
-     "text": "18 Figure 3 Main reason for immigrating to UK, year ending March 2014 Other/No Reason, 13% Work, 41% Formal study, 31% Family, 15% (Source: © ONS Migration Statistics Quarterly Report, August 2014, http://www.ons.gov.uk/ons/dcp171778_375307.pdf ) Ext",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Figure 3 Main reason for immigrating to UK, year ending March 2014 Other/No Reason, 13% Work, 41% Formal study, 31% Family, 15%\nExtract 1 Migration trends • Net long-term migration to the UK was estimated to be 244 000 in the year ending March 2014, an increase from 175 000 in the previous 12 months. • 560 000 people immigrated to the UK in the year ending March 2014, an increase from 492 000 in the previous 12 months. • An estimated 316 000 people emigrated from the UK in the year ending March 2014. Long-term emigration has been relatively stable since 2010. • There was an increase in immigration for work (up 38 000 to 228 000).\n19 5 Extract 2 Trade deficit widens The UK’s trade position deteriorated unexpectedly in July 2014 after imports increased more than exports, frustrating the Coalition Government’s ambitions to rebalance the economy. The trade in goods deficit widened to £10.2 billion from £9.4 billion in June 2014. It almost matched the largest monthly deficit on record. The broader trade in goods and services deficit also widened in July 2014, to £3.3 billion from £2.5 billion in June 2014. The Office for National Statistics data showed a larger goods deficit in July 2014 driven by a £1.3 billion rise in imports to £34.2 billion, outpacing a £0.5 billion increase in exports to £24 billion. In 2012, the Government set a target of doubling UK exports to £1 trillion by 2020 as part of a broader ambition to rebalance the economy away from consumer spending and towards manufacturing and exports. However, exports increased by just 2.1% in 2013 to £505.6 billion, and this target is looking increasingly challenging. With the eurozone economy remaining weak and ongoing unrest in Eastern Europe and the Middle East, export growth is likely to remain low in the short term. Exchange rates are of particular concern for UK trade, according to Martin Beck, a senior economic advisor: “With around 45% of UK manufactured goods exported, overseas sales are key for contin",
+   "parts": [],
+   "marks_total": 0,
    "years": [
+    2010,
     2012,
     2013,
     2014
    ],
-   "year_label": "2012–2014"
+   "year_label": "2010–2014"
   },
   {
    "question_no": 19,
    "paper_section": "B",
-   "stem": "19 Source: statistics.gov.uk 38 5 10 Figure 2 Unemployment: ILO and the Claimant Count Millions 3.5 3 2.5 2 ILO Claimant count 1.5 1 0.5 197 4 197 8 198 2 198 6 199 0 199 4 199 8 20 02 20 06 201 0 0 Years Source: www.statistics.gov.uk Extract 2 Unemp",
-   "parts": [
-    {
-     "letter": "",
-     "text": "19 Source: statistics.gov.uk 38 5 10 Figure 2 Unemployment: ILO and the Claimant Count Millions 3.5 3 2.5 2 ILO Claimant count 1.5 1 0.5 197 4 197 8 198 2 198 6 199 0 199 4 199 8 20 02 20 06 201 0 0 Years Source: www.statistics.gov.uk Extract 2 Unemp",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Source: statistics.gov.uk 38 5 10 Figure 2 Unemployment: ILO and the Claimant Count Millions 3.5 3 2.5 2 ILO Claimant count 1.5 1 0.5 197 4 197 8 198 2 198 6 199 0 199 4 199 8 20 02 20 06 201 0 0 Years Source: www.statistics.gov.uk Extract 2 Unemployment: ILO and the Claimant Count ILO unemployment is now 6.7% (2.1 million). In some regions it is much higher, for example the West Midlands (8.4%) and the North East of England (8.3%). While ILO unemployment is still much lower, so far, than in the recent recessions of the 1980s and 1990s, it is forecast that the level will go above 3 million in 2010. The employment rate for people of working age is 73.8% as measured by the International Labour Organisation (ILO). The claimant count has now increased continuously for 14 months. The claimant count rate in March 2009 was 4.5% (1.5 million), up 0.2% on the previous month and 2.1% higher than in March 2008. Source: adapted from ‘First Release labour market statistics’ April 2009 ONS 39 5 Figure 3 Total immigration into the UK 1998 to 2007 Thousands 700 Immigration 600 500 400 300 200 100 0 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 Figure 4 Estimates for the main reason for immigration to the UK, 2007 No reason stated 6% Other 11% Definite job 30% Formal study 26% Looking for work 12% Accompany/join friends and family 15% Source: http://www.statistics.gov.uk/pdfdir/tim1108/pdf",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     1990,
     1998,
@@ -460,6 +377,8 @@
     2005,
     2006,
     2007,
+    2008,
+    2009,
     2010
    ],
    "year_label": "2000–2010"
@@ -467,15 +386,15 @@
   {
    "question_no": 30,
    "paper_section": "B",
-   "stem": "30 (b) Explain two possible problems for the UK economy of 35% of the unemployed being “out of work for more than 12 months” (Extract 2, lines 5 – 6). (8) (Total for Question 9 = 12 marks) 31 -0  ( *,) * * ).(,C) *< B<5< -  $,?6 $,( 64 5 (",
+   "stem": "30 (b) Explain two possible problems for the UK economy of 35% of the unemployed being “out of work for more than 12 months” (Extract 2, lines 5 – 6). (8) (Total for Question 9 = 12 marks) 31 -0 \u0011 \u0016( *\u0019,) \u0016* \u0014* ).(,C) *< \u0005B<5\u0016\u0019< - \u0014 $,?6 $,( 64 5 \u0016(",
    "parts": [
     {
      "letter": "(b)",
-     "text": "88888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888",
+     "text": "88888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 88888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 888888888888888888888888888888888888 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8 8888888888888888888888888",
      "marks": null
     }
    ],
-   "marks_total": null,
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
@@ -517,31 +436,18 @@
   {
    "question_no": 44,
    "paper_section": "B",
-   "stem": "",
-   "parts": [
-    {
-     "letter": "",
-     "text": "",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "44",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
-   "year_label": null,
-   "diagram": true
+   "year_label": null
   },
   {
    "question_no": 98,
    "paper_section": "B",
    "stem": "98 Jan",
-   "parts": [
-    {
-     "letter": "",
-     "text": "98 Jan",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
@@ -549,14 +455,8 @@
    "question_no": 99,
    "paper_section": "B",
    "stem": "99 Jan 00 Jan",
-   "parts": [
-    {
-     "letter": "",
-     "text": "99 Jan 00 Jan",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   }

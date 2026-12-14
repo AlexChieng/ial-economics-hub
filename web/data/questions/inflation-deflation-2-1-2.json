@@ -7,17 +7,17 @@
   {
    "question_no": 1,
    "paper_section": "A",
-   "stem": "1 In October 2019 the annual rate of inflation in the UK was 1.5%, as measured by the Consumer Prices Index (CPI), and 2.1%, as measured by the Retail Prices Index (RPI). (a) Define the term ‘inflation’. (1) (b) Explain one likely cause of inflation.",
+   "stem": "In October 2019 the annual rate of inflation in the UK was 1.",
    "parts": [
     {
      "letter": "(a)",
      "text": "5%, as measured by the Consumer Prices",
-     "marks": null
+     "marks": 1
     },
     {
      "letter": "(b)",
      "text": "Index (CPI), and 2.1%, as measured by the Retail Prices Inde",
-     "marks": null
+     "marks": 1
     },
     {
      "letter": "(c)",
@@ -78,12 +78,12 @@
     {
      "letter": "(a)",
      "text": "",
-     "marks": null
+     "marks": 2
     },
     {
      "letter": "(b)",
      "text": "",
-     "marks": null
+     "marks": 1
     },
     {
      "letter": "(c)",
@@ -102,48 +102,31 @@
   {
    "question_no": 5,
    "paper_section": "A",
-   "stem": "5 SECTION B Read all extracts/figures before answering. Write your answers in the spaces provided.",
-   "parts": [
-    {
-     "letter": "",
-     "text": "5 SECTION B Read all extracts/figures before answering. Write your answers in the spaces provided.",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "SECTION B Read all extracts/figures before answering. Write your answers in the spaces provided.",
+   "parts": [],
+   "marks_total": 15,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 1,
    "paper_section": "B",
-   "stem": "1 Norway 0.944 81.5",
-   "parts": [
-    {
-     "letter": "",
-     "text": "1 Norway 0.944 81.5",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Norway 0.944 81.5",
+   "parts": [],
+   "marks_total": 3,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 2,
    "paper_section": "B",
-   "stem": "2 Millions 1.5 1 0.5 0 2010 2011 2012 ILO 2013 2014 2015 Claimant count 13 2016 Figure 2: Household savings*, 2010-2015 12 % 10 8 6 4 2 0 2010 2011 2012 2013 2014 2015 * Savings as a percentage of household disposable income Figure 3: UK average hous",
-   "parts": [
-    {
-     "letter": "",
-     "text": "2 Millions 1.5 1 0.5 0 2010 2011 2012 ILO 2013 2014 2015 Claimant count 13 2016 Figure 2: Household savings*, 2010-2015 12 % 10 8 6 4 2 0 2010 2011 2012 2013 2014 2015 * Savings as a percentage of household disposable income Figure 3: UK average hous",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Millions 1.5 1 0.5 0 2010 2011 2012 ILO 2013 2014 2015 Claimant count 13 2016 Figure 2: Household savings*, 2010-2015 12 % 10 8 6 4 2 0 2010 2011 2012 2013 2014 2015 * Savings as a percentage of household disposable income Figure 3: UK average house prices, 2005–2016 Price (£ ) thousands 220 200 180 160 140 0 2006 2008 2010 2012 2014\n14 2016 Extract A Soaring house prices House prices are still rising rapidly. The average UK house price was £214 000 in June 2016, according to the Office for National Statistics (ONS). This is £24 000 more than it was at its peak in September 2007, just before the economic downturn. First-time buyers have experienced the largest rise in house prices. Even the loss of consumer confidence over Britain’s vote to leave the EU did not stop house prices from rising – annual growth increased from 5.2% in July 2016 to 5.6% in August 2016. House price growth was the strongest in London, with annual average prices rising by 9.6%. However, in Wales average house prices actually fell by 0.5% during the same period. In its first post-Brexit referendum forecast, estate agency Countrywide said that house prices will fall by 1% across the UK in 2017, before rising by 2% in 2018. Real household income in the UK fell by 10.4% in the years following the financial crisis. This increased the difference between real income and house prices. In 1997, a house cost little more than twice the average income. By early 2015, the average price of a house was five times the average annual income. 5 10 15 The rate of home ownership for 25 to 34-year-olds has fallen to 35.8% over the last twenty-five years as houses became less affordable. First-time buyers have to wait longer to save up for a house deposit. Conversely, home ownership has risen to 78.6% among those aged 65 to 74.\nExtract B UK migration trends in the year ending June 2016 Inward migration levels are among the highest ever recorded with an estimated 650 000 people moving to the UK. This is an incr",
+   "parts": [],
+   "marks_total": 1,
    "years": [
     1997,
     2006,
+    2007,
     2008,
     2010,
     2011,
@@ -160,45 +143,27 @@
   {
    "question_no": 3,
    "paper_section": "B",
-   "stem": "3 Switzerland 4 5 (Source: © United Nations Human Development Report, http://hdr.undp.org/en/content/ table-1-human-development-index-and-its-components)",
-   "parts": [
-    {
-     "letter": "",
-     "text": "3 Switzerland 4 5 (Source: © United Nations Human Development Report, http://hdr.undp.org/en/content/ table-1-human-development-index-and-its-components)",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Switzerland 4 5",
+   "parts": [],
+   "marks_total": 5,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 4,
    "paper_section": "B",
-   "stem": "04 Jan",
-   "parts": [
-    {
-     "letter": "",
-     "text": "04 Jan",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "4 UK Consumer Prices Index (the base year 2005=100) September 2013 126.8 September 2014 128.4 September 2015 128.2 (a) Calculate the percentage change in the UK Consumer Prices Index from September 2014 to September 2015. You are advised to show your",
+   "parts": [],
+   "marks_total": 4,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 5,
    "paper_section": "B",
-   "stem": "Question 5 UK inflation and economic growth Figure 1: UK inflation rate as measured by annual percentage changes in the Consumer Price Index (CPI), January 2014 to January 2018 3.5 % 3.0 2.5 2.0 1.5 1.0 0.5",
-   "parts": [
-    {
-     "letter": "",
-     "text": "Question 5 UK inflation and economic growth Figure 1: UK inflation rate as measured by annual percentage changes in the Consumer Price Index (CPI), January 2014 to January 2018 3.5 % 3.0 2.5 2.0 1.5 1.0 0.5",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "UK inflation and economic growth Figure 1: UK inflation rate as measured by annual percentage changes in the Consumer Price Index (CPI), January 2014 to January 2018 3.5 % 3.0 2.5 2.0 1.5 1.0 0.5",
+   "parts": [],
+   "marks_total": 15,
    "years": [
     2014,
     2018
@@ -208,34 +173,23 @@
   {
    "question_no": 6,
    "paper_section": "B",
-   "stem": "6 Jan 2018 Jan 2017 Jan 2016 Jan 2015 -0.5 Jan 2014 0.0 Figure 2: Selected changes to the CPI basket of goods and services, 2017 IN OUT Non-dairy milk Apple cider Jigsaw puzzles Menthol cigarettes Child scooters Child swings Cycling helmets Basic mob",
-   "parts": [
-    {
-     "letter": "",
-     "text": "6 Jan 2018 Jan 2017 Jan 2016 Jan 2015 -0.5 Jan 2014 0.0 Figure 2: Selected changes to the CPI basket of goods and services, 2017 IN OUT Non-dairy milk Apple cider Jigsaw puzzles Menthol cigarettes Child scooters Child swings Cycling helmets Basic mob",
-     "marks": null
-    }
-   ],
+   "stem": "Jan 2018 Jan 2017 Jan 2016 Jan 2015 -0.5 Jan 2014 0.0 Figure 2: Selected changes to the CPI basket of goods and services, 2017 IN OUT Non-dairy milk Apple cider Jigsaw puzzles Menthol cigarettes Child scooters Child swings Cycling helmets Basic mobile phones Figure 3: UK exports, £ billions per month, January 2014 to January 2018 52 50 £ billions 48 46 44 42 40 Jan 2018 Jan 2017 Jan 2016 Jan 2015 Jan 2014 0 Figure 4: Annual percentage change in real Gross Domestic Product (GDP), 2014-2017 2014 2015 2016 2017 United Kingdom 3.1 2.2 1.8 2.0 Developing countries (average) 4.7 4.2 4.1 4.5",
+   "parts": [],
    "marks_total": 20,
    "years": [
     2014,
     2015,
     2016,
-    2017
+    2017,
+    2018
    ],
-   "year_label": "2014–2017"
+   "year_label": "2014–2018"
   },
   {
    "question_no": 7,
    "paper_section": "B",
-   "stem": "7 Extract A Rising inflation After January 2017, the inflation rate, as measured by the Consumer Price Index (CPI), in the UK has exceeded the Bank of England’s 2% target. Sharp increases in food prices as a result of the fall in the exchange rate of",
-   "parts": [
-    {
-     "letter": "",
-     "text": "7 Extract A Rising inflation After January 2017, the inflation rate, as measured by the Consumer Price Index (CPI), in the UK has exceeded the Bank of England’s 2% target. Sharp increases in food prices as a result of the fall in the exchange rate of",
-     "marks": null
-    }
-   ],
+   "stem": "Extract A Rising inflation After January 2017, the inflation rate, as measured by the Consumer Price Index (CPI), in the UK has exceeded the Bank of England’s 2% target. Sharp increases in food prices as a result of the fall in the exchange rate of the pound have contributed to rising inflation. Between January and September 2017, food prices have increased by 3.5 percentage points. The Office for National Statistics (ONS) has identified that the rapid increase in food prices affected people on low fixed incomes the most. It leaves them with very little money to spend on relatively more expensive items. Moreover, the Bank of England has observed a rise in the size of personal debt relative to income. In order to maintain their standard of living, many consumers on low fixed incomes are using their credit cards and taking out short-term loans to fund their spending. Inflation rose to over 3% at the end of 2017 leading to the Monetary Policy Committee increasing the base rate of interest by 0.25 percentage points to 0.5% in November 2017. Wage growth has been lagging behind price rises and this is expected to continue. Basic wage increases are expected to be only around 1%. This has heaped considerable pressure on households. The ONS has updated the shopping basket that is used in the measurement of UK inflation, to reflect the lifestyle of households in the country. Technological advancements, changes in consumer tastes and a move towards health, fitness and gluten-free products have made it essential to revise the 2017 basket.\n8 5 10 15 20 Extract B Economic growth and living standards Economic growth is expected to accelerate again as foreign demand for UK exports increases due to the global economic recovery. According to some economists, consumer spending is no longer the engine of growth for the UK. The increase in exports, which is largely due to the fall in the exchange rate of the pound, is expected to be the most significant driver of the UK’s economic gro",
+   "parts": [],
    "marks_total": 8,
    "years": [
     2011,
@@ -250,15 +204,9 @@
   {
    "question_no": 8,
    "paper_section": "B",
-   "stem": "Question 8 UK incomes, inflation and monetary policy Figure 1 – UK average weekly household real income 700 680 660 £ 640 620 600 580 2006 2007 2008 2009 2010 2011 2012 2013 (Source: http://www.ons.gov.uk/ons/rel/family-spending/family-spending/ 2014",
-   "parts": [
-    {
-     "letter": "",
-     "text": "Question 8 UK incomes, inflation and monetary policy Figure 1 – UK average weekly household real income 700 680 660 £ 640 620 600 580 2006 2007 2008 2009 2010 2011 2012 2013 (Source: http://www.ons.gov.uk/ons/rel/family-spending/family-spending/ 2014",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "UK incomes, inflation and monetary policy Figure 1 – UK average weekly household real income 700 680 660 £ 640 620 600 580 2006 2007 2008 2009 2010 2011 2012 2013\nFigure 2 – UK inflation rate as measured by percentage changes in the Consumer Price Index (CPI) 6.0 5.0 4.0 % 3.0 2.0 1.0 Oct 2014 Jul 2014 Apr 2014 Jan 2014 Oct 2013 Jul 2013 Apr 2013 Jan 2013 Oct 2012 Jul 2012 Apr 2012 Jan 2012 Oct 2011 Jul 2011 Apr 2011 Jan 2011 0.0 25 Extract A Britons should not fear rise in interest rates The Monetary Policy Committee (MPC) of the Bank of England is prepared to raise interest rates “in the near future” if inflation increases, one of its senior policymakers has warned. Kristin Forbes, a member of the MPC, said a rise in borrowing costs would also be necessary should household debt reach unhealthy levels. However, she stressed that this was not yet a cause for concern. 5 With the UK’s base rate of interest at 0.5% and inflation at a record low and expected to be negative, the MPC is currently under no pressure to raise interest rates, despite Britain’s economic recovery. UK inflation is being driven lower by the slump in global oil prices, which have roughly halved since summer 2014, and the Bank’s governor Mark Carney warned earlier this month that a strong domestic economy would translate into higher UK inflation over the medium term. “The most likely next move in monetary policy is an increase in interest rates. The message is clear,” Carney said. Forbes said that “even the more lagged effects of the rise in the value of the pound will likely peak in the first part of this year and also gradually fade. Inflation will then most likely bounce back. 10 15 “Since interest rates take well over a year to be fully effective, they should be adjusted to respond to inflationary risks at that time horizon – when all of these effects have diminished – rather than respond to today’s inflation.”\nExtract B Deflation is bad news The problem with deflation is that once you have",
+   "parts": [],
+   "marks_total": 18,
    "years": [
     1999,
     2004,
@@ -278,15 +226,9 @@
   {
    "question_no": 9,
    "paper_section": "B",
-   "stem": "9 UK inflation Figure 1 UK Consumer Prices Index (CPI) inflation, year on year 6 5 4 3 % 2 1 0 -1 -2 Jan-07 Jan-08 Jan-09 Jan-10 Jan-11 Jan-12 Jan-13 Jan-14 Jan-15 Figure 2 Oil price ($) per barrel 120 100 80 $ 60 40 20 0 2011 2012 2013 2014 2015 201",
-   "parts": [
-    {
-     "letter": "",
-     "text": "9 UK inflation Figure 1 UK Consumer Prices Index (CPI) inflation, year on year 6 5 4 3 % 2 1 0 -1 -2 Jan-07 Jan-08 Jan-09 Jan-10 Jan-11 Jan-12 Jan-13 Jan-14 Jan-15 Figure 2 Oil price ($) per barrel 120 100 80 $ 60 40 20 0 2011 2012 2013 2014 2015 201",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "UK inflation Figure 1 UK Consumer Prices Index (CPI) inflation, year on year 6 5 4 3 % 2 1 0 -1 -2 Jan-07 Jan-08 Jan-09 Jan-10 Jan-11 Jan-12 Jan-13 Jan-14 Jan-15 Figure 2 Oil price ($) per barrel 120 100 80 $ 60 40 20 0 2011 2012 2013 2014 2015 2016",
+   "parts": [],
+   "marks_total": 20,
    "years": [
     2011,
     2012,
@@ -300,7 +242,7 @@
   {
    "question_no": 10,
    "paper_section": "B",
-   "stem": "10 (a) With reference to the first paragraph of Extract A and Figure 1, explain how the change in the exchange rate of the pound has ‘contributed to rising inflation’ (Extract A, line 4). (4)",
+   "stem": "But we do not have to worry about that yet. Here is why the UK is experiencing good deflation. • Falling commodity prices An excess supply of oil has driven down its price. This has had a positive knock-on effect on many businesses in the form of lower costs. In the retail sector in particular, prices are lower because goods are cheaper to manufacture and transport. Also lower petrol prices have eased the pressure on drivers’ wallets. Many commodity prices have fallen, from oil to agricultural produce to metals. Often, these lower prices are passed on to the consumer – which pulls down inflation. 15 20 Falling food and fuel prices have boosted the spending power of households across the country and businesses can spend less on moving goods and people across the world and more on paying down debt, investing in equipment, hiring staff or offering pay rises. • Real wage growth is stronger and consumers are still spending money For much of 2015, CPI inflation has been at or very close to 0%. At the same time, wage growth excluding bonuses, rose to 2.9% over the year, according to the ONS. Previously, real wages had been in decline, so this is a welcome reversal. If consumers were not spending, we would be worried. But amid record high employment levels and real wage increases, consumer spending is on the rise while the household savings ratio is falling. • 30 Inflation has been stable and is set to rise soon Investec Economics, an investment bank, reported: “The inflation rate has remained remarkably stable in recent months: today’s data marks the eighth month running where the inflation rate has remained fairly steady within the -0.1% to +0.1% range. During this period, we have not seen a worrying change in inflation expectations.” • 25 35 It gives the Bank of England breathing space on interest rates Policymakers at the Bank of England are juggling when best to raise the base rate from its all-time low of 0.5% as the economy recovers from the financial crisis. This is",
    "parts": [
     {
      "letter": "(a)",
@@ -335,37 +277,25 @@
   {
    "question_no": 12,
    "paper_section": "B",
-   "stem": "",
-   "parts": [
-    {
-     "letter": "",
-     "text": "",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Inflation, living standards and monetary policy Figure 1 UK Consumer Price Index (CPI) UK CPI (Annual Average) 2005 = 100 UK CPI percentage change over 12 months 2008 108.5 3.6% 2009 110.8 2.2% 2010 114.5 3.3% 2011 119.6 4.5% 2012 123.0 2.8%\nExtract 1 Living standards fall in the UK and inequality rises between generations According to the Institute for Fiscal Studies the standard of living in Britain has fallen as the average household income fell by 2.4% over the period 2008–9 to 2010–11. This has coincided with rising inequality of income between different generations. Using data from government income surveys of more than 750 000 households, analysis by the Financial Times shows that the average real household disposable income for people aged 20–29 fell 6.3% between 2008–09 and 2010–11. This figure takes account of CPI inflation reducing the purchasing power of money. If housing costs are included, the fall was even larger, at 9%. In contrast, households with people in their 60s, 70s and 80s saw average real disposable incomes rise by about 1% over the same two-year period. That finding supports a longer-term study by the Office for National Statistics showing that pensioners saw the fastest growth in living standards for any group in Britain during the past 35 years. According to Robert Joyce of the Institute for Fiscal Studies, the government’s planned changes to the tax and benefit system up to 2015 will mean pensioner households will lose less on average than younger adults aged 20–29, who will see their living standards squeezed further. This latter age group is particularly affected by a high rate of unemployment, annual benefit rises capped at 1% in nominal terms and falling real wages. 59 5 10 15 Extract 2 Inflation Recessions are normally associated with falling inflation rates. However, since the recession started in 2008 the Bank of England’s Monetary Policy Committee (MPC) has overseen several periods in which inflation has exceeded the upper limi",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2008,
     2009,
     2010,
     2011,
-    2012
+    2012,
+    2015
    ],
-   "year_label": "2008–2012",
-   "diagram": true
+   "year_label": "2008–2015"
   },
   {
    "question_no": 13,
    "paper_section": "B",
-   "stem": "13 Balance of payments, Inflation and Investment Figure 1 Oil price (Brent Crude Oil), US dollars per barrel from January 2005 to March 2012",
-   "parts": [
-    {
-     "letter": "",
-     "text": "13 Balance of payments, Inflation and Investment Figure 1 Oil price (Brent Crude Oil), US dollars per barrel from January 2005 to March 2012",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Balance of payments, Inflation and Investment Figure 1 Oil price (Brent Crude Oil), US dollars per barrel from January 2005 to March 2012",
+   "parts": [],
+   "marks_total": 6,
    "years": [
     2005,
     2012
@@ -375,20 +305,15 @@
   {
    "question_no": 14,
    "paper_section": "B",
-   "stem": "14 Real incomes, growth and monetary and fiscal policy Extract 1 UK incomes fall more than 3.5% in real terms in 2011, ONS reveals UK households are facing pay cuts in real terms of more than 3.5% as salary increases fail to keep pace with inflation,",
-   "parts": [
-    {
-     "letter": "",
-     "text": "14 Real incomes, growth and monetary and fiscal policy Extract 1 UK incomes fall more than 3.5% in real terms in 2011, ONS reveals UK households are facing pay cuts in real terms of more than 3.5% as salary increases fail to keep pace with inflation,",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Real incomes, growth and monetary and fiscal policy Extract 1 UK incomes fall more than 3.5% in real terms in 2011, ONS reveals UK households are facing pay cuts in real terms of more than 3.5% as salary increases fail to keep pace with inflation, official figures reveal. The median salary for a full-time worker in the UK rose 1.4% in 2011 to £26 244, compared with a headline Consumer Price Index (CPI) inflation rate of 5%, according to the Office for National Statistics (ONS). The General Secretary of the Trades Union Congress (TUC), Brendan Barber, said the latest figures showed the UK’s sluggish economic growth was due to a squeeze on wages rather than the wider economic crises. “Today’s figures confirm that 2011 has been a year of wage stagnation, with pay rises far outstripped by inflation, and lowpaid employees being squeezed particularly hard,” he said. “Falling wages and selfdefeating austerity have been the main reasons for the UK’s economic woes, rather than a eurozone crisis which has yet to fully show up in official statistics,” he further added. 5 10 Extract 2 UK growth for final quarter of 2011 revised down Britain’s struggle to shake off the effects of the recession has been set back by news that the economy shrank more than previously thought in the final quarter of 2011 and remains no bigger than in the autumn of 2010. The Office for National Statistics estimated that the Gross Domestic Product (GDP) fell 0.3% in the fourth quarter of 2011, down from its previous estimate of 0.2%. Though most think the economy is now growing again, the figures still provided fresh information for critics of the coalition government’s fiscal (budget) deficit reduction policies of cuts in government spending and increases in tax. An opposition spokesman said the news showed the March 2012 Budget from Chancellor George Osborne “made the wrong choice in sticking to policies that are failing on jobs, growth and the deficit.” 5 10 Extract 3 Outlook for the UK Economy 2012",
+   "parts": [],
+   "marks_total": 10,
    "years": [
     2011,
+    2012,
     2013
    ],
-   "year_label": "2011、2013"
+   "year_label": "2011–2013"
   },
   {
    "question_no": 15,
@@ -408,15 +333,9 @@
   {
    "question_no": 16,
    "paper_section": "B",
-   "stem": "16 Public Sector cuts, unemployment and inflation targets Extract 1 Cutting back the state The Chancellor of the Exchequer, George Osborne, insisted that harsh medicine was vital to cut Britain’s huge budget deficit, expected to be 10% of GDP in 2010",
-   "parts": [
-    {
-     "letter": "",
-     "text": "16 Public Sector cuts, unemployment and inflation targets Extract 1 Cutting back the state The Chancellor of the Exchequer, George Osborne, insisted that harsh medicine was vital to cut Britain’s huge budget deficit, expected to be 10% of GDP in 2010",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Public Sector cuts, unemployment and inflation targets Extract 1 Cutting back the state The Chancellor of the Exchequer, George Osborne, insisted that harsh medicine was vital to cut Britain’s huge budget deficit, expected to be 10% of GDP in 2010–11. Total cuts in public sector spending of £81 billion are to be made by 2014–15. Nevertheless, total spending is planned to be 6% higher in cash terms in 2014–15 than 2010–11, but in real terms to be 3% lower. Some spending is beyond the Chancellor’s control: debt interest is likely to rise from £43 billion this year to £63 billion by 2014–15 as a result of the surge in government borrowing. As well as efficiency savings, one obvious way to reduce costs is to keep pay down. The government has already announced a two-year pay freeze for public-sector staff. State employers could carry on in this spirit after that, pointing out that the more pay can be kept down, the fewer the job losses. But job losses there will be, amounting to probably about half a million (out of a public sector workforce of about 6 million) by the end of 2014. Figure 1 Planned real percentage changes in UK public expenditure by government department between the fiscal years 2010–11 and 2014–15 International Development NHS Defence Education Transport Home Office Justice Local government grants Business, Innovation and Skills Environment, food and rural affairs Communities 80% 60% 40% 20% 0% 20% 40% Decrease Increase (Source for figure 1 and extract 1: © The Economist Newspaper, Oct 21st 2010) 76 5 10 Extract 2 The inflation overshoot continues For the fourth time this year, the Governor of the Bank of England, Mervyn King, has had to write to the Chancellor of the Exchequer explaining why inflation is above 3%. According to the Bank’s own forecast published in its Inflation Report on November 10th 2010, Mr King is likely to be writing yet more letters in 2011 to George Osborne at the Treasury. Figures out today from the Office for National Statistics",
+   "parts": [],
+   "marks_total": 44,
    "years": [
     1997,
     2010,
@@ -428,14 +347,8 @@
   {
    "question_no": 17,
    "paper_section": "B",
-   "stem": "17 Inflation and growth Figure 1 Rates of Inflation in the UK, year on year percentage changes % 6 5 4 3 CPI 2 1 0 RPI –1 –2 Feb May Aug Nov Feb May Aug Nov ­ ° ® ° ¯ ­ ° ® ° ¯ Nov 2007 2008 2009 Source: http://www.statistics.gov.uk/pdfdir/cpi1209.pd",
-   "parts": [
-    {
-     "letter": "",
-     "text": "17 Inflation and growth Figure 1 Rates of Inflation in the UK, year on year percentage changes % 6 5 4 3 CPI 2 1 0 RPI –1 –2 Feb May Aug Nov Feb May Aug Nov ­ ° ® ° ¯ ­ ° ® ° ¯ Nov 2007 2008 2009 Source: http://www.statistics.gov.uk/pdfdir/cpi1209.pd",
-     "marks": null
-    }
-   ],
+   "stem": "Inflation and growth Figure 1 Rates of Inflation in the UK, year on year percentage changes % 6 5 4 3 CPI 2 1 0 RPI –1 –2 Feb May Aug Nov Feb May Aug Nov ­ ° ® ° ¯ ­ ° ® ° ¯ Nov 2007 2008 2009 Source: http://www.statistics.gov.uk/pdfdir/cpi1209.pdf produced on 15th December 2009. Figure 2 Annual percentage change in Gross Domestic Product (GDP) at constant prices Forecast Country 2007 2008 2009 2010 Germany 2.5 1.2 -5.0 1.2 United Kingdom 2.6 0.5 -4.9 1.3 United States 2.1 0.4 -2.4 3.1 Developing Economies 8.3 6.1 2.4 6.3 Source: www.imf.org (World Economic Outlook Database April 2010).",
+   "parts": [],
    "marks_total": 6,
    "years": [
     2007,
@@ -448,61 +361,42 @@
   {
    "question_no": 18,
    "paper_section": "B",
-   "stem": "18 Monetary Policy Extract 1 MPC agreement on rates freeze All nine members of the Bank of England’s Monetary Policy Committee (MPC) voted in favour of freezing interest rates at an historic low of 0.5 per cent, according to the minutes of their Apri",
-   "parts": [
-    {
-     "letter": "",
-     "text": "18 Monetary Policy Extract 1 MPC agreement on rates freeze All nine members of the Bank of England’s Monetary Policy Committee (MPC) voted in favour of freezing interest rates at an historic low of 0.5 per cent, according to the minutes of their Apri",
-     "marks": null
-    }
+   "stem": "Monetary Policy Extract 1 MPC agreement on rates freeze All nine members of the Bank of England’s Monetary Policy Committee (MPC) voted in favour of freezing interest rates at an historic low of 0.5 per cent, according to the minutes of their April 2009 meeting. The MPC has aggressively cut the cost of borrowing from 5 per cent to 0.5 per cent since October 2008 in an effort to stimulate UK economic growth. 5 Policy makers noted that the prospect of households holding back on spending was probably the biggest risk to an economic recovery. Household consumption fell by 1 per cent in the fourth quarter of 2008 and the ratio of savings to disposable income was higher than expected. Since then, developments in household spending have been more encouraging. Data on retail sales and car registrations have suggested a slowdown in the rate of decline of consumption. There are indications that confidence and affordability in the housing market are improving, although from very low levels, in the first quarter of 2009. Nevertheless, it is too soon to be sure whether a more significant recovery in consumers’ expenditure is in prospect. The Committee noted that consumer price inflation had risen to 3.2 per cent in February, higher than expected and above the MPC’s own target. Despite this, the Committee continued to hold the view that inflation would fall back below its 2 per cent target by the second half of the year. Source: adapted from The Times Online April 22, 2009. Figure 1: UK average house prices indicated by two large mortgage lenders, by quarter, 1999–2009 £ 250,000 Halifax Nationwide 200,000 150,000 100,000 50,000 Years 88 8 9 20 0 20 0 20 07 6 20 0 20 05 4 20 0 20 03 20 02 20 01 0 20 0 199 9 0.00 Source: Halifax/Nationwide 10 15 6.0 5.0 4.0 3.0 2.0 1.0 19 9 19 9 9 20 00 20 01 20 02 20 02 20 03 20 04 20 05 20 05 20 06 20 07 20 08 20 08 0.0 9 multiple of average income Figure 2: Average house prices (bought by first-time buyers) as a multiple of average income, by qu",
+   "parts": [],
+   "marks_total": 8,
+   "years": [
+    2008,
+    2009
    ],
-   "marks_total": null,
-   "years": [],
-   "year_label": null
+   "year_label": "2008–2009"
   },
   {
    "question_no": 19,
    "paper_section": "B",
-   "stem": "",
-   "parts": [
-    {
-     "letter": "",
-     "text": "",
-     "marks": null
-    }
-   ],
+   "stem": "Measures of economic performance Figure 1 Measures of economic performance, selected developed countries Economic growth % (2006) France Germany Spain United Kingdom 2.0 2.0 2.7 2.3 Current account Inflation Human of the Balance of (% increase in Development Payments Index (HDI) value CPI) (% of GDP) (2006) (2005) (2006) 0.952 1.8 =-1.8 1.8 =5.1 0.935 2.8 -10.2 0.949 2.0 =-3.6 0.946 Source: www.imf.org (2007 report) and www.undp.org (2007 report of HDI based on 2005 values) Figure 2 School enrolment figures and HDI ranks, selected developed and developing economies (2005) Economy France Spain United Kingdom Pakistan Kenya Ethiopia Niger Combined enrolment ratio for primary and secondary education (%) 99.5 98.5 97.5 44.5 60.5 44.5 24.5 HDI Rank 110 113 116 136 148 169 174 Source: http://hdr.undp.org/en/statistics (2007 report based on 2005 figures) 92",
+   "parts": [],
    "marks_total": 4,
-   "years": [],
-   "year_label": null,
-   "diagram": true
-  },
-  {
-   "question_no": 20,
-   "paper_section": "B",
-   "stem": "Question 20 Demand management Extract 1 Bank of England cuts interest rates again The Bank of England’s Monetary Policy Committee today voted to reduce the official interest rate. The prospects for global output growth abroad have worsened and the di",
-   "parts": [
-    {
-     "letter": "",
-     "text": "Question 20 Demand management Extract 1 Bank of England cuts interest rates again The Bank of England’s Monetary Policy Committee today voted to reduce the official interest rate. The prospects for global output growth abroad have worsened and the di",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
    "years": [],
    "year_label": null
   },
   {
+   "question_no": 20,
+   "paper_section": "B",
+   "stem": "Demand management Extract 1 Bank of England cuts interest rates again The Bank of England’s Monetary Policy Committee today voted to reduce the official interest rate. The prospects for global output growth abroad have worsened and the disruption to world financial markets has continued. In the UK, credit conditions for households and businesses are tightening. Consumer spending growth appears to have eased. Although the substantial fall in the sterling exchange rate is likely to lessen the effects of the fall in aggregate demand, output growth has moderated to around its historical average rate and business surveys suggest that further slowing is in prospect. These developments might lead to CPI inflation falling below target in the long run. CPI inflation, at 2.1% in December 2007, was close to the inflation target, but higher energy and food prices are expected to raise the rate of inflation, possibly quite sharply, in the short run. The lower level of sterling will significantly increase import costs. Source: Adapted from press release February 2008 www.bankofengland.co.uk Figure 1 The Bank of England’s official interest rate 6.25 6.00 5.75 5.50 5.25 5.00 % 4.75 4.50 4.25 4.00 3.75 3.50 3.25 3.00 2.75 February 2008 November 2008 Mar",
+   "parts": [],
+   "marks_total": 14,
+   "years": [
+    2007,
+    2008
+   ],
+   "year_label": "2007–2008"
+  },
+  {
    "question_no": 21,
    "paper_section": "B",
-   "stem": "21 Extract A European Central Bank disappoints markets with weaker than expected stimulus Mario Draghi, president of the European Central Bank (ECB), surprised financial markets in November 2015 with a less ambitious package of monetary stimulus than",
-   "parts": [
-    {
-     "letter": "",
-     "text": "21 Extract A European Central Bank disappoints markets with weaker than expected stimulus Mario Draghi, president of the European Central Bank (ECB), surprised financial markets in November 2015 with a less ambitious package of monetary stimulus than",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Extract A European Central Bank disappoints markets with weaker than expected stimulus Mario Draghi, president of the European Central Bank (ECB), surprised financial markets in November 2015 with a less ambitious package of monetary stimulus than many had anticipated. The ECB cut its base interest rate by 0.1% to minus 0.3% in order to encourage private banks to lend funds to companies and households rather than deposit them at the central bank. The central bank agreed to extend its €60 billion (£45 billion) monthly bond-buying quantitative easing (QE) programme for a further six months. The ECB’s €1.1 trillion QE scheme had originally been due to end in September 2016. 5 “We are doing more because it works,” Mr Draghi said. Yet the ECB did not increase the size of its monthly asset purchases and also disappointed those expecting that it would cut interest rates more aggressively. 10 The euro rose almost 3% against the dollar to $1.08 after the announcement. Italian and Spanish bond yields both jumped by 0.27% to 1.62% and 1.72% respectively. The ECB’s economists reduced their inflation forecasts for the next two years. They now predict consumer prices in the Eurozone rising by just 1% in 2016 and 1.6% in 2017 – still below the central bank’s ceiling of 2%. In November 2015, the inflation rate was just 0.1% and core inflation, excluding volatile items such as fuel and food, dropped to 0.9%. Mr Draghi stressed again that monetary policy alone could not restore the Eurozone to economic health. He called for looser fiscal policy among member states to support aggregate demand and more rapid implementation of supply-side reforms. “In order to reap the full benefits from our monetary policy measures, other policy areas must contribute decisively,” he said.\n22 15 20",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2015,
     2016,
@@ -513,31 +407,18 @@
   {
    "question_no": 24,
    "paper_section": "B",
-   "stem": "",
-   "parts": [
-    {
-     "letter": "",
-     "text": "",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "24",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
-   "year_label": null,
-   "diagram": true
+   "year_label": null
   },
   {
    "question_no": 25,
    "paper_section": "B",
-   "stem": "25 However, there are hints that things might start to change as the lower exchange rate and other factors have an impact on strategic decisions. Many manufacturers are discussing bringing parts of their production home because of high wage inflation",
-   "parts": [
-    {
-     "letter": "",
-     "text": "25 However, there are hints that things might start to change as the lower exchange rate and other factors have an impact on strategic decisions. Many manufacturers are discussing bringing parts of their production home because of high wage inflation",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "However, there are hints that things might start to change as the lower exchange rate and other factors have an impact on strategic decisions. Many manufacturers are discussing bringing parts of their production home because of high wage inflation in emerging markets, the desire for more responsive supply chains and lower shipping costs. 30",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
@@ -576,30 +457,18 @@
   {
    "question_no": 36,
    "paper_section": "B",
-   "stem": "36 Figure 3 UK savings ratio (percentage of disposable income saved by households) 8 7.5 7 6.5 6 % 5.5 5 4.5 4 3.5 0 Apr 2014 Jul 2014 Oct 2014 Jan 2015 Apr 2015 Jul 2015",
-   "parts": [
-    {
-     "letter": "",
-     "text": "36 Figure 3 UK savings ratio (percentage of disposable income saved by households) 8 7.5 7 6.5 6 % 5.5 5 4.5 4 3.5 0 Apr 2014 Jul 2014 Oct 2014 Jan 2015 Apr 2015 Jul 2015",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Figure 3 UK savings ratio (percentage of disposable income saved by households) 8 7.5 7 6.5 6 % 5.5 5 4.5 4 3.5 0 Apr 2014 Jul 2014 Oct 2014 Jan 2015 Apr 2015 Jul 2015",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 37,
    "paper_section": "B",
-   "stem": "37 Extract 1 UK prices Deflation (fall in average price level) can cause concern. For the second time in 2015, the UK economy has slipped into deflation. But it is nothing to worry about. This is ‘good’ deflation, not bad. Deflation is bad when it is",
-   "parts": [
-    {
-     "letter": "",
-     "text": "37 Extract 1 UK prices Deflation (fall in average price level) can cause concern. For the second time in 2015, the UK economy has slipped into deflation. But it is nothing to worry about. This is ‘good’ deflation, not bad. Deflation is bad when it is",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Extract 1 UK prices Deflation (fall in average price level) can cause concern. For the second time in 2015, the UK economy has slipped into deflation. But it is nothing to worry about. This is ‘good’ deflation, not bad. Deflation is bad when it is the result of less money in the economy, meaning consumers are buying fewer products and services and firms are cutting prices in a bid to stimulate demand. This can lead to worsening company performances, cost cutting and redundancies. Less spending means lower demand, which damages economic growth. Worse still is the potential for a deflationary spiral – where people hold on to their money rather than spend it because they think it will be worth more in the future. This reduces aggregate demand, in turn pushing prices down further, so people hang on to their money for longer. Breaking this spiral can be difficult to achieve. 5",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2015
    ],
@@ -642,19 +511,13 @@
   {
    "question_no": 45,
    "paper_section": "B",
-   "stem": "45 Figure 3 UK Consumer Price Index (CPI) Inflation 6.0 5.0 4.0 % 3.0 2.0 1.0 Jan 2015 Jan 2014 Jan 2013 Jan 2012 Jan 2011 Jan 2010 Jan 2009 Jan 2008 Jan 2007 0.0 (Source: © Bank of England Inflation Report February 2015, http://ons.gov.uk/ons/rel/cp",
-   "parts": [
-    {
-     "letter": "",
-     "text": "45 Figure 3 UK Consumer Price Index (CPI) Inflation 6.0 5.0 4.0 % 3.0 2.0 1.0 Jan 2015 Jan 2014 Jan 2013 Jan 2012 Jan 2011 Jan 2010 Jan 2009 Jan 2008 Jan 2007 0.0 (Source: © Bank of England Inflation Report February 2015, http://ons.gov.uk/ons/rel/cp",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Figure 3 UK Consumer Price Index (CPI) Inflation 6.0 5.0 4.0 % 3.0 2.0 1.0 Jan 2015 Jan 2014 Jan 2013 Jan 2012 Jan 2011 Jan 2010 Jan 2009 Jan 2008 Jan 2007 0.0\nExtract 1 Bank of England could raise interest rates next spring, says Monetary Policy Committee (MPC) member A Bank of England policymaker, Ian McCafferty, has reinforced expectations that the first rise in interest rates will come as soon as Spring 2015, in remarks that pushed up the UK’s exchange rate. Under Governor Mark Carney, earlier this month the Bank overhauled its forward guidance policy on when rates would rise from their record low of 0.5%. At the time it said a view in the financial markets that rates could rise in the second quarter of 2015 was consistent with its goal of keeping inflation close to the Government-set 2% target. “The exact timing of course is going to depend on events that have yet to unfold in terms of how the recovery proceeds over the course of the next six to 12 months or so” said Ian McCafferty. He added that he was watching for pressures on inflation from pay deals negotiated in coming months. After years above its target, inflation has now fallen below 2% to stand at 1.9% in January 2014. “If we did see some inflationary pressure – more than we currently expect in our central case – that would if anything, I suspect, lead the Committee to consider slightly earlier rate rises.”\n46 5 10",
+   "parts": [],
+   "marks_total": 0,
    "years": [
-    2015
+    2014
    ],
-   "year_label": "2015"
+   "year_label": "2014"
   },
   {
    "question_no": 47,
@@ -678,11 +541,11 @@
    "parts": [
     {
      "letter": "(c)",
-     "text": "::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::: : : : : : : : : :",
+     "text": "::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::::::::::::::",
      "marks": null
     }
    ],
-   "marks_total": null,
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
@@ -706,15 +569,9 @@
   {
    "question_no": 64,
    "paper_section": "B",
-   "stem": "64 Extract 1 The deficit on the current account of the balance of payments continues into the first quarter of 2012 When sterling’s exchange rate fell 25% between mid-2007 and early 2009, economists thought that this would reduce the deficit in the t",
-   "parts": [
-    {
-     "letter": "",
-     "text": "64 Extract 1 The deficit on the current account of the balance of payments continues into the first quarter of 2012 When sterling’s exchange rate fell 25% between mid-2007 and early 2009, economists thought that this would reduce the deficit in the t",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Extract 1 The deficit on the current account of the balance of payments continues into the first quarter of 2012 When sterling’s exchange rate fell 25% between mid-2007 and early 2009, economists thought that this would reduce the deficit in the trade of goods and services on the current account of the balance payments and boost the UK’s economic growth. They were only half right. Exports of British goods have indeed recovered from the depths of recession – volumes are up 21% since 2009 – and a recent survey of manufacturers suggested activity expanding at a healthy pace. However the volume of goods imported has also increased, by 16% since 2009, and inflation has continued well above target. David Blanchflower, a former member of the Bank of England Monetary Policy Committee, said: “We underestimated the uplift to inflation from the depreciation … but we probably overestimated the positive effect of UK manufacturers replacing imports.” In a recent paper, two Bank of England economists tried to explain these inaccurate estimates. Perhaps, they suggested, after the long contraction of UK manufacturing, some goods are no longer made in the UK, so it is impossible to replace certain imports. British manufacturers have almost entirely abandoned some markets, particularly those for products that are labour intensive. In 1997, for example, UK producers made 16% and 22% respectively of all the leather goods and clothing sold in the country. In 2009, these market shares had fallen to 6% and 8%. Manufacturing goods in the UK also often necessitates importing raw materials, components and capital goods. This dependency on overseas suppliers is partly explained by the fact that many manufacturers agreed long-term supply contracts with cheaper overseas suppliers before the depreciation of sterling. 5 10 15 20 The Bank of England economists also noted there is still a large price differential with countries such as China and India, even after sterling’s depreciation. Furthermore",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     1997,
     2009
@@ -724,15 +581,9 @@
   {
    "question_no": 65,
    "paper_section": "B",
-   "stem": "65 Extract 2 Business Investment and Corporation tax Business investment as a share of GDP fell from nearly 13% in 2000 to below 8% in 2011 and surveys of business confidence are pessimistic. The previous government reduced corporation tax – a tax on",
-   "parts": [
-    {
-     "letter": "",
-     "text": "65 Extract 2 Business Investment and Corporation tax Business investment as a share of GDP fell from nearly 13% in 2000 to below 8% in 2011 and surveys of business confidence are pessimistic. The previous government reduced corporation tax – a tax on",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Extract 2 Business Investment and Corporation tax Business investment as a share of GDP fell from nearly 13% in 2000 to below 8% in 2011 and surveys of business confidence are pessimistic. The previous government reduced corporation tax – a tax on company profits – from 30% to 28% in 2008. The current Chancellor is gradually reducing it further to 21% by 2014, which he hopes will increase investment by between 5% and 10% per annum during 2013–16. Figure 2 Main corporation tax rate (%) planned for 2014 (selected G20 and G7 countries) % corporation tax 66 5",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2000,
     2008,
@@ -764,7 +615,7 @@
    "parts": [
     {
      "letter": "(c)",
-     "text": "70 (c) Explain two likely economic consequences of inflation falling “below the 2% target” (Extract 3, lines 5–6). (8) (Total for Question 14 = 22 marks) 71 15 Inflation and the Standard of Living Figure 1 UK rate of inflation (annual percentage change as measured by the CPI) 6 5 4 % 3 2 1 0 2008 2009 2010 2011 Extract 1 The UK rate of inflation falls A supermarket price war, cheaper air fares and lower petrol prices caused inflation to slow to 5% in October 2011, ending its recent upward trend and prompting economists to predict it will fall sharply in 2012. The annual increase in the consumer price index peaked at 5.2% in September 2011. With the cost of petrol, food and air travel all dropping in October, having risen in the same month in 2010, the overall rate of inflation was pushed down. Even though the rate of inflation has begun to fall as economists had expected, the annual rate",
+     "text": "70 (c) Explain two likely economic consequences of inflation falling “below the 2% target” (Extract 3, lines 5–6). (8) (Total for Question 14 = 22 marks) 71 15 Inflation and the Standard of Living Figure 1 UK rate of inflation (annual percentage change as measured by the CPI) 6 5 4 % 3 2 1 0 2008 2009 2010 2011 Extract 1 The UK rate of inflation falls A supermarket price war, cheaper air fares and lower petrol prices caused inflation to slow to 5% in October 2011, ending its recent upward trend and prompting economists to predict it will fall sharply in 2012. The annual increase in the consumer price index peaked at 5.2% in September 2011. With the cost of petrol, food and air travel all dropping in October, having risen in the same month in 2010, the overall rate of inflation was pushed down. Even though the rate of inflation has begun to fall as economists had expected, the annual rate remains well above the Bank of England’s 2% target, prompting another letter of explanation from Sir Mervyn King, Governor of the Bank of England, to George Osborne, Chancellor of the Exchequer. In November 2011, Sir Mervyn wrote that “inflation will fall back sharply in the next six months or so and continue falling thereafter to around target by the end of next year”. He could make the prediction because large price rises that occurred towards the end of 2010 were beginning to drop out of the inflation calculation, since they happened over a year previously. The rate of inflation would fall sharply as this process accelerated in early 2012 once the rise in value added tax to 20% no longer counted in the measure. 5 10 15 Even though Sir Mervyn pointed to lower inflation in the future, the average rate tolerated by the Bank of England over the previous four years had been 3.5%, far above the 2% target. He said the Bank had used low interest rates and monetary expansion (‘quantitative easing’) to aid the economy’s adjustment to higher energy and import prices. Without these policies, the economy would have been more vulnerable to a recession. (Source for Figure 1 and Extract 1: adapted from 'Supermarket price war eases inflation', © Financial Times, 15 November 2011) 72 20 Figure",
      "marks": 8
     }
    ],
@@ -814,19 +665,14 @@
   {
    "question_no": 85,
    "paper_section": "B",
-   "stem": "85 Extract 1 Recession to cause permanent damage The effects of the 2008-09 financial crisis and recession (at least two consecutive quarters of negative growth) has similarities to the recessions of the 1920s, 1980s and 1990s: global output is on a",
-   "parts": [
-    {
-     "letter": "",
-     "text": "85 Extract 1 Recession to cause permanent damage The effects of the 2008-09 financial crisis and recession (at least two consecutive quarters of negative growth) has similarities to the recessions of the 1920s, 1980s and 1990s: global output is on a",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Extract 1 Recession to cause permanent damage The effects of the 2008-09 financial crisis and recession (at least two consecutive quarters of negative growth) has similarities to the recessions of the 1920s, 1980s and 1990s: global output is on a persistently lower path than expected before the crisis; public finances are severely weakened; long term unemployment has increased and income inequality has risen. 5 Research by the International Monetary Fund (IMF) into previous recessions found three major forces which tended to prevent economies rebounding to their pre-crisis trends of output. First, for a period of time after the recession there is likely to be high unemployment and misallocations of resources in several sectors of the economy. An example is residential construction. If unemployment remains high for some time, former employees may lose skills and the discipline of working. Second, part of the capital stock is destroyed as some plant and equipment is scrapped prematurely. Other companies struggle to invest in viable and innovative projects because banks restrict credit to protect their finances. Third, productivity falls because there is ‘less innovation, as research and development spending tends to be scaled back in bad times’, the IMF says. Source: adapted from The Financial Times, the article ‘Recession to leave permanent scars’ by Chris Giles, 24th November 2009. 86 10 15",
+   "parts": [],
+   "marks_total": 0,
    "years": [
-    1990
+    1990,
+    2009
    ],
-   "year_label": null
+   "year_label": "2009"
   },
   {
    "question_no": 89,
@@ -861,34 +707,20 @@
   {
    "question_no": 91,
    "paper_section": "B",
-   "stem": "",
-   "parts": [
-    {
-     "letter": "",
-     "text": "",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "91",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
-   "year_label": null,
-   "diagram": true
+   "year_label": null
   },
   {
    "question_no": 93,
    "paper_section": "B",
-   "stem": "",
-   "parts": [
-    {
-     "letter": "",
-     "text": "",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "93",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
-   "year_label": null,
-   "diagram": true
+   "year_label": null
   },
   {
    "question_no": 95,
@@ -926,14 +758,8 @@
    "question_no": 98,
    "paper_section": "B",
    "stem": "98 Jan",
-   "parts": [
-    {
-     "letter": "",
-     "text": "98 Jan",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
@@ -941,14 +767,8 @@
    "question_no": 99,
    "paper_section": "B",
    "stem": "99 Jan 00 Jan",
-   "parts": [
-    {
-     "letter": "",
-     "text": "99 Jan 00 Jan",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   }

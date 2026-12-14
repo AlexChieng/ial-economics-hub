@@ -7,14 +7,8 @@
   {
    "question_no": 1,
    "paper_section": "B",
-   "stem": "Question 1 The UK economy since the financial crisis Figure 1: Pound sterling to US$ exchange rate, 2016-17 1.50 $ per £ UK votes to leave the EU 1.40 UK general election announced 1.30 Price of £1 in US dollars 1.20 1.10 (Source: adapted from https:",
-   "parts": [
-    {
-     "letter": "",
-     "text": "Question 1 The UK economy since the financial crisis Figure 1: Pound sterling to US$ exchange rate, 2016-17 1.50 $ per £ UK votes to leave the EU 1.40 UK general election announced 1.30 Price of £1 in US dollars 1.20 1.10 (Source: adapted from https:",
-     "marks": null
-    }
-   ],
+   "stem": "The UK economy since the financial crisis Figure 1: Pound sterling to US$ exchange rate, 2016-17 1.50 $ per £ UK votes to leave the EU 1.40 UK general election announced 1.30 Price of £1 in US dollars 1.20 1.10",
+   "parts": [],
    "marks_total": 12,
    "years": [
     2017
@@ -24,14 +18,8 @@
   {
    "question_no": 2,
    "paper_section": "B",
-   "stem": "Question 2 UK inflation and economic growth Figure 1: UK inflation rate as measured by annual percentage changes in the Consumer Price Index (CPI), January 2014 to January 2018 3.5 % 3.0 2.5 2.0 1.5 1.0 0.5",
-   "parts": [
-    {
-     "letter": "",
-     "text": "Question 2 UK inflation and economic growth Figure 1: UK inflation rate as measured by annual percentage changes in the Consumer Price Index (CPI), January 2014 to January 2018 3.5 % 3.0 2.5 2.0 1.5 1.0 0.5",
-     "marks": null
-    }
-   ],
+   "stem": "UK inflation and economic growth Figure 1: UK inflation rate as measured by annual percentage changes in the Consumer Price Index (CPI), January 2014 to January 2018 3.5 % 3.0 2.5 2.0 1.5 1.0 0.5",
+   "parts": [],
    "marks_total": 20,
    "years": [
     1997,
@@ -52,14 +40,8 @@
   {
    "question_no": 3,
    "paper_section": "B",
-   "stem": "Question 3 The UK economy Figure 1: Unemployment – International Labour Organisation (ILO) and the claimant count, millions, 2010-2016 3 2.5",
-   "parts": [
-    {
-     "letter": "",
-     "text": "Question 3 The UK economy Figure 1: Unemployment – International Labour Organisation (ILO) and the claimant count, millions, 2010-2016 3 2.5",
-     "marks": null
-    }
-   ],
+   "stem": "The UK economy Figure 1: Unemployment – International Labour Organisation (ILO) and the claimant count, millions, 2010-2016 3 2.5",
+   "parts": [],
    "marks_total": 20,
    "years": [
     1997,
@@ -73,14 +55,8 @@
    "question_no": 4,
    "paper_section": "B",
    "stem": "04 Jan",
-   "parts": [
-    {
-     "letter": "",
-     "text": "04 Jan",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
@@ -88,67 +64,45 @@
    "question_no": 5,
    "paper_section": "B",
    "stem": "05 Jan",
-   "parts": [
-    {
-     "letter": "",
-     "text": "05 Jan",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
   {
    "question_no": 6,
    "paper_section": "B",
-   "stem": "",
-   "parts": [
-    {
-     "letter": "",
-     "text": "",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Inflation and Unemployment in the UK Figure 1 Selected changes to the CPI basket of goods and services, 2010 IN OUT Cereal Bars Hairdryer Fruit drink in a bottle Fizzy canned drink Blu-ray disc players Disposable camera Lip gloss Lipstick http://www.guardian.co.uk/news/datablog/2010/mar/15/inflation-basket Extract 1 King says inflation surge ‘short term’ When inflation, measured by the Consumer Price Index (CPI), moves outside the tolerance of 2% + or – 1%, the Governor of the Bank of England is required to write an open letter to the Chancellor explaining the reasons for it. In February 2010 CPI inflation reached 3.5%. In his February letter the Governor, Mr King, pointed to three factors: the rise in VAT back to its pre-recession 17.5% rate, a sharp increase in oil prices of roughly 70% over the past year, and the sharp depreciation of sterling in 2007 and 2008. However, Mr King also stressed that inflation might eventually fall below target because of the sharp fall in consumer and investment spending and the build-up of spare capacity in the economy as labour, factories and equipment lie idle. 5 10 He noted that the Monetary Policy Committee (MPC) has already cut interest rates to 0.5% and the Bank of England has bought £200 bn of government bonds to encourage the commercial banks to increase lending. Source: Based on the following articles in the FT “King says inflation surge ‘short term’” by Norma Cohen published on February 16 2010 and “Farewell to QE” by Lex on 4 February 2010 http://www.ft.com/cms/s/0/d29d8984-1aea-11df-88fa-00144feab49a.html and http://www.ft.com/cms/s/3/3963580c-1199-11df-9195-00144feab49a.html Extract 2 Unemployment Headlines from the Guardian, March 2010 • • • • • Claimant count falls to 1.59 million people Labour Force Survey measure falls 33,000 to 2.45 million people But ‘economically inactive’ people rises to record 8.16 million Youth unemployment (16–25) reached over 20% (1 million) Employment level hits lowest since 2006 http://ww",
+   "parts": [],
+   "marks_total": 36,
    "years": [
+    2006,
     2007,
-    2008
+    2008,
+    2010
    ],
-   "year_label": "2007–2008",
-   "diagram": true
+   "year_label": "2006–2010"
   },
   {
    "question_no": 7,
    "paper_section": "B",
-   "stem": "7 Jan 2018 Jan 2017 Jan 2016 Jan 2015 -0.5 Jan 2014 0.0 Figure 2: Selected changes to the CPI basket of goods and services, 2017 IN OUT Non-dairy milk Apple cider Jigsaw puzzles Menthol cigarettes Child scooters Child swings Cycling helmets Basic mob",
-   "parts": [
-    {
-     "letter": "",
-     "text": "7 Jan 2018 Jan 2017 Jan 2016 Jan 2015 -0.5 Jan 2014 0.0 Figure 2: Selected changes to the CPI basket of goods and services, 2017 IN OUT Non-dairy milk Apple cider Jigsaw puzzles Menthol cigarettes Child scooters Child swings Cycling helmets Basic mob",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Jan 2018 Jan 2017 Jan 2016 Jan 2015 -0.5 Jan 2014 0.0 Figure 2: Selected changes to the CPI basket of goods and services, 2017 IN OUT Non-dairy milk Apple cider Jigsaw puzzles Menthol cigarettes Child scooters Child swings Cycling helmets Basic mobile phones Figure 3: UK exports, £ billions per month, January 2014 to January 2018 52 50 £ billions 48 46 44 42 40 Jan 2018 Jan 2017 Jan 2016 Jan 2015 Jan 2014 0 Figure 4: Annual percentage change in real Gross Domestic Product (GDP), 2014-2017 2014 2015 2016 2017 United Kingdom 3.1 2.2 1.8 2.0 Developing countries (average) 4.7 4.2 4.1 4.5",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2014,
     2015,
     2016,
-    2017
+    2017,
+    2018
    ],
-   "year_label": "2014–2017"
+   "year_label": "2014–2018"
   },
   {
    "question_no": 8,
    "paper_section": "B",
-   "stem": "8 Extract A Rising inflation After January 2017, the inflation rate, as measured by the Consumer Price Index (CPI), in the UK has exceeded the Bank of England’s 2% target. Sharp increases in food prices as a result of the fall in the exchange rate of",
-   "parts": [
-    {
-     "letter": "",
-     "text": "8 Extract A Rising inflation After January 2017, the inflation rate, as measured by the Consumer Price Index (CPI), in the UK has exceeded the Bank of England’s 2% target. Sharp increases in food prices as a result of the fall in the exchange rate of",
-     "marks": null
-    }
-   ],
+   "stem": "Extract A Rising inflation After January 2017, the inflation rate, as measured by the Consumer Price Index (CPI), in the UK has exceeded the Bank of England’s 2% target. Sharp increases in food prices as a result of the fall in the exchange rate of the pound have contributed to rising inflation. Between January and September 2017, food prices have increased by 3.5 percentage points. The Office for National Statistics (ONS) has identified that the rapid increase in food prices affected people on low fixed incomes the most. It leaves them with very little money to spend on relatively more expensive items. Moreover, the Bank of England has observed a rise in the size of personal debt relative to income. In order to maintain their standard of living, many consumers on low fixed incomes are using their credit cards and taking out short-term loans to fund their spending. Inflation rose to over 3% at the end of 2017 leading to the Monetary Policy Committee increasing the base rate of interest by 0.25 percentage points to 0.5% in November 2017. Wage growth has been lagging behind price rises and this is expected to continue. Basic wage increases are expected to be only around 1%. This has heaped considerable pressure on households. The ONS has updated the shopping basket that is used in the measurement of UK inflation, to reflect the lifestyle of households in the country. Technological advancements, changes in consumer tastes and a move towards health, fitness and gluten-free products have made it essential to revise the 2017 basket.\n9 5 10 15 20 Extract B Economic growth and living standards Economic growth is expected to accelerate again as foreign demand for UK exports increases due to the global economic recovery. According to some economists, consumer spending is no longer the engine of growth for the UK. The increase in exports, which is largely due to the fall in the exchange rate of the pound, is expected to be the most significant driver of the UK’s economic gro",
+   "parts": [],
    "marks_total": 30,
    "years": [
     2004,
@@ -163,13 +117,7 @@
    "question_no": 9,
    "paper_section": "B",
    "stem": "09 Source: ONS 48",
-   "parts": [
-    {
-     "letter": "",
-     "text": "09 Source: ONS 48",
-     "marks": null
-    }
-   ],
+   "parts": [],
    "marks_total": 25,
    "years": [
     2010
@@ -179,30 +127,20 @@
   {
    "question_no": 10,
    "paper_section": "B",
-   "stem": "10 Extract 2 Government budget deficit Provisional estimates show that for the calendar year 2007 the UK recorded a government budget deficit of £39.4 billion, which was equivalent to 2.8 per cent of gross domestic product (GDP). Source: www.statisti",
-   "parts": [
-    {
-     "letter": "",
-     "text": "10 Extract 2 Government budget deficit Provisional estimates show that for the calendar year 2007 the UK recorded a government budget deficit of £39.4 billion, which was equivalent to 2.8 per cent of gross domestic product (GDP). Source: www.statisti",
-     "marks": null
-    }
+   "stem": "Extract 2 Government budget deficit Provisional estimates show that for the calendar year 2007 the UK recorded a government budget deficit of £39.4 billion, which was equivalent to 2.8 per cent of gross domestic product (GDP). Source: www.statistics.gov.uk 7 April 2008 Figure 3 Unemployment in the UK Million people 2.00 1.75 1.50 1.25 1.00 Jan",
+   "parts": [],
+   "marks_total": 0,
+   "years": [
+    2008
    ],
-   "marks_total": null,
-   "years": [],
-   "year_label": null
+   "year_label": "2008"
   },
   {
    "question_no": 18,
    "paper_section": "B",
-   "stem": "18 Inflation of average consumer prices (percentage 15 change) 1980 12 9 1990 6 1985 2010 3 2005 1995 2000 0 0 1 2 3 4 5 6 7 8 9 10 11 12 13 unemployment rate (percentage of total labour force) *The 2010 figure is predicted Source: http://www.imf.org",
-   "parts": [
-    {
-     "letter": "",
-     "text": "18 Inflation of average consumer prices (percentage 15 change) 1980 12 9 1990 6 1985 2010 3 2005 1995 2000 0 0 1 2 3 4 5 6 7 8 9 10 11 12 13 unemployment rate (percentage of total labour force) *The 2010 figure is predicted Source: http://www.imf.org",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Inflation of average consumer prices (percentage 15 change) 1980 12 9 1990 6 1985 2010 3 2005 1995 2000 0 0 1 2 3 4 5 6 7 8 9 10 11 12 13 unemployment rate (percentage of total labour force) *The 2010 figure is predicted Source: http://www.imf.org/external/pubs/ft/weo/2010/02/weodata/index.aspx Figure 3 United Kingdom Unemployment rate by duration (annual data from the Labour Force Survey) Date Unemployed for less than one year % Unemployed for more than one year % Total % 2004 3.8 1.0 4.8 2005 3.9 1.0 4.9 2006 4.2 1.2 5.4 2007 4.1 1.3 5.4 2008 4.3 1.4 5.7 2009 5.8 2.0 7.8 Source: http://www.bankofengland.co.uk/publications/inflationreport/ir10feb3.xls",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     1990,
     1995,
@@ -250,15 +188,9 @@
   {
    "question_no": 41,
    "paper_section": "B",
-   "stem": "41 Figure 3 UK Household Savings Ratio (percentage of disposable income that is saved, using quarterly data) 14.0 12.0 10.0 % 8.0 6.0 4.0 2.0 0.0 -2.0 1990 1991 1992 1993 1994 1995 1996 1997 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009",
-   "parts": [
-    {
-     "letter": "",
-     "text": "41 Figure 3 UK Household Savings Ratio (percentage of disposable income that is saved, using quarterly data) 14.0 12.0 10.0 % 8.0 6.0 4.0 2.0 0.0 -2.0 1990 1991 1992 1993 1994 1995 1996 1997 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "Figure 3 UK Household Savings Ratio (percentage of disposable income that is saved, using quarterly data) 14.0 12.0 10.0 % 8.0 6.0 4.0 2.0 0.0 -2.0 1990 1991 1992 1993 1994 1995 1996 1997 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 Source: http://www.tutor2u.net/blog/index.php/economics/tagged/tag/savings+ratio Figure 4 Real GDP growth rates in China, 2003–2010 15% 12% 9% 6% 3% 0% 2003 2004 2005 2006 2007 2008 2009 2010* Year * Forecast Source: http://www.indexmundi.com/china/gdp_real_growth_rate.html 42 *7 To what extent might rapid economic growth conflict with at least two other macroeconomic objectives? (30) 43 44 45 ( )",
+   "parts": [],
+   "marks_total": 0,
    "years": [
     2003,
     2004,
@@ -273,31 +205,18 @@
   {
    "question_no": 46,
    "paper_section": "B",
-   "stem": "",
-   "parts": [
-    {
-     "letter": "",
-     "text": "",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "46",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
-   "year_label": null,
-   "diagram": true
+   "year_label": null
   },
   {
    "question_no": 52,
    "paper_section": "B",
-   "stem": "52 SECTION C Write your answers in the spaces provided.",
-   "parts": [
-    {
-     "letter": "",
-     "text": "52 SECTION C Write your answers in the spaces provided.",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "stem": "SECTION C Write your answers in the spaces provided.",
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
@@ -305,14 +224,8 @@
    "question_no": 98,
    "paper_section": "B",
    "stem": "98 Jan",
-   "parts": [
-    {
-     "letter": "",
-     "text": "98 Jan",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   },
@@ -320,14 +233,8 @@
    "question_no": 99,
    "paper_section": "B",
    "stem": "99 Jan 00 Jan",
-   "parts": [
-    {
-     "letter": "",
-     "text": "99 Jan 00 Jan",
-     "marks": null
-    }
-   ],
-   "marks_total": null,
+   "parts": [],
+   "marks_total": 0,
    "years": [],
    "year_label": null
   }
