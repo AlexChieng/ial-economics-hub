@@ -31,7 +31,7 @@ export default function PapersPage() {
         <div className="mb-5 -mt-2 flex flex-wrap items-center gap-2 rounded-2xl border p-3 text-[12.5px]"
           style={{ borderColor: "var(--harrow-line)", background: "#fdf9ee", color: "var(--harrow-muted)" }}>
           <b style={{ color: "var(--harrow-wine)" }}>说明：</b>
-          年份标号 = 题目数据情境年份（如 2016–2017）；题册汇编自旧考纲卷，无官方考季标签。
+          年份标号 = 题目数据情境年份（如 2016–2017）；题册汇编自旧考纲卷，无官方考季标签。末尾带「…」的题干表示 PDF 抽取在表格行处截断（原册含 Extract/图表）。
           <Zh>本页不含参考答案，请结合复习手册自查。</Zh>
         </div>
       </div>

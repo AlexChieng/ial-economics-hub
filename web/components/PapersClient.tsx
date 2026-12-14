@@ -16,6 +16,15 @@ function qtype(q: Q): "MCQ" | "SAQ" {
   return opts.length >= 4 ? "MCQ" : "SAQ";
 }
 
+/** 题干以半个单词结尾（PDF 抽取被表格行截断）→ 追加省略号，避免误以为完整 */
+function stemText(text: string): string {
+  const t = fmt(text);
+  if (!t) return t;
+  const last = t.trim().split(/\s+/).pop() || "";
+  if (/[a-z]{3,}$/.test(last) && !/[.?!)]$/.test(t.trim())) return t + " …";
+  return t;
+}
+
 /** 用户向文字呈现：MCQ 选项拆行 */
 function fmt(text: string): string {
   if (!text) return "";
@@ -222,7 +231,7 @@ export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
                 {q.year_label ? <span className="chip yr">📅 数据年份 {q.year_label}</span> : <span className="chip">年份未标</span>}
               </span>
             </div>
-            <div className="break-words text-sm whitespace-pre-line">{fmt(q.stem) || <span className="italic" style={{ color: "var(--harrow-muted)" }}>（本题含图表 · 文字部分未提取）</span>}</div>
+            <div className="break-words text-sm whitespace-pre-line">{stemText(q.stem) || <span className="italic" style={{ color: "var(--harrow-muted)" }}>（本题含图表 · 文字部分未提取）</span>}</div>
             {realParts.map((p, j) => (
               <div key={j} className="mt-2.5 rounded-xl border p-3" style={{ borderColor: "var(--harrow-line)", background: "#faf7ef" }}>
                 <div className="text-[13px] font-semibold">
