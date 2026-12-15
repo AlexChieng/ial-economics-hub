@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import type { AnswerItem } from "@/lib/loadData";
 import { Zh } from "@/components/Zh";
+import Link from "next/link";
 import { FileText, Search } from "lucide-react";
 
 const SELF_KEY = "ialAnswerSelf";
@@ -59,7 +60,7 @@ export default function AnswersClient({ items }: { items: AnswerItem[] }) {
             <b className="text-[15px]">Self-check 自评</b>
             <p className="mt-0.5 text-[12.5px]" style={{ color: "var(--harrow-muted)" }}>
               Mark <b>Got it</b> or <b>Missed</b> after revealing an answer — the weakest sections are highlighted on{" "}
-              <a href="/progress/" className="font-semibold">My Progress</a>.
+              <Link href="/progress/" className="font-semibold">My Progress</Link>.
               <Zh> 看完答案后点「答对了 / 没答对」——弱项会显示在学习总览。</Zh>
             </p>
           </div>
