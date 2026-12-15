@@ -30,8 +30,8 @@ export default function CompetitionsPage() {
           </>
         }
         stats={[
-          <span key="n"><b>{d.competitions.length}</b> 项赛事</span>,
-          <span key="p">备赛路径联动复习手册</span>,
+          <span key="n"><b>{d.competitions.length}</b> competitions</span>,
+          <span key="p">prep paths link to the booklet</span>,
         ]}
       />
 
@@ -46,22 +46,22 @@ export default function CompetitionsPage() {
               </span>
               <div>
                 <h3 className="text-base font-bold leading-tight">
-                  {c.name.zh} <span className="text-[12.5px] font-medium" style={{ color: "var(--harrow-muted)" }}>{c.name.en}</span>
+                  {c.name.en} <Zh><span className="text-[12.5px] font-medium" style={{ color: "var(--harrow-muted)" }}>{c.name.zh}</span></Zh>
                 </h3>
                 <div className="mt-1 text-xs font-semibold" style={{ color: "var(--harrow-wine)" }}>
-                  👥 {c.level} &nbsp;|&nbsp; 📅 {c.cycle}
+                  👥 {c.level_en || c.level} <Zh>{c.level}</Zh> &nbsp;|&nbsp; 📅 {c.cycle_en || c.cycle} <Zh>{c.cycle}</Zh>
                 </div>
               </div>
             </div>
             <p className="mt-3 text-[13px]" style={{ color: "var(--harrow-muted)" }}>
-              <b style={{ color: "var(--harrow-navy)" }}>赛制：</b>{c.format.zh} <Zh>{c.format.en}</Zh>
+              <b style={{ color: "var(--harrow-navy)" }}>Format:</b> {c.format.en} <Zh>{c.format.zh}</Zh>
             </p>
-            <p className="mt-1 text-[13px]" style={{ color: "var(--harrow-muted)" }}>{c.target_students}</p>
+            <p className="mt-1 text-[13px]" style={{ color: "var(--harrow-muted)" }}>{c.target_en || c.target_students} <Zh>{c.target_students}</Zh></p>
             <div className="mt-3 rounded-xl px-3.5 py-2.5 text-xs" style={{ background: "linear-gradient(90deg,#f6f1e5,#faf6ec)" }}>
-              <b style={{ color: "var(--harrow-gold)" }}>🎯 备赛路径：</b>
+              <b style={{ color: "var(--harrow-gold)" }}>🎯 Prep path 备赛路径:</b>
               {c.prep_path.map((p: any, j: number) => (
                 <div key={j} className="mt-1">
-                  • {p.step}{" "}
+                  • {p.step_en || p.step} <Zh>{p.step}</Zh>{" "}
                   {(p.sections || []).map((s: string) => secLink(s))}
                 </div>
               ))}
@@ -69,7 +69,7 @@ export default function CompetitionsPage() {
             <div className="mt-2.5 text-xs">
               {c.links.map((l: any, j: number) => (
                 <a key={j} href={l.url} target="_blank" rel="noreferrer" className="font-semibold" style={{ marginRight: 12 }}>
-                  {l.label} →
+                  {l.label_en || l.label} <Zh>{l.label}</Zh> →
                 </a>
               ))}
             </div>

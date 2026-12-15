@@ -54,7 +54,7 @@ export default function ProgressClient({
   const next = sections.filter((s) => !revised.includes(s.id)).slice(0, 4);
 
   const reset = () => {
-    if (!confirm("重置全部学习进度？此操作不可恢复。")) return;
+    if (!confirm("Reset all learning progress? This cannot be undone.")) return;
     const keys: string[] = [];
     for (let i = 0; i < localStorage.length; i++) {
       const k = localStorage.key(i) || "";
@@ -66,10 +66,10 @@ export default function ProgressClient({
   };
 
   const tiles = [
-    { icon: BookOpen, label: "复习手册 Booklet", done: stats.revisedN, total: sections.length, unit: "节", href: "/" },
-    { icon: Layers, label: "闪卡 Flashcards", done: stats.cardDone, total: totalCards, unit: "张", href: "/flashcards/" },
-    { icon: GitBranch, label: "因果链 Chains", done: stats.chainDone, total: totalChains, unit: "条", href: "/chains/" },
-    { icon: FileText, label: "真题题库 Papers", done: stats.qDone, total: totalQuestions, unit: "题", href: "/papers/" },
+    { icon: BookOpen, label: "Booklet 复习手册", done: stats.revisedN, total: sections.length, unit: "sections", href: "/" },
+    { icon: Layers, label: "Flashcards 闪卡", done: stats.cardDone, total: totalCards, unit: "cards", href: "/flashcards/" },
+    { icon: GitBranch, label: "Chains 因果链", done: stats.chainDone, total: totalChains, unit: "chains", href: "/chains/" },
+    { icon: FileText, label: "Papers 真题题库", done: stats.qDone, total: totalQuestions, unit: "questions", href: "/papers/" },
   ];
 
   return (
@@ -80,13 +80,13 @@ export default function ProgressClient({
           <div>
             <b className="text-[16px]">Your revision at a glance <span className="zh" style={{ color: "var(--harrow-gold)" }}>学习总览</span></b>
             <p className="mt-0.5 text-[12.5px]" style={{ color: "var(--harrow-muted)" }}>
-              进度保存在本机浏览器 · 换设备不会同步
+              Progress is stored in this browser — not synced across devices
               <Zh>（本机 localStorage）</Zh>
             </p>
           </div>
           <div className="text-right">
             <div className="text-[30px] font-extrabold leading-none" style={{ color: "var(--harrow-green)" }}>{stats.overall}%</div>
-            <div className="text-[11.5px]" style={{ color: "var(--harrow-muted)" }}>overall 总进度</div>
+            <div className="text-[11.5px]" style={{ color: "var(--harrow-muted)" }}>Overall 总进度</div>
           </div>
         </div>
         <div className="mt-3 h-2.5 overflow-hidden rounded-full" style={{ background: "#efe8d8" }}>
@@ -115,10 +115,10 @@ export default function ProgressClient({
       <div className="card mb-4">
         <div className="mb-2 flex items-center justify-between">
           <b className="text-[15px]">What to work on next <span className="zh" style={{ color: "var(--harrow-gold)" }}>下一步学什么</span></b>
-          <span className="text-[11.5px]" style={{ color: "var(--harrow-muted)" }}>清单已勾 {chk} 项</span>
+          <span className="text-[11.5px]" style={{ color: "var(--harrow-muted)" }}>checklist ticked: {chk}</span>
         </div>
         {next.length === 0 ? (
-          <div className="note">23 节全部已复习 —— 去做真题或闪卡巩固吧。<Zh>23 节全部标记已复习。</Zh></div>
+          <div className="note">All 23 sections revised — consolidate with questions or flashcards. <Zh>23 节全部标记已复习。</Zh></div>
         ) : (
           <div className="grid grid-cols-1 gap-2 md:grid-cols-2">
             {next.map((s) => (
@@ -126,7 +126,7 @@ export default function ProgressClient({
                 <div className="rounded-xl border px-3 py-2.5 text-[13px] transition-colors hover:bg-[#fdf9ee]"
                   style={{ borderColor: "var(--harrow-line)", color: "var(--harrow-navy)" }}>
                   <b>{s.section_no} · {s.title.en}</b>
-                  <div className="text-[11.5px]" style={{ color: "var(--harrow-muted)" }}>{s.unit} · 去复习 →</div>
+                  <div className="text-[11.5px]" style={{ color: "var(--harrow-muted)" }}>{s.unit} · Review →</div>
                 </div>
               </Link>
             ))}

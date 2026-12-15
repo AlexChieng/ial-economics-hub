@@ -9,9 +9,9 @@ import Nav from "@/components/Nav";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "A-Level Economics Hub · Edexcel IAL 经济学学习平台",
+  title: "A-Level Economics Hub · Edexcel IAL Economics",
   description:
-    "Edexcel IAL Economics 一站式备考平台：23 节双语复习手册、1,100+ 道按章节归类真题、财经新闻考点雷达、经济学竞赛中心。",
+    "Edexcel IAL Economics revision hub: 23 bilingual revision sections, 1,129 topic-organised past questions, chains of reasoning, flashcards, exam-linked news and a competitions centre.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -26,13 +26,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <b style={{ color: "var(--harrow-navy)" }}>A-Level Economics Hub</b> · Edexcel IAL Economics
             </span>
             <span className="flex gap-3">
-              <Link href="/">复习手册</Link>
-              <Link href="/flashcards/">闪卡</Link>
-              <Link href="/papers/">真题库</Link>
-              <Link href="/news/">新闻</Link>
-              <Link href="/competitions/">竞赛</Link>
+              <Link href="/">Booklet 复习手册</Link>
+              <Link href="/flashcards/">Flashcards 闪卡</Link>
+              <Link href="/papers/">Papers 真题库</Link>
+              <Link href="/news/">News 新闻</Link>
+              <Link href="/competitions/">Competitions 竞赛</Link>
             </span>
-            <span>内容版权归 Pearson Edexcel · 仅供在线学习 · 禁止下载</span>
+            <span>Content © Pearson Edexcel · for online study only · no downloads</span>
           </div>
         </footer>
       </body>

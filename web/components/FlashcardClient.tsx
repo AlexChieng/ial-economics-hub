@@ -96,8 +96,8 @@ export default function FlashcardClient({ themes, total }: { themes: FlashcardTh
           <div>
             <b className="text-[16px]">Revision dashboard <span className="zh" style={{ color: "var(--harrow-gold)" }}>复习总览</span></b>
             <p className="mt-0.5 text-[12.5px]" style={{ color: "var(--harrow-muted)" }}>
-              {total} flashcards · {themes.length} sections · 学完全部主题
-              <Zh> {total} 张闪卡 · {themes.length} 节 · 覆盖全部主题</Zh>
+              {total} flashcards · {themes.length} sections
+              <Zh> · {total} 张闪卡 · {themes.length} 节 · 覆盖全部主题</Zh>
             </p>
           </div>
           <div className="flex gap-2">
@@ -122,7 +122,7 @@ export default function FlashcardClient({ themes, total }: { themes: FlashcardTh
         <div className="mt-3 flex flex-wrap items-center gap-2">
           <span className="flex items-center gap-1.5 rounded-lg border bg-white px-2.5 py-1.5" style={{ borderColor: "var(--harrow-line)" }}>
             <Search size={14} style={{ color: "var(--harrow-muted)" }} />
-            <input className="w-44 border-0 bg-transparent text-[13px] outline-none" placeholder="搜索所有卡片"
+            <input className="w-44 border-0 bg-transparent text-[13px] outline-none" placeholder="Search all cards"
               value={kw} onChange={(e) => { setKw(e.target.value); setIdx(0); }} />
           </span>
           {(["all", "micro", "macro"] as const).map((s) => (
@@ -179,7 +179,7 @@ export default function FlashcardClient({ themes, total }: { themes: FlashcardTh
                   onClick={() => { setActiveId(t.id); setIdx(0); setFlipped(false); }}>
                   {t.id} · {t.title} <span className="zh" style={{ color: "var(--harrow-muted)" }}>{t.titleZh}</span>
                 </button>
-                <span className="text-[11.5px]" style={{ color: "var(--harrow-muted)" }}>{t.cards.length} 张 · {tp}%</span>
+                <span className="text-[11.5px]" style={{ color: "var(--harrow-muted)" }}>{t.cards.length} cards · {tp}%</span>
               </div>
               <div className="mt-1.5 h-1.5 overflow-hidden rounded-full" style={{ background: "#efe8d8" }}>
                 <div className="h-full rounded-full" style={{ width: `${tp}%`, background: "var(--harrow-green)" }} />
@@ -219,13 +219,13 @@ export default function FlashcardClient({ themes, total }: { themes: FlashcardTh
               </div>
             )}
             {!flipped && (
-              <div className="mt-6 text-xs" style={{ color: "var(--harrow-muted)" }}>点击卡片显示答案 Tap to reveal</div>
+              <div className="mt-6 text-xs" style={{ color: "var(--harrow-muted)" }}>Tap to reveal 点击显示答案</div>
             )}
           </div>
           <div className="mt-3 flex items-center justify-between gap-2">
-            <button className="btn ghost" onClick={() => go(-1)} disabled={idx === 0}><ChevronLeft size={15} /> 上一张</button>
+            <button className="btn ghost" onClick={() => go(-1)} disabled={idx === 0}><ChevronLeft size={15} /> Prev 上一张</button>
             <button className="btn ghost" onClick={undo} disabled={!history.length}><Undo2 size={14} /> Undo</button>
-            <button className="btn ghost" onClick={() => go(1)} disabled={idx >= searchPool.length - 1}>下一张 <ChevronRight size={15} /></button>
+            <button className="btn ghost" onClick={() => go(1)} disabled={idx >= searchPool.length - 1}>Next 下一张 <ChevronRight size={15} /></button>
           </div>
           {mode === "quiz" && (
             <div className="mt-3 flex justify-center gap-3">
@@ -239,12 +239,12 @@ export default function FlashcardClient({ themes, total }: { themes: FlashcardTh
           )}
           {mode === "quiz" && !flipped && (
             <div className="mt-2 text-center text-xs" style={{ color: "var(--harrow-muted)" }}>
-              先回忆答案 → 点卡片查看 → 再选「再复习 / 我掌握」
+              Recall → flip the card → rate Needs review / I know this
             </div>
           )}
         </div>
       ) : (
-        <div className="note">没有匹配的卡片。</div>
+        <div className="note">No matching cards.</div>
       )}
     </div>
   );

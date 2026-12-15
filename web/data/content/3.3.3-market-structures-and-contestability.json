@@ -15,22 +15,42 @@
   {
    "ref": "①",
    "en": "Efficiency: productive, allocative, dynamic, X-efficiency — definitions and links to structures.",
-   "zh": "效率：生产、配置、动态、X 效率——定义及其与市场结构的联系。"
+   "zh": "效率：生产效率、配置效率、动态效率、X-效率——定义及其与市场结构的联系。"
   },
   {
    "ref": "②",
    "en": "Concentration ratios: measurement and interpretation.",
-   "zh": "集中度：度量与解读。"
+   "zh": "集中度：测算与解读。"
   },
   {
-   "ref": "③④⑤⑥⑦",
-   "en": "Perfect competition, monopolistic competition, oligopoly, monopoly, monopsony: assumptions, diagrams, efficiency, evaluation. Extension: natural monopoly; third-degree price discrimination.",
-   "zh": "完全竞争、垄断竞争、寡头、垄断、买方垄断：假设、图示、效率、评估。 拓展：自然垄断；三级价格歧视。"
+   "ref": "③",
+   "en": "Perfect competition: assumptions, diagrams, efficiency and evaluation.",
+   "zh": "完全竞争：假设、图示、效率与评价。"
+  },
+  {
+   "ref": "④",
+   "en": "Monopolistic competition: assumptions, diagrams, efficiency and evaluation.",
+   "zh": "垄断竞争：假设、图示、效率与评价。"
+  },
+  {
+   "ref": "⑤",
+   "en": "Oligopoly: assumptions, diagrams, efficiency and evaluation.",
+   "zh": "寡头：假设、图示、效率与评价。"
+  },
+  {
+   "ref": "⑥",
+   "en": "Monopoly: assumptions, diagrams, efficiency and evaluation. Extension: natural monopoly.",
+   "zh": "垄断：假设、图示、效率与评价。拓展：自然垄断。"
+  },
+  {
+   "ref": "⑦",
+   "en": "Monopsony: assumptions, diagrams, efficiency and evaluation. Extension: third-degree price discrimination.",
+   "zh": "买方垄断：假设、图示、效率与评价。拓展：三级价格歧视。"
   },
   {
    "ref": "⑧",
    "en": "Contestability: hit-and-run entry, sunk costs, contestable markets and their implications.",
-   "zh": "可竞争性：打了就跑的进入、沉没成本、可竞争市场及其含义。"
+   "zh": "可竞争性：打了就跑式进入、沉没成本、可竞争市场及其含义。"
   }
  ],
  "concepts": [

@@ -15,22 +15,32 @@
   {
    "ref": "①",
    "en": "Sources of market failure: externalities, non-provision of public goods, imperfect information, moral hazard, speculation and market bubbles.",
-   "zh": "市场失灵来源：外部性、公共品无法由市场提供、信息不完全、道德风险、投机与市场泡沫。"
+   "zh": "市场失灵的来源：外部性、公共品不提供、信息不完全、道德风险、投机与市场泡沫。"
   },
   {
    "ref": "②",
    "en": "Positive and negative externalities: MPC/MSC, MPB/MSB; welfare loss/gain; diagrams.",
-   "zh": "正负外部性：私人/社会成本、私人/社会收益；福利损失/收益；图示。"
+   "zh": "正外部性与负外部性：MPC/MSC、MPB/MSB；福利损失/收益；图示。"
   },
   {
    "ref": "③",
    "en": "Non-provision of public goods: non-rival, non-excludable, free-rider problem.",
-   "zh": "公共品无法由市场提供：非竞争性、非排他性、搭便车问题。"
+   "zh": "公共品的非提供：非竞争性、非排他性、搭便车问题。"
   },
   {
-   "ref": "④⑤⑥",
-   "en": "Imperfect market information (merit/demerit goods), moral hazard, speculation and market bubbles.",
-   "zh": "信息不完全（有益品/有害品）、道德风险、投机与市场泡沫。"
+   "ref": "④",
+   "en": "Imperfect market information: merit goods and demerit goods.",
+   "zh": "信息不完全：优值品与劣值品。"
+  },
+  {
+   "ref": "⑤",
+   "en": "Moral hazard.",
+   "zh": "道德风险。"
+  },
+  {
+   "ref": "⑥",
+   "en": "Speculation and market bubbles.",
+   "zh": "投机与市场泡沫。"
   }
  ],
  "concepts": [

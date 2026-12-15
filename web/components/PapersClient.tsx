@@ -36,7 +36,7 @@ function fmt(text: string): string {
 }
 
 const TIER_COLOR: Record<number, string> = { 1: "var(--harrow-green)", 2: "var(--harrow-gold)", 3: "var(--harrow-wine)" };
-const TIER_LABEL: Record<number, string> = { 1: "T1 最先攻", 2: "T2 次优先", 3: "T3 收尾" };
+const TIER_LABEL: Record<number, string> = { 1: "T1 first", 2: "T2 next", 3: "T3 last" };
 
 export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
   const [topic, setTopic] = useState("");
@@ -118,10 +118,10 @@ export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
       {/* 分值说明卡 */}
       <div className="mb-5 grid grid-cols-2 gap-2 md:grid-cols-4">
         {[
-          { m: "1 分", t: "选择题 MCQ", d: "一个正确答案，秒判", c: "#eef2f6" },
-          { m: "4 分", t: "简答 SAQ", d: "一个要点 + 机理", c: "#eef7f0" },
-          { m: "8–14 分", t: "数据回应题", d: "两条链 + 材料数据", c: "#fdf3e3" },
-          { m: "20 分", t: "论文题 Essay", d: "Discuss + 有理有据结论", c: "#f9eef0" },
+          { m: "1 mark", t: "MCQ", d: "One correct answer", c: "#eef2f6" },
+          { m: "4 marks", t: "SAQ", d: "One point + mechanism", c: "#eef7f0" },
+          { m: "8–14 marks", t: "Data response", d: "Two chains + extract data", c: "#fdf3e3" },
+          { m: "20 marks", t: "Essay", d: "Discuss + justified conclusion", c: "#f9eef0" },
         ].map((x) => (
           <div key={x.m} className="rounded-2xl border p-3" style={{ borderColor: "var(--harrow-line)", background: x.c }}>
             <div className="text-[15px] font-extrabold" style={{ color: "var(--harrow-navy)" }}>{x.m} · {x.t}</div>
@@ -133,9 +133,9 @@ export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
       {/* 主题地图 */}
       <div className="mb-5 rounded-2xl border bg-white p-4" style={{ borderColor: "var(--harrow-line)" }}>
         <div className="mb-2.5 flex flex-wrap items-center justify-between gap-2">
-          <b className="flex items-center gap-1.5 text-[15px]"><BarChart3 size={16} style={{ color: "var(--harrow-gold)" }} /> 主题地图 Topic map · 按历史考分排优先级</b>
+          <b className="flex items-center gap-1.5 text-[15px]"><BarChart3 size={16} style={{ color: "var(--harrow-gold)" }} /> Topic map 主题地图 · ranked by past marks</b>
           <span className="text-[11.5px]" style={{ color: "var(--harrow-muted)" }}>
-            绿 = 先攻 · 琥珀 = 次之 · 红 = 收尾（按已知分值）
+            Green = do first · Amber = next · Red = last (by known marks)
           </span>
         </div>
         <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3">
@@ -151,13 +151,13 @@ export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
               }}
             >
               <div className="flex items-center justify-between gap-2">
-                <span className="text-[13px] font-bold" style={{ color: "var(--harrow-navy)" }}>
-                  {bank.section} · {bank.topic.slice(0, 34)}
+                <span className="min-w-0 flex-1 truncate text-[13px] font-bold" style={{ color: "var(--harrow-navy)" }} title={`${bank.section} · ${bank.topic}`}>
+                  {bank.section} · {bank.topic}
                 </span>
                 <span className="text-[10.5px] font-bold" style={{ color: TIER_COLOR[tier] }}>{TIER_LABEL[tier]}</span>
               </div>
               <div className="mt-1 flex items-center gap-2 text-[11.5px]" style={{ color: "var(--harrow-muted)" }}>
-                <span>{bank.count} 题</span><span>·</span><span>{marks} 分</span><span>·</span><span>已做 {done}/{bank.count}</span>
+                <span>{bank.count} q</span><span>·</span><span>{marks} marks</span><span>·</span><span>done {done}/{bank.count}</span>
               </div>
               <div className="mt-1.5 h-1 overflow-hidden rounded-full" style={{ background: "#efe8d8" }}>
                 <div className="h-full rounded-full" style={{ width: `${(done / Math.max(1, bank.count)) * 100}%`, background: "var(--harrow-green)" }} />
@@ -172,43 +172,43 @@ export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
         style={{ borderColor: "var(--harrow-line)", background: "rgba(253,251,245,.95)", backdropFilter: "blur(8px)", boxShadow: "var(--shadow-sm)" }}>
         <select className="max-w-full min-w-0 rounded-lg border bg-white px-2.5 py-2 text-[13px]" style={{ borderColor: "var(--harrow-line)" }}
           value={topic} onChange={(e) => setTopic(e.target.value)}>
-          <option value="">全部主题（{banks.length} 册）</option>
+          <option value="">All topics ({banks.length})</option>
           {banks.map((b) => (
-            <option key={b.que_pdf} value={b.que_pdf.replace(/\.pdf$/, "")}>{b.section} · {b.topic}（{b.count}题）</option>
+            <option key={b.que_pdf} value={b.que_pdf.replace(/\.pdf$/, "")}>{b.section} · {b.topic} ({b.count})</option>
           ))}
         </select>
         <select className="max-w-full min-w-0 rounded-lg border bg-white px-2.5 py-2 text-[13px]" style={{ borderColor: "var(--harrow-line)" }}
           value={unit} onChange={(e) => setUnit(e.target.value)}>
-          <option value="">全部单元</option>
+          <option value="">All units</option>
           <option>Unit 1</option><option>Unit 2</option><option>Unit 3</option><option>Unit 4</option>
         </select>
         <select className="max-w-full min-w-0 rounded-lg border bg-white px-2.5 py-2 text-[13px]" style={{ borderColor: "var(--harrow-line)" }}
           value={type} onChange={(e) => setType(e.target.value)}>
-          <option value="">全部题型</option>
-          <option value="MCQ">选择题 MCQ</option>
-          <option value="SAQ">简答/大题 SAQ</option>
+          <option value="">All types</option>
+          <option value="MCQ">MCQ</option>
+          <option value="SAQ">SAQ / long answer</option>
         </select>
         <select className="max-w-full min-w-0 rounded-lg border bg-white px-2.5 py-2 text-[13px]" style={{ borderColor: "var(--harrow-line)" }}
           value={tier} onChange={(e) => setTier(Number(e.target.value))}>
-          <option value={0}>全部梯队</option>
-          <option value={1}>T1 最先攻</option><option value={2}>T2 次优先</option><option value={3}>T3 收尾</option>
+          <option value={0}>All tiers</option>
+          <option value={1}>T1 first</option><option value={2}>T2 next</option><option value={3}>T3 last</option>
         </select>
         <button
           className={"rounded-lg border px-3 py-2 text-[13px] " + (onlyTodo ? "font-bold" : "")}
           style={onlyTodo ? { borderColor: "var(--harrow-green)", background: "#eef7f0", color: "var(--harrow-green)" } : { borderColor: "var(--harrow-line)", background: "#fff" }}
           onClick={() => setOnlyTodo((v) => !v)}
         >
-          仅看未做
+          To do only
         </button>
         <input
           className="min-w-0 flex-1 basis-[180px] rounded-lg border bg-white px-3 py-2 text-[13px] outline-none"
           style={{ borderColor: "var(--harrow-line)" }}
-          placeholder="搜索题干关键词"
+          placeholder="Search question text"
           value={kw}
           onChange={(e) => setKw(e.target.value)}
         />
         <span className="inline-flex items-center rounded-lg px-2 text-[12px]" style={{ color: "var(--harrow-muted)" }}>
-          共 {filtered.length} 题 · 已做 {totalDone}
+          {filtered.length} questions · {totalDone} done
         </span>
       </div>
 
@@ -223,20 +223,20 @@ export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
             <div className="mb-1.5 flex flex-wrap items-center justify-between gap-2">
               <span className="flex items-center gap-2 text-[15px] font-bold" style={{ color: "var(--harrow-navy)" }}>
                 Q{q.question_no}{q.paper_section && q.paper_section !== "?" ? ` · Section ${q.paper_section}` : ""}
-                <span className={"chip " + (t === "MCQ" ? "blue" : "green")}>{t === "MCQ" ? "选择题 MCQ" : "简答/大题"}</span>
+                <span className={"chip " + (t === "MCQ" ? "blue" : "green")}>{t === "MCQ" ? "MCQ" : "SAQ / long answer"}</span>
               </span>
               <span>
-                <span className="chip">{bank.section} · {bank.topic.slice(0, 28)}</span>
-                <span className="chip navy">{q.marks_total ?? "—"} 分</span>
-                {q.year_label ? <span className="chip yr">📅 数据年份 {q.year_label}</span> : <span className="chip">年份未标</span>}
+                <span className="chip" title={bank.topic} style={{ maxWidth: 260, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>{bank.section} · {bank.topic}</span>
+                <span className="chip navy">{q.marks_total ?? "—"} marks</span>
+                {q.year_label ? <span className="chip yr">📅 data year {q.year_label}</span> : <span className="chip">year n/a</span>}
               </span>
             </div>
-            <div className="break-words text-sm whitespace-pre-line">{stemText(q.stem) || <span className="italic" style={{ color: "var(--harrow-muted)" }}>（题干未提取 · 原册为图表或 Extract 题）</span>}</div>
+            <div className="break-words text-sm whitespace-pre-line">{stemText(q.stem) || <span className="italic" style={{ color: "var(--harrow-muted)" }}>（stem not captured · source is a diagram/extract question）</span>}</div>
             {realParts.map((p, j) => (
               <div key={j} className="mt-2.5 rounded-xl border p-3" style={{ borderColor: "var(--harrow-line)", background: "#faf7ef" }}>
                 <div className="text-[13px] font-semibold">
                   {p.letter ? `(${p.letter}) ` : ""}
-                  <span className="chip yr">{p.marks != null ? `${p.marks} 分` : "分值未标"}</span>
+                  <span className="chip yr">{p.marks != null ? `${p.marks} marks` : "marks n/a"}</span>
                 </div>
                 <div className="mt-1 break-words text-sm whitespace-pre-line">{fmt(p.text)}</div>
               </div>
@@ -244,13 +244,13 @@ export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
             <div className="mt-2.5 flex items-center justify-between gap-2 border-t pt-2.5" style={{ borderColor: "var(--harrow-line)" }}>
               <span className="flex items-center gap-1.5 text-[12px]" style={{ color: "var(--harrow-muted)" }}>
                 <Lightbulb size={13} style={{ color: "var(--harrow-gold)" }} />
-                答案不公开 · 用复习手册考点自查
+                Answers not published — check the booklet
               </span>
               <button className="flex items-center gap-1.5 rounded-full border px-3 py-1 text-[12.5px] font-semibold"
                 style={done ? { borderColor: "var(--harrow-green)", background: "#eef7f0", color: "var(--harrow-green)" } : { borderColor: "var(--harrow-line)", background: "#fff", color: "var(--harrow-muted)" }}
                 onClick={() => toggleAttempt(bank, q)}>
                 {done ? <CheckCircle2 size={14} /> : <Circle size={14} />}
-                {done ? "已做 ✓" : "标记已做"}
+                {done ? "Done ✓" : "Mark done"}
               </button>
             </div>
           </div>
@@ -260,11 +260,11 @@ export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
       <div className="py-4 text-center">
         {shown < filtered.length ? (
           <button className="btn navy" onClick={() => setShown(shown + PAGE)}>
-            加载更多（已显示 {shown} / {filtered.length} 题）
+            Load more (showing {shown} / {filtered.length})
           </button>
         ) : (
           <span className="text-xs" style={{ color: "var(--harrow-muted)" }}>
-            {filtered.length ? `— 已显示全部 ${filtered.length} 题 —` : "无匹配题目 · 换个筛选条件试试"}
+            {filtered.length ? `— all ${filtered.length} questions shown —` : "No matching questions — try different filters"}
           </span>
         )}
       </div>

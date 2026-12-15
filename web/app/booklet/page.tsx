@@ -10,10 +10,10 @@ export default function BookletAlias() {
 
   return (
     <div className="container-x py-16 text-center text-sm" style={{ color: "var(--harrow-muted)" }}>
-      <p>正在跳转到复习手册…</p>
+      <p>Redirecting to the booklet…</p>
       <p className="mt-3">
         <a className="btn navy" href="/">
-          进入复习手册 →
+          Open the booklet →
         </a>
       </p>
     </div>

@@ -33,9 +33,9 @@ export default function NewsPage() {
           </>
         }
         stats={[
-          <span key="c"><b>{d.count}</b> 条新闻</span>,
-          <span key="t">考点雷达自动打标</span>,
-          <span key="l">只发摘要 + 原文链接</span>,
+          <span key="c"><b>{d.count}</b> stories</span>,
+          <span key="t">exam-linked tags</span>,
+          <span key="l">summary + original link</span>,
         ]}
       />
 
@@ -54,7 +54,7 @@ export default function NewsPage() {
             </p>
             <div className="mt-2.5">{it.topic_tags.map((t, j) => <span key={j}>{tagLink(t)}</span>)}</div>
             <a className="mt-2.5 inline-block text-[13px] font-semibold" href={it.link} target="_blank" rel="noreferrer">
-              阅读原文 Read original →
+              Read original 阅读原文 →
             </a>
           </article>
         ))}

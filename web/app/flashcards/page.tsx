@@ -19,8 +19,8 @@ export default function FlashcardsPage() {
             </>
           }
           stats={[
-            <span key="t"><b>{d.total}</b> 卡片</span>,
-            <span key="s"><b>{d.themes.length}</b> 节</span>,
+            <span key="t"><b>{d.total}</b> cards</span>,
+            <span key="s"><b>{d.themes.length}</b> sections</span>,
           ]}
         />
       </div>

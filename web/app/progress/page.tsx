@@ -28,10 +28,10 @@ export default function ProgressPage() {
             </>
           }
           stats={[
-            <span key="s"><b>{sections.length}</b> 节</span>,
-            <span key="c"><b>{cards.total}</b> 闪卡</span>,
-            <span key="h"><b>{chains.total}</b> 因果链</span>,
-            <span key="q"><b>{totalQuestions}</b> 真题</span>,
+            <span key="s"><b>{sections.length}</b> sections</span>,
+            <span key="c"><b>{cards.total}</b> flashcards</span>,
+            <span key="h"><b>{chains.total}</b> chains</span>,
+            <span key="q"><b>{totalQuestions}</b> questions</span>,
           ]}
         />
       </div>

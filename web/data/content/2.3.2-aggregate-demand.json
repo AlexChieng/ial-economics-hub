@@ -15,12 +15,27 @@
   {
    "ref": "①",
    "en": "The AD curve: why it slopes downward (real balance, interest rate, international trade effects).",
-   "zh": "AD 曲线：为何向下倾斜（实际余额、利率、国际贸易效应）。"
+   "zh": "总需求曲线：为何向下倾斜（实际余额效应、利率效应、国际贸易效应）。"
   },
   {
-   "ref": "②③④⑤",
-   "en": "Components and determinants: Consumption (C), Investment (I), Government expenditure (G), Net trade (X−M).",
-   "zh": "组成部分与决定因素：消费（C）、投资（I）、政府支出（G）、净出口（X−M）。"
+   "ref": "②",
+   "en": "Consumption (C): components and determinants.",
+   "zh": "消费（C）：构成与决定因素。"
+  },
+  {
+   "ref": "③",
+   "en": "Investment (I): components and determinants.",
+   "zh": "投资（I）：构成与决定因素。"
+  },
+  {
+   "ref": "④",
+   "en": "Government expenditure (G): components and determinants.",
+   "zh": "政府支出（G）：构成与决定因素。"
+  },
+  {
+   "ref": "⑤",
+   "en": "Net trade (X−M): components and determinants.",
+   "zh": "净出口（X−M）：构成与决定因素。"
   }
  ],
  "concepts": [

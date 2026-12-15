@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { BookOpen, Layers, GitBranch, FileText, Compass, Target, Newspaper, Trophy, Menu, X } from "lucide-react";
+import { Zh } from "@/components/Zh";
 
 const LINKS = [
   { href: "/", label: "复习手册", en: "Booklet", icon: BookOpen },
@@ -41,18 +42,18 @@ export default function Nav() {
 
   return (
     <header className="site-header">
-      <div className="container-x flex flex-wrap items-center justify-between gap-x-3 py-2.5">
+      <div className="container-x flex flex-wrap items-center justify-between gap-x-2 py-2.5">
         <Link href="/" className="flex items-center gap-2.5">
           <span className="flex h-9 w-9 items-center justify-center rounded-xl text-lg"
             style={{ background: "linear-gradient(135deg, var(--harrow-navy), #2a4257)", boxShadow: "var(--shadow-sm)" }}>
             🎓
           </span>
           <span className="hidden sm:block">
-            <span className="block text-[16px] font-bold leading-tight" style={{ color: "var(--harrow-navy)" }}>
+            <span className="block text-[15px] font-bold leading-tight" style={{ color: "var(--harrow-navy)" }}>
               A-Level Economics Hub
             </span>
-            <span className="block text-[10.5px] leading-tight" style={{ color: "var(--harrow-muted)" }}>
-              Edexcel IAL · 中英双语 · 学习工具
+            <span className="hidden text-[10.5px] leading-tight 2xl:block" style={{ color: "var(--harrow-muted)" }}>
+              Edexcel IAL · bilingual study hub
             </span>
           </span>
         </Link>
@@ -60,9 +61,9 @@ export default function Nav() {
         {/* 桌面导航 */}
         <nav className="hidden items-center gap-0.5 lg:flex">
           {LINKS.map((l) => (
-            <Link key={l.href} href={l.href} className={"nav-link flex items-center gap-1" + (pathname === l.href ? " on" : "")}>
+            <Link key={l.href} href={l.href} className={"nav-link flex items-center gap-1" + (pathname === l.href ? " on" : "")} title={`${l.en} ${l.label}`}>
               <l.icon size={14} />
-              {l.label}
+              {l.en}<Zh>{l.label}</Zh>
             </Link>
           ))}
         </nav>
@@ -70,7 +71,7 @@ export default function Nav() {
         <Link href="/progress/" className="hidden items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold lg:inline-flex"
           style={{ borderColor: "var(--harrow-line)", background: "#fff", color: "var(--harrow-navy)" }}
           title="学习总览 My Progress">
-          <span style={{ color: "var(--harrow-muted)" }}>进度</span>
+          <span className="hidden 2xl:inline" style={{ color: "var(--harrow-muted)" }}>Progress</span>
           <span style={{ color: "var(--harrow-green)" }}>{prog}/23</span>
         </Link>
 
@@ -84,7 +85,7 @@ export default function Nav() {
         </span>
 
         <button className="rounded-lg border p-1.5 lg:hidden" style={{ borderColor: "var(--harrow-line)" }}
-          onClick={() => setMenu((v) => !v)} aria-label="菜单">
+          onClick={() => setMenu((v) => !v)} aria-label="Menu 菜单">
           {menu ? <X size={18} /> : <Menu size={18} />}
         </button>
       </div>
@@ -97,14 +98,14 @@ export default function Nav() {
                 className={"flex items-center gap-1.5 rounded-lg px-3 py-2 text-[13.5px] font-medium " + (pathname === l.href ? "" : "")}
                 style={pathname === l.href ? { background: "var(--harrow-navy)", color: "#fff" } : { color: "var(--harrow-navy)" }}>
                 <l.icon size={14} />
-                {l.label}
+                {l.en}<Zh>{l.label}</Zh>
               </Link>
             ))}
           </div>
           <div className="mt-2 flex items-center justify-between text-xs" style={{ color: "var(--harrow-muted)" }}>
-            <span>进度 {prog}/23</span>
+            <span>Progress {prog}/23</span>
             <Link href="/progress/" onClick={() => setMenu(false)} className="font-semibold" style={{ color: "var(--harrow-navy)" }}>
-              学习总览 My Progress →
+              My Progress 学习总览 →
             </Link>
           </div>
         </nav>

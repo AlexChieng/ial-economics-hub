@@ -92,8 +92,8 @@ export default function ChainsClient({ themes }: { themes: Theme[] }) {
                 {t.section} · {t.title.en}
               </div>
               <div className="mt-1 flex items-center justify-between text-[11.5px]" style={{ color: "var(--harrow-muted)" }}>
-                <span>{t.chains.length} 条链</span>
-                <span style={{ color: "var(--harrow-green)" }}>已探索 {doneN}/{t.chains.length}</span>
+                <span>{t.chains.length} chains</span>
+                <span style={{ color: "var(--harrow-green)" }}>explored {doneN}/{t.chains.length}</span>
               </div>
             </button>
           );
@@ -156,7 +156,7 @@ export default function ChainsClient({ themes }: { themes: Theme[] }) {
               <div className="mt-3 flex flex-wrap items-center gap-2 border-t pt-3" style={{ borderColor: "var(--harrow-line)" }}>
                 {!allRevealed ? (
                   <button className="btn navy" onClick={() => setRevealed((r) => Math.min(r + 1, chain.steps.length))}>
-                    展开下一步 Reveal next link
+                    Reveal next link 展开下一步
                   </button>
                 ) : (
                   <>
@@ -164,10 +164,10 @@ export default function ChainsClient({ themes }: { themes: Theme[] }) {
                       <CheckCircle2 size={16} /> Chain complete 链条完成
                     </span>
                     <button className="btn" onClick={complete} disabled={done[chain.id]}>
-                      {done[chain.id] ? "已记录 ✓" : "记录已探索"}
+                      {done[chain.id] ? "Recorded ✓" : "Record explored"}
                     </button>
                     <button className="btn ghost" onClick={nextChain}>
-                      下一条链 <ChevronRight size={15} />
+                      Next chain 下一条链 <ChevronRight size={15} />
                     </button>
                     <button className="btn ghost" onClick={() => setRevealed(1)}>
                       <RotateCcw size={13} /> Start again
@@ -186,7 +186,7 @@ export default function ChainsClient({ themes }: { themes: Theme[] }) {
       )}
 
       <p className="mt-4 text-center text-xs" style={{ color: "var(--harrow-muted)" }}>
-        <GitBranch size={12} style={{ display: "inline", verticalAlign: "-2px" }} /> 因果链 = 论文 AO3 分析分的骨架：原因 → 展开 → 结果。先看题干，再逐段展开，最后复述一遍。
+        <GitBranch size={12} style={{ display: "inline", verticalAlign: "-2px" }} /> Chains of reasoning are the skeleton of AO3 analysis marks: cause → development → effect. Read the prompt, reveal link by link, then retell the chain.
         <span className="zh"> 已探索进度保存在本机。</span>
       </p>
     </div>

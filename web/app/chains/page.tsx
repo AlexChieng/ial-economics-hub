@@ -20,9 +20,9 @@ export default function ChainsPage() {
             </>
           }
           stats={[
-            <span key="c"><b>{d.total}</b> 条链</span>,
-            <span key="t"><b>{d.themes.length}</b> 个主题</span>,
-            <span key="e">图示随步骤联动</span>,
+            <span key="c"><b>{d.total}</b> chains</span>,
+            <span key="t"><b>{d.themes.length}</b> topics</span>,
+            <span key="e">diagrams follow the steps</span>,
           ]}
         />
       </div>

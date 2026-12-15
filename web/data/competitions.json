@@ -1,105 +1,315 @@
 {
-  "generated_at": "2026-12-13",
-  "note": "竞赛信息需在每个赛季开始前人工复核更新（官网/公众号）；备赛路径中的章节号对应 IAL 考纲（见 02 文档）。",
-  "competitions": [
+ "generated_at": "2026-12-13",
+ "note": "竞赛信息需在每个赛季开始前人工复核更新（官网/公众号）；备赛路径中的章节号对应 IAL 考纲（见 02 文档）。",
+ "competitions": [
+  {
+   "id": "ieo",
+   "name": {
+    "en": "International Economics Olympiad (IEO)",
+    "zh": "国际经济学奥林匹克"
+   },
+   "level": "高中 G10–G12",
+   "cycle": "各国/地区选拔 3–5 月 · 全球决赛 7–8 月",
+   "format": {
+    "en": "Individual + team: Economics, Financial Literacy, Business Case",
+    "zh": "个人+团队：经济学、金融素养、商业案例"
+   },
+   "target_students": "经济学基础扎实、英语流利的学生（国家队选拔路径）",
+   "prep_path": [
     {
-      "id": "ieo",
-      "name": {"en": "International Economics Olympiad (IEO)", "zh": "国际经济学奥林匹克"},
-      "level": "高中 G10–G12",
-      "cycle": "各国/地区选拔 3–5 月 · 全球决赛 7–8 月",
-      "format": {"en": "Individual + team: Economics, Financial Literacy, Business Case", "zh": "个人+团队：经济学、金融素养、商业案例"},
-      "target_students": "经济学基础扎实、英语流利的学生（国家队选拔路径）",
-      "prep_path": [
-        {"step": "全部四单元复习（Unit 1–4）", "sections": ["1.3.1", "1.3.2", "2.3.1", "2.3.6", "3.3.3", "4.3.2", "4.3.3"]},
-        {"step": "真题库论述题特训（12/20 分题）", "papers": "data/questions/"},
-        {"step": "财经新闻室热点素材积累", "news": "data/news/"}
-      ],
-      "links": [{"label": "官网", "url": "https://ecolymp.org/"}],
-      "status": "active"
+     "step": "全部四单元复习（Unit 1–4）",
+     "sections": [
+      "1.3.1",
+      "1.3.2",
+      "2.3.1",
+      "2.3.6",
+      "3.3.3",
+      "4.3.2",
+      "4.3.3"
+     ],
+     "step_en": "Revise all four units (Unit 1–4)"
     },
     {
-      "id": "nec",
-      "name": {"en": "National Economics Challenge (NEC)", "zh": "全美经济学挑战赛"},
-      "level": "高中（Pre / DR / AS 三级）",
-      "cycle": "区域站 12 月 · 中国站 3–4 月 · 全球站 5 月",
-      "format": {"en": "Team: MCQs, case analysis, quiz bowl (Super Econ)", "zh": "团队：选择题、案例分析、经济知识竞答（Super Econ）"},
-      "target_students": "与 IAL 考纲重合度最高，适合大部分学生组队参赛",
-      "prep_path": [
-        {"step": "Unit 1–2 优先（AS 级覆盖微观+宏观）", "sections": ["1.3.1", "1.3.2", "1.3.3", "1.3.4", "1.3.5", "1.3.6", "2.3.1", "2.3.2", "2.3.3", "2.3.4", "2.3.5", "2.3.6"]},
-        {"step": "真题库 MCQ 特训（Section A 选择题）", "papers": "data/questions/"},
-        {"step": "案例题素材：新闻室「用经济学解释这则新闻」", "news": "data/news/"}
-      ],
-      "links": [{"label": "中国站", "url": "https://www.nec-china.org/"}],
-      "status": "active"
+     "step": "真题库论述题特训（12/20 分题）",
+     "papers": "data/questions/",
+     "step_en": "Essay-question drills in the question bank (12/20-mark questions)"
     },
     {
-      "id": "john-locke",
-      "name": {"en": "John Locke Essay Competition — Economics", "zh": "约翰·洛克论文竞赛（经济学组）"},
-      "level": "高中",
-      "cycle": "题目 2 月发布 · 6 月底截止 · 7 月入围通知",
-      "format": {"en": "Essay ≤ 2000 words, judged on knowledge, argument, originality", "zh": "2000 词以内论文，考察知识、论证与原创性"},
-      "target_students": "写作能力强、有升学背景提升需求的学生",
-      "prep_path": [
-        {"step": "论文结构训练（论点-证据-评估）", "sections": ["2.3.6", "4.3.5"]},
-        {"step": "新闻室专栏素材（每周热点深度分析）", "news": "data/news/"},
-        {"step": "历年题目与获奖范文研读", "links": [{"label": "官网", "url": "https://www.johnlockeinstitute.com/"}]}
-      ],
-      "links": [{"label": "官网", "url": "https://www.johnlockeinstitute.com/"}],
-      "status": "active"
-    },
-    {
-      "id": "marshall",
-      "name": {"en": "Marshall Society Essay Competition (Cambridge)", "zh": "马歇尔学会论文竞赛（剑桥）"},
-      "level": "高中",
-      "cycle": "题目夏季发布 · 8 月截止",
-      "format": {"en": "Essay ≤ 1000 words", "zh": "1000 词以内论文"},
-      "target_students": "对微观经济理论感兴趣的学生（题目偏理论）",
-      "prep_path": [
-        {"step": "深度章节：市场结构、市场失灵、劳动市场", "sections": ["3.3.3", "1.3.5", "3.3.4"]},
-        {"step": "真题库 12/20 分论述题结构训练", "papers": "data/questions/"}
-      ],
-      "links": [{"label": "官网", "url": "https://marshallsociety.com/"}],
-      "status": "active"
-    },
-    {
-      "id": "res-yey",
-      "name": {"en": "RES Young Economist of the Year", "zh": "英国皇家经济学会青年经济学家"},
-      "level": "高中",
-      "cycle": "题目 2–3 月发布 · 5 月截止",
-      "format": {"en": "Essay 1000–2500 words on a current policy topic", "zh": "1000–2500 词论文，主题紧扣宏观热点"},
-      "target_students": "关注时政、想训练政策分析能力的学生",
-      "prep_path": [
-        {"step": "宏观政策章节 + 新闻室政策新闻标签", "sections": ["2.3.6", "4.3.5"], "news": "data/news/"}
-      ],
-      "links": [{"label": "官网", "url": "https://www.res.org.uk/"}],
-      "status": "active"
-    },
-    {
-      "id": "lse-essay",
-      "name": {"en": "LSE SU Economics Essay Competition", "zh": "伦敦政经学生会经济学论文赛"},
-      "level": "高中",
-      "cycle": "春季发布 · 暑期截止",
-      "format": {"en": "Essay ≤ 1500 words", "zh": "1500 词以内论文"},
-      "target_students": "第一次参加论文赛的学生（主题多样、门槛友好）",
-      "prep_path": [
-        {"step": "论文入门：任选一章深度题训练", "sections": ["1.3.5", "4.3.6"]}
-      ],
-      "links": [{"label": "官网", "url": "https://www.lsesu.com/"}],
-      "status": "active"
-    },
-    {
-      "id": "hieec",
-      "name": {"en": "Harvard International Economics Essay Contest (HIEEC)", "zh": "哈佛国际经济学评论写作赛"},
-      "level": "高中",
-      "cycle": "秋季赛季（10–12 月）",
-      "format": {"en": "Essay, policy-oriented topics", "zh": "论文，主题偏政策与应用"},
-      "target_students": "有爬藤规划的学生",
-      "prep_path": [
-        {"step": "政策分析：财政/货币/贸易政策专题", "sections": ["2.3.6", "4.3.2", "4.3.3", "4.3.5"]},
-        {"step": "新闻室政策类新闻素材", "news": "data/news/"}
-      ],
-      "links": [{"label": "官网", "url": "https://www.thehuea.org/"}],
-      "status": "active"
+     "step": "财经新闻室热点素材积累",
+     "news": "data/news/",
+     "step_en": "Use the news room for current-affairs material"
     }
-  ]
+   ],
+   "links": [
+    {
+     "label": "官网",
+     "url": "https://ecolymp.org/",
+     "label_en": "Official site"
+    }
+   ],
+   "status": "active",
+   "level_en": "High school · Grades 10–12",
+   "cycle_en": "National selection Mar–May · Global final Jul–Aug",
+   "target_en": "Students with strong economics foundations and fluent English (national-team pathway)"
+  },
+  {
+   "id": "nec",
+   "name": {
+    "en": "National Economics Challenge (NEC)",
+    "zh": "全美经济学挑战赛"
+   },
+   "level": "高中（Pre / DR / AS 三级）",
+   "cycle": "区域站 12 月 · 中国站 3–4 月 · 全球站 5 月",
+   "format": {
+    "en": "Team: MCQs, case analysis, quiz bowl (Super Econ)",
+    "zh": "团队：选择题、案例分析、经济知识竞答（Super Econ）"
+   },
+   "target_students": "与 IAL 考纲重合度最高，适合大部分学生组队参赛",
+   "prep_path": [
+    {
+     "step": "Unit 1–2 优先（AS 级覆盖微观+宏观）",
+     "sections": [
+      "1.3.1",
+      "1.3.2",
+      "1.3.3",
+      "1.3.4",
+      "1.3.5",
+      "1.3.6",
+      "2.3.1",
+      "2.3.2",
+      "2.3.3",
+      "2.3.4",
+      "2.3.5",
+      "2.3.6"
+     ],
+     "step_en": "Prioritise Units 1–2 (AS-level covers micro + macro)"
+    },
+    {
+     "step": "真题库 MCQ 特训（Section A 选择题）",
+     "papers": "data/questions/",
+     "step_en": "MCQ drills in the question bank (Section A)"
+    },
+    {
+     "step": "案例题素材：新闻室「用经济学解释这则新闻」",
+     "news": "data/news/",
+     "step_en": "Case material: the news room’s “explain this story with economics”"
+    }
+   ],
+   "links": [
+    {
+     "label": "中国站",
+     "url": "https://www.nec-china.org/",
+     "label_en": "China site"
+    }
+   ],
+   "status": "active",
+   "level_en": "High school (Pre / DR / AS divisions)",
+   "cycle_en": "Regional round Dec · China round Mar–Apr · Global round May",
+   "target_en": "Closest match to the IAL specification — suits most students in teams"
+  },
+  {
+   "id": "john-locke",
+   "name": {
+    "en": "John Locke Essay Competition — Economics",
+    "zh": "约翰·洛克论文竞赛（经济学组）"
+   },
+   "level": "高中",
+   "cycle": "题目 2 月发布 · 6 月底截止 · 7 月入围通知",
+   "format": {
+    "en": "Essay ≤ 2000 words, judged on knowledge, argument, originality",
+    "zh": "2000 词以内论文，考察知识、论证与原创性"
+   },
+   "target_students": "写作能力强、有升学背景提升需求的学生",
+   "prep_path": [
+    {
+     "step": "论文结构训练（论点-证据-评估）",
+     "sections": [
+      "2.3.6",
+      "4.3.5"
+     ],
+     "step_en": "Essay structure training (claim–evidence–evaluation)"
+    },
+    {
+     "step": "新闻室专栏素材（每周热点深度分析）",
+     "news": "data/news/",
+     "step_en": "News-room column material (weekly deep dives)"
+    },
+    {
+     "step": "历年题目与获奖范文研读",
+     "links": [
+      {
+       "label": "官网",
+       "url": "https://www.johnlockeinstitute.com/"
+      }
+     ],
+     "step_en": "Study past questions and winning essays"
+    }
+   ],
+   "links": [
+    {
+     "label": "官网",
+     "url": "https://www.johnlockeinstitute.com/",
+     "label_en": "Official site"
+    }
+   ],
+   "status": "active",
+   "level_en": "High school",
+   "cycle_en": "Questions Feb · deadline late Jun · shortlist Jul",
+   "target_en": "Students with strong writing skills seeking a university-application edge"
+  },
+  {
+   "id": "marshall",
+   "name": {
+    "en": "Marshall Society Essay Competition (Cambridge)",
+    "zh": "马歇尔学会论文竞赛（剑桥）"
+   },
+   "level": "高中",
+   "cycle": "题目夏季发布 · 8 月截止",
+   "format": {
+    "en": "Essay ≤ 1000 words",
+    "zh": "1000 词以内论文"
+   },
+   "target_students": "对微观经济理论感兴趣的学生（题目偏理论）",
+   "prep_path": [
+    {
+     "step": "深度章节：市场结构、市场失灵、劳动市场",
+     "sections": [
+      "3.3.3",
+      "1.3.5",
+      "3.3.4"
+     ],
+     "step_en": "Deep-dive sections: market structures, market failure, labour markets"
+    },
+    {
+     "step": "真题库 12/20 分论述题结构训练",
+     "papers": "data/questions/",
+     "step_en": "Structure drills on 12/20-mark essay questions"
+    }
+   ],
+   "links": [
+    {
+     "label": "官网",
+     "url": "https://marshallsociety.com/",
+     "label_en": "Official site"
+    }
+   ],
+   "status": "active",
+   "level_en": "High school",
+   "cycle_en": "Questions summer · deadline August",
+   "target_en": "Students interested in microeconomic theory (theory-focused prompts)"
+  },
+  {
+   "id": "res-yey",
+   "name": {
+    "en": "RES Young Economist of the Year",
+    "zh": "英国皇家经济学会青年经济学家"
+   },
+   "level": "高中",
+   "cycle": "题目 2–3 月发布 · 5 月截止",
+   "format": {
+    "en": "Essay 1000–2500 words on a current policy topic",
+    "zh": "1000–2500 词论文，主题紧扣宏观热点"
+   },
+   "target_students": "关注时政、想训练政策分析能力的学生",
+   "prep_path": [
+    {
+     "step": "宏观政策章节 + 新闻室政策新闻标签",
+     "sections": [
+      "2.3.6",
+      "4.3.5"
+     ],
+     "news": "data/news/",
+     "step_en": "Macro-policy sections + policy-tagged news from the news room"
+    }
+   ],
+   "links": [
+    {
+     "label": "官网",
+     "url": "https://www.res.org.uk/",
+     "label_en": "Official site"
+    }
+   ],
+   "status": "active",
+   "level_en": "High school",
+   "cycle_en": "Questions Feb–Mar · deadline May",
+   "target_en": "Students following current affairs who want to build policy-analysis skills"
+  },
+  {
+   "id": "lse-essay",
+   "name": {
+    "en": "LSE SU Economics Essay Competition",
+    "zh": "伦敦政经学生会经济学论文赛"
+   },
+   "level": "高中",
+   "cycle": "春季发布 · 暑期截止",
+   "format": {
+    "en": "Essay ≤ 1500 words",
+    "zh": "1500 词以内论文"
+   },
+   "target_students": "第一次参加论文赛的学生（主题多样、门槛友好）",
+   "prep_path": [
+    {
+     "step": "论文入门：任选一章深度题训练",
+     "sections": [
+      "1.3.5",
+      "4.3.6"
+     ],
+     "step_en": "Essay basics: train on one deep-dive section question"
+    }
+   ],
+   "links": [
+    {
+     "label": "官网",
+     "url": "https://www.lsesu.com/",
+     "label_en": "Official site"
+    }
+   ],
+   "status": "active",
+   "level_en": "High school",
+   "cycle_en": "Spring launch · summer deadline",
+   "target_en": "First-time essay competitors (varied topics, friendly barrier)"
+  },
+  {
+   "id": "hieec",
+   "name": {
+    "en": "Harvard International Economics Essay Contest (HIEEC)",
+    "zh": "哈佛国际经济学评论写作赛"
+   },
+   "level": "高中",
+   "cycle": "秋季赛季（10–12 月）",
+   "format": {
+    "en": "Essay, policy-oriented topics",
+    "zh": "论文，主题偏政策与应用"
+   },
+   "target_students": "有爬藤规划的学生",
+   "prep_path": [
+    {
+     "step": "政策分析：财政/货币/贸易政策专题",
+     "sections": [
+      "2.3.6",
+      "4.3.2",
+      "4.3.3",
+      "4.3.5"
+     ],
+     "step_en": "Policy analysis: fiscal / monetary / trade policy topics"
+    },
+    {
+     "step": "新闻室政策类新闻素材",
+     "news": "data/news/",
+     "step_en": "Policy stories from the news room"
+    }
+   ],
+   "links": [
+    {
+     "label": "官网",
+     "url": "https://www.thehuea.org/",
+     "label_en": "Official site"
+    }
+   ],
+   "status": "active",
+   "level_en": "High school",
+   "cycle_en": "Autumn season (Oct–Dec)",
+   "target_en": "Students targeting top US universities"
+  }
+ ]
 }

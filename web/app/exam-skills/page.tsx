@@ -11,12 +11,12 @@ const AO = [
 ];
 
 const COMMANDS = [
-  { word: "Define / State", marks: "1–2 分", need: "One precise term or one point — no development.", zh: "一个准确术语或一个要点，无需展开。" },
-  { word: "Calculate", marks: "2–4 分", need: "Show formula, workings and the interpretation (elastic vs inelastic, etc.).", zh: "写出公式、计算过程与解读（如富有/缺乏弹性）。" },
-  { word: "Explain", marks: "4 分", need: "One point + mechanism, or two points with a chain — cause → development → effect.", zh: "一个要点充分展开，或两个要点各配因果链。" },
-  { word: "Analyse", marks: "8 分", need: "Two linked chains, each with application to the extract — causes, effects, who is affected.", zh: "两条完整因果链，各结合材料应用。" },
-  { word: "Assess", marks: "14 分", need: "Both sides plus a judgement — magnitude, time period, who/which context matters.", zh: "正反两面 + 判断：幅度、时间、具体情境。" },
-  { word: "Discuss", marks: "20 分", need: "Balanced analysis with evaluation throughout, ending in a justified conclusion.", zh: "全面分析 + 贯穿评估，最后必须写出有理有据的结论。" },
+  { word: "Define / State", marks: "1–2 marks", need: "One precise term or one point — no development.", zh: "一个准确术语或一个要点，无需展开。" },
+  { word: "Calculate", marks: "2–4 marks", need: "Show formula, workings and the interpretation (elastic vs inelastic, etc.).", zh: "写出公式、计算过程与解读（如富有/缺乏弹性）。" },
+  { word: "Explain", marks: "4 marks", need: "One point + mechanism, or two points with a chain — cause → development → effect.", zh: "一个要点充分展开，或两个要点各配因果链。" },
+  { word: "Analyse", marks: "8 marks", need: "Two linked chains, each with application to the extract — causes, effects, who is affected.", zh: "两条完整因果链，各结合材料应用。" },
+  { word: "Assess", marks: "14 marks", need: "Both sides plus a judgement — magnitude, time period, who/which context matters.", zh: "正反两面 + 判断：幅度、时间、具体情境。" },
+  { word: "Discuss", marks: "20 marks", need: "Balanced analysis with evaluation throughout, ending in a justified conclusion.", zh: "全面分析 + 贯穿评估，最后必须写出有理有据的结论。" },
 ];
 
 const PAPERS = [
@@ -40,9 +40,9 @@ export default function ExamSkillsPage() {
           </>
         }
         stats={[
-          <span key="u"><b>4</b> 单元</span>,
-          <span key="m"><b>80</b> 分/卷</span>,
-          <span key="t"><b>1h 45m</b>/卷</span>,
+          <span key="u"><b>4</b> units</span>,
+          <span key="m"><b>80</b> marks/paper</span>,
+          <span key="t"><b>1h 45m</b>/paper</span>,
         ]}
       />
 
@@ -85,7 +85,7 @@ export default function ExamSkillsPage() {
           ))}
         </div>
         <div className="note mt-3">
-          💡 AO2 + AO3 合计超过五成——<b>必须用材料里的数据</b>，只背定义拿不到高分。
+          💡 AO2 + AO3 = over half the marks — <b>you must use the data in the extract</b>; definitions alone will not earn top marks.
           <Zh>AO2+AO3 合计超过五成——务必结合材料数据作答。</Zh>
         </div>
       </div>
@@ -105,8 +105,8 @@ export default function ExamSkillsPage() {
           ))}
         </div>
         <p className="mt-3 text-[13px]" style={{ color: "var(--harrow-muted)" }}>
-          每个知识点的 Exam corner 都有对应分值的样题与满分答案 →
-          <Link href="/"> 回到复习手册练习</Link> · <Link href="/papers/"> 打开真题题库</Link>
+          Every section's Exam corner has a matching sample question and model answer →
+          <Link href="/"> Back to the booklet</Link> · <Link href="/papers/"> Open the question bank</Link>
         </p>
       </div>
     </div>

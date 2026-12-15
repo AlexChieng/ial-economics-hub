@@ -1,6 +1,6 @@
 {
  "generated_from": "content/*.json",
- "total": 238,
+ "total": 237,
  "themes": [
   {
    "id": "1.3.1",
@@ -1336,12 +1336,6 @@
    "title": "Balance of payments, exchange rates and international competitiveness",
    "titleZh": "国际收支、汇率与国际竞争力",
    "cards": [
-    {
-     "q": "Define: Current account 经常账户",
-     "a": "Trade in goods and services plus income flows and transfers.",
-     "zh": "经常账户：货物与服务贸易加收入流与转移支付。",
-     "kind": "term"
-    },
     {
      "q": "Define: Depreciation 贬值",
      "a": "A fall in a floating currency's external value.",

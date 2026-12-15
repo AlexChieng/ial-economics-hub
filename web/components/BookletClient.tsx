@@ -12,12 +12,12 @@ import {
 
 type Unit = { no: string; code: string; en: string; zh: string; secs: SectionContent[] };
 
-function Reveal({ children, label = "展开满分答案" }: { children: React.ReactNode; label?: string }) {
+function Reveal({ children, label = "Show model answer 展开满分答案" }: { children: React.ReactNode; label?: string }) {
   const [open, setOpen] = useState(false);
   return (
     <>
       <button className="btn" onClick={() => setOpen(!open)} style={{ marginTop: 8 }}>
-        {open ? "收起答案" : label}
+        {open ? "Hide answer 收起" : <>{label}</>}
       </button>
       {open && children}
     </>
@@ -43,7 +43,7 @@ function Checklist({ s }: { s: SectionContent }) {
         <span className="text-[11.5px] font-semibold" style={{ color: "var(--harrow-green)" }}>
           {n}/{s.spec_checklist.length} checked
         </span>
-        {n === s.spec_checklist.length && <span className="text-[11.5px]">✓ 本节清单完成</span>}
+        {n === s.spec_checklist.length && <span className="text-[11.5px]">✓ Checklist complete</span>}
       </div>
       <ul className="space-y-1">
         {s.spec_checklist.map((c, i) => (
@@ -89,7 +89,7 @@ function SectionHero({ s, reviewed, onMark }: { s: SectionContent; reviewed: boo
           {s.paper_code}
         </span>
         <span className="rounded-full px-2.5 py-0.5" style={{ background: "rgba(244,230,194,0.9)", color: "#6b4d15" }}>
-          IAL 考纲锚定
+          IAL spec anchor 考纲锚定
         </span>
       </div>
       <div className="mt-2.5 flex flex-wrap items-end justify-between gap-3">
@@ -103,14 +103,14 @@ function SectionHero({ s, reviewed, onMark }: { s: SectionContent; reviewed: boo
             : { background: "rgba(255,255,255,0.1)", borderColor: "rgba(255,255,255,0.35)", color: "#fff" }}
           onClick={onMark}
         >
-          {reviewed ? "已复习 ✓" : "标记已复习 Mark as revised"}
+          {reviewed ? "Revised ✓ 已复习" : "Mark as revised 标记已复习"}
         </button>
       </div>
       <div className="mt-3 rounded-2xl p-3.5" style={{ background: "rgba(255,255,255,0.09)" }}>
         <div className="flex items-start gap-2">
           <Zap size={16} style={{ color: "#f0d9a3", marginTop: 2, flexShrink: 0 }} />
           <p className="text-[13.5px] leading-relaxed" style={{ color: "rgba(255,255,255,0.95)" }}>
-            <b style={{ color: "#f0d9a3" }}>Shortest way 最短理解路径：</b>{" "}
+            <b style={{ color: "#f0d9a3" }}>Shortest way 最短理解路径:</b>{" "}
             {s.shortest_way.en}
             <Zh><br /><span className="text-[12.5px]" style={{ color: "rgba(255,255,255,0.75)" }}>{s.shortest_way.zh}</span></Zh>
           </p>
@@ -133,17 +133,17 @@ function SectionView({ s, reviewed, onMark, onNext, nextLabel }: {
 
       <div className="card mt-4" id={`sec-${s.id}`}>
         <div className="blk">
-          <h4 className="flex items-center gap-1.5"><ListChecks size={15} style={{ color: "var(--harrow-green)" }} /> 考纲清单 <span className="tag">Specification checklist · 一点不漏</span></h4>
+          <h4 className="flex items-center gap-1.5"><ListChecks size={15} style={{ color: "var(--harrow-green)" }} /> Specification checklist 考纲清单 <span className="tag">Nothing missed</span></h4>
           <div className="chk"><Checklist s={s} /></div>
         </div>
 
         <div className="blk">
-          <h4 className="flex items-center gap-1.5"><BookOpen size={15} style={{ color: "var(--harrow-wine)" }} /> 概念精讲 <span className="tag">Concepts</span></h4>
+          <h4 className="flex items-center gap-1.5"><BookOpen size={15} style={{ color: "var(--harrow-wine)" }} /> Concepts 概念精讲</h4>
           {s.concepts.map((c, i) => (
             <div key={i} className="my-3.5">
               <h5 className="text-[15px]" style={{ color: "var(--harrow-wine)" }}>
                 {c.title.en} <Zh>{c.title.zh}</Zh>{" "}
-                <span className="chip yr" style={{ fontSize: 10.5 }}>概念理解 · {c.ref}</span>
+                <span className="chip yr" style={{ fontSize: 10.5 }}>Concept 概念 · {c.ref}</span>
               </h5>
               <p className="text-sm">{c.body_en}</p>
               {c.body_zh && (
@@ -155,13 +155,13 @@ function SectionView({ s, reviewed, onMark, onNext, nextLabel }: {
                   ))}
                 </div>
               )}
-              {c.hook && <span className="hook"><Flame size={13} style={{ display: "inline", verticalAlign: "-2px" }} /> 记忆钩子 Memory hook: {c.hook}</span>}
+              {c.hook && <span className="hook"><Flame size={13} style={{ display: "inline", verticalAlign: "-2px" }} /> Memory hook 记忆钩子: {c.hook}</span>}
             </div>
           ))}
         </div>
 
         <div className="blk">
-          <h4 className="flex items-center gap-1.5"><Table2 size={15} style={{ color: "var(--harrow-blue)" }} /> 关键表格 <span className="tag">Key tables</span></h4>
+          <h4 className="flex items-center gap-1.5"><Table2 size={15} style={{ color: "var(--harrow-blue)" }} /> Key tables 关键表格</h4>
           {s.key_tables.map((t, i) => (
             <div key={i} className="mb-4">
               <h5 className="text-sm font-bold">{t.title.en} <Zh>{t.title.zh}</Zh></h5>
@@ -179,13 +179,13 @@ function SectionView({ s, reviewed, onMark, onNext, nextLabel }: {
 
         {s.diagram && (
           <div className="blk">
-            <h4 className="flex items-center gap-1.5"><LineChart size={15} style={{ color: "var(--harrow-gold)" }} /> 互动图示 <span className="tag">Interactive diagram</span></h4>
+            <h4 className="flex items-center gap-1.5"><LineChart size={15} style={{ color: "var(--harrow-gold)" }} /> Interactive diagram 互动图示</h4>
             <Diagram spec={s.diagram} />
           </div>
         )}
 
         <div className="blk">
-          <h4 className="flex items-center gap-1.5"><Link2 size={15} style={{ color: "var(--harrow-muted)" }} /> 知识联系 <span className="tag">Connections</span></h4>
+          <h4 className="flex items-center gap-1.5"><Link2 size={15} style={{ color: "var(--harrow-muted)" }} /> Connections 知识联系</h4>
           <ul className="text-[13px]">
             {s.connections.map((c, i) => (
               <li key={i} className="my-1">{c.en} <Zh>{c.zh}</Zh></li>
@@ -194,9 +194,9 @@ function SectionView({ s, reviewed, onMark, onNext, nextLabel }: {
         </div>
 
         <div className="blk">
-          <h4 className="flex items-center gap-1.5"><Languages size={15} style={{ color: "var(--harrow-blue)" }} /> 核心术语 <span className="tag">Key terms EN ↔ 中文</span></h4>
+          <h4 className="flex items-center gap-1.5"><Languages size={15} style={{ color: "var(--harrow-blue)" }} /> Key terms 核心术语 <span className="tag">EN ↔ 中文</span></h4>
           <table className="kt">
-            <thead><tr><th>术语 Term</th><th>定义 Definition</th></tr></thead>
+            <thead><tr><th>Term 术语</th><th>Definition 定义</th></tr></thead>
             <tbody>
               {s.key_terms.map((t, i) => (
                 <tr key={i}>
@@ -209,13 +209,13 @@ function SectionView({ s, reviewed, onMark, onNext, nextLabel }: {
         </div>
 
         <div className="blk">
-          <h4 className="flex items-center gap-1.5"><Target size={15} style={{ color: "var(--harrow-wine)" }} /> Exam corner 考题链接 <span className="tag">先做再看答案</span></h4>
+          <h4 className="flex items-center gap-1.5"><Target size={15} style={{ color: "var(--harrow-wine)" }} /> Exam corner 考题链接 <span className="tag">Try first, then check</span></h4>
           <div className="chk mb-3">
-            <b>IAL 分值规则 Mark tiers：</b>
-            <span className="chip navy">1 分 MCQ</span>
-            <span className="chip blue">4 分 SAQ</span>
-            <span className="chip green">8 分 Analyse</span>
-            <span className="chip gold">20 分 Essay（KAA + Evaluation，等级制）</span>
+            <b>IAL mark tiers 分值规则:</b>
+            <span className="chip navy">1 mark MCQ</span>
+            <span className="chip blue">4 marks SAQ</span>
+            <span className="chip green">8 marks Analyse</span>
+            <span className="chip gold">20-mark essay (level-marked)</span>
           </div>
           {s.exam_corner.map((e, i) => (
             <div key={i} className="exam">
@@ -240,14 +240,14 @@ function SectionView({ s, reviewed, onMark, onNext, nextLabel }: {
         </div>
 
         <div className="blk">
-          <h4 className="flex items-center gap-1.5"><Flame size={15} style={{ color: "var(--harrow-gold)" }} /> 快问快答 <span className="tag">Quick-fire recall</span></h4>
+          <h4 className="flex items-center gap-1.5"><Flame size={15} style={{ color: "var(--harrow-gold)" }} /> Quick-fire recall 快问快答</h4>
           {s.quick_fire.map((q, i) => (
             <QuickFire key={i} q={q} />
           ))}
         </div>
 
         <div className="blk">
-          <h4 className="flex items-center gap-1.5"><BookMarked size={15} style={{ color: "var(--harrow-green)" }} /> 本节真题 <span className="tag">Related questions</span></h4>
+          <h4 className="flex items-center gap-1.5"><BookMarked size={15} style={{ color: "var(--harrow-green)" }} /> Related questions 本节真题</h4>
           <div className="text-[13px]">
             {s.related_questions.map((r, i) => {
               const slug = r.split("/").pop()?.replace(/\.json$/, "");
@@ -267,7 +267,7 @@ function SectionView({ s, reviewed, onMark, onNext, nextLabel }: {
         </span>
         {onNext && (
           <button className="btn navy" onClick={onNext}>
-            下一节 {nextLabel} <ChevronRight size={15} />
+            Next section {nextLabel} <ChevronRight size={15} />
           </button>
         )}
       </div>
@@ -282,7 +282,7 @@ function QuickFire({ q }: { q: SectionContent["quick_fire"][0] }) {
       <div className="flex items-center justify-between gap-2">
         <span>{q.q_en} <Zh>{q.q_zh}</Zh></span>
         <span className="text-[11px] font-semibold" style={{ color: "var(--harrow-gold)" }}>
-          {open ? "▲ 收起" : "点击显示答案 Tap to reveal"}
+          {open ? "▲ Hide" : "Tap to reveal 点击显示答案"}
         </span>
       </div>
       {open && <div className="qa">{q.a_en} <Zh>{q.a_zh}</Zh></div>}
@@ -356,7 +356,7 @@ export default function BookletClient({ units }: { units: Unit[] }) {
     <div>
       {/* 移动端目录开关 */}
       <button className="btn ghost mb-3 lg:hidden" onClick={() => setTocOpen((v) => !v)}>
-        {tocOpen ? "收起目录" : "目录 Contents"} · {prog.length}/{sections.length}
+        {tocOpen ? "Hide contents 收起目录" : "Contents 目录"} · {prog.length}/{sections.length}
       </button>
 
       <div className="grid grid-cols-1 gap-5 lg:grid-cols-[280px_1fr]">
@@ -374,16 +374,16 @@ export default function BookletClient({ units }: { units: Unit[] }) {
               <button className="btn ghost" style={{ padding: "3px 10px", fontSize: 12 }} onClick={() => setProg([])}>
                 <RotateCcw size={12} /> Reset 重置
               </button>
-              <Link href="/progress/" style={{ fontSize: 12, fontWeight: 600 }}>总览 →</Link>
+              <Link href="/progress/" style={{ fontSize: 12, fontWeight: 600 }}>Overview 总览 →</Link>
             </div>
           </div>
           <h3 className="flex items-center gap-1.5 text-sm tracking-wide" style={{ color: "var(--harrow-gold)" }}>
-            <BookMarked size={15} /> CONTENTS 目录
+            <BookMarked size={15} /> Contents 目录
           </h3>
           <input
             className="my-2 w-full rounded-md border px-2 py-1.5 text-xs"
             style={{ borderColor: "var(--harrow-line)" }}
-            placeholder="搜索章节 / 知识点"
+            placeholder="Search sections / terms"
             value={kw}
             onChange={(e) => setKw(e.target.value)}
           />

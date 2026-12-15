@@ -4,9 +4,9 @@ import { Zh } from "@/components/Zh";
 import PageHero from "@/components/PageHero";
 
 const TIER = {
-  1: { label: "Tier 1 · 得分引擎", sub: "Green · do first 最先攻", color: "var(--harrow-green)", bg: "#eef7f0", desc: "已知分值前 50% —— 先攻，拿大头" },
-  2: { label: "Tier 2 · 高产出", sub: "Amber · next 次优先", color: "var(--harrow-gold)", bg: "#fdf3e3", desc: "累计 50%–80% —— 第二波巩固" },
-  3: { label: "Tier 3 · 收尾", sub: "Red · last 最后收尾", color: "var(--harrow-wine)", bg: "#f9eef0", desc: "其余章节 —— 考前查漏补缺" },
+  1: { label: "Tier 1 · Score engines", sub: "Green · do first", color: "var(--harrow-green)", bg: "#eef7f0", desc: "Top 50% of known marks — start here" },
+  2: { label: "Tier 2 · High yield", sub: "Amber · next", color: "var(--harrow-gold)", bg: "#fdf3e3", desc: "Cumulative 50–80% — consolidate next" },
+  3: { label: "Tier 3 · Solid base", sub: "Red · last", color: "var(--harrow-wine)", bg: "#f9eef0", desc: "The rest — final gap-filling before the exam" },
 } as const;
 
 export default function StrategiesPage() {
@@ -29,9 +29,9 @@ export default function StrategiesPage() {
           </>
         }
         stats={[
-          <span key="s"><b>{tiers.length}</b> 节</span>,
-          <span key="q"><b>{totalQuestions}</b> 道真题</span>,
-          <span key="m"><b>{totalMarks.toLocaleString()}</b> 已知分值</span>,
+          <span key="s"><b>{tiers.length}</b> sections</span>,
+          <span key="q"><b>{totalQuestions}</b> questions</span>,
+          <span key="m"><b>{totalMarks.toLocaleString()}</b> known marks</span>,
         ]}
       />
 
@@ -49,9 +49,9 @@ export default function StrategiesPage() {
               <div className="mt-1 text-[11.5px] font-semibold" style={{ color: t.color }}>{t.sub}</div>
               <p className="mt-1.5 text-[12.5px]" style={{ color: "var(--harrow-muted)" }}>{t.desc}</p>
               <div className="mt-2 text-[12.5px] font-bold" style={{ color: "var(--harrow-navy)" }}>
-                {rows.length} 节 · {marks.toLocaleString()} 分
+                {rows.length} sections · {marks.toLocaleString()} marks
                 <span className="ml-1 font-normal" style={{ color: "var(--harrow-muted)" }}>
-                  （占已知考分 {totalMarks ? Math.round((marks / totalMarks) * 100) : 0}%）
+                  ({totalMarks ? Math.round((marks / totalMarks) * 100) : 0}% of known marks)
                 </span>
               </div>
             </div>
@@ -60,8 +60,8 @@ export default function StrategiesPage() {
       </div>
 
       <div className="note mb-5">
-        <b>Method 方法：</b>已知分值按节合计（1,113 题中已标注分值者），按累计占比分三档；缺失分值未计入，排名仅供参考。绿 = 最先攻 · 琥珀 = 次优先 · 红 = 先最后收尾。
-        <span className="zh">（Tier 1 约占 45% 已知考分——先拿下它们。）</span>
+        <b>Method:</b> known marks per section are summed (of the 1,129 questions, those with marks) and split by cumulative share into three tiers; missing marks are excluded, so rankings are indicative. Green = do first · Amber = next · Red = last.
+        <Zh>Tier 1 carries about 45% of known marks — take those first.</Zh>
       </div>
 
       {/* 微/宏观分栏 top 得分引擎 */}
@@ -80,10 +80,10 @@ export default function StrategiesPage() {
                 style={{ color: "var(--harrow-navy)", padding: "12px 14px" }}>
                 <div className="flex items-center justify-between gap-2">
                   <span className="text-sm font-bold">{r.section} · {r.topic.split(";")[0]}</span>
-                  <span className="chip" style={{ background: "#fff" }}>{r.questions} 题 · {r.marks} 分</span>
+                  <span className="chip" style={{ background: "#fff" }}>{r.questions} q · {r.marks} marks</span>
                 </div>
                 <div className="mt-1 text-[12px]" style={{ color: "var(--harrow-muted)" }}>
-                  占已知考分 {(r.share * 100).toFixed(1)}% · 年份标注 {r.withYear}/{r.questions} · 去复习 →
+                  {(r.share * 100).toFixed(1)}% of known marks · year-tagged {r.withYear}/{r.questions} · review →
                 </div>
               </Link>
             ))}
@@ -105,7 +105,7 @@ export default function StrategiesPage() {
                 style={{ color: "var(--harrow-navy)", borderLeft: `4px solid ${t.color}`, padding: "12px 14px" }}>
                 <div className="flex items-center justify-between gap-2">
                   <span className="text-sm font-bold">{r.section} · {r.topic.split(";")[0]}</span>
-                  <span className="chip" style={{ background: "#fff" }}>{r.questions} 题 · {r.marks} 分</span>
+                  <span className="chip" style={{ background: "#fff" }}>{r.questions} q · {r.marks} marks</span>
                 </div>
               </Link>
             );
