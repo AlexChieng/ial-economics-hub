@@ -154,6 +154,18 @@ export default function ChainsClient({ themes }: { themes: Theme[] }) {
             </option>
           ))}
         </select>
+        <select
+          className="max-w-full rounded-lg border bg-white px-2.5 py-2 text-[13px]"
+          style={{ borderColor: "var(--harrow-line)" }}
+          value={chainIdx}
+          onChange={(e) => { setChainIdx(Number(e.target.value)); setRevealed(1); }}
+          aria-label="Choose a chain"
+          disabled={!theme}
+        >
+          {(theme?.chains || []).map((c, i) => (
+            <option key={c.id} value={i}>{c.title.en}{done[c.id] ? " ✓" : ""}</option>
+          ))}
+        </select>
         <span className="text-[12px]" style={{ color: "var(--harrow-muted)" }}>
           {visibleThemes.length} topics · {visibleThemes.reduce((n, t) => n + t.chains.length, 0)} chains ·{" "}
           {visibleThemes.reduce((n, t) => n + t.chains.filter((c) => done[c.id]).length, 0)} explored
@@ -169,16 +181,6 @@ export default function ChainsClient({ themes }: { themes: Theme[] }) {
                   <GitBranch size={16} style={{ color: "var(--harrow-gold)" }} />
                   <b className="text-[15px]">{theme.section} · {theme.title.en} <Zh>{theme.title.zh}</Zh></b>
                 </div>
-                <select
-                  className="rounded-lg border bg-white px-2 py-1.5 text-[13px]"
-                  style={{ borderColor: "var(--harrow-line)" }}
-                  value={chainIdx}
-                  onChange={(e) => { setChainIdx(Number(e.target.value)); setRevealed(1); }}
-                >
-                  {theme.chains.map((c, i) => (
-                    <option key={c.id} value={i}>{c.title.en}{done[c.id] ? " ✓" : ""}</option>
-                  ))}
-                </select>
               </div>
               <h3 className="mt-2 text-xl font-extrabold" style={{ color: "var(--ink)" }}>
                 {chain.title.en} <Zh><span className="text-[0.7em] font-bold" style={{ color: "var(--harrow-gold)" }}>{chain.title.zh}</span></Zh>

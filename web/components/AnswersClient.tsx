@@ -73,7 +73,8 @@ export default function AnswersClient({ items }: { items: AnswerItem[] }) {
       </div>
 
       {/* 筛选 */}
-      <div className="mb-4 flex flex-wrap items-center gap-2">
+      <div className="sticky top-[60px] z-30 -mx-1 mb-4 flex flex-wrap items-center gap-2 px-1 py-2"
+        style={{ background: "rgba(253,251,245,.94)", backdropFilter: "blur(8px)" }}>
         <select className="max-w-full rounded-lg border bg-white px-2.5 py-2 text-[13px]" style={{ borderColor: "var(--harrow-line)" }}
           value={sec} onChange={(e) => setSec(e.target.value)}>
           <option value="">All sections ({sections.length})</option>

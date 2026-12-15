@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import type { QuestionBank } from "@/lib/loadData";
 import { Zh } from "@/components/Zh";
 import { CheckCircle2, Circle, Lightbulb, BarChart3 } from "lucide-react";
@@ -46,6 +46,7 @@ export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
   const [tier, setTier] = useState(0);
   const [onlyTodo, setOnlyTodo] = useState(false);
   const [shown, setShown] = useState(PAGE);
+  const mapRef = useRef<HTMLDetailsElement>(null);
   const [attempted, setAttempted] = useState<Record<string, boolean>>({});
 
   useEffect(() => {
@@ -118,13 +119,15 @@ export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
   return (
     <div className="container-x py-7">
       {/* 主题地图 */}
-      <div className="mb-4 rounded-2xl border px-4 py-3" style={{ borderColor: "var(--harrow-line)", background: "var(--surface)" }}>
-        <div className="mb-1.5 flex flex-wrap items-center justify-between gap-2">
-          <b className="flex items-center gap-1.5 text-[14px]"><BarChart3 size={15} style={{ color: "var(--harrow-gold)" }} /> Topic map <Zh>主题地图</Zh> · ranked by past marks</b>
-          <span className="text-[11.5px]" style={{ color: "var(--harrow-muted)" }}>
-            ● green do first · amber next · red last &nbsp;|&nbsp; 1 mark MCQ · 4 marks SAQ · 8–14 data · 20 essay
+      <details ref={mapRef} className="mb-3 rounded-2xl border px-4 py-2.5" style={{ borderColor: "var(--harrow-line)", background: "var(--surface)" }}>
+        <summary className="flex cursor-pointer list-none flex-wrap items-center justify-between gap-2 py-0.5 text-[13px] font-semibold" style={{ color: "var(--ink)" }}>
+          <span className="flex items-center gap-1.5">
+            <BarChart3 size={15} style={{ color: "var(--harrow-gold)" }} /> Topic map <Zh>主题地图</Zh> · browse all 44 books, ranked by past marks
           </span>
-        </div>
+          <span className="text-[11.5px] font-normal" style={{ color: "var(--harrow-muted)" }}>
+            ● green do first · amber next · red last · 1 mark MCQ · 4 marks SAQ · 8–14 data · 20 essay
+          </span>
+        </summary>
         <div className="grid grid-cols-1 gap-x-5 sm:grid-cols-2 lg:grid-cols-3">
           {topics.map(({ bank, marks, done, tier }) => {
             const slug = bank.que_pdf.replace(/\.pdf$/, "");
@@ -135,6 +138,7 @@ export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
                 onClick={() => {
                   setTopic(active ? "" : slug);
                   setShown(PAGE);
+                  if (mapRef.current) mapRef.current.open = false;
                   setTimeout(() => document.getElementById("qlist")?.scrollIntoView({ behavior: "smooth", block: "start" }), 50);
                 }}
                 className="flex items-center gap-2 border-b py-1.5 text-left"
@@ -159,7 +163,7 @@ export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
             );
           })}
         </div>
-      </div>
+      </details>
 
       {/* 筛选栏 */}
       <div id="qlist" className="sticky top-[60px] z-40 mb-3 flex flex-wrap items-center gap-2 px-1 py-2"

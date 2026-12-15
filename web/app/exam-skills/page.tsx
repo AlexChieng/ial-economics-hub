@@ -66,6 +66,15 @@ export default function ExamSkillsPage() {
         ))}
       </div>
 
+      {/* 按分值档的 micro / macro 样题 + 模型答案 */}
+      <div className="mb-5">
+        <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
+          <h2 className="text-lg font-bold">Try a question <Zh>样题</Zh> · by mark tier</h2>
+          <Link href="/answers/" className="text-[13px] font-semibold">Browse all model answers <Zh>全部参考答案</Zh> →</Link>
+        </div>
+        <ExamSamplesClient items={answers} />
+      </div>
+
       {/* AO 卡片 */}
       <div className="mb-5">
         <h2 className="mb-2 text-lg font-bold">Assessment objectives <Zh>考核目标</Zh> — where marks hide</h2>
@@ -91,15 +100,6 @@ export default function ExamSkillsPage() {
           💡 AO2 + AO3 = over half the marks — <b>you must use the data in the extract</b>; definitions alone will not earn top marks.
           <Zh>AO2+AO3 合计超过五成——务必结合材料数据作答。</Zh>
         </div>
-      </div>
-
-      {/* 按分值档的 micro / macro 样题 + 模型答案 */}
-      <div className="mb-5">
-        <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
-          <h2 className="text-lg font-bold">Try a question <Zh>样题</Zh> · by mark tier</h2>
-          <Link href="/answers/" className="text-[13px] font-semibold">Browse all model answers <Zh>全部参考答案</Zh> →</Link>
-        </div>
-        <ExamSamplesClient items={answers} />
       </div>
 
       {/* 命令词 */}

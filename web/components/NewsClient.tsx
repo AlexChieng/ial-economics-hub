@@ -53,7 +53,9 @@ export default function NewsClient({ items }: { items: NewsItem[] }) {
 
   return (
     <>
-      <div className="mb-3 flex flex-wrap gap-1.5">
+      <div className="sticky top-[60px] z-30 -mx-1 mb-3 px-1 pt-2"
+        style={{ background: "rgba(253,251,245,.94)", backdropFilter: "blur(8px)" }}>
+      <div className="mb-2 flex flex-wrap gap-1.5">
         <button className={"rounded-full border px-3 py-1 text-[12.5px] font-semibold" + (!tag ? " on" : "")}
           style={!tag ? { background: "var(--harrow-navy)", color: "#fff", borderColor: "var(--harrow-navy)" } : { borderColor: "var(--harrow-line)", background: "var(--surface)" }}
           onClick={() => setTag("")}>All topics ({items.length})</button>
@@ -74,6 +76,7 @@ export default function NewsClient({ items }: { items: NewsItem[] }) {
             onClick={() => setSrc(src === id ? "" : id)}>{s.name.split(" · ")[0]} ({s.n})</button>
         ))}
         <span className="ml-auto" style={{ color: "var(--harrow-muted)" }}>{filtered.length} stories</span>
+      </div>
       </div>
 
       <div className="grid grid-cols-1 gap-4">
