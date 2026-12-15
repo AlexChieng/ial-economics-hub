@@ -77,30 +77,30 @@
     "zh": "经济一体化层级表"
    },
    "headers": [
-    "层级 Stage",
-    "特征 Features",
-    "例子 Example"
+    "Stage\u0001层级",
+    "Features\u0001特征",
+    "Example\u0001例子"
    ],
    "rows": [
     [
-     "自由贸易区 FTA",
-     "成员间零关税、各自对外关税",
+     "FTA\u0001自由贸易区",
+     "zero tariffs between members; separate external tariffs\u0001成员间零关税、各自对外关税",
      "USMCA"
     ],
     [
-     "关税同盟 Customs union",
-     "+ 共同对外关税",
-     "南方共同市场"
+     "Customs union\u0001关税同盟",
+     "+ common external tariff\u0001+ 共同对外关税",
+     "Mercosur\u0001南方共同市场"
     ],
     [
-     "单一市场 Single market",
-     "+ 要素自由流动",
-     "欧盟"
+     "Single market\u0001单一市场",
+     "+ free movement of factors\u0001+ 要素自由流动",
+     "EU\u0001欧盟"
     ],
     [
-     "货币联盟 Monetary union",
-     "+ 统一货币与央行",
-     "欧元区"
+     "monetary union",
+     "+ single currency and central bank\u0001+ 统一货币与央行",
+     "euro area\u0001欧元区"
     ]
    ]
   },
@@ -110,35 +110,35 @@
     "zh": "保护工具与效应表"
    },
    "headers": [
-    "工具 Tool",
-    "对价格/数量",
-    "对政府",
-    "对消费者"
+    "Tool\u0001工具",
+    "on price/quantity\u0001对价格/数量",
+    "on government\u0001对政府",
+    "on consumers\u0001对消费者"
    ],
    "rows": [
     [
-     "关税 Tariff",
-     "价格↑ 进口↓",
-     "财政收入↑",
-     "更贵、选择少"
+     "Tariff\u0001关税",
+     "price ↑, imports ↓\u0001价格↑ 进口↓",
+     "fiscal revenue ↑\u0001财政收入↑",
+     "dearer, less choice\u0001更贵、选择少"
     ],
     [
-     "配额 Quota",
-     "数量上限、价格↑",
-     "无直接收入（可拍卖）",
-     "更贵、可能短缺"
+     "Quota\u0001配额",
+     "quantity ceiling, price ↑\u0001数量上限、价格↑",
+     "no direct revenue (auctionable)\u0001无直接收入（可拍卖）",
+     "dearer; possible shortages\u0001更贵、可能短缺"
     ],
     [
-     "非关税壁垒 NTB",
-     "变相提价/减量",
-     "合规成本",
-     "选择少、价格高"
+     "NTB\u0001非关税壁垒",
+     "hidden price rise / smaller portions\u0001变相提价/减量",
+     "compliance costs\u0001合规成本",
+     "less choice, higher prices\u0001选择少、价格高"
     ],
     [
-     "出口补贴 Subsidy",
-     "出口价↓",
-     "财政支出",
-     "国内纳税人买单"
+     "export subsidy",
+     "export prices ↓\u0001出口价↓",
+     "fiscal spending\u0001财政支出",
+     "domestic taxpayers pay\u0001国内纳税人买单"
     ]
    ]
   }
@@ -168,7 +168,7 @@
    "zh": "贸易战略是 4.3.6 的发展杠杆（出口导向 vs 进口替代）。"
   },
   {
-   "en": "Trade wars feed news-room case studies (模块三).",
+   "en": "Trade wars are a recurring news-room case study (Module 3).",
    "zh": "贸易战是新闻室（模块三）的常客案例。"
   }
  ],

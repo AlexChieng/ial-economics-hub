@@ -80,14 +80,14 @@ export default function Nav() {
           {LINKS.map((l) => (
             <Link key={l.href} href={l.href} className={"nav-link flex items-center gap-0.5" + (pathname === l.href ? " on" : "")} title={`${l.en} ${l.label}`}>
               <l.icon size={13} className="hidden 2xl:inline" />
-              {l.en}<Zh>{l.label}</Zh>
+              {l.en}
             </Link>
           ))}
         </nav>
 
         <Link href="/progress/" className="hidden items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold 2xl:inline-flex"
           style={{ borderColor: "var(--harrow-line)", background: "var(--surface)", color: "var(--ink)" }}
-          title="学习总览 My Progress">
+          title="My Progress">
           <span className="hidden 2xl:inline" style={{ color: "var(--harrow-muted)" }}>Progress</span>
           <span style={{ color: "var(--harrow-green)" }}>{prog}/23</span>
         </Link>
@@ -98,16 +98,16 @@ export default function Nav() {
             style={!both ? { background: "var(--harrow-navy)", color: "#fff" } : { color: "var(--harrow-muted)" }}>EN</button>
           <button onClick={() => setLang(true)}
             className="px-2.5 py-1 font-semibold"
-            style={both ? { background: "var(--harrow-navy)", color: "#fff" } : { color: "var(--harrow-muted)" }}>EN+中文</button>
+            title="English + Chinese notes" style={both ? { background: "var(--harrow-navy)", color: "#fff" } : { color: "var(--harrow-muted)" }}>EN+ZH</button>
         </span>
 
-        <button onClick={toggleTheme} className="rounded-lg border p-1.5" aria-label="Dark mode 暗色模式" title="Dark mode 暗色模式"
+        <button onClick={toggleTheme} className="rounded-lg border p-1.5" aria-label="Dark mode" title="Dark mode"
           style={{ borderColor: "var(--harrow-line)", color: "var(--ink)" }}>
           {dark ? <Sun size={14} /> : <Moon size={14} />}
         </button>
 
         <button className="rounded-lg border p-1.5 lg:hidden" style={{ borderColor: "var(--harrow-line)" }}
-          onClick={() => setMenu((v) => !v)} aria-label="Menu 菜单">
+          onClick={() => setMenu((v) => !v)} aria-label="Menu">
           {menu ? <X size={18} /> : <Menu size={18} />}
         </button>
       </div>
@@ -120,14 +120,14 @@ export default function Nav() {
                 className={"flex items-center gap-1.5 rounded-lg px-3 py-2 text-[13.5px] font-medium " + (pathname === l.href ? "" : "")}
                 style={pathname === l.href ? { background: "var(--harrow-navy)", color: "#fff" } : { color: "var(--ink)" }}>
                 <l.icon size={14} />
-                {l.en}<Zh>{l.label}</Zh>
+                {l.en}
               </Link>
             ))}
           </div>
           <div className="mt-2 flex items-center justify-between text-xs" style={{ color: "var(--harrow-muted)" }}>
             <span>Progress {prog}/23</span>
             <Link href="/progress/" onClick={() => setMenu(false)} className="font-semibold" style={{ color: "var(--ink)" }}>
-              My Progress 学习总览 →
+              My Progress <Zh>学习总览</Zh> →
             </Link>
           </div>
         </nav>

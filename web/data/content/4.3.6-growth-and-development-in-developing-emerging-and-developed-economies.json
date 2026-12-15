@@ -67,40 +67,40 @@
     "zh": "市场导向 vs 干预主义战略对比表"
    },
    "headers": [
-    "维度",
-    "市场导向 Market-oriented",
-    "干预主义 Interventionist"
+    "dimension\u0001维度",
+    "Market-oriented\u0001市场导向",
+    "Interventionist\u0001干预主义"
    ],
    "rows": [
     [
-     "贸易 Trade",
-     "自由化、开放",
-     "选择性保护幼稚产业"
+     "Trade\u0001贸易",
+     "liberalisation, openness\u0001自由化、开放",
+     "selective protection of infant industries\u0001选择性保护幼稚产业"
     ],
     [
-     "资本 Capital",
-     "吸引 FDI、私有化",
-     "国家投资、基础设施"
+     "Capital\u0001资本",
+     "attract FDI, privatisation",
+     "state investment, infrastructure\u0001国家投资、基础设施"
     ],
     [
-     "人力资本 Human capital",
-     "市场提供",
-     "国家提供教育/健康"
+     "Human capital\u0001人力资本",
+     "market provision\u0001市场提供",
+     "state provision of education/health\u0001国家提供教育/健康"
     ],
     [
-     "汇率 Exchange rate",
-     "浮动",
-     "有管理"
+     "Exchange rate\u0001汇率",
+     "floating\u0001浮动",
+     "managed\u0001有管理"
     ],
     [
-     "风险 Risks",
-     "不平等、资本波动",
-     "政府失灵、腐败"
+     "Risks\u0001风险",
+     "inequality, capital volatility\u0001不平等、资本波动",
+     "government failure, corruption\u0001政府失灵、腐败"
     ],
     [
-     "成功案例",
-     "东亚出口导向",
-     "中国、四小龙早期"
+     "success cases\u0001成功案例",
+     "East Asian export-led\u0001东亚出口导向",
+     "China and the early Asian Tigers\u0001中国、四小龙早期"
     ]
    ]
   },
@@ -110,30 +110,30 @@
     "zh": "HDI 构成表"
    },
    "headers": [
-    "维度 Dimension",
-    "指标 Indicator",
-    "含义"
+    "Dimension\u0001维度",
+    "Indicator\u0001指标",
+    "meaning\u0001含义"
    ],
    "rows": [
     [
-     "健康 Health",
-     "出生时预期寿命",
-     "生存质量"
+     "Health\u0001健康",
+     "life expectancy at birth\u0001出生时预期寿命",
+     "quality of life\u0001生存质量"
     ],
     [
-     "教育 Education",
-     "受教育年限（预期+平均）",
-     "人力资本"
+     "Education\u0001教育",
+     "years of schooling (expected + mean)\u0001受教育年限（预期+平均）",
+     "human capital\u0001人力资本"
     ],
     [
-     "收入 Income",
-     "人均 GNI（PPP）",
-     "生活水准"
+     "Income\u0001收入",
+     "GNI per capita (PPP)",
+     "standard of living\u0001生活水准"
     ],
     [
-     "评分 Score",
-     "0–1 合成",
-     "越接近 1 发展水平越高"
+     "Score\u0001评分",
+     "0–1 composite\u00010–1 合成",
+     "closer to 1 = higher development\u0001越接近 1 发展水平越高"
     ]
    ]
   }

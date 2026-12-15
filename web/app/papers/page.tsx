@@ -28,11 +28,15 @@ export default function PapersPage() {
             <span key="y"><b>{withYear}</b> with year</span>,
           ]}
         />
-        <div className="mb-5 -mt-2 flex flex-wrap items-center gap-2 rounded-2xl border p-3 text-[12.5px]"
-          style={{ borderColor: "var(--harrow-line)", background: "var(--surface-warm)", color: "var(--harrow-muted)" }}>
-          <b style={{ color: "var(--harrow-wine)" }}>Note:</b> year labels are the data-context years in the question (e.g. 2016–2017); books are compiled from past papers with no official session label. Stems ending in "…" were cut at a table row during PDF extraction (the source contains an Extract/diagram).
-          <Zh>本页不含参考答案，请结合复习手册自查。</Zh>
-        </div>
+        <details className="mb-3 -mt-1 text-[12.5px]" style={{ color: "var(--harrow-muted)" }}>
+          <summary className="cursor-pointer select-none font-semibold" style={{ color: "var(--harrow-wine)" }}>
+            How to read the year labels and the “…” marker <Zh>年份标签与「…」说明</Zh>
+          </summary>
+          <p className="mt-1.5 max-w-3xl leading-relaxed">
+            Year labels are the data-context years in the question (e.g. 2016–2017); books are compiled from past papers with no official session label. Stems ending in “…” were cut at a table row during PDF extraction (the source contains an Extract/diagram).
+            <Zh> 本页不含参考答案，请结合复习手册自查。</Zh>
+          </p>
+        </details>
       </div>
       <PapersClient banks={banks} />
     </>

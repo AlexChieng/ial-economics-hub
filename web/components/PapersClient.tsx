@@ -112,64 +112,58 @@ export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
 
   const visible = filtered.slice(0, shown);
   const totalDone = Object.values(attempted).filter(Boolean).length;
+  const hasFilter = !!(topic || unit || type || tier || onlyTodo || kw);
+  const clearFilters = () => { setTopic(""); setUnit(""); setType(""); setTier(0); setOnlyTodo(false); setKw(""); setShown(PAGE); };
 
   return (
     <div className="container-x py-7">
-      {/* 分值说明卡 */}
-      <div className="mb-5 grid grid-cols-2 gap-2 md:grid-cols-4">
-        {[
-          { m: "1 mark", t: "MCQ", d: "One correct answer", c: "var(--tint-blue)" },
-          { m: "4 marks", t: "SAQ", d: "One point + mechanism", c: "var(--tint-green)" },
-          { m: "8–14 marks", t: "Data response", d: "Two chains + extract data", c: "var(--tint-gold)" },
-          { m: "20 marks", t: "Essay", d: "Discuss + justified conclusion", c: "var(--tint-wine)" },
-        ].map((x) => (
-          <div key={x.m} className="rounded-2xl border p-3" style={{ borderColor: "var(--harrow-line)", background: x.c }}>
-            <div className="text-[15px] font-extrabold" style={{ color: "var(--ink)" }}>{x.m} · {x.t}</div>
-            <div className="mt-0.5 text-[12px]" style={{ color: "var(--harrow-muted)" }}>{x.d}</div>
-          </div>
-        ))}
-      </div>
-
       {/* 主题地图 */}
-      <div className="mb-5 rounded-2xl border bg-white p-4" style={{ borderColor: "var(--harrow-line)" }}>
-        <div className="mb-2.5 flex flex-wrap items-center justify-between gap-2">
-          <b className="flex items-center gap-1.5 text-[15px]"><BarChart3 size={16} style={{ color: "var(--harrow-gold)" }} /> Topic map 主题地图 · ranked by past marks</b>
+      <div className="mb-4 rounded-2xl border px-4 py-3" style={{ borderColor: "var(--harrow-line)", background: "var(--surface)" }}>
+        <div className="mb-1.5 flex flex-wrap items-center justify-between gap-2">
+          <b className="flex items-center gap-1.5 text-[14px]"><BarChart3 size={15} style={{ color: "var(--harrow-gold)" }} /> Topic map <Zh>主题地图</Zh> · ranked by past marks</b>
           <span className="text-[11.5px]" style={{ color: "var(--harrow-muted)" }}>
-            Green = do first · Amber = next · Red = last (by known marks)
+            ● green do first · amber next · red last &nbsp;|&nbsp; 1 mark MCQ · 4 marks SAQ · 8–14 data · 20 essay
           </span>
         </div>
-        <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3">
-          {topics.map(({ bank, marks, done, tier }) => (
-            <button
-              key={bank.que_pdf}
-              onClick={() => { setTopic(topic === bank.que_pdf.replace(/\.pdf$/, "") ? "" : bank.que_pdf.replace(/\.pdf$/, "")); setShown(PAGE); }}
-              className="rounded-xl border p-3 text-left transition-transform hover:-translate-y-0.5"
-              style={{
-                borderColor: "var(--harrow-line)",
-                background: topic === bank.que_pdf.replace(/\.pdf$/, "") ? "var(--tint-gold)" : "var(--surface)",
-                borderLeft: `4px solid ${TIER_COLOR[tier]}`,
-              }}
-            >
-              <div className="flex items-center justify-between gap-2">
-                <span className="min-w-0 flex-1 truncate text-[13px] font-bold" style={{ color: "var(--ink)" }} title={`${bank.section} · ${bank.topic}`}>
+        <div className="grid grid-cols-1 gap-x-5 sm:grid-cols-2 lg:grid-cols-3">
+          {topics.map(({ bank, marks, done, tier }) => {
+            const slug = bank.que_pdf.replace(/\.pdf$/, "");
+            const active = topic === slug;
+            return (
+              <button
+                key={bank.que_pdf}
+                onClick={() => {
+                  setTopic(active ? "" : slug);
+                  setShown(PAGE);
+                  setTimeout(() => document.getElementById("qlist")?.scrollIntoView({ behavior: "smooth", block: "start" }), 50);
+                }}
+                className="flex items-center gap-2 border-b py-1.5 text-left"
+                style={{
+                  borderColor: "var(--harrow-line)",
+                  background: active ? "var(--tint-gold)" : "transparent",
+                  borderRadius: active ? 8 : 0,
+                  paddingLeft: 6,
+                  paddingRight: 6,
+                }}
+                title={`${TIER_LABEL[tier]} · ${bank.section} · ${bank.topic}`}
+              >
+                <span className="h-2 w-2 shrink-0 rounded-full" style={{ background: TIER_COLOR[tier] }} />
+                <span className="min-w-0 flex-1 truncate text-[12.5px] font-semibold" style={{ color: "var(--ink)" }}>
                   {bank.section} · {bank.topic}
                 </span>
-                <span className="text-[10.5px] font-bold" style={{ color: TIER_COLOR[tier] }}>{TIER_LABEL[tier]}</span>
-              </div>
-              <div className="mt-1 flex items-center gap-2 text-[11.5px]" style={{ color: "var(--harrow-muted)" }}>
-                <span>{bank.count} q</span><span>·</span><span>{marks} marks</span><span>·</span><span>done {done}/{bank.count}</span>
-              </div>
-              <div className="mt-1.5 h-1 overflow-hidden rounded-full" style={{ background: "var(--track)" }}>
-                <div className="h-full rounded-full" style={{ width: `${(done / Math.max(1, bank.count)) * 100}%`, background: "var(--harrow-green)" }} />
-              </div>
-            </button>
-          ))}
+                <span className="shrink-0 text-[11px] tabular-nums" style={{ color: "var(--harrow-muted)" }}>
+                  {bank.count}q · {marks}m
+                </span>
+                {done > 0 && <span className="shrink-0 text-[10.5px]" style={{ color: "var(--harrow-green)" }}>{done}/{bank.count}</span>}
+              </button>
+            );
+          })}
         </div>
       </div>
 
       {/* 筛选栏 */}
-      <div id="qlist" className="sticky top-[66px] z-40 mb-4 flex flex-wrap gap-2 rounded-2xl border p-2.5"
-        style={{ borderColor: "var(--harrow-line)", background: "rgba(253,251,245,.95)", backdropFilter: "blur(8px)", boxShadow: "var(--shadow-sm)" }}>
+      <div id="qlist" className="sticky top-[60px] z-40 mb-3 flex flex-wrap items-center gap-2 px-1 py-2"
+        style={{ background: "var(--header-bg)", backdropFilter: "blur(8px)", scrollMarginTop: 80 }}>
         <select className="max-w-full min-w-0 rounded-lg border bg-white px-2.5 py-2 text-[13px]" style={{ borderColor: "var(--harrow-line)" }}
           value={topic} onChange={(e) => setTopic(e.target.value)}>
           <option value="">All topics ({banks.length})</option>
@@ -207,9 +201,15 @@ export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
           value={kw}
           onChange={(e) => setKw(e.target.value)}
         />
-        <span className="inline-flex items-center rounded-lg px-2 text-[12px]" style={{ color: "var(--harrow-muted)" }}>
+        <span className="inline-flex items-center px-1 text-[12px]" style={{ color: "var(--harrow-muted)" }}>
           {filtered.length} questions · {totalDone} done
         </span>
+        {hasFilter && (
+          <button onClick={clearFilters} className="rounded-lg border px-2.5 py-1.5 text-[12px] font-semibold"
+            style={{ borderColor: "var(--harrow-line)", color: "var(--harrow-wine)", background: "var(--surface)" }}>
+            Clear ×
+          </button>
+        )}
       </div>
 
       {/* 题目列表 */}
@@ -220,25 +220,24 @@ export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
         return (
           <div key={`${bank.que_pdf}-${q.question_no}-${i}`} className="card mb-3 fade-in"
             style={{ borderLeft: `4px solid ${t === "MCQ" ? "var(--harrow-blue)" : "var(--harrow-green)"}` }}>
-            <div className="mb-1.5 flex flex-wrap items-center justify-between gap-2">
-              <span className="flex items-center gap-2 text-[15px] font-bold" style={{ color: "var(--ink)" }}>
-                Q{q.question_no}{q.paper_section && q.paper_section !== "?" ? ` · Section ${q.paper_section}` : ""}
-                <span className={"chip " + (t === "MCQ" ? "blue" : "green")}>{t === "MCQ" ? "MCQ" : "SAQ / long answer"}</span>
-              </span>
-              <span>
-                <span className="chip" title={bank.topic} style={{ maxWidth: 260, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>{bank.section} · {bank.topic}</span>
-                <span className="chip navy">{q.marks_total ?? "—"} marks</span>
-                {q.year_label ? <span className="chip yr">📅 data year {q.year_label}</span> : <span className="chip">year n/a</span>}
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5 text-[12px]" style={{ color: "var(--harrow-muted)" }}>
+                <b className="text-[14.5px]" style={{ color: "var(--ink)" }}>Q{q.question_no}</b>
+                {q.paper_section && q.paper_section !== "?" && <span>Section {q.paper_section}</span>}
+                <span>· {t === "MCQ" ? "MCQ" : "SAQ / long answer"} · {q.marks_total ?? "—"} {q.marks_total === 1 ? "mark" : "marks"} · {q.year_label ? `data year ${q.year_label}` : "year n/a"}</span>
+              </div>
+              <span className="max-w-[280px] truncate text-[11.5px]" style={{ color: "var(--harrow-muted)" }} title={bank.topic}>
+                {bank.section} · {bank.topic}
               </span>
             </div>
-            <div className="break-words text-sm whitespace-pre-line">{stemText(q.stem) || <span className="italic" style={{ color: "var(--harrow-muted)" }}>（stem not captured · source is a diagram/extract question）</span>}</div>
+            <div className="break-words text-sm whitespace-pre-line">{stemText(q.stem) || <span className="italic" style={{ color: "var(--harrow-muted)" }}>(stem not captured · source is a diagram/extract question)</span>}</div>
             {realParts.map((p, j) => (
-              <div key={j} className="mt-2.5 rounded-xl border p-3" style={{ borderColor: "var(--harrow-line)", background: "var(--surface-2)" }}>
-                <div className="text-[13px] font-semibold">
+              <div key={j} className="mt-2 border-l-2 pl-3" style={{ borderColor: "var(--harrow-line)" }}>
+                <div className="text-[12.5px] font-semibold">
                   {p.letter ? `(${p.letter}) ` : ""}
-                  <span className="chip yr">{p.marks != null ? `${p.marks} marks` : "marks n/a"}</span>
+                  <span style={{ color: "var(--harrow-muted)" }}>{p.marks != null ? `${p.marks} ${p.marks === 1 ? "mark" : "marks"}` : "marks n/a"}</span>
                 </div>
-                <div className="mt-1 break-words text-sm whitespace-pre-line">{fmt(p.text)}</div>
+                <div className="mt-0.5 break-words text-sm whitespace-pre-line">{fmt(p.text)}</div>
               </div>
             ))}
             <div className="mt-2.5 flex items-center justify-between gap-2 border-t pt-2.5" style={{ borderColor: "var(--harrow-line)" }}>

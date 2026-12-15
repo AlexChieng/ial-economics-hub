@@ -66,10 +66,10 @@ export default function StrategiesPage() {
 
       {/* 微/宏观分栏 top 得分引擎 */}
       {[
-        { name: "Part 1 · Microeconomics 微观", rows: part(micro, 6), color: "var(--harrow-blue)" },
-        { name: "Part 2 · Macroeconomics 宏观", rows: part(macro, 6), color: "var(--harrow-wine)" },
+        { key: "micro", name: <>Part 1 · Microeconomics <Zh>微观</Zh></>, rows: part(micro, 6), color: "var(--harrow-blue)" },
+        { key: "macro", name: <>Part 2 · Macroeconomics <Zh>宏观</Zh></>, rows: part(macro, 6), color: "var(--harrow-wine)" },
       ].map((col) => (
-        <section key={col.name} className="mb-5">
+        <section key={col.key} className="mb-5">
           <div className="mb-2 flex items-center gap-2">
             <span className="inline-block h-3 w-3 rounded-sm" style={{ background: col.color }} />
             <b className="text-[15px]">{col.name} · Top score generators</b>
@@ -95,7 +95,7 @@ export default function StrategiesPage() {
       <section>
         <div className="mb-2 flex items-center gap-2">
           <span className="inline-block h-3 w-3 rounded-sm" style={{ background: "var(--harrow-navy)" }} />
-          <b className="text-[15px]">All sections 全部章节</b>
+          <b className="text-[15px]">All sections <Zh>全部章节</Zh></b>
         </div>
         <div className="grid grid-cols-1 gap-2 md:grid-cols-2">
           {tiers.map((r) => {

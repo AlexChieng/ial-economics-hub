@@ -95,10 +95,10 @@ export default function ProgressClient({
   };
 
   const tiles = [
-    { icon: BookOpen, label: "Booklet 复习手册", done: stats.revisedN, total: sections.length, unit: "sections", href: "/" },
-    { icon: Layers, label: "Flashcards 闪卡", done: stats.cardDone, total: totalCards, unit: "cards", href: "/flashcards/" },
-    { icon: GitBranch, label: "Chains 因果链", done: stats.chainDone, total: totalChains, unit: "chains", href: "/chains/" },
-    { icon: FileText, label: "Papers 真题题库", done: stats.qDone, total: totalQuestions, unit: "questions", href: "/papers/" },
+    { icon: BookOpen, label: "Booklet", zhLabel: "复习手册", done: stats.revisedN, total: sections.length, unit: "sections", href: "/" },
+    { icon: Layers, label: "Flashcards", zhLabel: "闪卡", done: stats.cardDone, total: totalCards, unit: "cards", href: "/flashcards/" },
+    { icon: GitBranch, label: "Chains", zhLabel: "因果链", done: stats.chainDone, total: totalChains, unit: "chains", href: "/chains/" },
+    { icon: FileText, label: "Papers", zhLabel: "真题题库", done: stats.qDone, total: totalQuestions, unit: "questions", href: "/papers/" },
   ];
 
   return (
@@ -143,7 +143,7 @@ export default function ProgressClient({
         {tiles.map((t) => (
           <Link key={t.label} href={t.href} className="card no-underline" style={{ color: "var(--ink)", padding: "16px 18px" }}>
             <div className="flex items-center gap-2 text-[13px] font-bold">
-              <t.icon size={15} style={{ color: "var(--harrow-gold)" }} /> {t.label}
+              <t.icon size={15} style={{ color: "var(--harrow-gold)" }} /> {t.label} <Zh>{t.zhLabel}</Zh>
             </div>
             <div className="mt-2 text-2xl font-extrabold">
               {t.done}<span className="text-[14px] font-normal" style={{ color: "var(--harrow-muted)" }}> / {t.total} {t.unit}</span>
@@ -168,7 +168,7 @@ export default function ProgressClient({
         </div>
         {weak.length > 0 ? (
           <div>
-            <div className="mb-1.5 text-[12px] font-semibold" style={{ color: "var(--harrow-wine)" }}>Weakest sections 薄弱环节（按自评）</div>
+            <div className="mb-1.5 text-[12px] font-semibold" style={{ color: "var(--harrow-wine)" }}>Weakest sections <Zh>薄弱环节（按自评）</Zh></div>
             <div className="grid grid-cols-1 gap-2 md:grid-cols-3">
               {weak.map(({ s, missed, toReview, score }) => (
                 <Link key={s.id} href={`/#${s.id}`} className="no-underline">
@@ -204,7 +204,7 @@ export default function ProgressClient({
 
       <div className="text-center">
         <button className="btn ghost" onClick={reset}>
-          <RotateCcw size={13} /> Reset all progress 重置全部进度
+          <RotateCcw size={13} /> Reset all progress <Zh>重置全部进度</Zh>
         </button>
       </div>
     </div>

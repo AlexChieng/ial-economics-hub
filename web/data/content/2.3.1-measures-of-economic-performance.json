@@ -72,35 +72,35 @@
     "zh": "失业类型表"
    },
    "headers": [
-    "类型 Type",
-    "成因 Cause",
-    "对策 Policy"
+    "Type\u0001类型",
+    "Cause\u0001成因",
+    "Policy\u0001对策"
    ],
    "rows": [
     [
-     "摩擦性 Frictional",
-     "换工作的正常时间差",
-     "信息平台、无需干预"
+     "Frictional\u0001摩擦性",
+     "normal time between jobs\u0001换工作的正常时间差",
+     "job platforms; no intervention needed\u0001信息平台、无需干预"
     ],
     [
-     "结构性 Structural",
-     "技能/产业/地区错配",
-     "再培训、流动性、供给侧政策"
+     "Structural\u0001结构性",
+     "skills/industry/regional mismatch\u0001技能/产业/地区错配",
+     "retraining, mobility, supply-side policies\u0001再培训、流动性、供给侧政策"
     ],
     [
-     "周期性 Cyclical",
-     "总需求不足（衰退）",
-     "财政/货币扩张"
+     "Cyclical\u0001周期性",
+     "deficient AD (recession)\u0001总需求不足（衰退）",
+     "fiscal/monetary expansion\u0001财政/货币扩张"
     ],
     [
-     "季节性 Seasonal",
-     "行业淡旺季",
-     "就业多元化、弹性用工"
+     "Seasonal\u0001季节性",
+     "seasonal industries\u0001行业淡旺季",
+     "more job variety, flexible work\u0001就业多元化、弹性用工"
     ],
     [
-     "古典/实际工资 Classical (real-wage)",
-     "工资高于均衡（工会/最低工资）",
-     "工资弹性、供给侧改革"
+     "Classical (real-wage)\u0001古典/实际工资",
+     "wages above equilibrium (unions/minimum wage)\u0001工资高于均衡（工会/最低工资）",
+     "wage flexibility, supply-side reform\u0001工资弹性、供给侧改革"
     ]
    ]
   },
@@ -110,25 +110,25 @@
     "zh": "GDP 指标的优缺点表"
    },
    "headers": [
-    "优点 Strengths",
-    "局限 Limitations"
+    "Strengths\u0001优点",
+    "Limitations\u0001局限"
    ],
    "rows": [
     [
-     "国际可比、易度量、随时间可比",
-     "漏掉非市场产出（家务、志愿）与地下经济"
+     "internationally comparable, easy to measure, comparable over time\u0001国际可比、易度量、随时间可比",
+     "omits non-market output (housework, volunteering) and the shadow economy\u0001漏掉非市场产出（家务、志愿）与地下经济"
     ],
     [
-     "与就业/收入高度相关",
-     "不反映收入分配（人均掩盖不均）"
+     "strongly linked to employment/income\u0001与就业/收入高度相关",
+     "ignores income distribution (averages hide inequality)\u0001不反映收入分配（人均掩盖不均）"
     ],
     [
-     "增长与生活水平正相关",
-     "不反映闲暇、环境破坏、健康与幸福"
+     "growth correlates with living standards\u0001增长与生活水平正相关",
+     "ignores leisure, environmental damage, health and happiness\u0001不反映闲暇、环境破坏、健康与幸福"
     ],
     [
-     "可分解为消费/投资/政府/净出口",
-     "购买力差异需 PPP 调整"
+     "decomposes into C + I + G + (X−M)\u0001可分解为消费/投资/政府/净出口",
+     "purchasing-power differences need PPP adjustment"
     ]
    ]
   }

@@ -56,7 +56,7 @@
   },
   {
    "title": {
-    "en": "拓展：旧考纲内容（不在 2018 IAL 考纲，供兴趣阅读）",
+    "en": "Extension: legacy content (not in the 2018 IAL specification; for interest only)",
     "zh": "拓展：旧考纲内容（不在 2018 IAL 考纲，供兴趣阅读）"
    },
    "ref": "EXT",
@@ -72,29 +72,29 @@
     "zh": "劳动需求与供给移动因素表"
    },
    "headers": [
-    "需求右移 Demand ↑",
-    "供给右移 Supply ↑"
+    "Demand ↑\u0001需求右移",
+    "Supply ↑\u0001供给右移"
    ],
    "rows": [
     [
-     "产品需求上升",
-     "人口增长 / 净移民流入"
+     "higher product demand\u0001产品需求上升",
+     "population growth / net immigration\u0001人口增长 / 净移民流入"
     ],
     [
-     "生产率上升（培训、技术）",
-     "税收与福利改革提高工作激励"
+     "productivity rises (training, technology)\u0001生产率上升（培训、技术）",
+     "tax and welfare reform improve work incentives\u0001税收与福利改革提高工作激励"
     ],
     [
-     "资本价格上升（替代劳动）",
-     "放松监管（工时/准入）"
+     "capital-price rise (substitute for labour)\u0001资本价格上升（替代劳动）",
+     "deregulation (working hours/entry)\u0001放松监管（工时/准入）"
     ],
     [
-     "经济扩张",
-     "工会影响力下降"
+     "economic expansion\u0001经济扩张",
+     "weaker unions\u0001工会影响力下降"
     ],
     [
-     "劳动密集度上升",
-     "非工资条件改善（安全、灵活）"
+     "more labour-intensive\u0001劳动密集度上升",
+     "better non-wage conditions (safety, flexibility)\u0001非工资条件改善（安全、灵活）"
     ]
    ]
   },
@@ -104,23 +104,23 @@
     "zh": "劳动需求与供给弹性表"
    },
    "headers": [
-    "更富弹性当 More elastic when",
-    "劳动需求 Demand",
-    "劳动供给 Supply"
+    "more elastic when",
+    "Demand\u0001劳动需求",
+    "Supply\u0001劳动供给"
    ],
    "rows": [
     [
-     "资本易替代劳动 / 技能通用",
+     "capital easily replaces labour / transferable skills\u0001资本易替代劳动 / 技能通用",
      "✓",
      "✓"
     ],
     [
-     "劳动成本占比大 / 时间更长",
+     "labour costs dominate / longer\u0001劳动成本占比大 / 时间更长",
      "✓",
      "✓"
     ],
     [
-     "产品需求富有弹性 / 流动性强",
+     "product demand elastic / labour mobile\u0001产品需求富有弹性 / 流动性强",
      "✓",
      "✓"
     ]
@@ -132,20 +132,20 @@
     "zh": "劳动力市场失灵：两类流动性障碍表"
    },
    "headers": [
-    "类型 Type",
-    "成因 Causes",
-    "对策 Policies"
+    "Type\u0001类型",
+    "Causes\u0001成因",
+    "Policies\u0001对策"
    ],
    "rows": [
     [
-     "地理流动性障碍 Geographic immobility",
-     "住房成本、家庭纽带、地区价格差异、信息缺乏",
-     "搬迁激励、区域发展、住房补贴、信息平台"
+     "Geographic immobility\u0001地理流动性障碍",
+     "housing costs, family ties, regional price gaps, lack of information\u0001住房成本、家庭纽带、地区价格差异、信息缺乏",
+     "relocation incentives, regional development, housing subsidies, job platforms\u0001搬迁激励、区域发展、住房补贴、信息平台"
     ],
     [
-     "职业流动性障碍 Occupational immobility",
-     "技能缺口、培训不足、资格壁垒",
-     "培训、学徒制、再教育、资格互认"
+     "Occupational immobility\u0001职业流动性障碍",
+     "skills gaps, insufficient training, qualification barriers\u0001技能缺口、培训不足、资格壁垒",
+     "training, apprenticeships, retraining, mutual qualification recognition\u0001培训、学徒制、再教育、资格互认"
     ]
    ]
   }

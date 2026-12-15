@@ -67,30 +67,30 @@
     "zh": "SRAS 与 LRAS 对比表"
    },
    "headers": [
-    "维度",
-    "SRAS 短期总供给",
-    "LRAS 长期总供给"
+    "dimension\u0001维度",
+    "SRAS\u0001短期总供给",
+    "LRAS\u0001长期总供给"
    ],
    "rows": [
     [
-     "形状 Shape",
-     "向上倾斜 Upward sloping",
-     "古典垂直 / 凯恩斯 L 形"
+     "Shape\u0001形状",
+     "Upward sloping\u0001向上倾斜",
+     "classical vertical / Keynesian L-shape"
     ],
     [
-     "移动因素 Shifts with",
-     "生产成本（工资/能源/税/汇率/生产率）",
-     "资源数量与质量、技术"
+     "Shifts with\u0001移动因素",
+     "costs of production (wages/energy/tax/exchange rate/productivity)\u0001生产成本（工资/能源/税/汇率/生产率）",
+     "quantity and quality of resources, technology\u0001资源数量与质量、技术"
     ],
     [
-     "物价与产出关系",
-     "短期可同向变动",
-     "长期产出固定于潜在水平"
+     "price–output relationship\u0001物价与产出关系",
+     "may move together in the short run\u0001短期可同向变动",
+     "long-run output fixed at potential\u0001长期产出固定于潜在水平"
     ],
     [
-     "政策含义",
-     "成本冲击=滞胀风险",
-     "只有供给侧政策能提高潜在产出"
+     "policy implication\u0001政策含义",
+     "cost shocks = stagflation risk\u0001成本冲击=滞胀风险",
+     "only supply-side policy can raise potential output\u0001只有供给侧政策能提高潜在产出"
     ]
    ]
   },
@@ -100,30 +100,30 @@
     "zh": "古典与凯恩斯 LRAS 对比表"
    },
    "headers": [
-    "问题",
-    "古典 Classical",
-    "凯恩斯 Keynesian"
+    "problem\u0001问题",
+    "Classical\u0001古典",
+    "Keynesian\u0001凯恩斯"
    ],
    "rows": [
     [
-     "衰退时有无闲置产能？",
-     "价格/工资灵活，市场自动出清",
-     "工资粘性 → 持续失业"
+     "Is there spare capacity in a recession?\u0001衰退时有无闲置产能？",
+     "flexible prices/wages: markets clear automatically\u0001价格/工资灵活，市场自动出清",
+     "wage stickiness → persistent unemployment\u0001工资粘性 → 持续失业"
     ],
     [
-     "需求政策有效吗？",
-     "只改变物价",
-     "产能内有效：产出增加、物价不涨"
+     "Do demand-side policies work?\u0001需求政策有效吗？",
+     "only the price level changes\u0001只改变物价",
+     "effective with spare capacity: output rises, prices stable\u0001产能内有效：产出增加、物价不涨"
     ],
     [
-     "复苏路径",
-     "自动恢复充分就业",
-     "需要政府需求管理"
+     "recovery path\u0001复苏路径",
+     "returns to full employment automatically\u0001自动恢复充分就业",
+     "needs demand management\u0001需要政府需求管理"
     ],
     [
-     "政策处方",
-     "供给侧为主",
-     "衰退时需求侧 + 长期供给侧"
+     "policy prescription\u0001政策处方",
+     "mainly supply-side\u0001供给侧为主",
+     "demand-side in recession + supply-side in the long run\u0001衰退时需求侧 + 长期供给侧"
     ]
    ]
   }

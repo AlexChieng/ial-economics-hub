@@ -87,29 +87,29 @@
     "zh": "经济体系对比表"
    },
    "headers": [
-    "经济体系 System",
-    "资源配置机制",
-    "优点",
-    "缺点"
+    "System\u0001经济体系",
+    "resource allocation mechanism\u0001资源配置机制",
+    "advantages\u0001优点",
+    "disadvantages\u0001缺点"
    ],
    "rows": [
     [
-     "Free market 自由市场",
-     "价格机制 Price mechanism",
-     "效率高、选择多、激励强",
-     "外部性、公共品缺失、不平等"
+     "free market",
+     "price mechanism",
+     "high efficiency, wide choice, strong incentives\u0001效率高、选择多、激励强",
+     "externalities, missing public goods, inequality\u0001外部性、公共品缺失、不平等"
     ],
     [
-     "Command 指令经济",
-     "中央计划 Central planning",
-     "公平、公共服务稳定",
-     "激励弱、信息失灵、短缺"
+     "command economy",
+     "Central planning\u0001中央计划",
+     "fairness, stable public services\u0001公平、公共服务稳定",
+     "weak incentives, information failure, shortages\u0001激励弱、信息失灵、短缺"
     ],
     [
-     "Mixed 混合经济",
-     "市场 + 政府干预",
-     "兼顾效率与公平",
-     "政府失灵风险"
+     "mixed economy",
+     "market + government intervention\u0001市场 + 政府干预",
+     "balances efficiency and equity\u0001兼顾效率与公平",
+     "risk of government failure\u0001政府失灵风险"
     ]
    ]
   },
@@ -119,29 +119,29 @@
     "zh": "PPF 关键点含义表"
    },
    "headers": [
-    "位置 Position",
-    "含义 Meaning"
+    "Position\u0001位置",
+    "Meaning\u0001含义"
    ],
    "rows": [
     [
-     "On the curve 曲线上",
-     "Full employment, productively efficient 充分就业、生产有效率"
+     "On the curve\u0001曲线上",
+     "Full employment, productively efficient\u0001充分就业、生产有效率"
     ],
     [
-     "Inside 曲线内",
-     "Unemployed resources 资源闲置"
+     "Inside\u0001曲线内",
+     "Unemployed resources\u0001资源闲置"
     ],
     [
-     "Outside 曲线外",
-     "Unattainable with current resources 当前不可得"
+     "Outside\u0001曲线外",
+     "Unattainable with current resources\u0001当前不可得"
     ],
     [
-     "Outward shift 外移",
-     "Economic growth 经济增长"
+     "Outward shift\u0001外移",
+     "Economic growth\u0001经济增长"
     ],
     [
-     "Inward shift 内移",
-     "Lost productive potential 生产潜力下降"
+     "Inward shift\u0001内移",
+     "Lost productive potential\u0001生产潜力下降"
     ]
    ]
   }
@@ -168,7 +168,7 @@
    "zh": "政府支出选择 = 机会成本的体现（财政政策 2.3.6 / 4.3.5）。"
   },
   {
-   "en": "Specialisation → productivity → economies of scale (3.3.1 成长动机 / 3.3.2 成本曲线) and international trade (4.3.2).",
+   "en": "Specialisation → productivity → economies of scale (3.3.1 growth motives / 3.3.2 cost curves) and international trade (4.3.2).",
    "zh": "专业化 → 生产率 → 规模经济（3.3.1 成长动机 / 3.3.2 成本曲线）与国际贸易（4.3.2）。"
   }
  ],

@@ -52,35 +52,35 @@
     "zh": "PES 数值含义表"
    },
    "headers": [
-    "PES 值",
-    "类型 Type",
-    "含义 Meaning"
+    "PES\u0001值",
+    "Type\u0001类型",
+    "Meaning\u0001含义"
    ],
    "rows": [
     [
      "= 0",
-     "完全无弹性 Perfectly inelastic",
-     "价格变化供给量不变（如当场门票）"
+     "perfectly inelastic",
+     "price changes, quantity supplied unchanged (e.g. tickets on the day)\u0001价格变化供给量不变（如当场门票）"
     ],
     [
      "0 < PES < 1",
-     "缺乏弹性 Inelastic",
-     "供给量变化% < 价格变化%（农产品短期）"
+     "Inelastic\u0001缺乏弹性",
+     "%ΔQs < %ΔP (farm goods, short run)\u0001供给量变化% < 价格变化%（农产品短期）"
     ],
     [
      "= 1",
-     "单位弹性 Unitary",
-     "供给量变化% = 价格变化%"
+     "Unitary\u0001单位弹性",
+     "%ΔQs = %ΔP\u0001供给量变化% = 价格变化%"
     ],
     [
      "PES > 1",
-     "富有弹性 Elastic",
-     "供给量变化% > 价格变化%（制成品、长期）"
+     "Elastic\u0001富有弹性",
+     "%ΔQs > %ΔP (manufactures, long run)\u0001供给量变化% > 价格变化%（制成品、长期）"
     ],
     [
      "→ ∞",
-     "完全弹性 Perfectly elastic",
-     "该价格下无限供给"
+     "perfectly elastic",
+     "infinitely elastic at that price\u0001该价格下无限供给"
     ]
    ]
   },
@@ -90,40 +90,40 @@
     "zh": "供给曲线移动因素表"
    },
    "headers": [
-    "因素 Factor",
-    "右移 Right shift（供给增加）",
-    "左移 Left shift（供给减少）"
+    "Factor\u0001因素",
+    "right shift (supply rises)",
+    "left shift (supply falls)"
    ],
    "rows": [
     [
-     "生产成本 Costs of production",
-     "工资/原材料/能源价格下降",
-     "成本上升"
+     "Costs of production\u0001生产成本",
+     "wage/raw-material/energy costs fall\u0001工资/原材料/能源价格下降",
+     "costs rise\u0001成本上升"
     ],
     [
-     "技术 Technology",
-     "技术进步提高生产率",
-     "技术退步（罕见）"
+     "Technology\u0001技术",
+     "technology raises productivity\u0001技术进步提高生产率",
+     "technical regression (rare)\u0001技术退步（罕见）"
     ],
     [
-     "税收与补贴 Taxes/subsidies",
-     "补贴增加 / 减税",
-     "加税 / 取消补贴"
+     "Taxes/subsidies\u0001税收与补贴",
+     "higher subsidies / tax cuts\u0001补贴增加 / 减税",
+     "raise taxes / remove subsidies\u0001加税 / 取消补贴"
     ],
     [
-     "外部条件 Weather etc.",
-     "风调雨顺（农产品）",
-     "天灾、疫情"
+     "Weather etc.\u0001外部条件",
+     "good weather (farm goods)\u0001风调雨顺（农产品）",
+     "natural disasters, pandemics\u0001天灾、疫情"
     ],
     [
-     "厂商数量 Number of firms",
-     "新企业进入",
-     "企业退出"
+     "Number of firms\u0001厂商数量",
+     "entry of new firms\u0001新企业进入",
+     "exit of firms\u0001企业退出"
     ],
     [
-     "相关品价格 Related goods",
-     "替代生产品价格下降",
-     "替代生产品价格上涨"
+     "Related goods\u0001相关品价格",
+     "fall in price of substitute goods\u0001替代生产品价格下降",
+     "rise in price of substitute goods\u0001替代生产品价格上涨"
     ]
    ]
   }

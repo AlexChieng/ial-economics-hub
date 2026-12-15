@@ -62,25 +62,25 @@
     "zh": "注入与漏出对照表"
    },
    "headers": [
-    "注入 Injections (J)",
-    "漏出 Withdrawals (W)",
-    "对应关系"
+    "Injections (J)\u0001注入",
+    "Withdrawals (W)\u0001漏出",
+    "correspondence\u0001对应关系"
    ],
    "rows": [
     [
-     "投资 Investment (I)",
-     "储蓄 Saving (S)",
-     "I 与 S 关联利率"
+     "Investment (I)\u0001投资",
+     "Saving (S)\u0001储蓄",
+     "I\u0001与 S 关联利率"
     ],
     [
-     "政府支出 Government spending (G)",
-     "税收 Taxation (T)",
-     "财政政策调节"
+     "Government spending (G)\u0001政府支出",
+     "Taxation (T)\u0001税收",
+     "fiscal policy adjustment\u0001财政政策调节"
     ],
     [
-     "出口 Exports (X)",
-     "进口 Imports (M)",
-     "汇率/国外收入决定"
+     "Exports (X)\u0001出口",
+     "Imports (M)\u0001进口",
+     "set by exchange rates/foreign income\u0001汇率/国外收入决定"
     ]
    ]
   },
@@ -90,14 +90,14 @@
     "zh": "乘数计算示例表"
    },
    "headers": [
-    "轮次 Round",
-    "新增支出/收入",
-    "累计增加"
+    "Round\u0001轮次",
+    "new spending/income\u0001新增支出/收入",
+    "cumulative increase\u0001累计增加"
    ],
    "rows": [
     [
      "1",
-     "£100m（初始注入）",
+     "£100m (initial injection)",
      "£100m"
     ],
     [
@@ -111,7 +111,7 @@
      "£244m"
     ],
     [
-     "… 至收敛",
+     "… converges\u0001… 至收敛",
      "→ 0",
      "£100m × 1/(1−0.8) = £500m"
     ]

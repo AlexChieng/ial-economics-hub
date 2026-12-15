@@ -6,6 +6,7 @@ import "@fontsource/geist-sans/600.css";
 import "@fontsource/geist-sans/700.css";
 import "@fontsource/geist-mono/400.css";
 import Nav from "@/components/Nav";
+import { Zh } from "@/components/Zh";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -27,11 +28,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <b style={{ color: "var(--ink)" }}>A-Level Economics Hub</b> · Edexcel IAL Economics
             </span>
             <span className="flex gap-3">
-              <Link href="/">Booklet 复习手册</Link>
-              <Link href="/flashcards/">Flashcards 闪卡</Link>
-              <Link href="/papers/">Papers 真题库</Link>
-              <Link href="/news/">News 新闻</Link>
-              <Link href="/competitions/">Competitions 竞赛</Link>
+              <Link href="/">Booklet <Zh>复习手册</Zh></Link>
+              <Link href="/flashcards/">Flashcards <Zh>闪卡</Zh></Link>
+              <Link href="/papers/">Papers <Zh>真题库</Zh></Link>
+              <Link href="/news/">News <Zh>新闻</Zh></Link>
+              <Link href="/competitions/">Competitions <Zh>竞赛</Zh></Link>
             </span>
             <span>Content © Pearson Edexcel · for online study only · no downloads</span>
           </div>

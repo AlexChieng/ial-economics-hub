@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import type { FlashcardTheme } from "@/lib/loadData";
-import { Zh } from "@/components/Zh";
+import { BiText, Zh } from "@/components/Zh";
 import { Layers, Search, Undo2, ChevronLeft, ChevronRight, Shuffle, CheckCircle2 } from "lucide-react";
 
 type Mode = "study" | "quiz";
@@ -32,6 +32,7 @@ export default function FlashcardClient({ themes, total }: { themes: FlashcardTh
   const [includeKnown, setIncludeKnown] = useState(false);
   const [seed, setSeed] = useState(0);
   const [ready, setReady] = useState(false);
+  const [scrollTick, setScrollTick] = useState(0);
 
   useEffect(() => {
     try {
@@ -49,6 +50,15 @@ export default function FlashcardClient({ themes, total }: { themes: FlashcardTh
     if (!ready) return;
     localStorage.setItem(LAST_KEY, JSON.stringify({ activeId, scope, mode }));
   }, [ready, activeId, scope, mode]);
+
+  // 选择牌组后滚动到卡面（等卡面渲染完成）
+  useEffect(() => {
+    if (!scrollTick) return;
+    const id = requestAnimationFrame(() => {
+      requestAnimationFrame(() => document.querySelector("[data-fc-card]")?.scrollIntoView({ behavior: "smooth", block: "start" }));
+    });
+    return () => cancelAnimationFrame(id);
+  }, [scrollTick, activeId, mode]);
 
   const themeKey = (t: FlashcardTheme, i: number) => `${t.id}:${i}`;
 
@@ -126,6 +136,8 @@ export default function FlashcardClient({ themes, total }: { themes: FlashcardTh
     setIdx(Math.min(Math.max(safeIdx + d, 0), Math.max(0, queue.length - 1)));
   };
 
+  const scrollToCard = () => setScrollTick((t) => t + 1);
+
   const jumpTo = (key: string) => {
     const i = pool.findIndex((c) => c.key === key);
     if (i < 0) return;
@@ -139,6 +151,7 @@ export default function FlashcardClient({ themes, total }: { themes: FlashcardTh
     const pos = base2.findIndex((x) => x.key === key);
     setIdx(Math.max(0, pos));
     void c;
+    scrollToCard();
   };
 
   // 键盘快捷键：Space 翻面；1 = Needs review；2 = I know this；Z = Undo；←/→ 切换
@@ -171,18 +184,18 @@ export default function FlashcardClient({ themes, total }: { themes: FlashcardTh
             </p>
           </div>
           <div className="flex gap-2">
-            <button className="btn" onClick={() => { setActiveId("all"); setIdx(0); setMode("study"); setFlipped(false); }}>
-              Study all 全部学习
+            <button className="btn" onClick={() => { setActiveId("all"); setIdx(0); setMode("study"); setFlipped(false); scrollToCard(); }}>
+              Study all <Zh>全部学习</Zh>
             </button>
             <button className="btn ghost" style={{ borderColor: "var(--harrow-wine)", color: "var(--harrow-wine)" }}
-              onClick={() => { setActiveId("all"); setIdx(0); setMode("quiz"); setFlipped(false); }}>
-              Quiz all 全部测验
+              onClick={() => { setActiveId("all"); setIdx(0); setMode("quiz"); setFlipped(false); scrollToCard(); }}>
+              Quiz all <Zh>全部测验</Zh>
             </button>
           </div>
         </div>
         <div className="mt-3">
           <div className="flex items-center justify-between text-[12px]" style={{ color: "var(--harrow-muted)" }}>
-            <span>{pct}% mastered 已掌握</span>
+            <span>{pct}% mastered <Zh>已掌握</Zh></span>
             <span>{masteredCount}/{pool.length}</span>
           </div>
           <div className="mt-1 h-2 overflow-hidden rounded-full" style={{ background: "var(--track)" }}>
@@ -199,7 +212,7 @@ export default function FlashcardClient({ themes, total }: { themes: FlashcardTh
             <button key={s} className={"rounded-full border px-3 py-1 text-[12.5px] font-semibold" + (scope === s ? " on" : "")}
               style={scope === s ? { background: "var(--harrow-navy)", color: "#fff", borderColor: "var(--harrow-navy)" } : { borderColor: "var(--harrow-line)", background: "var(--surface)" }}
               onClick={() => { setScope(s); setActiveId("all"); setIdx(0); setFlipped(false); }}>
-              {s === "all" ? "All topics 全部" : s === "micro" ? "Microeconomics 微观" : "Macroeconomics 宏观"}
+              {s === "all" ? <>All topics <Zh>全部</Zh></> : s === "micro" ? <>Microeconomics <Zh>微观</Zh></> : <>Macroeconomics <Zh>宏观</Zh></>}
             </button>
           ))}
           <button className="rounded-full border px-3 py-1 text-[12.5px] font-semibold" style={{ borderColor: "var(--harrow-line)", background: "var(--surface)" }}
@@ -232,7 +245,7 @@ export default function FlashcardClient({ themes, total }: { themes: FlashcardTh
                         <button key={k} onClick={() => jumpTo(k)}
                           className="rounded-full border px-2.5 py-1 text-[11.5px]"
                           style={mastered[k] ? { borderColor: "var(--harrow-green)", background: "var(--tint-green)", color: "var(--harrow-green)" } : { borderColor: "var(--harrow-line)", background: "var(--surface)" }}>
-                          {c.q.replace(/^(Define|Explain the key points|Memory hook for):?\s*/i, "").slice(0, 32)}
+                          <BiText text={c.q.replace(/^(Define|Explain the key points|Memory hook for):?\s*/i, "").slice(0, 32)} />
                         </button>
                       );
                     })}
@@ -244,44 +257,51 @@ export default function FlashcardClient({ themes, total }: { themes: FlashcardTh
         )}
       </div>
 
-      {/* 主题行 */}
-      <div className="mb-4 grid grid-cols-1 gap-2 md:grid-cols-2">
-        {scoped.map((t) => {
-          const done = t.cards.filter((c, i) => mastered[themeKey(t, i)]).length;
-          const tp = Math.round((done / Math.max(1, t.cards.length)) * 100);
-          return (
-            <div key={t.id} className={"rounded-xl border p-3"}
-              style={activeId === t.id ? { borderColor: "var(--harrow-gold)", background: "var(--surface-warm)" } : { borderColor: "var(--harrow-line)", background: "var(--surface)" }}>
-              <div className="flex items-center justify-between gap-2">
-                <button className="text-left text-[13.5px] font-bold" style={{ color: "var(--ink)" }}
-                  onClick={() => { setActiveId(t.id); setIdx(0); setFlipped(false); }}>
-                  {t.id} · {t.title} <span className="zh" style={{ color: "var(--harrow-muted)" }}>{t.titleZh}</span>
-                </button>
-                <span className="text-[11.5px]" style={{ color: "var(--harrow-muted)" }}>{t.cards.length} cards · {tp}%</span>
+      {/* 主题列表 */}
+      <div className="mb-5">
+        <div className="grid grid-cols-1 md:grid-cols-2 md:gap-x-8">
+          {scoped.map((t) => {
+            const done = t.cards.filter((c, i) => mastered[themeKey(t, i)]).length;
+            const tp = Math.round((done / Math.max(1, t.cards.length)) * 100);
+            return (
+              <div key={t.id} className="flex items-center gap-3 border-b py-2.5" style={{ borderColor: "var(--harrow-line)" }}>
+                <div className="min-w-0 flex-1">
+                  <button className="block max-w-full truncate text-left text-[13.5px] font-semibold"
+                    style={{ color: activeId === t.id ? "var(--harrow-gold)" : "var(--ink)" }}
+                    onClick={() => { setActiveId(t.id); setIdx(0); setFlipped(false); scrollToCard(); }}>
+                    {t.id} · {t.title} <span className="zh" style={{ color: "var(--harrow-muted)" }}>{t.titleZh}</span>
+                  </button>
+                  <div className="mt-1 flex items-center gap-2">
+                    <div className="h-1 w-24 overflow-hidden rounded-full" style={{ background: "var(--track)" }}>
+                      <div className="h-full rounded-full" style={{ width: `${tp}%`, background: "var(--harrow-green)" }} />
+                    </div>
+                    <span className="text-[11px]" style={{ color: "var(--harrow-muted)" }}>{t.cards.length} cards · {tp}%</span>
+                  </div>
+                </div>
+                <div className="flex shrink-0 gap-1.5">
+                  <button className="rounded-full px-2.5 py-1 text-[11.5px] font-semibold"
+                    style={{ color: "var(--harrow-green)", background: "var(--tint-green)" }}
+                    onClick={() => { setActiveId(t.id); setIdx(0); setMode("study"); setFlipped(false); scrollToCard(); }}>
+                    Study <Zh>学习</Zh>
+                  </button>
+                  <button className="rounded-full px-2.5 py-1 text-[11.5px] font-semibold"
+                    style={{ color: "var(--harrow-wine)", background: "var(--tint-wine)" }}
+                    onClick={() => { setActiveId(t.id); setIdx(0); setMode("quiz"); setFlipped(false); scrollToCard(); }}>
+                    Quiz <Zh>测验</Zh>
+                  </button>
+                </div>
               </div>
-              <div className="mt-1.5 h-1.5 overflow-hidden rounded-full" style={{ background: "var(--track)" }}>
-                <div className="h-full rounded-full" style={{ width: `${tp}%`, background: "var(--harrow-green)" }} />
-              </div>
-              <div className="mt-2 flex gap-2">
-                <button className="btn" style={{ padding: "4px 12px", fontSize: 12 }} onClick={() => { setActiveId(t.id); setIdx(0); setMode("study"); setFlipped(false); }}>
-                  Study 学习
-                </button>
-                <button className="btn ghost" style={{ padding: "4px 12px", fontSize: 12, borderColor: "var(--harrow-wine)", color: "var(--harrow-wine)" }}
-                  onClick={() => { setActiveId(t.id); setIdx(0); setMode("quiz"); setFlipped(false); }}>
-                  Quiz 测验
-                </button>
-              </div>
-            </div>
-          );
-        })}
+            );
+          })}
+        </div>
       </div>
 
       {/* 卡面 */}
       {card ? (
-        <div className="mx-auto max-w-3xl">
+        <div data-fc-card className="mx-auto max-w-3xl" style={{ scrollMarginTop: 84 }}>
           <div className="mb-2 flex items-center justify-between text-[12px]" style={{ color: "var(--harrow-muted)" }}>
             <span>{card.theme.id} · {card.theme.title.slice(0, 40)}</span>
-            <span>{mode === "study" ? "Study 学习" : "Quiz 测验"} · Card {safeIdx + 1} of {queue.length}</span>
+            <span>{mode === "study" ? <>Study <Zh>学习</Zh></> : <>Quiz <Zh>测验</Zh></>} · Card {safeIdx + 1} of {queue.length}</span>
           </div>
           <div className="grid grid-cols-1 gap-4 lg:grid-cols-[1fr_180px]">
             <div>
@@ -291,7 +311,7 @@ export default function FlashcardClient({ themes, total }: { themes: FlashcardTh
                 <div className="text-[11px] font-semibold tracking-widest" style={{ color: "var(--harrow-gold)" }}>
                   {card.theme.id} · {card.kind.toUpperCase()}
                 </div>
-                <div className="mt-3 px-2 text-lg font-bold">{card.q}</div>
+                <div className="mt-3 px-2 text-lg font-bold"><BiText text={card.q} /></div>
                 {flipped && (
                   <div className="mt-4 border-t pt-4 text-left text-sm" style={{ borderColor: "var(--harrow-line)" }}>
                     {card.a}
@@ -299,21 +319,21 @@ export default function FlashcardClient({ themes, total }: { themes: FlashcardTh
                   </div>
                 )}
                 {!flipped && (
-                  <div className="mt-6 text-xs" style={{ color: "var(--harrow-muted)" }}>Tap to reveal 点击显示答案</div>
+                  <div className="mt-6 text-xs" style={{ color: "var(--harrow-muted)" }}>Tap to reveal <Zh>点击显示答案</Zh></div>
                 )}
               </div>
               <div className="mt-3 flex items-center justify-between gap-2">
-                <button className="btn ghost" onClick={() => go(-1)} disabled={safeIdx === 0}><ChevronLeft size={15} /> Prev 上一张</button>
+                <button className="btn ghost" onClick={() => go(-1)} disabled={safeIdx === 0}><ChevronLeft size={15} /> Prev <Zh>上一张</Zh></button>
                 <button className="btn ghost" onClick={undo} disabled={!history.length}><Undo2 size={14} /> Undo</button>
-                <button className="btn ghost" onClick={() => go(1)} disabled={safeIdx >= queue.length - 1}>Next 下一张 <ChevronRight size={15} /></button>
+                <button className="btn ghost" onClick={() => go(1)} disabled={safeIdx >= queue.length - 1}>Next <Zh>下一张</Zh> <ChevronRight size={15} /></button>
               </div>
               {mode === "quiz" && (
                 <div className="mt-3 flex justify-center gap-3">
                   <button className="btn" disabled={!flipped} style={flipped ? {} : { opacity: 0.45, cursor: "not-allowed" }} onClick={() => mark(false)}>
-                    ✗ Needs review 再复习
+                    ✗ Needs review <Zh>再复习</Zh>
                   </button>
                   <button className="btn" disabled={!flipped} style={flipped ? {} : { opacity: 0.45, cursor: "not-allowed" }} onClick={() => mark(true)}>
-                    ✓ I know this 我掌握
+                    ✓ I know this <Zh>我掌握</Zh>
                   </button>
                 </div>
               )}

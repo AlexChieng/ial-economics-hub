@@ -82,25 +82,25 @@
     "zh": "价格机制三大功能表"
    },
    "headers": [
-    "功能 Function",
-    "含义 Meaning",
-    "例子 Example"
+    "Function\u0001功能",
+    "Meaning\u0001含义",
+    "Example\u0001例子"
    ],
    "rows": [
     [
-     "信号 Signalling",
-     "价格变化传递稀缺性信息",
-     "原油涨价 → 市场获知供给收紧"
+     "Signalling\u0001信号",
+     "price changes signal scarcity\u0001价格变化传递稀缺性信息",
+     "crude oil prices rise → market learns supply has tightened\u0001原油涨价 → 市场获知供给收紧"
     ],
     [
-     "激励 Incentive",
-     "价格影响生产者与消费者的行为",
-     "高价鼓励油田增产、鼓励节能"
+     "Incentive\u0001激励",
+     "prices shape producer and consumer behaviour\u0001价格影响生产者与消费者的行为",
+     "high prices encourage more pumping and energy saving\u0001高价鼓励油田增产、鼓励节能"
     ],
     [
-     "配给 Rationing",
-     "价格把稀缺资源配置给愿意支付者",
-     "旺季机票贵 → 座位分给出价高者"
+     "Rationing\u0001配给",
+     "price allocates scarce resources to those willing to pay\u0001价格把稀缺资源配置给愿意支付者",
+     "peak-season fares → seats go to the highest bidders\u0001旺季机票贵 → 座位分给出价高者"
     ]
    ]
   },
@@ -110,30 +110,30 @@
     "zh": "税收归宿与弹性关系表"
    },
    "headers": [
-    "情形 Case",
-    "谁承担税负",
-    "政府税收收入"
+    "Case\u0001情形",
+    "who bears the tax\u0001谁承担税负",
+    "government tax revenue\u0001政府税收收入"
    ],
    "rows": [
     [
-     "需求缺乏弹性 Inelastic demand",
-     "消费者承担大部分（如香烟税）",
-     "高（量减少少）"
+     "Inelastic demand\u0001需求缺乏弹性",
+     "consumers bear most (e.g. cigarette tax)\u0001消费者承担大部分（如香烟税）",
+     "high (small fall in quantity)\u0001高（量减少少）"
     ],
     [
-     "需求富有弹性 Elastic demand",
-     "生产者吸收大部分",
-     "低（量大幅减少）"
+     "Elastic demand\u0001需求富有弹性",
+     "producers absorb most\u0001生产者吸收大部分",
+     "low (large fall in quantity)\u0001低（量大幅减少）"
     ],
     [
-     "供给缺乏弹性 Inelastic supply",
-     "生产者承担大部分",
-     "较高（数量降幅小）"
+     "Inelastic supply\u0001供给缺乏弹性",
+     "producers bear most\u0001生产者承担大部分",
+     "higher (small fall in quantity)\u0001较高（数量降幅小）"
     ],
     [
-     "供给富有弹性 Elastic supply",
-     "消费者承担大部分",
-     "较低（数量降幅大）"
+     "Elastic supply\u0001供给富有弹性",
+     "consumers bear most\u0001消费者承担大部分",
+     "lower (large fall in quantity)\u0001较低（数量降幅大）"
     ]
    ]
   }

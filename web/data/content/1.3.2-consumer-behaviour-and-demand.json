@@ -72,40 +72,40 @@
     "zh": "PED 数值含义表"
    },
    "headers": [
-    "|PED| 值",
-    "类型 Type",
-    "含义 Meaning",
-    "涨价对收入的影响 TR"
+    "|PED|\u0001值",
+    "Type\u0001类型",
+    "Meaning\u0001含义",
+    "effect of a price rise on total revenue (TR)"
    ],
    "rows": [
     [
      "= 0",
-     "完全无弹性 Perfectly inelastic",
-     "需求量不随价格变化",
-     "TR ↑ 同比例"
+     "perfectly inelastic",
+     "quantity demanded unchanged when price changes\u0001需求量不随价格变化",
+     "TR rises in proportion"
     ],
     [
      "0 < |PED| < 1",
-     "缺乏弹性 Inelastic",
-     "需求量变化% < 价格变化%",
+     "Inelastic\u0001缺乏弹性",
+     "%ΔQd < %ΔP\u0001需求量变化% < 价格变化%",
      "TR ↑"
     ],
     [
      "= 1",
-     "单位弹性 Unitary",
-     "需求量变化% = 价格变化%",
-     "TR 不变"
+     "Unitary\u0001单位弹性",
+     "%ΔQd = %ΔP\u0001需求量变化% = 价格变化%",
+     "TR unchanged"
     ],
     [
      "|PED| > 1",
-     "富有弹性 Elastic",
-     "需求量变化% > 价格变化%",
+     "Elastic\u0001富有弹性",
+     "%ΔQd > %ΔP\u0001需求量变化% > 价格变化%",
      "TR ↓"
     ],
     [
      "→ ∞",
-     "完全弹性 Perfectly elastic",
-     "价格稍涨需求量归零",
+     "perfectly elastic",
+     "small price rise → quantity demanded falls to zero\u0001价格稍涨需求量归零",
      "TR → 0"
     ]
    ]
@@ -116,29 +116,29 @@
     "zh": "三种弹性对比表"
    },
    "headers": [
-    "弹性",
-    "公式 Formula",
-    "符号 Sign",
-    "判断规则 Rule of thumb"
+    "elasticity\u0001弹性",
+    "Formula\u0001公式",
+    "Sign\u0001符号",
+    "Rule of thumb\u0001判断规则"
    ],
    "rows": [
     [
-     "PED 价格弹性",
+     "PED\u0001价格弹性",
      "%ΔQD ÷ %ΔP",
-     "恒为负（取绝对值）",
-     ">1 弹性 / <1 缺乏弹性；决定定价与税收归宿"
+     "always negative (take absolute value)\u0001恒为负（取绝对值）",
+     ">1 elastic / <1 inelastic; determines pricing and tax incidence\u0001>1 弹性 / <1 缺乏弹性；决定定价与税收归宿"
     ],
     [
-     "YED 收入弹性",
+     "YED\u0001收入弹性",
      "%ΔQD ÷ %ΔY",
-     "+ 正常品 / − 低档品",
-     ">1 奢侈品；0–1 必需品；<0 低档品；决定经济周期中行业表现"
+     "+ normal good / − inferior good\u0001+ 正常品 / − 低档品",
+     ">1 luxury; 0–1 necessity; <0 inferior; explains cyclical industry performance\u0001>1 奢侈品；0–1 必需品；<0 低档品；决定经济周期中行业表现"
     ],
     [
-     "XED 交叉弹性",
+     "XED\u0001交叉弹性",
      "%ΔQ(A) ÷ %ΔP(B)",
-     "+ 替代品 / − 互补品 / 0 无关",
-     "绝对值越大替代/互补关系越强；决定竞争策略"
+     "+ substitutes / − complements / 0 unrelated\u0001+ 替代品 / − 互补品 / 0 无关",
+     "larger absolute value → stronger substitute/complement link; shapes pricing strategy\u0001绝对值越大替代/互补关系越强；决定竞争策略"
     ]
    ]
   },
@@ -148,23 +148,23 @@
     "zh": "沿曲线移动 vs 曲线移动对比表"
    },
    "headers": [
-    "情形",
-    "原因 Cause",
-    "表现 Effect",
-    "术语 Terminology"
+    "case\u0001情形",
+    "Cause\u0001原因",
+    "Effect\u0001表现",
+    "Terminology\u0001术语"
    ],
    "rows": [
     [
-     "商品自身价格变化",
+     "change in the good's own price\u0001商品自身价格变化",
      "Own price change",
-     "沿曲线移动",
-     "Quantity demanded 变化（需求量）"
+     "movement along the curve\u0001沿曲线移动",
+     "Quantity demanded\u0001变化（需求量）"
     ],
     [
-     "收入/偏好/相关品价格/预期/人口变化",
+     "income/preferences/related prices/expectations/demographics\u0001收入/偏好/相关品价格/预期/人口变化",
      "Other determinants change",
-     "整条曲线左/右移",
-     "Demand 变化（需求）"
+     "whole-curve shift left/right\u0001整条曲线左/右移",
+     "Demand\u0001变化（需求）"
     ]
    ]
   }

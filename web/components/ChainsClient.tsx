@@ -42,6 +42,7 @@ export default function ChainsClient({ themes }: { themes: Theme[] }) {
   const [revealed, setRevealed] = useState(1);
   const [done, setDone] = useState<Record<string, boolean>>({});
   const [scope, setScope] = useState<"all" | "micro" | "macro">("all");
+  const [scrollTick, setScrollTick] = useState(0);
   const visibleThemes = useMemo(
     () => (scope === "all" ? themes : themes.filter((t) => (scope === "micro" ? ["Unit 1", "Unit 3"].includes(t.unit) : !["Unit 1", "Unit 3"].includes(t.unit)))),
     [themes, scope]
@@ -73,7 +74,10 @@ export default function ChainsClient({ themes }: { themes: Theme[] }) {
       setRevealed(1);
     } else {
       const idx = visibleThemes.indexOf(theme);
-      if (idx + 1 < visibleThemes.length) setSec(visibleThemes[idx + 1].section);
+      if (idx + 1 < visibleThemes.length) {
+        setSec(visibleThemes[idx + 1].section);
+        setScrollTick((t) => t + 1);
+      }
     }
   };
 
@@ -89,6 +93,15 @@ export default function ChainsClient({ themes }: { themes: Theme[] }) {
     localStorage.setItem("ialChains", JSON.stringify(next));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [chain, allRevealed]);
+
+  // 选择主题后滚动到链面板（等 React 渲染完成）
+  useEffect(() => {
+    if (!scrollTick) return;
+    const id = requestAnimationFrame(() => {
+      requestAnimationFrame(() => document.getElementById("chainpanel")?.scrollIntoView({ behavior: "smooth", block: "start" }));
+    });
+    return () => cancelAnimationFrame(id);
+  }, [scrollTick, sec]);
 
   // 键盘：Space / → 展开下一步或下一条链；R 重新开始
   useEffect(() => {
@@ -117,38 +130,39 @@ export default function ChainsClient({ themes }: { themes: Theme[] }) {
           <button key={s} className={"rounded-full border px-3 py-1 text-[12.5px] font-semibold" + (scope === s ? " on" : "")}
             style={scope === s ? { background: "var(--harrow-navy)", color: "#fff", borderColor: "var(--harrow-navy)" } : { borderColor: "var(--harrow-line)", background: "var(--surface)" }}
             onClick={() => setScope(s)}>
-            {s === "all" ? "All topics" : s === "micro" ? "Microeconomics 微观" : "Macroeconomics 宏观"}
+            {s === "all" ? "All topics" : s === "micro" ? <>Microeconomics <Zh>微观</Zh></> : <>Macroeconomics <Zh>宏观</Zh></>}
           </button>
         ))}
         <span className="ml-2 text-[12px]" style={{ color: "var(--harrow-muted)" }}>
           Shortcuts: Space / → reveal · R restart
         </span>
       </div>
-      <div className="mb-4 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4">
-        {visibleThemes.map((t) => {
-          const doneN = t.chains.filter((c) => done[c.id]).length;
-          return (
-            <button
-              key={t.section}
-              onClick={() => { setSec(t.section); }}
-              className="rounded-xl border p-3 text-left transition-transform hover:-translate-y-0.5"
-              style={sec === t.section ? { borderColor: "var(--harrow-gold)", background: "var(--surface-warm)" } : { borderColor: "var(--harrow-line)", background: "var(--surface)" }}
-            >
-              <div className="truncate text-[13px] font-bold" style={{ color: "var(--ink)" }} title={`${t.section} · ${t.title.en}`}>
-                {t.section} · {t.title.en}
-              </div>
-              <div className="mt-1 flex items-center justify-between text-[11.5px]" style={{ color: "var(--harrow-muted)" }}>
-                <span>{t.chains.length} chains</span>
-                <span style={{ color: "var(--harrow-green)" }}>explored {doneN}/{t.chains.length}</span>
-              </div>
-            </button>
-          );
-        })}
+      <div className="mb-4 flex flex-wrap items-center gap-2">
+        <select
+          className="max-w-full rounded-lg border bg-white px-2.5 py-2 text-[13px]"
+          style={{ borderColor: "var(--harrow-line)" }}
+          value={sec}
+          onChange={(e) => {
+            setSec(e.target.value);
+            setScrollTick((t) => t + 1);
+          }}
+          aria-label="Choose a topic"
+        >
+          {visibleThemes.map((t) => (
+            <option key={t.section} value={t.section}>
+              {t.section} · {t.title.en} ({t.chains.filter((c) => done[c.id]).length}/{t.chains.length})
+            </option>
+          ))}
+        </select>
+        <span className="text-[12px]" style={{ color: "var(--harrow-muted)" }}>
+          {visibleThemes.length} topics · {visibleThemes.reduce((n, t) => n + t.chains.length, 0)} chains ·{" "}
+          {visibleThemes.reduce((n, t) => n + t.chains.filter((c) => done[c.id]).length, 0)} explored
+        </span>
       </div>
 
       {theme && chain && (
         <div className="grid grid-cols-1 gap-5 lg:grid-cols-[1fr_340px]">
-          <div>
+          <div id="chainpanel" style={{ scrollMarginTop: 80 }}>
             <div className="card">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div className="flex items-center gap-2">
@@ -202,19 +216,19 @@ export default function ChainsClient({ themes }: { themes: Theme[] }) {
               <div className="mt-3 flex flex-wrap items-center gap-2 border-t pt-3" style={{ borderColor: "var(--harrow-line)" }}>
                 {!allRevealed ? (
                   <button className="btn navy" onClick={() => setRevealed((r) => Math.min(r + 1, chain.steps.length))}>
-                    Reveal next link 展开下一步
+                    Reveal next link <Zh>展开下一步</Zh>
                   </button>
                 ) : (
                   <>
                     <span className="flex items-center gap-1.5 text-[13.5px] font-bold" style={{ color: "var(--harrow-green)" }}>
-                      <CheckCircle2 size={16} /> Chain complete 链条完成
+                      <CheckCircle2 size={16} /> Chain complete <Zh>链条完成</Zh>
                     </span>
                     <span className="rounded-full border px-3 py-1 text-[12px] font-semibold"
                       style={{ borderColor: "var(--harrow-green)", color: "var(--harrow-green)", background: "var(--tint-green)" }}>
-                      ✓ Recorded 已自动记录
+                      ✓ Recorded <Zh>已自动记录</Zh>
                     </span>
                     <button className="btn ghost" onClick={nextChain}>
-                      Next chain 下一条链 <ChevronRight size={15} />
+                      Next chain <Zh>下一条链</Zh> <ChevronRight size={15} />
                     </button>
                     <button className="btn ghost" onClick={() => setRevealed(1)}>
                       <RotateCcw size={13} /> Start again

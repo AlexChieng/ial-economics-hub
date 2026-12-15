@@ -72,40 +72,40 @@
     "zh": "规模经济类型表"
    },
    "headers": [
-    "类型 Type",
-    "来源 Source",
-    "例子 Example"
+    "Type\u0001类型",
+    "Source\u0001来源",
+    "Example\u0001例子"
    ],
    "rows": [
     [
-     "技术 Technical",
-     "更高效的专用设备",
-     "自动化流水线"
+     "Technical\u0001技术",
+     "more efficient specialist equipment\u0001更高效的专用设备",
+     "automated assembly lines\u0001自动化流水线"
     ],
     [
-     "采购 Purchasing",
-     "批量购买折扣",
-     "连锁超市集中采购"
+     "Purchasing\u0001采购",
+     "bulk-buying discounts\u0001批量购买折扣",
+     "chain supermarkets bulk-buy\u0001连锁超市集中采购"
     ],
     [
-     "管理 Managerial",
-     "专业分工经理人",
-     "专职财务/法务团队"
+     "Managerial\u0001管理",
+     "specialist professional managers\u0001专业分工经理人",
+     "dedicated finance/legal teams\u0001专职财务/法务团队"
     ],
     [
-     "融资 Financial",
-     "大企业贷款条件更优",
-     "低利率债券融资"
+     "Financial\u0001融资",
+     "large firms get better loan terms\u0001大企业贷款条件更优",
+     "cheaper bond finance\u0001低利率债券融资"
     ],
     [
-     "风险 Risk-bearing",
-     "多元化分散风险",
-     "跨产品线经营"
+     "Risk-bearing\u0001风险",
+     "diversification spreads risk\u0001多元化分散风险",
+     "multi-product operations\u0001跨产品线经营"
     ],
     [
-     "营销 Marketing",
-     "广告成本分摊",
-     "全国性品牌推广"
+     "Marketing\u0001营销",
+     "advertising costs shared\u0001广告成本分摊",
+     "national brand promotion\u0001全国性品牌推广"
     ]
    ]
   },
@@ -115,37 +115,37 @@
     "zh": "成本与收入公式表"
    },
    "headers": [
-    "概念 Concept",
-    "公式 Formula"
+    "Concept\u0001概念",
+    "Formula\u0001公式"
    ],
    "rows": [
     [
-     "总收入 Total revenue",
+     "Total revenue\u0001总收入",
      "TR = P × Q"
     ],
     [
-     "平均收入 Average revenue",
+     "Average revenue\u0001平均收入",
      "AR = TR ÷ Q = P"
     ],
     [
-     "边际收入 Marginal revenue",
+     "Marginal revenue\u0001边际收入",
      "MR = ΔTR ÷ ΔQ"
     ],
     [
-     "总成本 Total cost",
+     "Total cost\u0001总成本",
      "TC = FC + VC"
     ],
     [
-     "平均成本 Average cost",
+     "Average cost\u0001平均成本",
      "AC = TC ÷ Q"
     ],
     [
-     "边际成本 Marginal cost",
+     "Marginal cost\u0001边际成本",
      "MC = ΔTC ÷ ΔQ"
     ],
     [
-     "利润 Profit",
-     "π = TR − TC（最大化于 MC = MR）"
+     "Profit\u0001利润",
+     "π = TR − TC (maximised where MC = MR)"
     ]
    ]
   }

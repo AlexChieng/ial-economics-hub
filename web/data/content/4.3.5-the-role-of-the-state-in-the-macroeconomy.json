@@ -72,35 +72,35 @@
     "zh": "税收类型表"
    },
    "headers": [
-    "税种 Tax",
-    "课征对象",
-    "累进性",
-    "激励效应"
+    "Tax\u0001税种",
+    "tax base\u0001课征对象",
+    "progressivity\u0001累进性",
+    "incentive effect\u0001激励效应"
    ],
    "rows": [
     [
-     "所得税 Income tax",
-     "收入（直接）",
-     "累进（分级）",
-     "影响工作/储蓄"
+     "Income tax\u0001所得税",
+     "income (direct)\u0001收入（直接）",
+     "progressive (banded)\u0001累进（分级）",
+     "affects work/saving\u0001影响工作/储蓄"
     ],
     [
-     "公司税 Corporation tax",
-     "利润（直接）",
-     "比例/累进",
-     "影响投资与选址"
+     "Corporation tax\u0001公司税",
+     "profits (direct)\u0001利润（直接）",
+     "proportional/progressive\u0001比例/累进",
+     "affects investment and location\u0001影响投资与选址"
     ],
     [
-     "增值税 VAT",
-     "消费（间接）",
-     "累退",
-     "影响消费与物价"
+     "VAT\u0001增值税",
+     "consumption (indirect)\u0001消费（间接）",
+     "regressive\u0001累退",
+     "affects consumption and prices\u0001影响消费与物价"
     ],
     [
-     "消费税 Excise duty",
-     "特定商品（间接）",
-     "累退",
-     "纠正有害品（糖/酒/烟）"
+     "Excise duty\u0001消费税",
+     "specific goods (indirect)\u0001特定商品（间接）",
+     "regressive\u0001累退",
+     "correct demerit goods (sugar/alcohol/tobacco)\u0001纠正有害品（糖/酒/烟）"
     ]
    ]
   },
@@ -110,30 +110,30 @@
     "zh": "周期性 vs 结构性赤字表"
    },
    "headers": [
-    "维度",
-    "周期性 Cyclical",
-    "结构性 Structural"
+    "dimension\u0001维度",
+    "Cyclical\u0001周期性",
+    "Structural\u0001结构性"
    ],
    "rows": [
     [
-     "成因",
-     "衰退：税收自动下降、福利自动上升",
-     "充分就业时仍支出>收入"
+     "cause\u0001成因",
+     "recession: taxes fall, benefits rise automatically\u0001衰退：税收自动下降、福利自动上升",
+     "spending > income even at full employment\u0001充分就业时仍支出>收入"
     ],
     [
-     "修正",
-     "随复苏自行消失",
-     "需加税/减支的政策行动"
+     "correction\u0001修正",
+     "fades with recovery\u0001随复苏自行消失",
+     "requires tax rises/spending cuts\u0001需加税/减支的政策行动"
     ],
     [
-     "政策含义",
-     "可容忍、甚至应放任",
-     "需财政整顿"
+     "policy implication\u0001政策含义",
+     "tolerable; perhaps even leave alone\u0001可容忍、甚至应放任",
+     "needs fiscal consolidation\u0001需财政整顿"
     ],
     [
-     "度量",
-     "实际赤字 − 结构性赤字",
-     "经周期调整的赤字"
+     "measurement\u0001度量",
+     "actual deficit − structural deficit\u0001实际赤字 − 结构性赤字",
+     "cyclically adjusted deficit\u0001经周期调整的赤字"
     ]
    ]
   }

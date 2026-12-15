@@ -57,7 +57,7 @@ export default function AnswersClient({ items }: { items: AnswerItem[] }) {
       <div className="card mb-4">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
-            <b className="text-[15px]">Self-check 自评</b>
+            <b className="text-[15px]">Self-check <Zh>自评</Zh></b>
             <p className="mt-0.5 text-[12.5px]" style={{ color: "var(--harrow-muted)" }}>
               Mark <b>Got it</b> or <b>Missed</b> after revealing an answer — the weakest sections are highlighted on{" "}
               <Link href="/progress/" className="font-semibold">My Progress</Link>.
@@ -110,10 +110,7 @@ export default function AnswersClient({ items }: { items: AnswerItem[] }) {
               <span className="text-[13.5px] font-bold" style={{ color: "var(--ink)" }}>
                 {it.section} · {it.title}
               </span>
-              <span>
-                <span className="chip">{it.tier}</span>
-                <span className="chip navy">{it.marks} mark{it.marks > 1 ? "s" : ""}</span>
-              </span>
+              <span className="chip">{it.tier}</span>
             </div>
             <div className="text-sm">
               <b>Q:</b> {it.q_en}

@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
+import { BiText, Zh } from "@/components/Zh";
 
 const SRC_COLORS: Record<string, string> = {
   economist: "var(--harrow-wine)",
@@ -24,8 +25,8 @@ export type NewsItem = {
 function tagLink(tag: string) {
   const m = tag.match(/(\d\.\d\.\d)/);
   const color = tag.includes("Unit 4") || /^4\./.test(tag) ? "gold" : tag.includes("2.") ? "blue" : "green";
-  if (m) return <Link className={"chip " + color} href={`/#${m[1]}`}>📖 {tag}</Link>;
-  return <span className="chip">{tag}</span>;
+  if (m) return <Link className={"chip " + color} href={`/#${m[1]}`}>📖 <BiText text={tag} /></Link>;
+  return <span className="chip"><BiText text={tag} /></span>;
 }
 
 export default function NewsClient({ items }: { items: NewsItem[] }) {
@@ -59,7 +60,7 @@ export default function NewsClient({ items }: { items: NewsItem[] }) {
         {tags.map(([t, n]) => (
           <button key={t} className={"rounded-full border px-3 py-1 text-[12.5px] font-semibold" + (tag === t ? " on" : "")}
             style={tag === t ? { background: "var(--harrow-navy)", color: "#fff", borderColor: "var(--harrow-navy)" } : { borderColor: "var(--harrow-line)", background: "var(--surface)" }}
-            onClick={() => setTag(tag === t ? "" : t)}>{t} ({n})</button>
+            onClick={() => setTag(tag === t ? "" : t)}><BiText text={t} /> ({n})</button>
         ))}
       </div>
       <div className="mb-4 flex flex-wrap items-center gap-1.5 text-[12px]">
@@ -81,7 +82,7 @@ export default function NewsClient({ items }: { items: NewsItem[] }) {
             <div className="flex items-center gap-2 text-xs font-semibold tracking-wide"
               style={{ color: SRC_COLORS[it.source_id] || "var(--harrow-gold)" }}>
               <span className="inline-block h-2 w-2 rounded-full" style={{ background: SRC_COLORS[it.source_id] || "var(--harrow-gold)" }} />
-              {it.source}
+              {it.source.split(" · ")[0]}
               <span className="font-normal" style={{ color: "var(--harrow-muted)" }}>· {it.pubDate}</span>
             </div>
             <h3 className="mt-1.5 text-[16px] font-bold leading-snug">{it.title}</h3>
@@ -90,7 +91,7 @@ export default function NewsClient({ items }: { items: NewsItem[] }) {
             </p>
             <div className="mt-2.5">{it.topic_tags.map((t, j) => <span key={j}>{tagLink(t)}</span>)}</div>
             <a className="mt-2.5 inline-block text-[13px] font-semibold" href={it.link} target="_blank" rel="noreferrer">
-              Read original 阅读原文 →
+              Read original <Zh>阅读原文</Zh> →
             </a>
           </article>
         ))}

@@ -82,47 +82,47 @@
     "zh": "市场失灵类型总表"
    },
    "headers": [
-    "类型 Type",
-    "成因 Cause",
-    "结果 Result",
-    "政策回应 Policy"
+    "Type\u0001类型",
+    "Cause\u0001成因",
+    "Result\u0001结果",
+    "Policy\u0001政策回应"
    ],
    "rows": [
     [
-     "负外部性 Negative externalities",
+     "Negative externalities\u0001负外部性",
      "MSC > MPC",
-     "过度生产 + 福利损失",
-     "征税/管制/可交易许可"
+     "overproduction + welfare loss\u0001过度生产 + 福利损失",
+     "taxes/regulation/tradable permits\u0001征税/管制/可交易许可"
     ],
     [
-     "正外部性 Positive externalities",
+     "Positive externalities\u0001正外部性",
      "MSB > MPB",
-     "生产不足",
-     "补贴/国家提供"
+     "under-production\u0001生产不足",
+     "subsidies/state provision\u0001补贴/国家提供"
     ],
     [
-     "公共品 Public goods",
-     "非竞争 + 非排他",
-     "市场零供给或供给不足",
-     "政府提供 + 税收"
+     "Public goods\u0001公共品",
+     "non-rival + non-excludable\u0001非竞争 + 非排他",
+     "zero or under-provision by the market\u0001市场零供给或供给不足",
+     "state provision + taxation\u0001政府提供 + 税收"
     ],
     [
-     "信息失灵 Information failure",
-     "信息不完全/不对称",
-     "有益品不足、有害品过多",
-     "信息公开/教育/强制"
+     "Information failure\u0001信息失灵",
+     "imperfect/asymmetric information\u0001信息不完全/不对称",
+     "too few merit goods, too many demerit goods\u0001有益品不足、有害品过多",
+     "disclosure/education/mandates\u0001信息公开/教育/强制"
     ],
     [
-     "道德风险 Moral hazard",
-     "信息不对称 + 风险转移",
-     "过度冒险",
-     "监管、共担成本"
+     "Moral hazard\u0001道德风险",
+     "asymmetric information + risk transfer\u0001信息不对称 + 风险转移",
+     "excessive risk-taking\u0001过度冒险",
+     "regulation, cost-sharing\u0001监管、共担成本"
     ],
     [
-     "投机与泡沫 Speculation",
-     "预期自我实现",
-     "价格偏离基本面后崩盘",
-     "宏观审慎监管"
+     "Speculation\u0001投机与泡沫",
+     "self-fulfilling expectations\u0001预期自我实现",
+     "prices depart from fundamentals, then crash\u0001价格偏离基本面后崩盘",
+     "macroprudential regulation\u0001宏观审慎监管"
     ]
    ]
   },
@@ -132,35 +132,35 @@
     "zh": "公共品与私人品判定表"
    },
    "headers": [
-    "特征",
-    "竞争性 Rival?",
-    "排他性 Excludable?",
-    "例子"
+    "features\u0001特征",
+    "Rival?",
+    "Excludable?",
+    "example\u0001例子"
    ],
    "rows": [
     [
-     "纯公共品 Pure public good",
-     "否",
-     "否",
-     "国防、路灯、防洪"
+     "Pure public good\u0001纯公共品",
+     "no\u0001否",
+     "no\u0001否",
+     "defence, street lighting, flood defences\u0001国防、路灯、防洪"
     ],
     [
-     "准公共品 Quasi-public",
-     "部分",
-     "部分",
-     "收费公路、拥挤公园"
+     "Quasi-public\u0001准公共品",
+     "partial\u0001部分",
+     "partial\u0001部分",
+     "toll roads, congested parks\u0001收费公路、拥挤公园"
     ],
     [
-     "私人品 Private good",
-     "是",
-     "是",
-     "面包、手机"
+     "Private good\u0001私人品",
+     "yes\u0001是",
+     "yes\u0001是",
+     "bread, mobile phones\u0001面包、手机"
     ],
     [
-     "公共资源 Common resource",
-     "是",
-     "否",
-     "海洋渔场（公地悲剧）"
+     "Common resource\u0001公共资源",
+     "yes\u0001是",
+     "no\u0001否",
+     "ocean fisheries (tragedy of the commons)\u0001海洋渔场（公地悲剧）"
     ]
    ]
   }

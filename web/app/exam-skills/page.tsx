@@ -68,7 +68,7 @@ export default function ExamSkillsPage() {
 
       {/* AO 卡片 */}
       <div className="mb-5">
-        <h2 className="mb-2 text-lg font-bold">Assessment objectives 考核目标 — where marks hide</h2>
+        <h2 className="mb-2 text-lg font-bold">Assessment objectives <Zh>考核目标</Zh> — where marks hide</h2>
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {AO.map((a) => (
             <div key={a.code} className="rounded-2xl border bg-white p-4" style={{ borderColor: "var(--harrow-line)", borderTop: `4px solid ${a.c}` }}>
@@ -96,15 +96,15 @@ export default function ExamSkillsPage() {
       {/* 按分值档的 micro / macro 样题 + 模型答案 */}
       <div className="mb-5">
         <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
-          <h2 className="text-lg font-bold">Try a question 样题 · by mark tier</h2>
-          <Link href="/answers/" className="text-[13px] font-semibold">Browse all model answers 全部参考答案 →</Link>
+          <h2 className="text-lg font-bold">Try a question <Zh>样题</Zh> · by mark tier</h2>
+          <Link href="/answers/" className="text-[13px] font-semibold">Browse all model answers <Zh>全部参考答案</Zh> →</Link>
         </div>
         <ExamSamplesClient items={answers} />
       </div>
 
       {/* 命令词 */}
       <div>
-        <h2 className="mb-2 text-lg font-bold">Command words 命令词 → 答题结构</h2>
+        <h2 className="mb-2 text-lg font-bold">Command words <Zh>命令词 · 答题结构</Zh></h2>
         <div className="grid grid-cols-1 gap-2 md:grid-cols-2">
           {COMMANDS.map((c) => (
             <div key={c.word} className="rounded-xl border bg-white px-3 py-2.5" style={{ borderColor: "var(--harrow-line)" }}>

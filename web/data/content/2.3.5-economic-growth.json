@@ -72,29 +72,29 @@
     "zh": "经济增长收益与代价对照表"
    },
    "headers": [
-    "收益 Benefits",
-    "代价 Costs"
+    "Benefits\u0001收益",
+    "Costs\u0001代价"
    ],
    "rows": [
     [
-     "实际收入与生活水平上升",
-     "需求拉动型通胀（增长超产能）"
+     "real incomes and living standards rise\u0001实际收入与生活水平上升",
+     "demand-pull inflation (growth above capacity)\u0001需求拉动型通胀（增长超产能）"
     ],
     [
-     "就业增加、周期性失业下降",
-     "环境退化与资源耗竭"
+     "more employment, less cyclical unemployment\u0001就业增加、周期性失业下降",
+     "environmental degradation and resource depletion\u0001环境退化与资源耗竭"
     ],
     [
-     "税收增加 → 公共服务改善",
-     "不平等扩大"
+     "higher tax revenue → better public services\u0001税收增加 → 公共服务改善",
+     "widening inequality\u0001不平等扩大"
     ],
     [
-     "信心与投资上升",
-     "结构性失业（衰落行业）"
+     "confidence and investment rise\u0001信心与投资上升",
+     "structural unemployment (declining industries)\u0001结构性失业（衰落行业）"
     ],
     [
-     "国际地位与减贫能力",
-     "国际收支压力 + 闲暇牺牲"
+     "international standing and poverty-reduction capacity\u0001国际地位与减贫能力",
+     "BOP pressure + loss of leisure\u0001国际收支压力 + 闲暇牺牲"
     ]
    ]
   },
@@ -104,29 +104,29 @@
     "zh": "产出缺口与政策立场表"
    },
    "headers": [
-    "状态 State",
-    "缺口 Gap",
-    "特征 Signs",
-    "政策 Stance"
+    "State\u0001状态",
+    "Gap\u0001缺口",
+    "Signs\u0001特征",
+    "Stance\u0001政策"
    ],
    "rows": [
     [
-     "衰退 Recession",
-     "负缺口 Negative",
-     "失业高、通胀低、产能闲置",
-     "扩张：降息/增支/减税"
+     "Recession\u0001衰退",
+     "Negative\u0001负缺口",
+     "high unemployment, low inflation, spare capacity\u0001失业高、通胀低、产能闲置",
+     "expansion: rate cuts/spending rises/tax cuts\u0001扩张：降息/增支/减税"
     ],
     [
-     "正常 Normal",
+     "Normal\u0001正常",
      "≈ 0",
-     "均衡增长",
-     "中性"
+     "equilibrium growth\u0001均衡增长",
+     "neutral\u0001中性"
     ],
     [
-     "过热 Overheating",
-     "正缺口 Positive",
-     "通胀升、劳动力短缺",
-     "紧缩：加息/减支"
+     "Overheating\u0001过热",
+     "Positive\u0001正缺口",
+     "inflation rises, labour shortage\u0001通胀升、劳动力短缺",
+     "tightening: rate rises/spending cuts\u0001紧缩：加息/减支"
     ]
    ]
   }

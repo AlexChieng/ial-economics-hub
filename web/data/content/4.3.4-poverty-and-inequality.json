@@ -62,30 +62,30 @@
     "zh": "绝对贫困 vs 相对贫困表"
    },
    "headers": [
-    "维度",
-    "绝对贫困 Absolute",
-    "相对贫困 Relative"
+    "dimension\u0001维度",
+    "Absolute\u0001绝对贫困",
+    "Relative\u0001相对贫困"
    ],
    "rows": [
     [
-     "定义",
-     "低于生存所需收入",
-     "低于中位收入的固定比例（如 60%）"
+     "definition\u0001定义",
+     "below subsistence income\u0001低于生存所需收入",
+     "fixed share of median income (e.g. 60%)\u0001低于中位收入的固定比例（如 60%）"
     ],
     [
-     "与经济的关系",
-     "随增长下降",
-     "增长中也可能上升"
+     "relationship with growth\u0001与经济的关系",
+     "falls with growth\u0001随增长下降",
+     "may rise even during growth\u0001增长中也可能上升"
     ],
     [
-     "度量",
-     "国际贫困线（如 $2.15/天）",
-     "各国相对线"
+     "measurement\u0001度量",
+     "international poverty line (e.g. $2.15/day)\u0001国际贫困线（如 $2.15/天）",
+     "national relative poverty lines\u0001各国相对线"
     ],
     [
-     "政策含义",
-     "增长+基本保障",
-     "再分配"
+     "policy implication\u0001政策含义",
+     "growth + a basic safety net\u0001增长+基本保障",
+     "redistribution\u0001再分配"
     ]
    ]
   },
@@ -95,35 +95,35 @@
     "zh": "减贫政策工具箱表"
    },
    "headers": [
-    "政策 Policy",
-    "机制 Mechanism",
-    "代价/风险 Cost/Risk"
+    "Policy\u0001政策",
+    "Mechanism\u0001机制",
+    "Cost/Risk\u0001代价/风险"
    ],
    "rows": [
     [
-     "累进税 Progressive tax",
-     "高收入多缴 → 再分配",
-     "抑制工作/投资激励、避税"
+     "Progressive tax\u0001累进税",
+     "higher earners pay more → redistribution\u0001高收入多缴 → 再分配",
+     "dampens work/investment incentives; tax avoidance\u0001抑制工作/投资激励、避税"
     ],
     [
-     "现金转移 Transfers",
-     "直接增加低收入者收入",
-     "财政负担、依赖、家计调查成本"
+     "Transfers\u0001现金转移",
+     "directly raises low incomes\u0001直接增加低收入者收入",
+     "fiscal burden, dependency, means-testing costs\u0001财政负担、依赖、家计调查成本"
     ],
     [
-     "最低工资 Minimum wage",
-     "托底劳动收入",
-     "竞争市场可能减少就业"
+     "Minimum wage\u0001最低工资",
+     "income floor for workers\u0001托底劳动收入",
+     "competitive markets may reduce employment\u0001竞争市场可能减少就业"
     ],
     [
-     "免费教育/医疗 Education/health",
-     "人力资本 → 打破贫困陷阱",
-     "财政成本、见效慢"
+     "Education/health\u0001免费教育/医疗",
+     "human capital → breaks the poverty trap\u0001人力资本 → 打破贫困陷阱",
+     "fiscal cost; slow effect\u0001财政成本、见效慢"
     ],
     [
-     "供给侧培训 Training",
-     "提高低收入者生产率",
-     "时滞、匹配问题"
+     "Training\u0001供给侧培训",
+     "raise low earners' productivity\u0001提高低收入者生产率",
+     "time lags, matching problems\u0001时滞、匹配问题"
     ]
    ]
   }

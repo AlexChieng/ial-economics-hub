@@ -52,30 +52,30 @@
     "zh": "并购控制工具箱表"
    },
    "headers": [
-    "工具 Tool",
-    "作用 Effect",
-    "问题 Problems"
+    "Tool\u0001工具",
+    "Effect\u0001作用",
+    "Problems\u0001问题"
    ],
    "rows": [
     [
-     "阻止并购 Block",
-     "防止支配地位形成",
-     "可能误杀高效并购"
+     "Block\u0001阻止并购",
+     "prevent dominance\u0001防止支配地位形成",
+     "may block efficient mergers\u0001可能误杀高效并购"
     ],
     [
-     "剥离 Divestment",
-     "出售部分业务恢复竞争",
-     "执行复杂、价值受损"
+     "Divestment\u0001剥离",
+     "sell part of the business to restore competition\u0001出售部分业务恢复竞争",
+     "complex to implement; value destroyed\u0001执行复杂、价值受损"
     ],
     [
-     "行为条件 Conditions",
-     "限价/开放接入承诺",
-     "监督成本高"
+     "Conditions\u0001行为条件",
+     "price caps/open-access commitments\u0001限价/开放接入承诺",
+     "high monitoring costs\u0001监督成本高"
     ],
     [
-     "批准 Clear",
-     "允许高效整合",
-     "事后监督难"
+     "Clear\u0001批准",
+     "allows efficient consolidation\u0001允许高效整合",
+     "hard to supervise ex post\u0001事后监督难"
     ]
    ]
   },
@@ -85,25 +85,25 @@
     "zh": "供应商与员工保护措施表"
    },
    "headers": [
-    "对象 Party",
-    "风险 Risk",
-    "干预 Intervention"
+    "Party\u0001对象",
+    "Risk\u0001风险",
+    "Intervention\u0001干预"
    ],
    "rows": [
     [
-     "供应商 Suppliers",
-     "买方垄断压价、拖欠、不公平条款",
-     "行为守则、竞争法执法"
+     "Suppliers\u0001供应商",
+     "monopsony price pressure, late payment, unfair terms\u0001买方垄断压价、拖欠、不公平条款",
+     "codes of conduct, competition-law enforcement\u0001行为守则、竞争法执法"
     ],
     [
-     "员工 Employees",
-     "低工资、超时、不安全、歧视",
-     "最低工资、工时/安全法规、反歧视法"
+     "Employees\u0001员工",
+     "low pay, overtime, unsafe work, discrimination\u0001低工资、超时、不安全、歧视",
+     "minimum wage, hours/safety rules, anti-discrimination law\u0001最低工资、工时/安全法规、反歧视法"
     ],
     [
-     "小企业 Small firms",
-     "被大买家排挤",
-     "迟付利息规则、仲裁渠道"
+     "Small firms\u0001小企业",
+     "squeezed by large buyers\u0001被大买家排挤",
+     "late-payment interest rules, arbitration channels\u0001迟付利息规则、仲裁渠道"
     ]
    ]
   }

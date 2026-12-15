@@ -72,41 +72,41 @@
     "zh": "政策工具箱总表"
    },
    "headers": [
-    "政策 Policy",
-    "作用目标",
-    "机制 Mechanism",
-    "主要问题 Problems"
+    "Policy\u0001政策",
+    "target\u0001作用目标",
+    "Mechanism\u0001机制",
+    "Problems\u0001主要问题"
    ],
    "rows": [
     [
-     "财政扩张 Expansionary fiscal",
-     "总需求 ↑（衰退）",
-     "G↑ / T↓ × 乘数",
-     "时滞、挤出、债务"
+     "Expansionary fiscal\u0001财政扩张",
+     "AD ↑ (recession)\u0001总需求 ↑（衰退）",
+     "G↑ / T↓ × multiplier",
+     "time lags, crowding out, debt\u0001时滞、挤出、债务"
     ],
     [
-     "财政紧缩 Contractionary fiscal",
-     "通胀 ↓、赤字 ↓",
+     "Contractionary fiscal\u0001财政紧缩",
+     "inflation ↓, deficit ↓\u0001通胀 ↓、赤字 ↓",
      "G↓ / T↑",
-     "增长受损、政治阻力"
+     "growth suffers; political resistance\u0001增长受损、政治阻力"
     ],
     [
-     "货币宽松 Loose monetary",
-     "C、I ↑、汇率 ↓",
-     "降息、QE",
-     "零下限、信心弱时失灵"
+     "Loose monetary\u0001货币宽松",
+     "C and I ↑, exchange rate ↓",
+     "rate cuts, QE",
+     "zero lower bound; fails when confidence is weak\u0001零下限、信心弱时失灵"
     ],
     [
-     "货币紧缩 Tight monetary",
-     "通胀 ↓",
-     "加息",
-     "时滞、增长受损"
+     "Tight monetary\u0001货币紧缩",
+     "inflation ↓\u0001通胀 ↓",
+     "raise interest rates\u0001加息",
+     "time lags; growth suffers\u0001时滞、增长受损"
     ],
     [
-     "供给侧 Supply-side",
-     "潜在产出 ↑（LRAS 右移）",
-     "培训、减税、放松管制、基建",
-     "时滞长、不平等"
+     "Supply-side\u0001供给侧",
+     "potential output ↑ (LRAS shifts right)",
+     "training, tax cuts, deregulation, infrastructure\u0001培训、减税、放松管制、基建",
+     "long lags, inequality\u0001时滞长、不平等"
     ]
    ]
   },
@@ -116,33 +116,33 @@
     "zh": "常见目标冲突表"
    },
    "headers": [
-    "冲突 Conflicts",
-    "说明 Explanation"
+    "Conflicts\u0001冲突",
+    "Explanation\u0001说明"
    ],
    "rows": [
     [
-     "失业 vs 通胀（菲利普斯）",
-     "短期刺激就业 → 通胀上升"
+     "unemployment vs inflation (Phillips)",
+     "short-run boost to jobs → inflation rises\u0001短期刺激就业 → 通胀上升"
     ],
     [
-     "增长 vs 通胀",
-     "超产能增长 → 需求拉动型通胀"
+     "growth vs inflation",
+     "above-capacity growth → demand-pull inflation\u0001超产能增长 → 需求拉动型通胀"
     ],
     [
-     "增长 vs 环境",
-     "产出扩张 → 污染与资源耗竭"
+     "growth vs environment",
+     "output expansion → pollution and resource depletion\u0001产出扩张 → 污染与资源耗竭"
     ],
     [
-     "增长 vs 经常账户",
-     "国内需求旺盛 → 进口吸走需求"
+     "growth vs current account",
+     "strong domestic demand → imports absorb demand\u0001国内需求旺盛 → 进口吸走需求"
     ],
     [
-     "增长 vs 不平等",
-     "市场驱动的增长收益分配不均"
+     "growth vs inequality",
+     "market-led growth distributes gains unevenly\u0001市场驱动的增长收益分配不均"
     ],
     [
-     "供给侧政策 vs 平等",
-     "放松管制/减税可能加剧不平等"
+     "supply-side policy vs equity",
+     "deregulation/tax cuts may widen inequality\u0001放松管制/减税可能加剧不平等"
     ]
    ]
   }

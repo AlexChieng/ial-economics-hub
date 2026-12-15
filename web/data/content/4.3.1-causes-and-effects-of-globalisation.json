@@ -57,35 +57,35 @@
     "zh": "全球化原因表"
    },
    "headers": [
-    "原因 Cause",
-    "机制 Mechanism",
-    "例子 Example"
+    "Cause\u0001原因",
+    "Mechanism\u0001机制",
+    "Example\u0001例子"
    ],
    "rows": [
     [
-     "运输成本下降",
-     "集装箱化、巨型货轮",
-     "亚欧航线运费骤降"
+     "falling transport costs\u0001运输成本下降",
+     "containerisation, mega ships\u0001集装箱化、巨型货轮",
+     "Asia–Europe freight rates plunge\u0001亚欧航线运费骤降"
     ],
     [
-     "通信成本下降",
-     "互联网、移动通信",
-     "全球即时办公"
+     "falling communication costs\u0001通信成本下降",
+     "internet, mobile communications\u0001互联网、移动通信",
+     "instant global collaboration\u0001全球即时办公"
     ],
     [
-     "贸易自由化",
-     "关税下降、自贸协定",
+     "trade liberalisation\u0001贸易自由化",
+     "tariff cuts; free-trade agreements\u0001关税下降、自贸协定",
      "WTO、RCEP"
     ],
     [
-     "跨国公司扩张",
-     "全球供应链、离岸生产",
-     "苹果/丰田全球布局"
+     "expansion of multinationals\u0001跨国公司扩张",
+     "global supply chains; offshoring\u0001全球供应链、离岸生产",
+     "Apple/Toyota global footprint\u0001苹果/丰田全球布局"
     ],
     [
-     "国际机构",
-     "规则、融资、稳定",
-     "WTO、IMF、世界银行"
+     "international institutions\u0001国际机构",
+     "rules, finance, stability\u0001规则、融资、稳定",
+     "WTO, IMF, World Bank"
     ]
    ]
   },
@@ -95,35 +95,35 @@
     "zh": "全球化影响分主体表"
    },
    "headers": [
-    "主体 Stakeholder",
-    "收益 Gains",
-    "代价 Costs"
+    "Stakeholder\u0001主体",
+    "Gains\u0001收益",
+    "Costs\u0001代价"
    ],
    "rows": [
     [
-     "消费者 Consumers",
-     "低价、更多选择",
-     "同质化、质量风险"
+     "Consumers\u0001消费者",
+     "lower prices, more choice\u0001低价、更多选择",
+     "homogenisation, quality risk\u0001同质化、质量风险"
     ],
     [
-     "生产者 Producers",
-     "大市场、低成本投入",
-     "竞争加剧、破产风险"
+     "Producers\u0001生产者",
+     "large markets, cheaper inputs\u0001大市场、低成本投入",
+     "more competition, bankruptcy risk\u0001竞争加剧、破产风险"
     ],
     [
-     "政府 Governments",
-     "增长与税收",
-     "政策自主受限、结构性失业"
+     "Governments\u0001政府",
+     "growth and tax revenue\u0001增长与税收",
+     "lost policy autonomy, structural unemployment\u0001政策自主受限、结构性失业"
     ],
     [
-     "发展中经济体 Developing",
-     "FDI、技术、出口增长",
-     "逐底竞争、资本波动"
+     "Developing\u0001发展中经济体",
+     "FDI、\u0001技术、出口增长",
+     "race to the bottom, capital volatility\u0001逐底竞争、资本波动"
     ],
     [
-     "环境 Environment",
-     "绿色技术扩散",
-     "运输排放、资源耗竭"
+     "Environment\u0001环境",
+     "green technology diffusion\u0001绿色技术扩散",
+     "transport emissions, resource depletion\u0001运输排放、资源耗竭"
     ]
    ]
   }

@@ -25,7 +25,7 @@ export default function PageHero({
   return (
     <section className={compact ? "mb-4" : "mb-5"}>
       <div
-        className="rounded-3xl px-6 md:px-8"
+        className="panel-navy rounded-3xl px-6 md:px-8"
         style={{
           background:
             "linear-gradient(120deg, #14283a 0%, #1c4b73 55%, #2b5f8a 100%)",

@@ -67,35 +67,35 @@
     "zh": "AD 组成部分与决定因素表"
    },
    "headers": [
-    "组成部分 Component",
-    "占比 Share",
-    "上升因素 Increases with",
-    "下降因素 Falls with"
+    "Component\u0001组成部分",
+    "Share\u0001占比",
+    "increases with",
+    "falls with"
    ],
    "rows": [
     [
-     "消费 C Consumption",
-     "约 60%",
-     "收入↑、财富↑、信心↑、利率↓",
-     "税收↑、债务↑、信心↓"
+     "consumption (C)",
+     "about 60%\u0001约 60%",
+     "income ↑, wealth ↑, confidence ↑, interest rates ↓\u0001收入↑、财富↑、信心↑、利率↓",
+     "taxes ↑, debt ↑, confidence ↓\u0001税收↑、债务↑、信心↓"
     ],
     [
-     "投资 I Investment",
-     "约 15%",
-     "信心↑、利率↓、技术↑、需求加速",
-     "衰退、不确定性、税收↑"
+     "I Investment\u0001投资",
+     "about 15%\u0001约 15%",
+     "confidence ↑, interest rates ↓, technology ↑, demand accelerates\u0001信心↑、利率↓、技术↑、需求加速",
+     "recession, uncertainty, higher taxes\u0001衰退、不确定性、税收↑"
     ],
     [
-     "政府支出 G Government",
-     "约 20%",
-     "财政扩张、公共项目",
-     "紧缩、削减开支"
+     "government spending (G)",
+     "about 20%\u0001约 20%",
+     "fiscal expansion, public projects\u0001财政扩张、公共项目",
+     "tighten; cut spending\u0001紧缩、削减开支"
     ],
     [
-     "净出口 X−M Net trade",
-     "约 5%（可为负）",
-     "国外收入↑、汇率贬值",
-     "国外衰退、汇率升值"
+     "net trade (X−M)",
+     "about 5% (can be negative)\u0001约 5%（可为负）",
+     "foreign incomes ↑, exchange rate depreciates\u0001国外收入↑、汇率贬值",
+     "foreign recession, exchange rate appreciates\u0001国外衰退、汇率升值"
     ]
    ]
   },
@@ -105,17 +105,17 @@
     "zh": "AD 移动方向与原因表"
    },
    "headers": [
-    "移动方向 Shift",
-    "原因 Causes"
+    "Shift\u0001移动方向",
+    "Causes\u0001原因"
    ],
    "rows": [
     [
-     "右移 AD ↑",
-     "减税、降息、信心上升、政府支出增加、出口需求增加、财富效应"
+     "AD ↑\u0001右移",
+     "tax cuts, rate cuts, rising confidence, higher government spending, higher export demand, wealth effect\u0001减税、降息、信心上升、政府支出增加、出口需求增加、财富效应"
     ],
     [
-     "左移 AD ↓",
-     "增税、加息、信心下降、财政紧缩、国外衰退、汇率升值"
+     "AD ↓\u0001左移",
+     "higher taxes, higher rates, weaker confidence, fiscal tightening, foreign recession, exchange-rate appreciation\u0001增税、加息、信心下降、财政紧缩、国外衰退、汇率升值"
     ]
    ]
   }

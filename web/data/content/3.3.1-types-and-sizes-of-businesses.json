@@ -57,47 +57,47 @@
     "zh": "企业组织形式对比表"
    },
    "headers": [
-    "形式 Type",
-    "责任 Liability",
-    "融资 Finance",
-    "控制 Control",
-    "优缺点要点"
+    "Type\u0001形式",
+    "Liability\u0001责任",
+    "Finance\u0001融资",
+    "Control\u0001控制",
+    "strengths and weaknesses\u0001优缺点要点"
    ],
    "rows": [
     [
-     "个体经营 Sole trader",
-     "无限",
-     "自筹/贷款",
-     "完全自主",
-     "灵活但风险大、融资难"
+     "Sole trader\u0001个体经营",
+     "unlimited\u0001无限",
+     "own funds/loans\u0001自筹/贷款",
+     "full autonomy\u0001完全自主",
+     "flexible but risky; hard to finance\u0001灵活但风险大、融资难"
     ],
     [
-     "合伙 Partnership",
-     "无限（LLP 有限）",
-     "合伙人集资",
-     "共管",
-     "技能互补但易冲突"
+     "Partnership\u0001合伙",
+     "unlimited (LLP: limited)",
+     "partners pool funds\u0001合伙人集资",
+     "shared control\u0001共管",
+     "complementary skills but conflict-prone\u0001技能互补但易冲突"
     ],
     [
-     "私人有限公司 Ltd",
-     "有限",
-     "私募股份",
-     "股东+董事",
-     "融资较好但股份不可公开转让"
+     "Ltd\u0001私人有限公司",
+     "limited\u0001有限",
+     "private equity\u0001私募股份",
+     "shareholders + board\u0001股东+董事",
+     "better finance but shares not publicly traded\u0001融资较好但股份不可公开转让"
     ],
     [
-     "公众有限公司 PLC",
-     "有限",
-     "公开上市",
-     "所有权与控制分离",
-     "资本雄厚但监管与代理问题"
+     "PLC\u0001公众有限公司",
+     "limited\u0001有限",
+     "public listing (IPO)\u0001公开上市",
+     "separation of ownership and control\u0001所有权与控制分离",
+     "deep capital but regulation and agency problems\u0001资本雄厚但监管与代理问题"
     ],
     [
-     "合作社 Co-operative",
-     "有限",
-     "成员出资",
-     "一人一票",
-     "民主但决策慢"
+     "Co-operative\u0001合作社",
+     "limited\u0001有限",
+     "member contributions\u0001成员出资",
+     "one vote each\u0001一人一票",
+     "democratic but slow\u0001民主但决策慢"
     ]
    ]
   },
@@ -107,29 +107,29 @@
     "zh": "并购类型表"
    },
    "headers": [
-    "类型 Type",
-    "定义 Definition",
-    "优点 Pros",
-    "缺点 Cons"
+    "Type\u0001类型",
+    "Definition\u0001定义",
+    "Pros\u0001优点",
+    "Cons\u0001缺点"
    ],
    "rows": [
     [
-     "横向 Horizontal",
-     "同行业同阶段合并",
-     "市场份额↑、规模经济",
-     "竞争↓、监管审查"
+     "Horizontal\u0001横向",
+     "horizontal merger at the same stage\u0001同行业同阶段合并",
+     "market share ↑, economies of scale\u0001市场份额↑、规模经济",
+     "less competition; regulatory scrutiny\u0001竞争↓、监管审查"
     ],
     [
-     "纵向 Vertical",
-     "供应链上下游整合",
-     "供给保障、成本↓",
-     "管理复杂、专注度↓"
+     "Vertical\u0001纵向",
+     "vertical integration along the supply chain\u0001供应链上下游整合",
+     "secure supply, lower costs\u0001供给保障、成本↓",
+     "complex management; less focus\u0001管理复杂、专注度↓"
     ],
     [
-     "混合 Conglomerate",
-     "无关行业合并",
-     "风险分散",
-     "协同少、管理跨度大"
+     "Conglomerate\u0001混合",
+     "unrelated-industry merger\u0001无关行业合并",
+     "risk spreading\u0001风险分散",
+     "little synergy; wide span of control\u0001协同少、管理跨度大"
     ]
    ]
   }

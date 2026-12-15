@@ -92,54 +92,54 @@
     "zh": "市场结构对比总表"
    },
    "headers": [
-    "特征",
-    "完全竞争",
-    "垄断竞争",
-    "寡头",
-    "垄断"
+    "features\u0001特征",
+    "perfect competition\u0001完全竞争",
+    "monopolistic competition\u0001垄断竞争",
+    "oligopoly\u0001寡头",
+    "monopoly\u0001垄断"
    ],
    "rows": [
     [
-     "企业数量",
-     "极多",
-     "多",
-     "少数几家",
-     "一家"
+     "number of firms\u0001企业数量",
+     "very many\u0001极多",
+     "many\u0001多",
+     "a few firms\u0001少数几家",
+     "one firm\u0001一家"
     ],
     [
-     "产品 Product",
-     "同质",
-     "差异化",
-     "同质或差异",
-     "无替代"
+     "Product\u0001产品",
+     "homogeneous\u0001同质",
+     "differentiated\u0001差异化",
+     "homogeneous or differentiated\u0001同质或差异",
+     "no substitutes\u0001无替代"
     ],
     [
-     "进入壁垒 Barriers",
-     "无",
-     "低",
-     "高",
-     "极高"
+     "Barriers\u0001进入壁垒",
+     "none\u0001无",
+     "low\u0001低",
+     "high\u0001高",
+     "very high\u0001极高"
     ],
     [
-     "定价能力",
-     "价格接受者",
-     "有限",
-     "相互依存",
-     "价格制定者"
+     "pricing power\u0001定价能力",
+     "price taker\u0001价格接受者",
+     "limited\u0001有限",
+     "interdependence\u0001相互依存",
+     "price maker\u0001价格制定者"
     ],
     [
-     "长期利润",
-     "正常",
-     "正常",
-     "可能超常",
-     "超常"
+     "long-run profit\u0001长期利润",
+     "normal\u0001正常",
+     "normal\u0001正常",
+     "may be above normal\u0001可能超常",
+     "above normal\u0001超常"
     ],
     [
-     "效率 Efficiency",
-     "生产+配置✓；动态弱",
-     "生产✗（过剩产能）",
-     "视竞争/合谋",
-     "配置✗；动态可能✓"
+     "Efficiency\u0001效率",
+     "productive + allocative ✓; dynamic weak\u0001生产+配置✓；动态弱",
+     "productive ✗ (excess capacity)\u0001生产✗（过剩产能）",
+     "depends on competition/collusion\u0001视竞争/合谋",
+     "allocative ✗; dynamic possibly ✓\u0001配置✗；动态可能✓"
     ]
    ]
   },
@@ -149,35 +149,35 @@
     "zh": "四种效率概念表"
    },
    "headers": [
-    "效率 Efficiency",
-    "定义 Definition",
-    "条件 Condition",
-    "谁擅长"
+    "Efficiency\u0001效率",
+    "Definition\u0001定义",
+    "Condition\u0001条件",
+    "who specialises in what\u0001谁擅长"
    ],
    "rows": [
     [
-     "生产 Productive",
-     "最低单位成本生产",
-     "AC 最低点",
-     "完全竞争长期、大企业"
+     "Productive\u0001生产",
+     "produce at lowest unit cost\u0001最低单位成本生产",
+     "AC\u0001最低点",
+     "perfect competition (long run), large firms\u0001完全竞争长期、大企业"
     ],
     [
-     "配置 Allocative",
-     "产品组合符合消费者偏好",
+     "Allocative\u0001配置",
+     "product mix matches consumer preferences\u0001产品组合符合消费者偏好",
      "P = MC",
-     "完全竞争长期"
+     "perfect competition (long run)\u0001完全竞争长期"
     ],
     [
-     "动态 Dynamic",
-     "随时间创新改进",
-     "超常利润再投资",
-     "有市场势力的企业"
+     "Dynamic\u0001动态",
+     "improves with innovation over time\u0001随时间创新改进",
+     "reinvest supernormal profit\u0001超常利润再投资",
+     "firms with market power\u0001有市场势力的企业"
     ],
     [
-     "X 效率 X-efficiency",
-     "给定产量成本最小",
-     "竞争压力",
-     "竞争市场；垄断常缺失"
+     "X-efficiency",
+     "produce any given output at lowest cost\u0001给定产量成本最小",
+     "competitive pressure\u0001竞争压力",
+     "competitive markets; often missing under monopoly\u0001竞争市场；垄断常缺失"
     ]
    ]
   }

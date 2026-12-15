@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import type { ReactNode } from "react";
 import type { AnswerItem } from "@/lib/loadData";
 import { Zh } from "@/components/Zh";
 
@@ -16,7 +17,7 @@ export default function ExamSamplesClient({ items }: { items: AnswerItem[] }) {
     return { micro, macro };
   }, [items, marks]);
 
-  const card = (label: string, it?: AnswerItem, color = "var(--harrow-green)") => {
+  const card = (label: ReactNode, it?: AnswerItem, color = "var(--harrow-green)") => {
     if (!it) return null;
     const isOpen = !!open[it.id];
     return (
@@ -58,8 +59,8 @@ export default function ExamSamplesClient({ items }: { items: AnswerItem[] }) {
         ))}
       </div>
       <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
-        {card("Microeconomics 微观", pick.micro, "var(--harrow-green)")}
-        {card("Macroeconomics 宏观", pick.macro, "var(--harrow-blue)")}
+        {card(<>Microeconomics <Zh>微观</Zh></>, pick.micro, "var(--harrow-green)")}
+        {card(<>Macroeconomics <Zh>宏观</Zh></>, pick.macro, "var(--harrow-blue)")}
       </div>
     </div>
   );

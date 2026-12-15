@@ -62,53 +62,53 @@
     "zh": "干预工具箱与市场失灵对应表"
    },
    "headers": [
-    "政策 Policy",
-    "目标失灵 Target failure",
-    "机制 Mechanism",
-    "代价/副作用 Side effects"
+    "Policy\u0001政策",
+    "Target failure\u0001目标失灵",
+    "Mechanism\u0001机制",
+    "Side effects\u0001代价/副作用"
    ],
    "rows": [
     [
-     "间接税 Indirect tax",
-     "负外部性、有害品",
-     "供给左移、量减",
-     "累退性、黑市"
+     "Indirect tax\u0001间接税",
+     "negative externalities, demerit goods\u0001负外部性、有害品",
+     "supply shifts left, quantity falls\u0001供给左移、量减",
+     "regressivity, black markets\u0001累退性、黑市"
     ],
     [
-     "补贴 Subsidy",
-     "正外部性、有益品",
-     "供给右移、量增",
-     "财政负担、依赖"
+     "Subsidy\u0001补贴",
+     "positive externalities, merit goods\u0001正外部性、有益品",
+     "supply shifts right, quantity rises\u0001供给右移、量增",
+     "fiscal burden, dependency\u0001财政负担、依赖"
     ],
     [
-     "最高限价 Max price",
-     "必需品可负担性",
-     "价格封顶",
-     "短缺、排队、品质降"
+     "maximum price",
+     "affordability of necessities\u0001必需品可负担性",
+     "price ceiling\u0001价格封顶",
+     "shortages, queues, quality falls\u0001短缺、排队、品质降"
     ],
     [
-     "最低限价 Min price",
-     "保护生产者/劳动者",
-     "价格托底",
-     "过剩、失业、收购成本"
+     "minimum price",
+     "protect producers/workers\u0001保护生产者/劳动者",
+     "price floor\u0001价格托底",
+     "surplus, unemployment, acquisition costs\u0001过剩、失业、收购成本"
     ],
     [
-     "可交易许可 Tradable permits",
-     "污染总量控制",
-     "总量上限+市场交易",
-     "初始分配争议"
+     "Tradable permits\u0001可交易许可",
+     "cap on total pollution\u0001污染总量控制",
+     "cap + market trading\u0001总量上限+市场交易",
+     "dispute over initial distribution\u0001初始分配争议"
     ],
     [
-     "国家提供 State provision",
-     "公共品",
-     "税收供给",
-     "效率低、排队"
+     "State provision\u0001国家提供",
+     "public goods\u0001公共品",
+     "tax revenue supply\u0001税收供给",
+     "inefficient; queues\u0001效率低、排队"
     ],
     [
-     "信息提供 Information",
-     "有益/有害品误判",
-     "改变偏好认知",
-     "效果缓慢"
+     "Information\u0001信息提供",
+     "misjudging merit/demerit goods\u0001有益/有害品误判",
+     "change preferences/perceptions\u0001改变偏好认知",
+     "slow to work\u0001效果缓慢"
     ]
    ]
   },
@@ -118,40 +118,40 @@
     "zh": "政府失灵来源表"
    },
    "headers": [
-    "来源 Source",
-    "含义 Meaning",
-    "例子 Example"
+    "Source\u0001来源",
+    "Meaning\u0001含义",
+    "Example\u0001例子"
    ],
    "rows": [
     [
-     "信息缺口 Information gaps",
-     "政府缺乏设定最优干预的信息",
-     "税收定错水平"
+     "Information gaps\u0001信息缺口",
+     "government lacks information to set optimal intervention\u0001政府缺乏设定最优干预的信息",
+     "wrong tax level\u0001税收定错水平"
     ],
     [
-     "缺乏激励 Lack of incentives",
-     "公共供给无利润动机",
-     "国企低效"
+     "Lack of incentives\u0001缺乏激励",
+     "public provision lacks a profit motive\u0001公共供给无利润动机",
+     "inefficient state firms\u0001国企低效"
     ],
     [
-     "意外后果 Unintended consequences",
-     "干预引发次生负面效应",
-     "租金管制减少房源、走私"
+     "Unintended consequences\u0001意外后果",
+     "intervention creates secondary side effects\u0001干预引发次生负面效应",
+     "rent controls reduce supply; smuggling\u0001租金管制减少房源、走私"
     ],
     [
-     "行政成本过高 Excessive admin costs",
-     "执行成本超过福利收益",
-     "庞大监管机构"
+     "Excessive admin costs\u0001行政成本过高",
+     "enforcement costs exceed welfare gains\u0001执行成本超过福利收益",
+     "large regulatory bodies\u0001庞大监管机构"
     ],
     [
-     "道德风险 Moral hazard",
-     "兜底救助诱发过度冒险",
-     "对银行的隐性担保"
+     "Moral hazard\u0001道德风险",
+     "bailouts encourage excessive risk-taking\u0001兜底救助诱发过度冒险",
+     "implicit guarantee to banks\u0001对银行的隐性担保"
     ],
     [
-     "拓展：监管俘获/政治私利（Unit 3）",
-     "监管者被行业俘获",
-     "金融危机前的宽松监管"
+     "extension: regulatory capture / political self-interest (Unit 3)",
+     "regulators captured by industry\u0001监管者被行业俘获",
+     "light regulation before the financial crisis\u0001金融危机前的宽松监管"
     ]
    ]
   }
