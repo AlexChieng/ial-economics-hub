@@ -7,7 +7,7 @@
   {
    "question_no": 1,
    "paper_section": "A",
-   "stem": "SECTION B Read all extracts/figures before answering. Write your answers in the spaces provided.",
+   "stem": "",
    "parts": [
     {
      "letter": "b",
@@ -16,7 +16,7 @@
     },
     {
      "letter": "c",
-     "text": "reason why the UK central bank used quantitative easing following the Global Financial Crisis of 2008. (2) (c) Which one of the following would be the most likely cause of market failure in the financial sector? (1) A Banks charge higher interest rates on higher risk loans B Banks do not create any external costs or benefits in their operations C Banks know that the government will bear the risk of customers defaulting on loans D Banks and their customers have symmetric information Answer (Total for Question 1 = 5 marks) END OF SECTION A",
+     "text": "reason why the UK central bank used quantitative easing following the Global Financial Crisis of 2008. (2) (c) Which one of the following would be the most likely cause of market failure in the financial sector? (1) A Banks charge higher interest rates on higher risk loans B Banks do not create any external costs or benefits in their operations C Banks know that the government will bear the risk of customers defaulting on loans D Banks and their customers have symmetric information Answer",
      "marks": 2
     }
    ],
@@ -64,7 +64,7 @@
   {
    "question_no": 4,
    "paper_section": "B",
-   "stem": "The Global Financial Crisis Figure 1: Real GDP: % Change on Previous Year 10",
+   "stem": "The Global Financial Crisis Figure 1: Real GDP: % Change on Previous Year",
    "parts": [],
    "marks_total": 12,
    "years": [
@@ -78,11 +78,11 @@
   {
    "question_no": 5,
    "paper_section": "B",
-   "stem": "5 (b) Discuss whether providing substantial government financial support to banks is the best policy response during a financial crisis. (15) 6 7",
+   "stem": "5 (b) Discuss whether providing substantial government financial support to banks is the best policy response during a financial crisis. (15)",
    "parts": [
     {
      "letter": "b",
-     "text": "5 (b) Discuss whether providing substantial government financial support to banks is the best policy response during a financial crisis. (15) 6 7 8 (Total for Question 2 = 20 marks)",
+     "text": "5 (b) Discuss whether providing substantial government financial support to banks is the best policy response during a financial crisis. (15)",
      "marks": 15
     }
    ],
@@ -93,7 +93,7 @@
   {
    "question_no": 8,
    "paper_section": "B",
-   "stem": "Figure 2: Value of World Exports and Imports: % Change on a Year Earlier FORECAST 10",
+   "stem": "Figure 2: Value of World Exports and Imports: % Change on a Year Earlier FORECAST",
    "parts": [],
    "marks_total": 0,
    "years": [],
@@ -152,7 +152,7 @@
   {
    "question_no": 40,
    "paper_section": "B",
-   "stem": "Meanwhile, small countries that developed industries such as tourism, which grew as a result of globalisation, are also suffering. The WTO says international tourist numbers fell 1% in the second half of 2008, which may not sound bad, but this compares with growth of more than 5% per annum in the previous four years. In the Caribbean, visitors may fall by 33% this season: hotels are half empty, flights are being cancelled and fiscal deficits are rising. Source: adapted from The Economist, 21 February 2009 ‘Turning their backs on the world’ and The Sunday Times, 29 March 2009 ‘Export giants sink most as world trade slumps’ by David Smith. 19 45 *4 With reference to lines 26–34 of Extract 1, evaluate reasons why the banking crisis has hit world trade so severely. (12) 20 END OF SECTION B 21 ( )",
+   "stem": "Meanwhile, small countries that developed industries such as tourism, which grew as a result of globalisation, are also suffering. The WTO says international tourist numbers fell 1% in the second half of 2008, which may not sound bad, but this compares with growth of more than 5% per annum in the previous four years. In the Caribbean, visitors may fall by 33% this season: hotels are half empty, flights are being cancelled and fiscal deficits are rising. 19 45 *4 With reference to lines 26–34 of Extract 1, evaluate reasons why the banking crisis has hit world trade so severely. (12)",
    "parts": [],
    "marks_total": 0,
    "years": [

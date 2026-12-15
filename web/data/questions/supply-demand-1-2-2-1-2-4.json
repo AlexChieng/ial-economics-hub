@@ -7,7 +7,7 @@
   {
    "question_no": 1,
    "paper_section": "A",
-   "stem": "The table shows the quantity of PlayStation 4 games demanded and supplied. Price Quantity demanded per month (000s) Quantity supplied per month (000s) £25 400 320 £30 360 360 £35 320 400 £40 280 440 £45 240 480 New quantity supplied per month (000s) As a result of an increase in packaging costs for the games, supply decreased by 80 000 at all prices. (Calculate the change in equilibrium price given the increase in packaging costs. Use the last column for your workings. (4) ( ) 1",
+   "stem": "The table shows the quantity of PlayStation 4 games demanded and supplied. Price Quantity demanded per month (000s) Quantity supplied per month (000s) £25 400 320 £30 360 360 £35 320 400 £40 280 440 £45 240 480 New quantity supplied per month (000s) As a result of an increase in packaging costs for the games, supply decreased by 80 000 at all prices. (Calculate the change in equilibrium price given the increase in packaging costs. Use the last column for your workings. (4)",
    "parts": [],
    "marks_total": 4,
    "years": [],
@@ -16,7 +16,7 @@
   {
    "question_no": 2,
    "paper_section": "A",
-   "stem": "The table shows market data for e-cigarette kits. The original equilibrium price is £23. Price £ Quantity demanded per month (000) Quantity supplied per month (000) 25 5 9 24 6 8 23 7 7 22 8 6 21 9",
+   "stem": "The table shows market data for e-cigarette kits. The original equilibrium price is £23. Price £ Quantity demanded per month (000) Quantity supplied per month (000) 25 5 9 24 6 8 23 7 7 22 8",
    "parts": [],
    "marks_total": 4,
    "years": [],
@@ -37,7 +37,7 @@
   {
    "question_no": 4,
    "paper_section": "A",
-   "stem": "In August 2017 Hurricane Harvey caused the closure of nearly a quarter of the oil production capacity in the United States. MRshow the likely microeconomic effects of Draw a supply and demand diagram to the hurricane on the US oil market. Quantity (4) ( ) 5",
+   "stem": "In August 2017 Hurricane Harvey caused the closure of nearly a quarter of the oil production capacity in the United States. MRshow the likely microeconomic effects of Draw a supply and demand diagram to the hurricane on the US oil market. Quantity (4)",
    "parts": [],
    "marks_total": 4,
    "years": [
@@ -48,11 +48,11 @@
   {
    "question_no": 5,
    "paper_section": "A",
-   "stem": "New quantity demanded per month (000) New quantity supplied per month (000) As a result of a successful advertising campaign, demand increased by 3 000 e-cigarette kits at all prices. At the same time production costs fell leading to an increase in supply of 1 000 e-cigarette kits at all prices. Calculate the new equilibrium price and quantity following the successful advertising campaign and the fall in production costs. Use the last two columns for your working. (4) ( ) 2",
+   "stem": "New quantity demanded per month (000) New quantity supplied per month (000) As a result of a successful advertising campaign, demand increased by 3 000 e-cigarette kits at all prices. At the same time production costs fell leading to an increase in supply of 1 000 e-cigarette kits at all prices. Calculate the new equilibrium price and quantity following the successful advertising campaign and the fall in production costs. Use the last two columns for your working. (4)",
    "parts": [
     {
      "letter": "a",
-     "text": "5 The consensus that diesel emissions are bad for health has led to many cities planning to ban diesel vehicles from their centres. The mayors of Paris, Mexico City, Madrid and Athens have said they intend to ban these vehicles by 2025. (Source: adapted from http://www.autoexpress.co.uk/car-news/consumer-news/98747/ diesel-ban-clean-air-zone-expansion-could-see-diesel-cars-charged-to) (a) Annotate the diagram to show the change in consumer surplus in the market for diesel vehicles, following the change in demand caused by the proposed 2025 ban in some city centres. Price of diesel vehicles S P D 0",
+     "text": "5 The consensus that diesel emissions are bad for health has led to many cities planning to ban diesel vehicles from their centres. The mayors of Paris, Mexico City, Madrid and Athens have said they intend to ban these vehicles by 2025. (a) Annotate the diagram to show the change in consumer surplus in the market for diesel vehicles, following the change in demand caused by the proposed 2025 ban in some city centres. Price of diesel vehicles S P D",
      "marks": 2
     }
    ],
@@ -85,7 +85,7 @@
   {
    "question_no": 7,
    "paper_section": "A",
-   "stem": "The price of black tea, US cents per kilogram 380 370 360 350 340 330 320 310 300 290 0 Oct-2012 Nov-2012 Dec-2012 Jan-2013 Feb-2013 The graph shows the price of tea between October 2012 and February 2013. (You may use a demand and supply diagram in your answer.) A possible cause of this fall in the price of tea is A an increase in the wages of tea growers B an increase in the price of coffee C a larger tea harvest than expected D a decrease in the price of sugar Answer 10 (1) Explanation (3) ( ) 11 8 *\" 6?, \" 4& \"))@ ,2 ?\"@\"! M I6 F4 HO 6\"2 \"  !4N\"2 ,2 2I?M HO5H: *F ,@ F*\" 04@F /,.\"/M I@\" 4& F*,@ ?,@\" ,2 6?, \"< /-0\n?\"!I F,42 ,2 FL 42 \"))@  \"K ?\")I/F,42@ K*, * 6?\"J\"2F F*\" ,2F\"2@,J\" &?0,2) 4& \"))+/M,2) *\"2@ 2@K\"? L6/2F,42 /;0 : : : : :: : : : : : : : :: :: :: :: :: :: ::: :: :: :: :: :: :: :: :: :: :: :: : :: :: : :: : :: :: : :: : :: :: : :: : :: :: : :: : :: :: : :: : :: :: : :: : :: :: : :: :: : :: : :: :: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :: : : ::::::::::::::::::::: : : : : :: : : : : : : : :: :: :: :: :: :: ::: :: :: :: :: :: :: :: :: :: :: :: : :: :: : :: : :: :: : :: : :: :: : :: : :: :: : :: : :: :: : :: : :: :: : :: : :: :: : :: :: : :: : :: :: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :: : : ::::::::::::::::::::: : : : : :: : : : : : : : :: :: :: :: :: :: ::: :: :: :: :: :: :: :: :: :: :: :: : :: :: : :: : :: :: : :: : :: :: : :: : :: :: : :: : :: :: : :: : :: :: : :: : :: :: : :: :: : :: : :: :",
+   "stem": "The price of black tea, US cents per kilogram 380 370 360 350 340 330 320 310 300 290 0 Oct-2012 Nov-2012 Dec-2012 Jan-2013 Feb-2013 The graph shows the price of tea between October 2012 and February 2013. (You may use a demand and supply diagram in your answer.) A possible cause of this fall in the price of tea is A an increase in the wages of tea growers B an increase in the price of coffee C a larger tea harvest than expected D a decrease in the price of sugar Answer 10 (1) Explanation (3) 11 8 *\" 6?, \" 4& \"))@,2 ?\"@\"! M I6 F4 HO 6\"2 \" !4N\"2,2 2I?M HO5H: *F,@ F*\" 04@F /,.\"/M I@\" 4& F*,@ ?,@\",2 6?, \"< /-0\n?\"!I F,42,2 FL 42 \"))@ \"K ?\")I/F,42@ K*, * 6?\"J\"2F F*\",2F\"2@,J\" &?0,2) 4& \"))+/M,2) *\"2@ 2@K\"? L6/2F,42 /;0:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::",
    "parts": [],
    "marks_total": 4,
    "years": [
@@ -97,7 +97,7 @@
   {
    "question_no": 10,
    "paper_section": "A",
-   "stem": "Which of the following factors is most likely to cause the price of gold to fall without a shift in the demand curve? (1) A An increase in national income B A decrease in the price of silver C An increase in the wages of gold miners D A decrease in the cost of machinery used in gold mining. Answer Explanation (3) ( ) END OF SECTION A",
+   "stem": "Which of the following factors is most likely to cause the price of gold to fall without a shift in the demand curve? (1) A An increase in national income B A decrease in the price of silver C An increase in the wages of gold miners D A decrease in the cost of machinery used in gold mining. Answer Explanation (3)",
    "parts": [],
    "marks_total": 4,
    "years": [],
@@ -106,7 +106,7 @@
   {
    "question_no": 14,
    "paper_section": "A",
-   "stem": "SECTION B Read all Figures and Extracts before answering the questions. Write your answers in the spaces provided.",
+   "stem": "",
    "parts": [],
    "marks_total": 6,
    "years": [],
@@ -115,7 +115,7 @@
   {
    "question_no": 2,
    "paper_section": "B",
-   "stem": "Jan 0 01 0 01 e2 un J 1 01 1 01",
+   "stem": "Jan 0 01 0 01 e2 un J 1",
    "parts": [],
    "marks_total": 4,
    "years": [
@@ -126,7 +126,7 @@
   {
    "question_no": 5,
    "paper_section": "B",
-   "stem": "Speculative demand has also forced up sugar prices. Eugene Weinberg, an analyst at Commerzbank, pointed out that cash-rich speculators have purchased sugar stocks in anticipation of its price rising to even higher levels next year. For much of the last decade, sugar has not been a very profitable crop compared to other types of farming. Recent high prices cannot result in an immediate increase in sugar production, as it may take up to two years for supply to respond. Destroying rainforests as a means to increase sugar production has a negative environmental and social impact.\n70 10 Extract 2 US faces sugar shortage America’s obesity problems may soon shrink amid fears that the makers of treats, such as Oreo cookies, Krispy Kreme doughnuts and Hershey bars, could run out of sugar. Leading food companies, including Kraft, Mars and Hershey, have warned the government that there may be a serious sugar shortage unless it allows more imports of the commodity into the country. The food companies blame the shortage on the government’s policy of restricting imports of sugar in order to protect the incomes of US sugar farmers in the Midwest. Rising sugar prices have affected the production costs of chocolate and other confectionery companies. However, there are many other costs to consider. At Mars, for example, sugar is third on its list of ingredient costs behind cocoa and milk. Moreover, the price of milk has been falling over recent years, helping to offset the increase in sugar costs. Chocolate and other confectionery companies have experienced increased sales during the recession as people attempt to cheer themselves up by consuming more sugary treats.\n71 5 10 15",
+   "stem": "Speculative demand has also forced up sugar prices. Eugene Weinberg, an analyst at Commerzbank, pointed out that cash-rich speculators have purchased sugar stocks in anticipation of its price rising to even higher levels next year. For much of the last decade, sugar has not been a very profitable crop compared to other types of farming. Recent high prices cannot result in an immediate increase in sugar production, as it may take up to two years for supply to respond. Destroying rainforests as a means to increase sugar production has a negative environmental and social impact.\n70 10 Extract 2 US faces sugar shortage America’s obesity problems may soon shrink amid fears that the makers of treats, such as Oreo cookies, Krispy Kreme doughnuts and Hershey bars, could run out of sugar. Leading food companies, including Kraft, Mars and Hershey, have warned the government that there may be a serious sugar shortage unless it allows more imports of the commodity into the country. The food companies blame the shortage on the government’s policy of restricting imports of sugar in order to protect the incomes of US sugar farmers in the Midwest. Rising sugar prices have affected the production costs of chocolate and other confectionery companies. However, there are many other costs to consider. At Mars, for example, sugar is third on its list of ingredient costs behind cocoa and milk. Moreover, the price of milk has been falling over recent years, helping to offset the increase in sugar costs. Chocolate and other confectionery companies have experienced increased sales during the recession as people attempt to cheer themselves up by consuming more sugary treats.\n71",
    "parts": [
     {
      "letter": "a",
@@ -144,7 +144,7 @@
   {
    "question_no": 6,
    "paper_section": "B",
-   "stem": "With reference to Extract 1 and Figure 1, explain the effect on the total revenue of bottled water manufacturers following an increase in demand for bottled water between 2008 and 2014. Use a supply and demand diagram in your answer. (6) ( ) 36",
+   "stem": "With reference to Extract 1 and Figure 1, explain the effect on the total revenue of bottled water manufacturers following an increase in demand for bottled water between 2008 and 2014. Use a supply and demand diagram in your answer. (6)",
    "parts": [],
    "marks_total": 0,
    "years": [
@@ -156,11 +156,11 @@
   {
    "question_no": 10,
    "paper_section": "B",
-   "stem": "Some energy analysts have warned the Government against taking a highly interventionist approach that could undermine the energy market and leave customers paying higher prices in the future.\nExtract C The economics of climate change Rising carbon dioxide emissions result from the increase in the use of coal, gas and oil in transport and for energy production. In addition, deforestation, food production and processing methods make the problem worse. These carbon emissions are causing a rise in global average temperatures, known as climate change. Climate change could cause hundreds of millions of people to suffer hunger, water shortages and coastal flooding. Three elements of policy are required for an effective global response to reduce carbon emissions. The first is the pricing of carbon, implemented through tax, trading pollution permits or regulation. The second policy is to support innovation and the deployment of low-carbon technologies. And the third is action to remove barriers to energy efficiency, and to inform, educate and persuade individuals about what they can do to respond to climate change. 21 5 10",
+   "stem": "Some energy analysts have warned the Government against taking a highly interventionist approach that could undermine the energy market and leave customers paying higher prices in the future.\nExtract C The economics of climate change Rising carbon dioxide emissions result from the increase in the use of coal, gas and oil in transport and for energy production. In addition, deforestation, food production and processing methods make the problem worse. These carbon emissions are causing a rise in global average temperatures, known as climate change. Climate change could cause hundreds of millions of people to suffer hunger, water shortages and coastal flooding. Three elements of policy are required for an effective global response to reduce carbon emissions. The first is the pricing of carbon, implemented through tax, trading pollution permits or regulation. The second policy is to support innovation and the deployment of low-carbon technologies. And the third is action to remove barriers to energy efficiency, and to inform, educate and persuade individuals about what they can do to respond to climate change.",
    "parts": [
     {
      "letter": "a",
-     "text": "10 (a) With reference to Figures 1 and 2 and Extract 1, assess the possible economic effects of a fall in the price of iron ore on the producers of iron ore. (10) 40",
+     "text": "10 (a) With reference to Figures 1 and 2 and Extract 1, assess the possible economic effects of a fall in the price of iron ore on the producers of iron ore. (10)",
      "marks": 10
     }
    ],
@@ -171,7 +171,7 @@
   {
    "question_no": 11,
    "paper_section": "B",
-   "stem": "The UK Rail Industry Figure 1: UK government subsidy to Northern, a train operating company in Northern England £ millions 290 287.9 285 280 277.0 275 0 2017 2018 (Source adapted from: https://www.theyworkforyou.com/wrans/?id=2018-10-18.181280.h) Figure 2: Rail passenger kilometres travelled per year in the UK, billions Passenger kilometres (billions) 70 65 billion (2018) 60 50 40 30 20 10 0 1985 1995 2005 2015 (Source adapted from: fullfact.org) 15 Figure 3: Price of a single off-peak train journey, Edinburgh to Leeds Saturday 22nd December 2018 19:00 hours Adult Young Persons (16–25) Railcard £105.30 £69.50 Extract A The case for nationalisation Privatisation has not made the rail industry cheaper to operate, despite the promise from one government source that it would see private companies bringing: “more competition, greater efficiency and a wider choice of services”. One reason, suggest the critics, is fragmentation. Instead of pushing British Rail into the private sector as a single supplier the government chose to break it into three components of track, train operators and rolling stock i.e. the trains and carriages. This has encouraged each part of the rail industry to prioritise its own profits rather than collaborating to improve the system. 5 Privatisation, meanwhile, never really worked. The rail network of 2 500 stations and 32 000 km of tracks was renationalised in 2001. This has encouraged the government’s transport secretary, a supporter of private sector involvement, to argue that the state Network Rail monopoly should be removed so that companies can bid to build new rail lines to upgrade the railway. 10 The privately-owned train operators are now the subject of fierce criticism, due to overcrowding and cancelled services. Private companies are supposed to compete to win a bid to be the train operator for a region for a short number of years. However in recent years the number of private companies bidding or renewing their contract as rail operato",
+   "stem": "The UK Rail Industry Figure 1: UK government subsidy to Northern, a train operating company in Northern England £ millions 290 287.9 285 280 277.0 275 0 2017 2018 70 65 billion (2018) 60 50 40 30 20 10 0 1985 1995 2005 2015 15 Figure 3: Price of a single off-peak train journey, Edinburgh to Leeds Saturday 22nd December 2018 19:00 hours Adult Young Persons (16–25) Railcard £105.30 £69.50 Extract A The case for nationalisation Privatisation has not made the rail industry cheaper to operate, despite the promise from one government source that it would see private companies bringing: “more competition, greater efficiency and a wider choice of services”. One reason, suggest the critics, is fragmentation. Instead of pushing British Rail into the private sector as a single supplier the government chose to break it into three components of track, train operators and rolling stock i.e. the trains and carriages. This has encouraged each part of the rail industry to prioritise its own profits rather than collaborating to improve the system. 5 Privatisation, meanwhile, never really worked. The rail network of 2 500 stations and 32 000 km of tracks was renationalised in 2001. This has encouraged the government’s transport secretary, a supporter of private sector involvement, to argue that the state Network Rail monopoly should be removed so that companies can bid to build new rail lines to upgrade the railway. 10 The privately-owned train operators are now the subject of fierce criticism, due to overcrowding and cancelled services. Private companies are supposed to compete to win a bid to be the train operator for a region for a short number of years. However in recent years the number of private companies bidding or renewing their contract as rail operato",
    "parts": [],
    "marks_total": 8,
    "years": [
@@ -259,7 +259,7 @@
   {
    "question_no": 21,
    "paper_section": "B",
-   "stem": "The price of coal Figure 1: The rising price of Australian coal 140 120 100 $ US/tonne 80 60 40 20 0 00 2 Jan 9 Ju 2 ne 9 00",
+   "stem": "The price of coal Figure 1: The rising price of Australian coal 140 120 100 $ US/tonne 80 60 40 20 0 00 2 Jan 9 Ju 2 ne",
    "parts": [],
    "marks_total": 6,
    "years": [],
@@ -303,7 +303,7 @@
   {
    "question_no": 25,
    "paper_section": "B",
-   "stem": "With reference to the first paragraph of Extract 1, explain the cause of the decrease in copper prices between April and December 2008. Illustrate your answer with a supply and demand diagram. (4) ( ) 69",
+   "stem": "With reference to the first paragraph of Extract 1, explain the cause of the decrease in copper prices between April and December 2008. Illustrate your answer with a supply and demand diagram. (4)",
    "parts": [],
    "marks_total": 4,
    "years": [
@@ -327,7 +327,7 @@
   {
    "question_no": 27,
    "paper_section": "B",
-   "stem": "Rising Food Prices 8 2 2  Figure 1 Food and Agricultural Organisation (FAO) Food Price Indices, 000– 00 250 Nominal 200 Real 150 8 7 2 2 2 2 2 2 2 2 2 000 001 00 003 004 005 006 00 00 100 Source: ftp://ftp.fao.org/docrep/fao/meeting/013/k2414e.pdf Extract 1 Food Prices The UK faces a major food crisis unless urgent steps are taken to support its agricultural sector, warns a report by Chatham House, an influential research organisation. The report suggests that UK consumers must expect to pay significantly more for food to ensure long term security. It warns that developed countries have tended to take their food supply for granted and that recent sharp rises in commodity prices will occur more frequently in the future. 5 The rapid rise in food prices is linked to the growth in global population and rising incomes in the developing world, along with increased costs of agricultural production. The report warns of the limited availability of land for agricultural expansion in the UK and recommends a discussion of using intensive farming methods and genetically modified crops to increase output. However, this could reduce quality and bio-diversity while increasing the risk of crop diseases. 73 10 The UK produces just 48% of the food it consumes. Around 30% comes from the rest of Europe and the remaining 22% from non-European countries. A crisis could develop through some form of external shock, such as animal or crop disease, or extreme weather events leading to a shortage of affordable food. It is households on low incomes which are hit the hardest by rising food prices. The report calls for government funding to expand agricultural production, innovation and skills. This includes guaranteed minimum prices to encourage more domestic agricultural production. The report also indicates the need for consumer attitudes to change. Around one third of all food purchased is thrown away, some 6.7 million tonnes a year, most of which is edible. Source: ‘Britain must revive farm",
+   "stem": "Rising Food Prices 8 2 2 Figure 1 Food and Agricultural Organisation (FAO) Food Price Indices, 000– 00 250 Nominal 200 Real 150 8 7 2 2 2 2 2 2 2 2 2 000 001 00 003 004 005 006 00 00 100 fao.org/docrep/fao/meeting/013/k2414e.pdf Extract 1 Food Prices The UK faces a major food crisis unless urgent steps are taken to support its agricultural sector, warns a report by Chatham House, an influential research organisation. The report suggests that UK consumers must expect to pay significantly more for food to ensure long term security. It warns that developed countries have tended to take their food supply for granted and that recent sharp rises in commodity prices will occur more frequently in the future. 5 The rapid rise in food prices is linked to the growth in global population and rising incomes in the developing world, along with increased costs of agricultural production. The report warns of the limited availability of land for agricultural expansion in the UK and recommends a discussion of using intensive farming methods and genetically modified crops to increase output. However, this could reduce quality and bio-diversity while increasing the risk of crop diseases. 73 10 The UK produces just 48% of the food it consumes. Around 30% comes from the rest of Europe and the remaining 22% from non-European countries. A crisis could develop through some form of external shock, such as animal or crop disease, or extreme weather events leading to a shortage of affordable food. It is households on low incomes which are hit the hardest by rising food prices. The report calls for government funding to expand agricultural production, innovation and skills. This includes guaranteed minimum prices to encourage more domestic agricultural production. The report also indicates the need for consumer attitudes to change. Around one third of all food purchased is thrown away, some 6.7 million tonnes a year, most of which is edible.",
    "parts": [],
    "marks_total": 8,
    "years": [],
@@ -336,11 +336,11 @@
   {
    "question_no": 32,
    "paper_section": "B",
-   "stem": "32 (b) With reference to Extract 2, examine the likely impact of the rise in the price of cocoa on the producers of chocolate products such as Godiva, Lindt, Mars and Cadbury. (10) (Total for Question 15 = 16 marks) 33",
+   "stem": "32 (b) With reference to Extract 2, examine the likely impact of the rise in the price of cocoa on the producers of chocolate products such as Godiva, Lindt, Mars and Cadbury. (10)",
    "parts": [
     {
      "letter": "b",
-     "text": "32 (b) With reference to Extract 2, examine the likely impact of the rise in the price of cocoa on the producers of chocolate products such as Godiva, Lindt, Mars and Cadbury. (10) (Total for Question 15 = 16 marks) 33",
+     "text": "32 (b) With reference to Extract 2, examine the likely impact of the rise in the price of cocoa on the producers of chocolate products such as Godiva, Lindt, Mars and Cadbury. (10)",
      "marks": 10
     }
    ],
@@ -365,7 +365,7 @@
   {
    "question_no": 41,
    "paper_section": "B",
-   "stem": "41 (b) With reference to Extract 1, explain the likely effect on the market for steel, following a fall in the price of iron ore. Use a supply and demand diagram in your answer. (6) (Total for Question 17 = 16 marks) 42 \u0012\u0005\u0003\u0013 \u000e \u0002 18 \u0013& \u0014 \b.@8',% \u00187) =",
+   "stem": "41 (b) With reference to Extract 1, explain the likely effect on the market for steel, following a fall in the price of iron ore. Use a supply and demand diagram in your answer. (6) 42 \u0012\u0005\u0003\u0013 \u000e \u0002 18 \u0013& \u0014 \b.@8',% \u00187) =",
    "parts": [
     {
      "letter": "b",
@@ -380,7 +380,7 @@
   {
    "question_no": 63,
    "paper_section": "B",
-   "stem": "Figure 3 Affordability of UK property for first-time buyers Mortgage payments as a % of average take home pay for first-time buyers 60 50 40 % 30 20 10 0 2007 2008 2009 2010 Extract 1 Falling house prices There are fears of a housing market crash following the largest ever recorded monthly fall in house prices in September 2010. According to Halifax Bank, over £6000 (3.6%) was wiped off the average house price. More than £1 billion has been knocked off the stock market value of Britain’s seven leading house building firms between January and November 2010, over a period when share prices generally have increased by nearly 20%. The fall in house prices has caused the supply of new housing to fall sharply. Builders’ profits and employment have suffered. Howard Archer, Chief economist at Global Insight, believes house prices will continue to fall by 10% in 2011. He added that a combination of factors was affecting house prices, including: high (and rising) unemployment, limited wage growth, deteriorating consumer confidence and difficulties in getting a mortgage. 64 5",
+   "stem": "Figure 3 Affordability of UK property for first-time buyers Mortgage payments as a % of average take home pay for first-time buyers 60 50 40 % 30 20 10 0 2007 2008 2009 2010 Extract 1 Falling house prices There are fears of a housing market crash following the largest ever recorded monthly fall in house prices in September 2010. According to Halifax Bank, over £6000 (3.6%) was wiped off the average house price. More than £1 billion has been knocked off the stock market value of Britain’s seven leading house building firms between January and November 2010, over a period when share prices generally have increased by nearly 20%. The fall in house prices has caused the supply of new housing to fall sharply. Builders’ profits and employment have suffered. Howard Archer, Chief economist at Global Insight, believes house prices will continue to fall by 10% in 2011. He added that a combination of factors was affecting house prices, including: high (and rising) unemployment, limited wage growth, deteriorating consumer confidence and difficulties in getting a mortgage.",
    "parts": [],
    "marks_total": 0,
    "years": [

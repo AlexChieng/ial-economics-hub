@@ -295,6 +295,198 @@ function Costs() {
   );
 }
 
+
+/* ---------------- 补充图型（P0-1：labour / structures / min-wage / output-gap / circular-flow / trade / development / growth） ---------------- */
+
+function Labour({ state }: any) {
+  return (
+    <svg viewBox="0 0 360 235">
+      <Grid /><Axis />
+      <path d="M60,50 L320,190" {...CURVE} />
+      <path d="M60,190 L320,50" {...CURVE2} />
+      <Dot x={190} y={120} color="#2e7d4f" />
+      <line x1="190" y1="120" x2="190" y2="210" stroke="#a99d84" strokeWidth={1} strokeDasharray="3 4" />
+      <line x1="40" y1="120" x2="190" y2="120" stroke="#a99d84" strokeWidth={1} strokeDasharray="3 4" />
+      <Lbl x={196} y={114} fill="#2e7d4f" size={10}>均衡 E</Lbl>
+      <Lbl x={250} y={198} fill="#2b5f8a">S_L 劳动供给</Lbl>
+      <Lbl x={64} y={44} fill="#1c2e3f">D_L 劳动需求</Lbl>
+      <Lbl x={155} y={228} size={10}>就业量 Q</Lbl>
+      <Lbl x={4} y={14} size={10}>工资 W</Lbl>
+    </svg>
+  );
+}
+
+function Structures({ state }: any) {
+  const leftDim = state === "monopoly" ? 0.35 : 1;
+  const rightDim = state === "perfect_competition" ? 0.35 : 1;
+  return (
+    <svg viewBox="0 0 360 235">
+      {/* 左：完全竞争 */}
+      <g opacity={leftDim}>
+        <line x1="20" y1="205" x2="170" y2="205" {...AXIS} />
+        <line x1="20" y1="205" x2="20" y2="28" {...AXIS} />
+        <line x1="20" y1="118" x2="162" y2="118" {...CURVE2} />
+        <path d="M25,175 Q70,95 155,160" {...CURVE} />
+        <path d="M30,190 Q85,150 105,115 Q130,75 160,58" {...CURVE2} />
+        <Lbl x={24} y={112} size={8} fill="#2b5f8a">P=AR=MR</Lbl>
+        <Lbl x={112} y={72} size={8} fill="#2b5f8a">MC</Lbl>
+        <Lbl x={128} y={172} size={8} fill="#1c2e3f">AC</Lbl>
+        <Lbl x={20} y={18} size={10} fill="#2e7d4f">Perfect competition 完全竞争</Lbl>
+      </g>
+      {/* 右：垄断 */}
+      <g opacity={rightDim}>
+        <line x1="190" y1="205" x2="350" y2="205" {...AXIS} />
+        <line x1="190" y1="205" x2="190" y2="28" {...AXIS} />
+        <path d="M200,70 L345,165" {...CURVE} />
+        <path d="M200,70 L300,205" {...CURVE2} />
+        <path d="M205,195 Q250,160 268,120 Q288,82 335,78" {...DASH} />
+        <line x1="252" y1="128" x2="252" y2="205" stroke="#a99d84" strokeWidth={1} strokeDasharray="3 4" />
+        <line x1="190" y1="128" x2="252" y2="128" stroke="#a99d84" strokeWidth={1} strokeDasharray="3 4" />
+        <Dot x={252} y={128} color="#2e7d4f" r={3.5} />
+        <Lbl x={258} y={122} size={8} fill="#2e7d4f">MC=MR</Lbl>
+        <Lbl x={300} y={162} size={8} fill="#1c2e3f">AR</Lbl>
+        <Lbl x={286} y={198} size={8} fill="#2b5f8a">MR</Lbl>
+        <Lbl x={192} y={18} size={10} fill="#7d2333">Monopoly 垄断</Lbl>
+      </g>
+    </svg>
+  );
+}
+
+function MinWage({ state }: any) {
+  const mono = state === "monopsony";
+  return (
+    <svg viewBox="0 0 360 235">
+      <Grid /><Axis />
+      <path d="M60,50 L320,190" {...CURVE} />
+      <path d="M60,190 L320,50" {...CURVE2} />
+      {mono ? (
+        <>
+          <path d="M60,215 L300,32" {...DASH} />
+          <line x1="40" y1="118" x2="340" y2="118" stroke="#2e7d4f" strokeWidth={1.8} strokeDasharray="6 4" />
+          <Dot x={190} y={120} color="#2e7d4f" r={4} />
+          <Lbl x={248} y={112} size={8} fill="#2e7d4f">MW 最低工资</Lbl>
+          <Lbl x={70} y={210} size={8} fill="#7d2333">MCL</Lbl>
+          <Lbl x={120} y={132} size={8} fill="#1c2e3f">买方垄断：MW 抬高工资，就业损失较小</Lbl>
+        </>
+      ) : (
+        <>
+          <line x1="40" y1="85" x2="340" y2="85" stroke="#7d2333" strokeWidth={2} strokeDasharray="6 4" />
+          <Shade points="125,85 255,85 250,104 130,104" color="#7d2333" opacity={0.12} />
+          <Dot x={190} y={120} color="#2e7d4f" r={4} />
+          <Lbl x={262} y={80} size={8} fill="#7d2333">MW 最低工资</Lbl>
+          <Lbl x={150} y={80} size={8} fill="#7d2333">失业 unemployment</Lbl>
+        </>
+      )}
+      <Lbl x={230} y={200} size={8} fill="#2b5f8a">S 劳动供给</Lbl>
+      <Lbl x={64} y={44} size={8} fill="#1c2e3f">D 劳动需求</Lbl>
+      <Lbl x={155} y={228} size={10}>就业量 Q</Lbl>
+      <Lbl x={4} y={14} size={10}>工资 W</Lbl>
+    </svg>
+  );
+}
+
+function OutputGap() {
+  return (
+    <svg viewBox="0 0 360 235">
+      <Grid /><Axis />
+      <path d="M60,55 L330,195" {...CURVE} />
+      <path d="M60,200 L330,60" {...CURVE2} />
+      <line x1="260" y1="30" x2="260" y2="205" {...DASH} />
+      <Shade points="200,182 260,182 260,200 200,200" color="#7d2333" opacity={0.13} />
+      <line x1="200" y1="127" x2="200" y2="210" stroke="#a99d84" strokeWidth={1} strokeDasharray="3 4" />
+      <Dot x={200} y={127} color="#2e7d4f" r={4} />
+      <Lbl x={203} y={122} size={8} fill="#2e7d4f">实际产出</Lbl>
+      <Lbl x={232} y={26} size={9} fill="#7d2333">潜在产出 potential</Lbl>
+      <Lbl x={202} y={176} size={8} fill="#7d2333">负产出缺口</Lbl>
+      <Lbl x={290} y={60} size={8} fill="#2b5f8a">SRAS</Lbl>
+      <Lbl x={270} y={200} size={8} fill="#1c2e3f">AD</Lbl>
+      <Lbl x={150} y={228} size={10}>产出 Y</Lbl>
+      <Lbl x={4} y={14} size={10}>价格 P</Lbl>
+    </svg>
+  );
+}
+
+function CircularFlow() {
+  return (
+    <svg viewBox="0 0 360 235">
+      <rect x="12" y="70" width="90" height="54" rx="10" fill="#eef7f0" stroke="#2e7d4f" strokeWidth="1.5" />
+      <rect x="258" y="70" width="90" height="54" rx="10" fill="#eef2f6" stroke="#2b5f8a" strokeWidth="1.5" />
+      <Lbl x={22} y={101} size={9} fill="#2e7d4f">家庭 Households</Lbl>
+      <Lbl x={272} y={101} size={9} fill="#2b5f8a">企业 Firms</Lbl>
+      {/* 上半：要素 / 收入 */}
+      <Arrow x1={104} y1={80} x2={256} y2={80} color="#2e7d4f" />
+      <Lbl x={136} y={73} size={8} fill="#2e7d4f">要素 factor services</Lbl>
+      <Arrow x1={256} y1={94} x2={104} y2={94} color="#2b5f8a" />
+      <Lbl x={150} y={110} size={8} fill="#2b5f8a">收入 income</Lbl>
+      {/* 下半：支出 / 商品 */}
+      <Arrow x1={104} y1={132} x2={256} y2={132} color="#b4893c" />
+      <Lbl x={148} y={128} size={8} fill="#b4893c">支出 spending</Lbl>
+      <Arrow x1={256} y1={148} x2={104} y2={148} color="#7d2333" />
+      <Lbl x={148} y={162} size={8} fill="#7d2333">商品 goods &amp; services</Lbl>
+      {/* 注入 / 漏出 */}
+      <Arrow x1={62} y1={206} x2={62} y2={128} color="#2e7d4f" />
+      <Lbl x={18} y={220} size={8} fill="#2e7d4f">注入 I+G+X</Lbl>
+      <Arrow x1={122} y1={128} x2={122} y2={206} color="#7d2333" />
+      <Lbl x={128} y={220} size={8} fill="#7d2333">漏出 S+T+M</Lbl>
+      <Lbl x={244} y={220} size={8} fill="#6b6355">收入循环流</Lbl>
+    </svg>
+  );
+}
+
+function Trade({ state }: any) {
+  const after = state === "globalised";
+  return (
+    <svg viewBox="0 0 360 235">
+      <Grid /><Axis />
+      <path d="M60,190 Q190,80 310,40" {...CURVE} />
+      <Dot x={200} y={112} color="#2e7d4f" r={4} />
+      {after && (
+        <>
+          <Dot x={262} y={78} color="#b4893c" r={4.5} />
+          <Arrow x1={206} y1={108} x2={256} y2={82} color="#b4893c" />
+          <Lbl x={268} y={78} size={9} fill="#b4893c">贸易后消费 outside PPF</Lbl>
+        </>
+      )}
+      {!after && <Lbl x={208} y={104} size={9} fill="#2e7d4f">自给自足 on PPF</Lbl>}
+      <Lbl x={200} y={62} size={9} fill="#1c2e3f">PPF</Lbl>
+      <Lbl x={295} y={228} size={10}>商品 X</Lbl>
+      <Lbl x={4} y={14} size={10}>商品 Y</Lbl>
+    </svg>
+  );
+}
+
+function Development() {
+  return (
+    <svg viewBox="0 0 360 235">
+      <Grid /><Axis />
+      <path d="M60,200 Q180,70 330,52" {...CURVE} />
+      <Dot x={210} y={140} color="#2b5f8a" r={4} />
+      <Dot x={222} y={98} color="#7d2333" r={4} />
+      <Dot x={120} y={172} color="#2e7d4f" r={4} />
+      <Lbl x={60} y={40} size={9} fill="#1c2e3f">HDI 随收入上升，但会趋平</Lbl>
+      <Lbl x={240} y={222} size={10}>人均 GDP GDP per capita</Lbl>
+      <Lbl x={4} y={14} size={10}>HDI</Lbl>
+      <Lbl x={232} y={150} size={8} fill="#2b5f8a">同收入 · 不同 HDI</Lbl>
+    </svg>
+  );
+}
+
+function Growth({ state }: any) {
+  const organic = state !== "merger";
+  return (
+    <svg viewBox="0 0 360 235">
+      <Grid /><Axis />
+      <path d="M50,200 Q180,190 330,60" {...CURVE} opacity={organic ? 1 : 0.4} />
+      <path d="M50,200 L200,150 L205,95 L330,60" {...CURVE2} opacity={organic ? 0.4 : 1} />
+      <line x1="202" y1="150" x2="202" y2="95" {...DASH} />
+      <Lbl x={210} y={90} size={9} fill="#7d2333">并购 merger</Lbl>
+      <Lbl x={228} y={70} size={9} fill="#2b5f8a">有机 organic growth</Lbl>
+      <Lbl x={270} y={228} size={10}>时间 Time</Lbl>
+      <Lbl x={4} y={14} size={10}>规模 Size</Lbl>
+    </svg>
+  );
+}
+
 function Generic({ spec }: any) {
   return (
     <svg viewBox="0 0 360 235">
@@ -302,7 +494,7 @@ function Generic({ spec }: any) {
       <line x1="40" y1="210" x2="40" y2="12" {...AXIS} />
       <path d="M60,190 Q180,60 300,30" {...CURVE} opacity=".55" />
       <path d="M60,60 Q180,190 300,205" {...CURVE2} opacity=".55" />
-      <Lbl x={130} y={228}>（示意图 · 正式版为精确图示）</Lbl>
+      <Lbl x={130} y={228}>（通用图示）</Lbl>
       <Lbl x={4} y={14}>{spec?.type || ""}</Lbl>
     </svg>
   );
@@ -315,7 +507,8 @@ export default function Diagram({ spec, state: extState, hideToggle }: { spec: a
   if (!spec) return null;
 
   const render = () => {
-    switch (spec.type) {
+    const type = String(spec.type || "").replace(/_/g, "-");
+    switch (type) {
       case "ppf": return <PPF state={active} />;
       case "adas": return <ADAS state={active} />;
       case "lras": return <LRAS state={active} />;
@@ -325,11 +518,19 @@ export default function Diagram({ spec, state: extState, hideToggle }: { spec: a
       case "lorenz": return <Lorenz />;
       case "demand":
       case "supply":
-      case "equilibrium": return <Market kind={spec.type} state={active} />;
+      case "equilibrium": return <Market kind={type} state={active} />;
       case "externality": return <Externality state={active} />;
       case "tariff": return <Tariff />;
       case "price-control": return <PriceControl state={active} />;
       case "costs": return <Costs />;
+      case "labour": return <Labour state={active} />;
+      case "structures": return <Structures state={active} />;
+      case "min-wage": return <MinWage state={active} />;
+      case "output-gap": return <OutputGap />;
+      case "circular-flow": return <CircularFlow />;
+      case "trade": return <Trade state={active} />;
+      case "development": return <Development />;
+      case "growth": return <Growth state={active} />;
       default: return <Generic spec={spec} />;
     }
   };

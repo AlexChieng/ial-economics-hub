@@ -231,7 +231,7 @@ export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
                 {q.year_label ? <span className="chip yr">📅 数据年份 {q.year_label}</span> : <span className="chip">年份未标</span>}
               </span>
             </div>
-            <div className="break-words text-sm whitespace-pre-line">{stemText(q.stem) || <span className="italic" style={{ color: "var(--harrow-muted)" }}>（本题含图表 · 文字部分未提取）</span>}</div>
+            <div className="break-words text-sm whitespace-pre-line">{stemText(q.stem) || <span className="italic" style={{ color: "var(--harrow-muted)" }}>（题干未提取 · 原册为图表或 Extract 题）</span>}</div>
             {realParts.map((p, j) => (
               <div key={j} className="mt-2.5 rounded-xl border p-3" style={{ borderColor: "var(--harrow-line)", background: "#faf7ef" }}>
                 <div className="text-[13px] font-semibold">

@@ -7,7 +7,7 @@
   {
    "question_no": 1,
    "paper_section": "A",
-   "stem": "Patrick Street Productions produces musicals. Its latest production is ‘It’s a Wonderful Life’ and the total cost of this production is $200 000. The ticket price is $40. The theatre has a capacity of 300 seats. The company aims for revenue maximisation. If this is achieved, revenue from ticket sales will cover 30% of total costs. Charitable donations contribute 12.5% towards total cost and a government subsidy ensures the production covers all of its costs. (Source adapted from: https://www.cbc.ca/news/canada/british-columbia/a-bit-ofa-desperate-time-as-costs-rise-professional-theatre-companies-survive-rather-thanthrive-1.5489733) Calculate the total revenue from ticket sales for ‘It’s a Wonderful Life’, assuming it is shown only five times, all at full capacity. You are advised to show your working. (2) ( ) 1",
+   "stem": "Patrick Street Productions produces musicals. Its latest production is ‘It’s a Wonderful Life’ and the total cost of this production is $200 000. The ticket price is $40. The theatre has a capacity of 300 seats. The company aims for revenue maximisation. If this is achieved, revenue from ticket sales will cover 30% of total costs. Charitable donations contribute 12.5% towards total cost and a government subsidy ensures the production covers all of its costs.",
    "parts": [],
    "marks_total": 2,
    "years": [],
@@ -30,7 +30,7 @@
     },
     {
      "letter": "c",
-     "text": "2 Average fixed cost (1) (c) For a luxury doughnut producer the average selling price is £2. The average variable cost is 40% of the selling price and its fixed cost per day is £300. Calculate total costs per day assuming it produces 400 doughnuts per day. (2) (Total for Question 2 = 5 marks) 3",
+     "text": "2 Average fixed cost (1) (c) For a luxury doughnut producer the average selling price is £2. The average variable cost is 40% of the selling price and its fixed cost per day is £300. Calculate total costs per day assuming it produces 400 doughnuts per day. (2)",
      "marks": 1
     }
    ],
@@ -41,7 +41,7 @@
   {
    "question_no": 3,
    "paper_section": "A",
-   "stem": "In 2016, the insurance group Esure undertook a demerger with its GoCompare price comparison website. Following the demerger, GoCompare announced in 2017 a profit of £17.5 million, up 21.5% on 2016. Total revenue in 2017 was £75.8 million, up 4.1% on 2016.\nCalculate, using the information provided, the total costs of GoCompare in 2016. (4) ( ) 4",
+   "stem": "In 2016, the insurance group Esure undertook a demerger with its GoCompare price comparison website. Following the demerger, GoCompare announced in 2017 a profit of £17.5 million, up 21.5% on 2016. Total revenue in 2017 was £75.8 million, up 4.1% on 2016.\nCalculate, using the information provided, the total costs of GoCompare in 2016. (4)",
    "parts": [],
    "marks_total": 4,
    "years": [
@@ -53,7 +53,7 @@
   {
    "question_no": 4,
    "paper_section": "A",
-   "stem": "Emily owns and operates a nail ink salon. The diagram shows the cost and revenue curves for treatments at her nail ink salon. Initially, Emily sets her price to maximise profits. Costs, Revenue per treatment (£) MC AC 17 12 9",
+   "stem": "Emily owns and operates a nail ink salon. The diagram shows the cost and revenue curves for treatments at her nail ink salon. Initially, Emily sets her price to maximise profits. Costs, Revenue per treatment (£) MC AC",
    "parts": [],
    "marks_total": 4,
    "years": [],
@@ -62,7 +62,7 @@
   {
    "question_no": 5,
    "paper_section": "A",
-   "stem": "In 2015 JCB, the construction equipment manufacturer, experienced a 6% fall in revenue. This resulted from a reduction in sales of construction equipment to emerging markets. Draw a cost and revenue diagram to show the likely impact of a reduction in sales of construction equipment on JCB’s profits. (4) ( ) 7",
+   "stem": "In 2015 JCB, the construction equipment manufacturer, experienced a 6% fall in revenue. This resulted from a reduction in sales of construction equipment to emerging markets. Draw a cost and revenue diagram to show the likely impact of a reduction in sales of construction equipment on JCB’s profits. (4)",
    "parts": [],
    "marks_total": 4,
    "years": [
@@ -73,7 +73,7 @@
   {
    "question_no": 6,
    "paper_section": "A",
-   "stem": "6 Figure 1 shows the distribution of the revenue received from the sale of a Starbucks cappuccino drink priced at £2.27 in 2015. Figure 1 Coffee 4% Milk 4% Packaging 8% Rent/rates 15% Admin/ overheads 15% Labour 24% VAT 17% Profit 13% (Source: adapte",
+   "stem": "6 Figure 1 shows the distribution of the revenue received from the sale of a Starbucks cappuccino drink priced at £2.27 in 2015. Figure 1 Coffee 4% Milk 4% Packaging 8% Rent/rates 15% Admin/ overheads 15% Labour 24% VAT 17% Profit 13% (",
    "parts": [
     {
      "letter": "a",
@@ -82,7 +82,7 @@
     },
     {
      "letter": "b",
-     "text": "6 Figure 1 shows the distribution of the revenue received from the sale of a Starbucks cappuccino drink priced at £2.27 in 2015. Figure 1 Coffee 4% Milk 4% Packaging 8% Rent/rates 15% Admin/ overheads 15% Labour 24% VAT 17% Profit 13% (Source: adapted from Allegra strategies research and analysis, reported in The Times, 27th January 2015) (a) Which one of the following is a fixed cost to Starbucks? (1) A Coffee B Milk C Packaging D Rent (b) Explain the difference between fixed costs and variable costs. (2)",
+     "text": "6 Figure 1 shows the distribution of the revenue received from the sale of a Starbucks cappuccino drink priced at £2.27 in 2015. Figure 1 Coffee 4% Milk 4% Packaging 8% Rent/rates 15% Admin/ overheads 15% Labour 24% VAT 17% Profit 13% (a) Which one of the following is a fixed cost to Starbucks? (1) A Coffee B Milk C Packaging D Rent (b) Explain the difference between fixed costs and variable costs. (2)",
      "marks": 1
     }
    ],
@@ -95,7 +95,7 @@
   {
    "question_no": 7,
    "paper_section": "A",
-   "stem": "Blackberry made a loss of $4.4 billion in quarter 3, 2013 but continued to operate. Explain one condition under which loss-making firms might continue to operate in the short-run. (4) ( ) 10",
+   "stem": "Blackberry made a loss of $4.4 billion in quarter 3, 2013 but continued to operate. Explain one condition under which loss-making firms might continue to operate in the short-run. (4)",
    "parts": [],
    "marks_total": 4,
    "years": [
@@ -106,11 +106,11 @@
   {
    "question_no": 8,
    "paper_section": "A",
-   "stem": "Assume a firm is operating under conditions of perfect competition. The market price is above the firm’s average cost. Which of the following are the most likely long run consequences for this firm? (1) A Its price will fall and it will increase output B Its price will fall and it will decrease output C Its price will rise and it will increase output D It will keep its price and output unchanged E It will shut down and exit the industry Answer Explanation (3) ( ) 11",
+   "stem": "Assume a firm is operating under conditions of perfect competition. The market price is above the firm’s average cost. Which of the following are the most likely long run consequences for this firm? (1) A Its price will fall and it will increase output B Its price will fall and it will decrease output C Its price will rise and it will increase output D It will keep its price and output unchanged E It will shut down and exit the industry Answer Explanation (3)",
    "parts": [
     {
      "letter": "c",
-     "text": "8 (c) With reference to Figure 1, calculate the profit (in pence) for a cappuccino drink. You are advised to show your working. (2) (Total for Question 6 = 5 marks) 9",
+     "text": "8 (c) With reference to Figure 1, calculate the profit (in pence) for a cappuccino drink. You are advised to show your working. (2)",
      "marks": 2
     }
    ],
@@ -121,7 +121,7 @@
   {
    "question_no": 9,
    "paper_section": "A",
-   "stem": "In 2016, Tata Steel reported that it made losses of £1 million a day from its UK operations. Under which one of the following conditions is a firm with short-term losses most likely to shut down operations? (1) A It is not covering average fixed costs in the short run B It is not covering average variable costs in the short run C It is experiencing diseconomies of scale D It is not covering marginal costs in the short run E There are low sunk costs in the industry Answer Explanation (3) ( ) 12",
+   "stem": "In 2016, Tata Steel reported that it made losses of £1 million a day from its UK operations. Under which one of the following conditions is a firm with short-term losses most likely to shut down operations? (1) A It is not covering average fixed costs in the short run B It is not covering average variable costs in the short run C It is experiencing diseconomies of scale D It is not covering marginal costs in the short run E There are low sunk costs in the industry Answer Explanation (3)",
    "parts": [],
    "marks_total": 4,
    "years": [
@@ -132,7 +132,7 @@
   {
    "question_no": 10,
    "paper_section": "A",
-   "stem": "Commodities such as oil, copper and iron ore have fallen significantly in price since 2011. These commodities are major costs for manufacturing firms such as BAE (aerospace) and BMW Mini (cars). The most likely consequences for these firms of lower commodity prices are: (1) Output Profits A Rise Rise B Constant Constant C Fall Fall D Constant Fall E Constant Fall Answer Explanation (3) ( ) 13",
+   "stem": "Commodities such as oil, copper and iron ore have fallen significantly in price since 2011. These commodities are major costs for manufacturing firms such as BAE (aerospace) and BMW Mini (cars). The most likely consequences for these firms of lower commodity prices are: (1) Output Profits A Rise Rise B Constant Constant C Fall Fall D Constant Fall E Constant Fall Answer Explanation (3)",
    "parts": [],
    "marks_total": 4,
    "years": [
@@ -143,7 +143,7 @@
   {
    "question_no": 11,
    "paper_section": "A",
-   "stem": "A firm which prints greetings cards records its short run costs. It observes that the average cost per card decreases as more are produced, although the marginal cost is rising. It follows that (1) A there are economies of scale B the law of diminishing returns has not yet set in C the fixed costs are zero D marginal costs rise whenever average costs fall E marginal costs are below average costs Answer Explanation (3) ( ) 14",
+   "stem": "A firm which prints greetings cards records its short run costs. It observes that the average cost per card decreases as more are produced, although the marginal cost is rising. It follows that (1) A there are economies of scale B the law of diminishing returns has not yet set in C the fixed costs are zero D marginal costs rise whenever average costs fall E marginal costs are below average costs Answer Explanation (3)",
    "parts": [],
    "marks_total": 4,
    "years": [],
@@ -167,7 +167,7 @@
   {
    "question_no": 14,
    "paper_section": "A",
-   "stem": "Lufthansa, a German airline, owned British Midlands International (BMI), a loss-making airline. Lufthansa announced plans to sell BMI in November 2011. Which one of the following is the most likely reason for this sale? (1) A The BMI part of the business was facing increasing marginal returns B BMI was experiencing falling marginal costs C To benefit from conglomerate integration D To increase market concentration E To reduce diseconomies of scale Answer Explanation (3) ( ) 19",
+   "stem": "Lufthansa, a German airline, owned British Midlands International (BMI), a loss-making airline. Lufthansa announced plans to sell BMI in November 2011. Which one of the following is the most likely reason for this sale? (1) A The BMI part of the business was facing increasing marginal returns B BMI was experiencing falling marginal costs C To benefit from conglomerate integration D To increase market concentration E To reduce diseconomies of scale Answer Explanation (3)",
    "parts": [],
    "marks_total": 4,
    "years": [
@@ -178,7 +178,7 @@
   {
    "question_no": 15,
    "paper_section": "A",
-   "stem": "15 Explanation (3) (Total for Question 12 = 4 marks) 16 13 \u0014.% L\u001a 3% %38Q -0P%F L.% ,/*0E4 85 %5LE\u001aL085 E\u001aL08 05 \u001a F%3% L085 8* 05#OFLE0\u001a3 F% L8EF 05 L.% \u0015\u0013\u0001> \u0012 \u001a;.5 $'\"(5+ \u001a.,\u001a ,;5\u0017;(., 5\u0017;(. \u000688# 4\u001a5O*\u001a LOE05- 9H>' %L\u001a3 .8OF%.83# *OE50LOE% 4\u001a5O*\u001a L",
+   "stem": "15 Explanation (3) 16 13 \u0014.% L\u001a 3% %38Q -0P%F L.%,/*0E4 85 %5LE\u001aL085 E\u001aL08 05 \u001a F%3% L085 8* 05#OFLE0\u001a3 F% L8EF 05 L.% \u0015\u0013\u0001> \u0012 \u001a;.5 $'\"(5+ \u001a.,\u001a,;5\u0017;(., 5\u0017;(. \u000688# 4\u001a5O*\u001a LOE05- 9H>' %L\u001a3.8OF%.83# *OE50LOE% 4\u001a5O*\u001a L",
    "parts": [],
    "marks_total": 4,
    "years": [],
@@ -207,7 +207,7 @@
   {
    "question_no": 18,
    "paper_section": "A",
-   "stem": "A firm cuts the price of its product. As a result, total revenue falls and marginal cost rises. Over this range of output, it can be inferred that (1) A the price elasticity of demand is relatively elastic and there are diseconomies of scale B the price elasticity of demand is relatively inelastic and there are diminishing returns to a variable factor of production C the price elasticity of demand is unitary and there are diseconomies of scale D the firm's marginal profit would increase E the firm is making a loss Answer Explanation (3) ( ) 23 19 +- + 4' I+# '4004O-2* #BI #P60-2B I+# B+6# 4' I+# B+4AI AL2 1A*-20 4BI LAN# #IO##2  2! < -+.\n+# 0O 4' !-1-2-B+-2* 1A*-20 A#ILA2B  +# 0O 4' -2 A#B-2* 1A*-20 6A4!L I  N#A*# 4BIB A# A-B-2*  N#A*# NA- 0# 4BIB A# A-B-2*\n4241-#B 4' B 0# 2BO#A P602I-42 -:. : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : :",
+   "stem": "A firm cuts the price of its product. As a result, total revenue falls and marginal cost rises. Over this range of output, it can be inferred that (1) A the price elasticity of demand is relatively elastic and there are diseconomies of scale B the price elasticity of demand is relatively inelastic and there are diminishing returns to a variable factor of production C the price elasticity of demand is unitary and there are diseconomies of scale D the firm's marginal profit would increase E the firm is making a loss Answer Explanation (3) 23 19 +- + 4' I+# '4004O-2* #BI #P60-2B I+# B+6# 4' I+# B+4AI AL2 1A*-20 4BI LAN# #IO##2 2! < -+.\n+# 0O 4' !-1-2-B+-2* 1A*-20 A#ILA2B +# 0O 4' -2 A#B-2* 1A*-20 6A4!L I N#A*# 4BIB A# A-B-2* N#A*# NA- 0# 4BIB A# A-B-2*\n4241-#B 4' B 0# 2BO#A P602I-42 -:.::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::",
    "parts": [],
    "marks_total": 4,
    "years": [],
@@ -216,7 +216,7 @@
   {
    "question_no": 20,
    "paper_section": "A",
-   "stem": "General Motors made a loss of $4.3billion in 2009. Under which one of the following conditions are firms such as this likely to keep operating? (1) A The market is highly contestable B They are covering average variable costs in the short run C Total revenue is less than total cost in the long run D They are covering marginal costs in the short run E There are low sunk costs in the industry Answer Explanation (3) ( ) 25",
+   "stem": "General Motors made a loss of $4.3billion in 2009. Under which one of the following conditions are firms such as this likely to keep operating? (1) A The market is highly contestable B They are covering average variable costs in the short run C Total revenue is less than total cost in the long run D They are covering marginal costs in the short run E There are low sunk costs in the industry Answer Explanation (3)",
    "parts": [],
    "marks_total": 4,
    "years": [
@@ -245,7 +245,7 @@
   {
    "question_no": 23,
    "paper_section": "A",
-   "stem": "If a firm’s fixed costs increase by 20 per cent, marginal costs will increase by: (1) A zero B 10% C 20% D 100% E 200%. Answer Explanation (3) ( ) 28 38819A_GCE_Economics_June_2011.i6 6 17/11/2010 14:30:33",
+   "stem": "If a firm’s fixed costs increase by 20 per cent, marginal costs will increase by: (1) A zero B 10% C 20% D 100% E 200%. Answer Explanation (3) 28 38819A_GCE_Economics_June_2011.i6 6 17/11/2010 14:30:33",
    "parts": [],
    "marks_total": 4,
    "years": [
@@ -257,7 +257,7 @@
   {
    "question_no": 24,
    "paper_section": "A",
-   "stem": "Costs/ revenues (£) MC Z X V T AC •Y •W AVC • US • AR O R Quantity MR The diagram shows the costs and revenues for a profit maximising firm in a market. The most likely outcome for the firm, assuming no change in costs or demand, is to (1) A continue in business and make supernormal profit ZYWX B continue in business and raise the price C continue in business and cut the price D continue in business in the short run but shut down in the long run E shut down immediately. Answer Explanation (3) ( ) 29",
+   "stem": "Costs/ revenues (£) MC Z X V T AC •Y •W AVC • US • AR O R Quantity MR The diagram shows the costs and revenues for a profit maximising firm in a market. The most likely outcome for the firm, assuming no change in costs or demand, is to (1) A continue in business and make supernormal profit ZYWX B continue in business and raise the price C continue in business and cut the price D continue in business in the short run but shut down in the long run E shut down immediately. Answer Explanation (3)",
    "parts": [],
    "marks_total": 4,
    "years": [],
@@ -266,7 +266,7 @@
   {
    "question_no": 25,
    "paper_section": "A",
-   "stem": "In December 2009 the Royal Mail announced that it had made a 4% increase in profits compared to 2008, despite a fall of 3 million items a day in the amount of post being sent. The most likely reason for the increase in profits was (1) A an increase in contestability in the postal market B a fall in the real price of postage stamps C a rise in nominal wages of postal workers D a fall in employment in the Royal Mail E external diseconomies of scale in the postal industry. Answer Explanation (3) ( )",
+   "stem": "In December 2009 the Royal Mail announced that it had made a 4% increase in profits compared to 2008, despite a fall of 3 million items a day in the amount of post being sent. The most likely reason for the increase in profits was (1) A an increase in contestability in the postal market B a fall in the real price of postage stamps C a rise in nominal wages of postal workers D a fall in employment in the Royal Mail E external diseconomies of scale in the postal industry. Answer Explanation (3)",
    "parts": [],
    "marks_total": 4,
    "years": [
@@ -278,7 +278,7 @@
   {
    "question_no": 26,
    "paper_section": "A",
-   "stem": "Total revenue 0 X Output The diagram shows the total revenue curve of a firm. It can be deduced that: (1) A average revenue and marginal revenue will be upward sloping as output increases B average revenue will be equal to marginal revenue as output increases C average cost will be falling as output increases D the firm will be making maximum profit at output 0X E average revenue and marginal revenue will both be falling as output increases. Answer Explanation (3) ( )",
+   "stem": "Total revenue 0 X Output The diagram shows the total revenue curve of a firm. It can be deduced that: (1) A average revenue and marginal revenue will be upward sloping as output increases B average revenue will be equal to marginal revenue as output increases C average cost will be falling as output increases D the firm will be making maximum profit at output 0X E average revenue and marginal revenue will both be falling as output increases. Answer Explanation (3)",
    "parts": [],
    "marks_total": 4,
    "years": [],
@@ -287,7 +287,7 @@
   {
    "question_no": 27,
    "paper_section": "A",
-   "stem": "A mobile phone company finds that its total costs are best illustrated by the following curve. What can be deduced about costs over the usual range of output AB? (1) Costs Total costs 0 A B Quantity of Mobile Phones A Total costs are rising B Marginal costs are zero C Average costs are constant D Average costs are rising E Marginal costs are rising. Answer Explanation (3) ( )",
+   "stem": "A mobile phone company finds that its total costs are best illustrated by the following curve. What can be deduced about costs over the usual range of output AB? (1) Costs Total costs 0 A B Quantity of Mobile Phones A Total costs are rising B Marginal costs are zero C Average costs are constant D Average costs are rising E Marginal costs are rising. Answer Explanation (3)",
    "parts": [],
    "marks_total": 4,
    "years": [],
@@ -296,7 +296,7 @@
   {
    "question_no": 28,
    "paper_section": "A",
-   "stem": "A profit maximising monopolist facing constant average costs experiences a decrease in demand. Other things being equal, which of the following is likely to happen? (1) Output Price Profit A Stays constant Falls Falls B Rises Rises Stays constant C Stays constant Rises Falls D Falls Rises Falls E Falls Falls Falls Answer Explanation (3) ( ) END OF SECTION A",
+   "stem": "A profit maximising monopolist facing constant average costs experiences a decrease in demand. Other things being equal, which of the following is likely to happen? (1) Output Price Profit A Stays constant Falls Falls B Rises Rises Stays constant C Stays constant Rises Falls D Falls Rises Falls E Falls Falls Falls Answer Explanation (3)",
    "parts": [],
    "marks_total": 4,
    "years": [],
@@ -337,7 +337,7 @@
   {
    "question_no": 33,
    "paper_section": "A",
-   "stem": "M36367A_GCE_Economics_Jan_2010.i6 6 10/09/2009 11:55:34 SECTION B Read all extracts/figures before answering. Write your answers in the spaces provided.",
+   "stem": "M36367A_GCE_Economics_Jan_2010.i6 6 10/09/2009 11:55:34",
    "parts": [],
    "marks_total": 9,
    "years": [
@@ -349,7 +349,7 @@
   {
    "question_no": 36,
    "paper_section": "A",
-   "stem": "MR Quantity of treatments per day Calculate the change in total supernormal profit if Emily changes her objective from profit maximisation to revenue maximisation. You are advised to show your working. (4) 5 ( ) 6",
+   "stem": "MR Quantity of treatments per day Calculate the change in total supernormal profit if Emily changes her objective from profit maximisation to revenue maximisation. You are advised to show your working. (4)",
    "parts": [],
    "marks_total": 8,
    "years": [],
@@ -397,7 +397,7 @@
     },
     {
      "letter": "b",
-     "text": "5 (a) Explain one possible reason for the trend in newspaper sales as shown in Figure 2. (4) 114 (b) Assess the possibility of some printed newspapers shutting down as a result of the trend in newspaper sales. (8) 115 (Total for Question 46 = 12 marks) 116",
+     "text": "5 (a) Explain one possible reason for the trend in newspaper sales as shown in Figure 2. (4) 114 (b) Assess the possibility of some printed newspapers shutting down as a result of the trend in newspaper sales. (8) 115 116",
      "marks": 4
     }
    ],
@@ -434,7 +434,7 @@
   {
    "question_no": 15,
    "paper_section": "B",
-   "stem": "Says Harris: “It also identified that Costa Express brings drivers into the forecourt. 57% of the people asked said that Costa Express increases the likelihood of them visiting a forecourt, with over a third saying they would go out of their way to visit a site with Costa Express and 91% choosing Costa Express because ‘the coffee always tastes great’.” 20 Starbucks coffee is also available on many petrol station forecourts. Euro Garages is now extending its partnership with the use of Starbucks ‘On The Go’ machines. With 57 sites already boasting these machines, customers who are busy and on the move can now purchase their Starbucks beverages to take away. “Plans are in place to rollout the Starbucks On The Go machines throughout the 120 forecourt locations,” explains Salim Hasan, head of operations at Euro Garages. “The Starbucks On The Go offer now completes the forecourt consumers’ coffee experience and they can now choose whether they want to sit and enjoy their beverage in the comfort of a store, use the drive-through facility or simply pick up a drink while in the forecourt.” 25\n55 30",
+   "stem": "Says Harris: “It also identified that Costa Express brings drivers into the forecourt. 57% of the people asked said that Costa Express increases the likelihood of them visiting a forecourt, with over a third saying they would go out of their way to visit a site with Costa Express and 91% choosing Costa Express because ‘the coffee always tastes great’.” 20 Starbucks coffee is also available on many petrol station forecourts. Euro Garages is now extending its partnership with the use of Starbucks ‘On The Go’ machines. With 57 sites already boasting these machines, customers who are busy and on the move can now purchase their Starbucks beverages to take away. “Plans are in place to rollout the Starbucks On The Go machines throughout the 120 forecourt locations,” explains Salim Hasan, head of operations at Euro Garages. “The Starbucks On The Go offer now completes the forecourt consumers’ coffee experience and they can now choose whether they want to sit and enjoy their beverage in the comfort of a store, use the drive-through facility or simply pick up a drink while in the forecourt.”",
    "parts": [],
    "marks_total": 4,
    "years": [],
@@ -443,7 +443,7 @@
   {
    "question_no": 16,
    "paper_section": "B",
-   "stem": "Figure 5: Indonesia’s real GDP, annual percentage change 10 5 % change in GDP + 0 – 5 10 15 2006 08 10 12 14 16 140 Extract D Indonesia’s economic outlook The Indonesian economy is expected to grow by an average of 4.8% a year between 2017 and 2021. Joko Widodo, president of Indonesia since 2014, is increasingly confident in his role and now has enough political support to pass some of his desired supply-side reforms. His government has been aggressively trying to improve the business and investment environment by easing regulations and offering tax incentives, for example to firms investing in special economic zones. Indonesia receives US$2.3 billion a year in overseas development aid, which is mainly spent on education and healthcare. There is also ongoing aid from international institutions and non-government organisations paying for restructuring after the 2004 Indian Ocean earthquake and tsunami, which led to the loss of over 170 000 lives and much damage to economic livelihood. Aid agencies have supported the Indonesian government in providing healthcare free at the point of access for 88 million of the poorest people, free schooling for 12 years for each child, and tertiary education for students accepted into university. There is a scheme to provide each of Indonesia’s 15.5 million poorest households with a cash transfer of 200 000 rupiah (US$14.37) a month. The World Bank has approved US$800 million in infrastructure loans to Indonesia, with another US$950 million as conditional loans. The Asian Development Bank has committed itself to lending US$2 billion. In December Japan’s development agency lent Indonesia US$535 million to construct two power stations. (Sources: adapted from http://country.eiu.com/Indonesia and http://www.economist.com/ news/special-report/21693404-after-decades-underinvestmentinfrastructure-spending-picking-up-last) 141 5 10 15 20 Extract E Indonesia’s economic policies as commodity prices collapse Indonesia is the world’s fourth larg",
+   "stem": "Figure 5: Indonesia’s real GDP, annual percentage change 10 5 % change in GDP + 0 – 5 10 15 2006 08 10 12 14 16 140 Extract D Indonesia’s economic outlook The Indonesian economy is expected to grow by an average of 4.8% a year between 2017 and 2021. Joko Widodo, president of Indonesia since 2014, is increasingly confident in his role and now has enough political support to pass some of his desired supply-side reforms. His government has been aggressively trying to improve the business and investment environment by easing regulations and offering tax incentives, for example to firms investing in special economic zones. Indonesia receives US$2.3 billion a year in overseas development aid, which is mainly spent on education and healthcare. There is also ongoing aid from international institutions and non-government organisations paying for restructuring after the 2004 Indian Ocean earthquake and tsunami, which led to the loss of over 170 000 lives and much damage to economic livelihood. Aid agencies have supported the Indonesian government in providing healthcare free at the point of access for 88 million of the poorest people, free schooling for 12 years for each child, and tertiary education for students accepted into university. There is a scheme to provide each of Indonesia’s 15.5 million poorest households with a cash transfer of 200 000 rupiah (US$14.37) a month. The World Bank has approved US$800 million in infrastructure loans to Indonesia, with another US$950 million as conditional loans. The Asian Development Bank has committed itself to lending US$2 billion. In December Japan’s development agency lent Indonesia US$535 million to construct two power stations. 141 5 10 15 20 Extract E Indonesia’s economic policies as commodity prices collapse Indonesia is the world’s fourth larg",
    "parts": [],
    "marks_total": 1,
    "years": [
@@ -462,7 +462,7 @@
   {
    "question_no": 24,
    "paper_section": "B",
-   "stem": "Source: http://www.brandrepublic.com/InDepth/Features/790070-Insight-Coffee---Inst Extract 1 Changing Tastes The rise of the coffee shop has brought urban café culture to the UK. While consumers are connoisseurs of brewed and filter coffee on the high street, they are, however, opting for convenience at home, where instant coffee still dominates. Amongst instant coffees, there is a growing willingness among consumers to trade up to premium and speciality varieties. Growing awareness of health, wellbeing and ethical trading are also affecting consumers’ purchasing decisions, and, therefore, the market. Instant coffee accounts for more than 80% of the total UK market for coffee. Nescafé leads the field, and last year announced a £17 million promotional investment in its instant range. 5 10 Source: Ahttp://www.brandrepublic.com/InDepth/Features/790070-Insight-Coffee---Inst 122 M36989A_paper_GCE_Economics_June19 19 11/12/2009 09:35:21 Extract 2 Can instant coffee give Starbucks a boost? In the US, instant coffee is regarded as being cheap and tasteless. The global instant coffee market is worth $17.7 billion, just $700 million of which is sold in America. Instead, Americans drink brewed and filter coffee – 65 billion cups of it a year. Starbucks, best known as ‘the home of the $4 latte’, is gambling its luxury image by entering the instant coffee market with a new brand called Via, which can be sold through supermarkets and other outlets. At first, Via will come in packets of twelve individual servings, costing less than $1 per cup. This is much more than other instant coffees, but much less than a cup of coffee at one of Starbucks’ cafés. As John Quelch, a Harvard Business school professor said: “Instant, soluble coffee has long been an unspeakable wasteland. Conventional wisdom would be that no premium brand should go near it”. But Howard Shultz, the chief executive of Starbucks, believes that with a superior instant coffee, he can take a share of the consumers who cu",
+   "stem": "While consumers are connoisseurs of brewed and filter coffee on the high street, they are, however, opting for convenience at home, where instant coffee still dominates. Amongst instant coffees, there is a growing willingness among consumers to trade up to premium and speciality varieties. Growing awareness of health, wellbeing and ethical trading are also affecting consumers’ purchasing decisions, and, therefore, the market. Instant coffee accounts for more than 80% of the total UK market for coffee. Nescafé leads the field, and last year announced a £17 million promotional investment in its instant range. 5 10 The global instant coffee market is worth $17.7 billion, just $700 million of which is sold in America. Instead, Americans drink brewed and filter coffee – 65 billion cups of it a year. Starbucks, best known as ‘the home of the $4 latte’, is gambling its luxury image by entering the instant coffee market with a new brand called Via, which can be sold through supermarkets and other outlets. At first, Via will come in packets of twelve individual servings, costing less than $1 per cup. This is much more than other instant coffees, but much less than a cup of coffee at one of Starbucks’ cafés. As John Quelch, a Harvard Business school professor said: “Instant, soluble coffee has long been an unspeakable wasteland. Conventional wisdom would be that no premium brand should go near it”. But Howard Shultz, the chief executive of Starbucks, believes that with a superior instant coffee, he can take a share of the consumers who cu",
    "parts": [],
    "marks_total": 0,
    "years": [
@@ -477,7 +477,7 @@
    "parts": [
     {
      "letter": "a",
-     "text": "25 (a) Examine two possible reasons why a motorway services operator might exit the industry. (8) 60 61 *(b) Discuss the likely impact on the profitability of motorway services operators if they are forced to display the prices of petrol at other outlets further along the motorway (Extract 1). Use a cost and revenue diagram to support your answer. (12) 62 63 (Total for Question 33 = 20 marks) 64 34 5( \"(A(,% (, ;& B +(*) 0.@ 5 +5) ; A;5; / .5(,% B +(*) 05( 6 05.?.) 05( \"(A(,% *(+ 0E4F :E8#O 05-  S 4032 :8Q#%E! 258Q5 F *8E4O3 4032! E% 4205- .O-% :E8*0LF 85 %R:8ELF L8 .05> 5 NU9N! L.% L8L3 F.E% 8* L.% L8: *0P% *8E%0-5 *8E4O3 4032 E5#F E% .%# HU= 8* L.% .05%F% 4E2%L>  304L% 8* :50 485- :E%5LF 05 .05 8P%E L.% F*%LS 8* #84%FL0 33S :E8#O %# *8E4O3 4032 QF :OF.05- :E0 %F %P%E .0-.%E> .% 84:%L0L085 OL.8E0L0%F 05 .05 .P%  OF%# *8E%0-5 *0E4F 8* :EL0 0:L05- 05  85F:0E S L8 *0R L.% :E0 % 8* *8E4O3 4032> .%S E% %0505P%FL0-L%# *8E 33%-%# :E0 %/*0R05- 5# 5L0/ 84:%L0L0P% %.P08OE> S%L. OLE0L085! Q.0 . %FL3& 8O-.L 05 0LF $99>6 033085 L2%8P%E 8* *0T%EDF  S *88# OF05%FF! 0F  OF%# 385- Q0L. 8L.%E *8E4O3 4032 :E8#O %EF 8* AP083L055L0/4858:83S 3QF P0 .0-. :E0 %F 5# 3040L%# 4E2%L 84:%L0L085B S L.% .05%F% E%-O3L8ES OL.8E0LS! L.% L0853 %P%38:4%5L 5# %*8E4 8440FF085 ;<> S%L. OLE0L085 .F %%5  L0P%3S 8/8:%EL05- Q0L. DF E%P0%Q 8* L.% 05#OFLES!  F:82%FQ845 *E84 %FL3& F0#> E%5LF! *%E*O3 L.L L.% 38 3 *8E4O3 4032 :E8#O LF 4S % 8O5L%E*%0L 8E 8L.%EQ0F% L05L%#! -8 L8 %RLE%4% 3%5-L.F L8 OS 04:8EL%# *8E4O3 4032> .0F *8338QF L.% F 5#3 05 NUU' Q.%5 4%3405%! 05 #84%FL0 33S :E8#O %# *8E4O3 4032! 2033%# F0R  0%F 5# OF%# F0 25%FF 05 MUU UUU 8L.%EF>  L05 8* *8E%0-5/4#% *8E4O3 4032 L.L F%33F *8E K9U 05 E0L05 E%L03F *8E F 4O . F KMU 05 .05>  *38OE0F.05- 3 2 4E2%L .F 3%# L8 L05F 8* 4032 :8Q#%E %05- F4O--3%# 05 *E84 OE8:% 5# F83# 85305%> E0 %F .P% E0F%5 S MU= F05 % NUU'> A%8:3% E% Q03305- L8 :S L.L 48O5L *8E  :E8#O L *E84  E5# L.%S LEOFL L8 .P% %LL%E F*%LS! :EL0 O3E3S Q.%5 0L 05P83P%F .03#E%5 5#  0%F!B F0# 4%F 8S!  F%508E 53SFL> % F0# L.L 85FO4%EF E",
+     "text": "25 (a) Examine two possible reasons why a motorway services operator might exit the industry. (8) 60 61 *(b) Discuss the likely impact on the profitability of motorway services operators if they are forced to display the prices of petrol at other outlets further along the motorway (Extract 1). Use a cost and revenue diagram to support your answer. (12) 62 63 64 34 5( \"(A(,% (,;& B +(*) 0.@ 5 +5); A;5; /.5(,% B +(*) 05( 6 05.?.) 05( \"(A(,% *(+ 0E4F:E8#O 05- S 4032:8Q#%E! 258Q5 F *8E4O3 4032! E% 4205-.O-%:E8*0LF 85 %R:8ELF L8.05> 5 NU9N! L.% L8L3 F.E% 8* L.% L8: *0P% *8E%0-5 *8E4O3 4032 E5#F E%.%# HU= 8* L.%.05%F% 4E2%L> 304L% 8*:50 485-:E%5LF 05.05 8P%E L.% F*%LS 8* #84%FL0 33S:E8#O %# *8E4O3 4032 QF:OF.05-:E0 %F %P%E.0-.%E>.% 84:%L0L085 OL.8E0L0%F 05.05.P% OF%# *8E%0-5 *0E4F 8*:EL0 0:L05- 05 85F:0E S L8 *0R L.%:E0 % 8* *8E4O3 4032>.%S E% %0505P%FL0-L%# *8E 33%-%#:E0 %/*0R05- 5# 5L0/ 84:%L0L0P% %.P08OE> S%L. OLE0L085! Q.0. %FL3& 8O-.L 05 0LF $99>6 033085 L2%8P%E 8* *0T%EDF S *88# OF05%FF! 0F OF%# 385- Q0L. 8L.%E *8E4O3 4032:E8#O %EF 8* AP083L055L0/4858:83S 3QF P0.0-.:E0 %F 5# 3040L%# 4E2%L 84:%L0L085B S L.%.05%F% E%-O3L8ES OL.8E0LS! L.% L0853 %P%38:4%5L 5# %*8E4 8440FF085;<> S%L. OLE0L085.F %%5 L0P%3S 8/8:%EL05- Q0L. DF E%P0%Q 8* L.% 05#OFLES! F:82%FQ845 *E84 %FL3& F0#> E%5LF! *%E*O3 L.L L.% 38 3 *8E4O3 4032:E8#O LF 4S % 8O5L%E*%0L 8E 8L.%EQ0F% L05L%#! -8 L8 %RLE%4% 3%5-L.F L8 OS 04:8EL%# *8E4O3 4032>.0F *8338QF L.% F 5#3 05 NUU' Q.%5 4%3405%! 05 #84%FL0 33S:E8#O %# *8E4O3 4032! 2033%# F0R 0%F 5# OF%# F0 25%FF 05 MUU UUU 8L.%EF> L05 8* *8E%0-5/4#% *8E4O3 4032 L.L F%33F *8E K9U 05 E0L05 E%L03F *8E F 4O. F KMU 05.05> *38OE0F.05- 3 2 4E2%L.F 3%# L8 L05F 8* 4032:8Q#%E %05- F4O--3%# 05 *E84 OE8:% 5# F83# 85305%> E0 %F.P% E0F%5 S MU= F05 % NUU'> A%8:3% E% Q03305- L8:S L.L 48O5L *8E:E8#O L *E84 E5# L.%S LEOFL L8.P% %LL%E F*%LS!:EL0 O3E3S Q.%5 0L 05P83P%F.03#E%5 5# 0%F!B F0# 4%F 8S! F%508E 53SFL> % F0# L.L 85FO4%EF E",
      "marks": 8
     }
    ],
@@ -492,7 +492,7 @@
   {
    "question_no": 29,
    "paper_section": "B",
-   "stem": "The travel and tourism industry Figure 1: Package holiday market share of the six largest providers, booked by UK residents, 2019 TUI 29% 16% Jet2 Thomas Cook 13% 8% Expedia On The Beach BA Holidays 6% 4% (Source adapted from: https://knowledge.sharescope.co.uk/2019/10/16/finding-companiesthat-control-their-own-destinies/The Times/ATOL)",
+   "stem": "The travel and tourism industry Figure 1: Package holiday market share of the six largest providers, booked by UK residents, 2019 TUI 29% 16% Jet2 Thomas Cook 13% 8% Expedia On The Beach BA Holidays 6% 4%",
    "parts": [],
    "marks_total": 12,
    "years": [
@@ -562,7 +562,7 @@
   {
    "question_no": 35,
    "paper_section": "B",
-   "stem": "Using a cost and revenue diagram, discuss two reasons why Revolymer is to stop selling its Rev7 confectionery gum in the US. (12) 71 ( ) 72",
+   "stem": "Using a cost and revenue diagram, discuss two reasons why Revolymer is to stop selling its Rev7 confectionery gum in the US. (12)",
    "parts": [
     {
      "letter": "a",
@@ -647,7 +647,7 @@
   {
    "question_no": 42,
    "paper_section": "B",
-   "stem": "Extract B BT profit rises BT Group, which includes BT Openreach and BT Retail, reported a rise in profit as revenue increased following the integration of the consumer mobile business, EE. BT finalised the takeover of EE in August 2016, and the integration has resulted in BT controlling 35% of the mobile consumer market. The profit of the UK-based telecommunication group in its second quarter 2017 rose to £566 million. BT Group chief executive Gavin Patterson said: “We will operate a multi-brand strategy with UK customers being able to choose a mix of BT, EE or Plusnet services, depending on which suits them best. The acquisition enables us to offer great value bundles of services and customers are set to be the winners as we compete for their business”. 5 10 and http://home.bt.com/ news/bt-life/bt-to-retain-ee-brand-as-acquisition-confirmed-11364037422234) Extract C BT to slash landline charges for 1 million customers Rental charges for landline-only customers – households with a telephone-only contract but no BT broadband – will fall from £18.99 to £11.99 per month after the regulator attacked existing deals as ‘poor value for money’. This rental reduction will save a million landline-only customers £84 a year. The regulator Ofcom (Office of Communications) said it stepped in because these bills for landline-only customers – nearly two-thirds of whom are over 65 – have “soared” in recent years. This is despite BT and other landline providers benefiting from significant cuts in the wholesale line rental cost of providing the service by BT Openreach. Many landline-only customers are elderly, and have been with BT for decades. Ofcom has focused on BT because it accounts for two-thirds of the UK’s 1.5m landline-only customers. A spokesperson for Ofcom said “This position [of dominance] has allowed BT to increase prices without much risk of losing customers, and other providers have followed BT’s pricing lead. We expect BT’s price cut to mean other providers will follo",
+   "stem": "Extract B BT profit rises BT Group, which includes BT Openreach and BT Retail, reported a rise in profit as revenue increased following the integration of the consumer mobile business, EE. BT finalised the takeover of EE in August 2016, and the integration has resulted in BT controlling 35% of the mobile consumer market. The profit of the UK-based telecommunication group in its second quarter 2017 rose to £566 million. BT Group chief executive Gavin Patterson said: “We will operate a multi-brand strategy with UK customers being able to choose a mix of BT, EE or Plusnet services, depending on which suits them best. The acquisition enables us to offer great value bundles of services and customers are set to be the winners as we compete for their business”. 5 10 and news/bt-life/bt-to-retain-ee-brand-as-acquisition-confirmed-11364037422234) Extract C BT to slash landline charges for 1 million customers Rental charges for landline-only customers – households with a telephone-only contract but no BT broadband – will fall from £18.99 to £11.99 per month after the regulator attacked existing deals as ‘poor value for money’. This rental reduction will save a million landline-only customers £84 a year. The regulator Ofcom (Office of Communications) said it stepped in because these bills for landline-only customers – nearly two-thirds of whom are over 65 – have “soared” in recent years. This is despite BT and other landline providers benefiting from significant cuts in the wholesale line rental cost of providing the service by BT Openreach. Many landline-only customers are elderly, and have been with BT for decades. Ofcom has focused on BT because it accounts for two-thirds of the UK’s 1.5m landline-only customers. A spokesperson for Ofcom said “This position [of dominance] has allowed BT to increase prices without much risk of losing customers, and other providers have followed BT’s pricing lead. We expect BT’s price cut to mean other providers will follo",
    "parts": [],
    "marks_total": 8,
    "years": [
@@ -672,7 +672,7 @@
   {
    "question_no": 44,
    "paper_section": "B",
-   "stem": "Chocolate Manufacturing and Retailing Extract 1 Profits rise at Thorntons Mike Davies, Thorntons’ chief executive of the UK’s remaining large chocolate manufacturer, reported 25% higher profit, despite a small fall in total sales. As well as from its own shops, Thorntons sells chocolates through its website and to other retailers, such as supermarkets. Sales to other retailers rose by 6.5% to £34.6 million in the 26 weeks to 9 January 2010. In boxed chocolate, Thorntons’ sales have grown 82% in the past two years, compared with a 7% decline recorded by Cadbury. The company hopes that a new range of products will help it to become profitable in the second half of the year, which includes the summer months. Thorntons usually records a loss in the second half of the year, because customers eat less chocolate in warmer weather. 5 10 Source: http://business.timesonline.co.uk/tol/business/industry_sectors/retailing/article7031407.ece The Times February 18, 2010 ‘Thorntons plays hard ball on the high street as profits rise’ Marcus Leroux 106 38819A_GCE_Economics_June_2011.i19 19 17/11/2010 14:30:35 Extract 2 Kraft takes over Cadbury to become world’s biggest confectioner Kraft’s offer to buy Cadbury was accepted by Cadbury’s board on 19 January 2010. Kraft, the US food giant, will pay £11.7 billion for Cadbury in cash and shares, some 50% more than the firm’s value before the bidding started in September. Kraft’s acquisition may be a good deal for both companies. Kraft has little presence in Britain’s confectionery market, where Cadbury is strong, but it has thriving businesses in mainland Europe and Russia where Cadbury has made minimal progress. Cadbury is strong in India and various Commonwealth countries, and has a booming chewing-gum business, particularly in Europe and Latin America, an area where Kraft has little expertise. Between them they can make up lost ground in China, where Mars holds the upper hand. The deal is also set to yield cost savings of £414m a year",
+   "stem": "Chocolate Manufacturing and Retailing Extract 1 Profits rise at Thorntons Mike Davies, Thorntons’ chief executive of the UK’s remaining large chocolate manufacturer, reported 25% higher profit, despite a small fall in total sales. As well as from its own shops, Thorntons sells chocolates through its website and to other retailers, such as supermarkets. Sales to other retailers rose by 6.5% to £34.6 million in the 26 weeks to 9 January 2010. In boxed chocolate, Thorntons’ sales have grown 82% in the past two years, compared with a 7% decline recorded by Cadbury. The company hopes that a new range of products will help it to become profitable in the second half of the year, which includes the summer months. Thorntons usually records a loss in the second half of the year, because customers eat less chocolate in warmer weather. 5 10 i19 19 17/11/2010 14:30:35 Extract 2 Kraft takes over Cadbury to become world’s biggest confectioner Kraft’s offer to buy Cadbury was accepted by Cadbury’s board on 19 January 2010. Kraft, the US food giant, will pay £11.7 billion for Cadbury in cash and shares, some 50% more than the firm’s value before the bidding started in September. Kraft’s acquisition may be a good deal for both companies. Kraft has little presence in Britain’s confectionery market, where Cadbury is strong, but it has thriving businesses in mainland Europe and Russia where Cadbury has made minimal progress. Cadbury is strong in India and various Commonwealth countries, and has a booming chewing-gum business, particularly in Europe and Latin America, an area where Kraft has little expertise. Between them they can make up lost ground in China, where Mars holds the upper hand. The deal is also set to yield cost savings of £414m a year",
    "parts": [],
    "marks_total": 4,
    "years": [
@@ -695,7 +695,7 @@
     },
     {
      "letter": "b",
-     "text": "45 (a) Using examples from the data, explain what is meant by a ‘shut-down point’ (Extract 1 line 4). (4) (b) Using the data in Extract 1 and an appropriate diagram, discuss why Jessops was making a loss before it went into administration. (8) 75 (Total for Question 36 = 12 marks) 76",
+     "text": "45 (a) Using examples from the data, explain what is meant by a ‘shut-down point’ (Extract 1 line 4). (4) (b) Using the data in Extract 1 and an appropriate diagram, discuss why Jessops was making a loss before it went into administration. (8)",
      "marks": 4
     }
    ],
@@ -711,7 +711,7 @@
   {
    "question_no": 46,
    "paper_section": "B",
-   "stem": "Newspapers online Extract 1 Did you pay to read this? Until recently, there were two types of newspaper website: those that made you pay to read many of the articles (The New York Times, The Wall Street Journal and the Financial Times) and those that didn’t. That is changing. The New York Times has announced that almost all its online material would now be free. FT.com has moved to a system of free access for occasional visitors. The theory is that increased advertising revenue will replace subscription revenue. Online advertisers are charged only 20% of the print edition equivalent, and the placing of adverts is tailored to readers’ profiles. The big question is whether online advertising makes more money than subscriptions. Research by the University of Chicago Business School on what the profit-maximising price would have been for online access suggests that washingtonpost.com would probably have made more money by charging a few dollars a month back in 2001 or 2002, when it offered free access. But by 2004, as the online advertising market improved, charging for access no longer increased total revenues. 5 10 Source: adapted from FT.com 20 October 2007 Undercover Economist: Did you pay to read this? Tim Harford. Extract 2 More bad news for the newspaper business The decision to give away newspaper content free online is increasingly viewed as one of the world’s worst-ever business decisions. But any newspaper firm which wants to undo this error has a problem. If one newspaper starts charging, readers may migrate to those that remain free. If, on the other hand, a lot of papers begin charging at the same time, readers might be pushed into paying. This plan has always seemed optimistic. A study released this week suggests it may be completely wrong. Oliver & Ohlbaum, a media consultancy, asked people what newspaper they tended to read and whether they subscribed to it (most get their papers from shops). Then they asked readers about where they went for news on the",
+   "stem": "Newspapers online Extract 1 Did you pay to read this? Until recently, there were two types of newspaper website: those that made you pay to read many of the articles (The New York Times, The Wall Street Journal and the Financial Times) and those that didn’t. That is changing. The New York Times has announced that almost all its online material would now be free. FT.com has moved to a system of free access for occasional visitors. The theory is that increased advertising revenue will replace subscription revenue. Online advertisers are charged only 20% of the print edition equivalent, and the placing of adverts is tailored to readers’ profiles. The big question is whether online advertising makes more money than subscriptions. Research by the University of Chicago Business School on what the profit-maximising price would have been for online access suggests that washingtonpost.com would probably have made more money by charging a few dollars a month back in 2001 or 2002, when it offered free access. But by 2004, as the online advertising market improved, charging for access no longer increased total revenues. 5 10 com 20 October 2007 Undercover Economist: Did you pay to read this? Tim Harford. Extract 2 More bad news for the newspaper business The decision to give away newspaper content free online is increasingly viewed as one of the world’s worst-ever business decisions. But any newspaper firm which wants to undo this error has a problem. If one newspaper starts charging, readers may migrate to those that remain free. If, on the other hand, a lot of papers begin charging at the same time, readers might be pushed into paying. This plan has always seemed optimistic. A study released this week suggests it may be completely wrong. Oliver & Ohlbaum, a media consultancy, asked people what newspaper they tended to read and whether they subscribed to it (most get their papers from shops). Then they asked readers about where they went for news on the",
    "parts": [],
    "marks_total": 12,
    "years": [
@@ -753,7 +753,7 @@
   {
    "question_no": 49,
    "paper_section": "B",
-   "stem": "The German economy Figure 1: German government budget balance, percentage of GDP, 2010 to 2019 1.9 2 0 –6 1.2 1.5 –0.1 –1 % of GDP –2 –4 0.6 0 0.9 1.2 –4.2 2010 2012 2014 2016 2018 2020 (Source adapted from: The Economist Nov 14th 2019) Figure 2: German national debt, percentage of GDP, 2010 to 2019 85 80 75 70 % of GDP 65 60 55 0 2010 2012 2014 2016 2018 (Source adapted from: The Economist Nov 14th 2019) 126 2020 Figure 3: Annual percentage change in real GDP, Germany and average of developed economies, 2005 to 2021 (forecasted data for 2020 and 2021) 4 2 0 % –2 –4 –6 2005 2010 2015 Germany 2020 Average of developed economies (Source adapted from: IMF and German Federal Statistical Office) Figure 4: Unemployment rate in Germany, percentage of labour force, 2005 to 2020 (2020 figure is forecasted) 12.5 11.7% 10.8% 10.0 9% 7.5 7.7% 7.1% % 6.8% 6.9% 6.7% 6.4% 6.1% 5.7% 5.0 6.1% 5.2% 5% 19 8.1% 18 7.8% 2.5 (Source adapted from: bundesagentur für arbeit.de and https://www.ft.com/ content/5486b247-c73e-4887-a2b2-528b23e301a6) 127 20 20 20 20 17 20 16 20 15 20 14 20 13 20 12 20 11 20 10 20 09 20 08 20 07 20 06 20 20 05 0 Extract C Why Germany keeps to budget rules despite a slowdown in growth Germany’s economic boom is over, as it has entered recession. During the last ten years of economic growth well over 4 million jobs were created. The fear of recession has revived a debate in Germany: should the government spend more to stimulate growth? It is written into the German constitution that the fiscal deficit cannot be greater than 0.35% of GDP, once the effects of the economic cycle have been removed. Germany’s budget has been in surplus since 2014 and the government is always reluctant to increase spending which would create a deficit. In 2018, aided by booming employment and low interest costs on existing debt, the budget ran to a surplus 1.9% of GDP. 5 10 Germany’s main trading partners have long been angered by German fiscal policy. The French President criticised G",
+   "stem": "The German economy Figure 1: German government budget balance, percentage of GDP, 2010 to 2019 1.9 2 0 –6 1.2 1.5 –0.1 –1 % of GDP –2 –4 0.6 0 0.9 1.2 –4.2 2010 2012 2014 2016 2018 2020 Figure 2: German national debt, percentage of GDP, 2010 to 2019 85 80 75 70 % of GDP 65 60 55 0 2010 2012 2014 2016 2018 126 2020 Figure 3: Annual percentage change in real GDP, Germany and average of developed economies, 2005 to 2021 (forecasted data for 2020 and 2021) 4 2 0 % –2 –4 –6 2005 2010 2015 Germany 2020 Average of developed economies Figure 4: Unemployment rate in Germany, percentage of labour force, 2005 to 2020 (2020 figure is forecasted) 12.5 11.7% 10.8% 10.0 9% 7.5 7.7% 7.1% % 6.8% 6.9% 6.7% 6.4% 6.1% 5.7% 5.0 6.1% 5.2% 5% 19 8.1% 18 7.8% 2.5 127 20 20 20 20 17 20 16 20 15 20 14 20 13 20 12 20 11 20 10 20 09 20 08 20 07 20 06 20 20 05 0 Extract C Why Germany keeps to budget rules despite a slowdown in growth Germany’s economic boom is over, as it has entered recession. During the last ten years of economic growth well over 4 million jobs were created. The fear of recession has revived a debate in Germany: should the government spend more to stimulate growth? It is written into the German constitution that the fiscal deficit cannot be greater than 0.35% of GDP, once the effects of the economic cycle have been removed. Germany’s budget has been in surplus since 2014 and the government is always reluctant to increase spending which would create a deficit. In 2018, aided by booming employment and low interest costs on existing debt, the budget ran to a surplus 1.9% of GDP. 5 10 Germany’s main trading partners have long been angered by German fiscal policy. The French President criticised G",
    "parts": [],
    "marks_total": 12,
    "years": [
@@ -773,11 +773,11 @@
   {
    "question_no": 50,
    "paper_section": "B",
-   "stem": "The UK economy Figure 3: GDP per hour worked, nominal values at PPPs, percentage above or below UK level, 2018 Japan Italy US France Germany -10 0 10 20 Percentages 30 40 (Source adapted from: ONS.gov.uk) 133 Figure 4: UK index of output per hour worked, base year 2016 = 100 130 120 110 100 Index 90 80 70 60 50 2000 2005 2010 2015 2018 Key Productivity if pre-crisis trend had continued Actual UK productivity (Source adapted from: ONS.gov.uk) 134 Figure 5: Proportion of adults with low literacy and/or numeracy skills, by age, selected countries Aged 16-24 Aged 55-65 Italy US England Spain N. Ireland France Canada Germany Japan S Korea 0 10 20 30 40 50 60 (Source adapted from: OECD.org) (Figures 3, 4 and 5 Source: FT.com 2016 data published https://www.ft.com/content/6ada0002‑9a57‑11e8‑9702‑5946bae86e6d 2018) 135 Extract D The end of the High Street? Homebase, the UK’s second‑largest do‑it‑yourself (DIY) retailer, made £20–40 million a year profit up to 2016. The Australian conglomerate Wesfarmers bought Homebase for £340 million in 2016, and began to rebrand 24 stores under its own name. It scaled back on curtain, cushion and other homeware sales in favour of power tools and building materials. In 2018 Wesfarmers sold the DIY chain for £1, in the face of “extremely challenging” market conditions and excess store space. The chain was bought by restructuring specialist Hilco, which had also rescued the music chain HMV in 2013, and the stores have gone back to using the Homebase name. Over 70% of Homebase stores are currently losing money and the new owner wants to exit loss‑making stores and agree to rent reductions, as sales fell 10% in 2018. Homebase has gone back to popular products and brands dropped by its previous owner Wesfarmers. The closures will add to the mounting job losses on Britain’s high streets. About 25 000 jobs have gone in the first seven months of 2018, according to analysis by an economics thinktank. A further 8 300 jobs are under threat at suppli",
+   "stem": "The UK economy Figure 3: GDP per hour worked, nominal values at PPPs, percentage above or below UK level, 2018 Japan Italy US France Germany -10 0 10 20 Percentages 30 40 133 Figure 4: UK index of output per hour worked, base year 2016 = 100 130 120 110 100 Index 90 80 70 60 50 2000 2005 2010 2015 2018 Key Productivity if pre-crisis trend had continued Actual UK productivity 134 Figure 5: Proportion of adults with low literacy and/or numeracy skills, by age, selected countries Aged 16-24 Aged 55-65 Italy US England Spain N. Ireland France Canada Germany Japan S Korea 0 10 20 30 40 50 60 (Figures 3, 4 and 5 com 2016 data published 2018) 135 Extract D The end of the High Street? Homebase, the UK’s second‑largest do‑it‑yourself (DIY) retailer, made £20–40 million a year profit up to 2016. The Australian conglomerate Wesfarmers bought Homebase for £340 million in 2016, and began to rebrand 24 stores under its own name. It scaled back on curtain, cushion and other homeware sales in favour of power tools and building materials. In 2018 Wesfarmers sold the DIY chain for £1, in the face of “extremely challenging” market conditions and excess store space. The chain was bought by restructuring specialist Hilco, which had also rescued the music chain HMV in 2013, and the stores have gone back to using the Homebase name. Over 70% of Homebase stores are currently losing money and the new owner wants to exit loss‑making stores and agree to rent reductions, as sales fell 10% in 2018. Homebase has gone back to popular products and brands dropped by its previous owner Wesfarmers. The closures will add to the mounting job losses on Britain’s high streets. About 25 000 jobs have gone in the first seven months of 2018, according to analysis by an economics thinktank. A further 8 300 jobs are under threat at suppli",
    "parts": [
     {
      "letter": "b",
-     "text": "50 (b) Examine the likely effect of a further slowdown in growth in China on the profits of Apple. Use a cost and revenue diagram to support your answer. (8) 51 (Total for Question 31 = 12 marks) 52",
+     "text": "50 (b) Examine the likely effect of a further slowdown in growth in China on the profits of Apple. Use a cost and revenue diagram to support your answer. (8)",
      "marks": 8
     }
    ],
@@ -796,7 +796,7 @@
   {
    "question_no": 51,
    "paper_section": "B",
-   "stem": "Indonesia Figure 4: World coal prices, 2006–2016, US dollars per tonne 250 200 150 $ per tonne 100 50 0 2006 08 10 12 14",
+   "stem": "Indonesia Figure 4: World coal prices, 2006–2016, US dollars per tonne 250 200 150 $ per tonne 100 50 0 2006 08",
    "parts": [],
    "marks_total": 8,
    "years": [

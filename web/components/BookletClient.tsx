@@ -309,6 +309,15 @@ export default function BookletClient({ units }: { units: Unit[] }) {
       setActive(saved);
     }
     loaded.current = true;
+    const onHash = () => {
+      const hh = window.location.hash.replace("#", "");
+      if (hh && sections.some((s) => s.id === hh)) {
+        setActive(hh);
+        scrollToContent(hh);
+      }
+    };
+    window.addEventListener("hashchange", onHash);
+    return () => window.removeEventListener("hashchange", onHash);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 

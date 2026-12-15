@@ -7,11 +7,11 @@
   {
    "question_no": 1,
    "paper_section": "A",
-   "stem": "Emily owns and operates a nail ink salon. The diagram shows the cost and revenue curves for treatments at her nail ink salon. Initially, Emily sets her price to maximise profits. Costs, Revenue per treatment (£) MC AC 17 12 9",
+   "stem": "Emily owns and operates a nail ink salon. The diagram shows the cost and revenue curves for treatments at her nail ink salon. Initially, Emily sets her price to maximise profits. Costs, Revenue per treatment (£) MC AC",
    "parts": [
     {
      "letter": "b",
-     "text": "1 (b) Emily now decides to change her objective from revenue maximisation to sales maximisation. This change will lead to: (1) A a decrease in the number of customers B a decrease in the price of treatments C an increase in productive efficiency D an increase in the level of profit (Total for Question 1 = 5 marks) 2",
+     "text": "1 (b) Emily now decides to change her objective from revenue maximisation to sales maximisation. This change will lead to: (1) A a decrease in the number of customers B a decrease in the price of treatments C an increase in productive efficiency D an increase in the level of profit",
      "marks": 1
     }
    ],
@@ -22,7 +22,7 @@
   {
    "question_no": 2,
    "paper_section": "A",
-   "stem": "Blackberry made a loss of $4.4 billion in quarter 3, 2013 but continued to operate. If Blackberry is currently a profit-maximising firm but changes its objective to sales maximisation, it can be deduced that Blackberry will move from setting prices at which: (1) A marginal revenue equals zero to where marginal revenue equals marginal costs B marginal revenue equals marginal costs to where marginal revenue equals zero C marginal revenue equals marginal costs to where average revenue equals average costs D average revenue equals average costs to where marginal revenue equals marginal costs Answer ( ) 3",
+   "stem": "Blackberry made a loss of $4.4 billion in quarter 3, 2013 but continued to operate. If Blackberry is currently a profit-maximising firm but changes its objective to sales maximisation, it can be deduced that Blackberry will move from setting prices at which: (1) A marginal revenue equals zero to where marginal revenue equals marginal costs B marginal revenue equals marginal costs to where marginal revenue equals zero C marginal revenue equals marginal costs to where average revenue equals average costs D average revenue equals average costs to where marginal revenue equals marginal costs Answer",
    "parts": [],
    "marks_total": 1,
    "years": [
@@ -33,7 +33,7 @@
   {
    "question_no": 3,
    "paper_section": "A",
-   "stem": "Lottie runs a tanning shop and the following table shows her costs and revenues for one treatment at different price levels. Some parts of the table are left blank for your own calculations. Number of customers per day Price (£) Total costs (£) 0 20 30 1 18 2 2 16 3 3 14 4 4 12 6 5 10",
+   "stem": "Lottie runs a tanning shop and the following table shows her costs and revenues for one treatment at different price levels. Some parts of the table are left blank for your own calculations. Number of customers per day Price (£) Total costs (£) 0 20 30 1 18 2 2 16 3 3 14 4 4 12",
    "parts": [],
    "marks_total": 3,
    "years": [],
@@ -42,7 +42,7 @@
   {
    "question_no": 4,
    "paper_section": "A",
-   "stem": "A firm facing a downward sloping demand curve changes its pricing policy from revenue maximising to profit maximising. Which of the following shows the effect on the equilibrium price and output? (1) Price Output A rise rise B rise fall C unchanged fall D fall rise E fall fall Answer Explanation (3) 6 ( ) 7",
+   "stem": "A firm facing a downward sloping demand curve changes its pricing policy from revenue maximising to profit maximising. Which of the following shows the effect on the equilibrium price and output? (1) Price Output A rise rise B rise fall C unchanged fall D fall rise E fall fall Answer Explanation (3)",
    "parts": [],
    "marks_total": 4,
    "years": [],
@@ -51,7 +51,7 @@
   {
    "question_no": 5,
    "paper_section": "A",
-   "stem": "The management at a famous football club aim to promote the firm’s success in matches as their primary objective. The firm’s shareholders indicate at a meeting that they will accept low dividends on their shares on the condition that the club invests in new players. This indicates that the (1) A management is aiming for short-term gains in share prices B management is profit satisficing C management is profit maximising in the short run D firm cannot make supernormal profits in the long run E average variable cost of players is equal to the marginal revenue gained from their employment Answer Explanation (3) ( ) 8",
+   "stem": "The management at a famous football club aim to promote the firm’s success in matches as their primary objective. The firm’s shareholders indicate at a meeting that they will accept low dividends on their shares on the condition that the club invests in new players. This indicates that the (1) A management is aiming for short-term gains in share prices B management is profit satisficing C management is profit maximising in the short run D firm cannot make supernormal profits in the long run E average variable cost of players is equal to the marginal revenue gained from their employment Answer Explanation (3)",
    "parts": [],
    "marks_total": 4,
    "years": [],
@@ -69,7 +69,7 @@
   {
    "question_no": 7,
    "paper_section": "A",
-   "stem": "A firm with monopoly power decreases the price of its product to increase its market share up to the output at which it just earns normal profit. Which of the following is the best description of the firm’s objective? (1) A Profit maximisation in the short run B Increased market contestability C Revenue maximisation in the long run D Sales maximisation E Loss minimisation Answer Explanation (3) ( ) 11",
+   "stem": "A firm with monopoly power decreases the price of its product to increase its market share up to the output at which it just earns normal profit. Which of the following is the best description of the firm’s objective? (1) A Profit maximisation in the short run B Increased market contestability C Revenue maximisation in the long run D Sales maximisation E Loss minimisation Answer Explanation (3)",
    "parts": [],
    "marks_total": 4,
    "years": [],
@@ -78,7 +78,7 @@
   {
    "question_no": 8,
    "paper_section": "A",
-   "stem": "A pizza restaurant faces the following demand curve (D). Which one of the following is necessarily true? (1) Price per pizza £10 £6 £5 0 D 400 500 1000 Quantity of pizzas per week A Marginal revenue will be positive then negative as price falls B Revenue maximisation occurs at a price of £6 C Sales are maximised at a price of £6 D Average revenue will equal zero where price elasticity of demand is unitary E Cutting the price from £6 to £5 will increase profits Answer Explanation (3) ( ) 12",
+   "stem": "A pizza restaurant faces the following demand curve (D). Which one of the following is necessarily true? (1) Price per pizza £10 £6 £5 0 D 400 500 1000 Quantity of pizzas per week A Marginal revenue will be positive then negative as price falls B Revenue maximisation occurs at a price of £6 C Sales are maximised at a price of £6 D Average revenue will equal zero where price elasticity of demand is unitary E Cutting the price from £6 to £5 will increase profits Answer Explanation (3)",
    "parts": [],
    "marks_total": 4,
    "years": [],
@@ -87,7 +87,7 @@
   {
    "question_no": 9,
    "paper_section": "A",
-   "stem": "The diagram shows the supply, demand and marginal revenue schedules for parking spaces in a local government car park. Supply Cost/revenue per unit (£) W F G H K L J AR = demand 0 V Z T Output MR What single price will ensure that the local government maximises total revenue? (1) A Zero B 0J C 0K D 0F E 0W Answer 13 Explanation (3) ( ) 14 10 -RR-# AL2B  +-A!A#BB-2* B+46 2! I+# '4004O-2* I 0# B+4OB +#A 4BIB 2! A#N#2L#B -2  '-P#! I-1# 6#A-4! O+#2 B+# +2*#B +#A 6A- #B '4A  +-A LI: 41# 6AIB 4' I+# I 0# A# 0#'I 02/ '4A Q4LA 4O2 0 L0I-42B: <(9$9@ 2$ -8. *9& *393 -8. 2\"$(& *393 -8. ( & S 55 5 5S ) K 3 ( J % E ) D % ( E 5S I O+I A2*# 4' 4LI6LI O4L0! -RR-#  +-#N# 6A4'-I 1P-1-BI-42< -+.  S&5  5&K  K&J  )&(  +# 224I 1/# BL6#A24A10 6A4'-IB I 2Q 4LI6LI: 2BO#A P602I-42 -:. : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : : :::::::::::::::::::::::::",
+   "stem": "The diagram shows the supply, demand and marginal revenue schedules for parking spaces in a local government car park. Supply Cost/revenue per unit (£) W F G H K L J AR = demand 0 V Z T Output MR What single price will ensure that the local government maximises total revenue? (1) A Zero B 0J C 0K D 0F E 0W Answer 13 Explanation (3) 14 10 -RR-# AL2B +-A!A#BB-2* B+46 2! I+# '4004O-2* I 0# B+4OB +#A 4BIB 2! A#N#2L#B -2 '-P#! I-1# 6#A-4! O+#2 B+# +2*#B +#A 6A- #B '4A +-A LI: 41# 6AIB 4' I+# I 0# A# 0#'I 02/ '4A Q4LA 4O2 0 L0I-42B: <(9$9@ 2$ -8. *9& *393 -8. 2\"$(& *393 -8. ( & S 55 5 5S ) K 3 ( J % E ) D % ( E 5S I O+I A2*# 4' 4LI6LI O4L0! -RR-# +-#N# 6A4'-I 1P-1-BI-42< -+. S&5 5&K K&J )&( +# 224I 1/# BL6#A24A10 6A4'-IB I 2Q 4LI6LI: 2BO#A P602I-42 -:.:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::",
    "parts": [],
    "marks_total": 4,
    "years": [],
@@ -96,7 +96,7 @@
   {
    "question_no": 10,
    "paper_section": "A",
-   "stem": "Marginal costs (£) At what price range would Lottie maximise her profits? (1) A £20 or higher B £18–£20 C £16 D £12–£14 E £10 Answer 4 Explanation (3) ( ) 5",
+   "stem": "Marginal costs (£) At what price range would Lottie maximise her profits? (1) A £20 or higher B £18–£20 C £16 D £12–£14 E £10 Answer 4 Explanation (3)",
    "parts": [],
    "marks_total": 4,
    "years": [],
@@ -105,7 +105,7 @@
   {
    "question_no": 11,
    "paper_section": "A",
-   "stem": "A profit maximising monopolist operates at the output level where: (1) A average revenue equals average cost B total revenue is at a maximum C the price is equal to the marginal cost D the price is equal to the marginal revenue E the marginal profit is zero. Answer Explanation (3) ( ) 16 38819A_GCE_Economics_June_2011.i7 7 17/11/2010 14:30:33",
+   "stem": "A profit maximising monopolist operates at the output level where: (1) A average revenue equals average cost B total revenue is at a maximum C the price is equal to the marginal cost D the price is equal to the marginal revenue E the marginal profit is zero. Answer Explanation (3) 16 38819A_GCE_Economics_June_2011.i7 7 17/11/2010 14:30:33",
    "parts": [],
    "marks_total": 4,
    "years": [
@@ -117,7 +117,7 @@
   {
    "question_no": 12,
    "paper_section": "A",
-   "stem": "At the end of a day’s trading a flower seller cuts the prices of all the stock that has reached its ‘sell by’ date. This pricing strategy is most likely to be (1) A fixed cost pricing B limit pricing C revenue maximisation pricing D predatory pricing E productive efficiency pricing. Answer Explanation (3) ( ) 17",
+   "stem": "At the end of a day’s trading a flower seller cuts the prices of all the stock that has reached its ‘sell by’ date. This pricing strategy is most likely to be (1) A fixed cost pricing B limit pricing C revenue maximisation pricing D predatory pricing E productive efficiency pricing. Answer Explanation (3)",
    "parts": [],
    "marks_total": 4,
    "years": [],
@@ -126,7 +126,7 @@
   {
    "question_no": 13,
    "paper_section": "A",
-   "stem": "A firm engaged in ‘satisficing’ behaviour is most likely to: (1) A maximise profits B maximise revenue C maximise sales D minimise costs E produce at an output different to that of a profit maximising firm. Answer Explanation (3) ( )",
+   "stem": "A firm engaged in ‘satisficing’ behaviour is most likely to: (1) A maximise profits B maximise revenue C maximise sales D minimise costs E produce at an output different to that of a profit maximising firm. Answer Explanation (3)",
    "parts": [],
    "marks_total": 4,
    "years": [],
@@ -135,7 +135,7 @@
   {
    "question_no": 14,
    "paper_section": "A",
-   "stem": "A firm might aim to maximise sales rather than profits in the short run because: (1) A it knows its marginal cost and marginal revenue B it is in a market with no other competitors C it wishes to deter the entry of new firms D supplies of raw materials are limited E there are substantial barriers to entry in this industry. Answer Explanation (3) ( ) END OF SECTION A",
+   "stem": "A firm might aim to maximise sales rather than profits in the short run because: (1) A it knows its marginal cost and marginal revenue B it is in a market with no other competitors C it wishes to deter the entry of new firms D supplies of raw materials are limited E there are substantial barriers to entry in this industry. Answer Explanation (3)",
    "parts": [],
    "marks_total": 4,
    "years": [],
@@ -155,7 +155,7 @@
   {
    "question_no": 19,
    "paper_section": "A",
-   "stem": "M36989A_paper_GCE_Economics_June6 6 11/12/2009 09:35:19 SECTION B Read all extracts/figures before answering. Write your answers in the spaces provided.",
+   "stem": "M36989A_paper_GCE_Economics_June6 6 11/12/2009 09:35:19",
    "parts": [],
    "marks_total": 0,
    "years": [
@@ -181,7 +181,7 @@
   {
    "question_no": 54,
    "paper_section": "A",
-   "stem": "Which level of weekly output would mean that the firm is sales maximising? (1) A 1 B 2 C 3 D 4 E 5 Answer 9 Explanation (3) ( ) 10",
+   "stem": "Which level of weekly output would mean that the firm is sales maximising? (1) A 1 B 2 C 3 D 4 E 5 Answer 9 Explanation (3)",
    "parts": [],
    "marks_total": 0,
    "years": [],
@@ -216,7 +216,7 @@
   {
    "question_no": 15,
    "paper_section": "B",
-   "stem": "The travel and tourism industry Figure 1: Package holiday market share of the six largest providers, booked by UK residents, 2019 TUI 29% 16% Jet2 Thomas Cook 13% 8% Expedia 6% On The Beach 4% BA Holidays (Source adapted from: https://knowledge.sharescope.co.uk/2019/10/16/finding-companiesthat-control-their-own-destinies/The Times/ATOL) Figure 2: Jet2 package holiday prices to Sorrento Price before Thomas Cook shutdown Price 12 hours after Thomas Cook shutdown",
+   "stem": "The travel and tourism industry Figure 1: Package holiday market share of the six largest providers, booked by UK residents, 2019 TUI 29% 16% Jet2 Thomas Cook 13% 8% Expedia 6% On The Beach 4% BA Holidays Figure 2: Jet2 package holiday prices to Sorrento Price before Thomas Cook shutdown Price 12 hours after Thomas Cook shutdown",
    "parts": [],
    "marks_total": 10,
    "years": [
@@ -227,7 +227,7 @@
   {
    "question_no": 29,
    "paper_section": "B",
-   "stem": "END OF SECTION C 30 ( )",
+   "stem": "",
    "parts": [],
    "marks_total": 0,
    "years": [],
