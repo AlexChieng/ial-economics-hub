@@ -130,7 +130,7 @@ table.kt tr:nth-child(even) td { background: #faf7ef; }
   box-shadow: 0 2px 12px rgba(28, 46, 63, 0.05);
 }
 .nav-link {
-  font-size: 12px; font-weight: 500; padding: 5px 6px; border-radius: 999px;
+  font-size: 12px; font-weight: 500; padding: 4px 5px; border-radius: 999px;
   color: var(--harrow-navy); transition: background .15s, color .15s;
 }
 .nav-link:hover { background: #efe8d8; }

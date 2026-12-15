@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { BookOpen, Layers, GitBranch, FileText, Compass, Target, Newspaper, Trophy, Menu, X } from "lucide-react";
+import { BookOpen, BookOpenText, Layers, GitBranch, FileText, Compass, Target, Newspaper, Trophy, Menu, X } from "lucide-react";
 import { Zh } from "@/components/Zh";
 
 const LINKS = [
@@ -13,6 +13,7 @@ const LINKS = [
   { href: "/papers/", label: "真题题库", en: "Papers", icon: FileText },
   { href: "/exam-skills/", label: "考试技法", en: "Exam Skills", icon: Target },
   { href: "/strategies/", label: "复习策略", en: "Strategies", icon: Compass },
+  { href: "/answers/", label: "参考答案", en: "Answers", icon: BookOpenText },
   { href: "/news/", label: "新闻", en: "News", icon: Newspaper },
   { href: "/competitions/", label: "竞赛", en: "Competitions", icon: Trophy },
 ];
@@ -61,14 +62,14 @@ export default function Nav() {
         {/* 桌面导航 */}
         <nav className="hidden items-center gap-0.5 lg:flex">
           {LINKS.map((l) => (
-            <Link key={l.href} href={l.href} className={"nav-link flex items-center gap-1" + (pathname === l.href ? " on" : "")} title={`${l.en} ${l.label}`}>
-              <l.icon size={14} />
+            <Link key={l.href} href={l.href} className={"nav-link flex items-center gap-0.5" + (pathname === l.href ? " on" : "")} title={`${l.en} ${l.label}`}>
+              <l.icon size={13} />
               {l.en}<Zh>{l.label}</Zh>
             </Link>
           ))}
         </nav>
 
-        <Link href="/progress/" className="hidden items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold lg:inline-flex"
+        <Link href="/progress/" className="hidden items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold 2xl:inline-flex"
           style={{ borderColor: "var(--harrow-line)", background: "#fff", color: "var(--harrow-navy)" }}
           title="学习总览 My Progress">
           <span className="hidden 2xl:inline" style={{ color: "var(--harrow-muted)" }}>Progress</span>

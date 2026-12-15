@@ -22,6 +22,8 @@ export default function ProgressClient({
   const [cards, setCards] = useState<Record<string, boolean>>({});
   const [chains, setChains] = useState<Record<string, boolean>>({});
   const [attempted, setAttempted] = useState<Record<string, boolean>>({});
+  const [self, setSelf] = useState<Record<string, string>>({});
+  const [reviewCards, setReviewCards] = useState<Record<string, boolean>>({});
   const [chk, setChk] = useState(0);
 
   useEffect(() => {
@@ -29,6 +31,8 @@ export default function ProgressClient({
     setCards(JSON.parse(localStorage.getItem("ialCardMastered") || "{}"));
     setChains(JSON.parse(localStorage.getItem("ialChains") || "{}"));
     setAttempted(JSON.parse(localStorage.getItem("ialAttempted") || "{}"));
+    setSelf(JSON.parse(localStorage.getItem("ialAnswerSelf") || "{}"));
+    setReviewCards(JSON.parse(localStorage.getItem("ialCardReview") || "{}"));
     let n = 0;
     for (let i = 0; i < localStorage.length; i++) {
       const k = localStorage.key(i) || "";
@@ -53,6 +57,28 @@ export default function ProgressClient({
 
   const next = sections.filter((s) => !revised.includes(s.id)).slice(0, 4);
 
+  // 自评弱项：答案「没答对」×3 + 闪卡「再复习」×2
+  const selfStats = useMemo(() => {
+    const got = Object.values(self).filter((v) => v === "got").length;
+    const missed = Object.values(self).filter((v) => v === "missed").length;
+    const toReview = Object.values(reviewCards).filter(Boolean).length;
+    return { got, missed, toReview };
+  }, [self, reviewCards]);
+
+  const weak = useMemo(() => {
+    const rows = sections
+      .map((s) => {
+        const prefix = s.section_no + ":";
+        let missed = 0, toReview = 0;
+        Object.entries(self).forEach(([k, v]) => { if (k.startsWith(prefix) && v === "missed") missed++; });
+        Object.keys(reviewCards).forEach((k) => { if (k.startsWith(prefix) && reviewCards[k]) toReview++; });
+        return { s, missed, toReview, score: missed * 3 + toReview * 2 };
+      })
+      .filter((r) => r.score > 0)
+      .sort((a, b) => b.score - a.score);
+    return rows.slice(0, 3);
+  }, [sections, self, reviewCards]);
+
   const reset = () => {
     if (!confirm("Reset all learning progress? This cannot be undone.")) return;
     const keys: string[] = [];
@@ -61,7 +87,7 @@ export default function ProgressClient({
       if (k.startsWith("ial")) keys.push(k);
     }
     keys.forEach((k) => localStorage.removeItem(k));
-    setRevised([]); setCards({}); setChains({}); setAttempted({}); setChk(0);
+    setRevised([]); setCards({}); setChains({}); setAttempted({}); setSelf({}); setReviewCards({}); setChk(0);
     window.dispatchEvent(new CustomEvent("ialProgress", { detail: 0 }));
   };
 
@@ -117,7 +143,31 @@ export default function ProgressClient({
           <b className="text-[15px]">What to work on next <span className="zh" style={{ color: "var(--harrow-gold)" }}>下一步学什么</span></b>
           <span className="text-[11.5px]" style={{ color: "var(--harrow-muted)" }}>checklist ticked: {chk}</span>
         </div>
-        {next.length === 0 ? (
+        <div className="mb-2 text-[11.5px]" style={{ color: "var(--harrow-muted)" }}>
+          Model answers self-check: <b style={{ color: "var(--harrow-green)" }}>{selfStats.got} got</b> ·{" "}
+          <b style={{ color: "var(--harrow-wine)" }}>{selfStats.missed} missed</b> · cards to review: <b>{selfStats.toReview}</b>
+          {" "}· <Link href="/answers/" className="font-semibold" style={{ color: "var(--harrow-navy)" }}>Open model answers →</Link>
+        </div>
+        {weak.length > 0 ? (
+          <div>
+            <div className="mb-1.5 text-[12px] font-semibold" style={{ color: "var(--harrow-wine)" }}>Weakest sections 薄弱环节（按自评）</div>
+            <div className="grid grid-cols-1 gap-2 md:grid-cols-3">
+              {weak.map(({ s, missed, toReview, score }) => (
+                <Link key={s.id} href={`/#${s.id}`} className="no-underline">
+                  <div className="rounded-xl border px-3 py-2.5 text-[13px] transition-colors hover:bg-[#fdf9ee]"
+                    style={{ borderColor: "var(--harrow-line)", borderLeft: "4px solid var(--harrow-wine)", color: "var(--harrow-navy)" }}>
+                    <b>{s.section_no} · {s.title.en}</b>
+                    <div className="mt-1 text-[11.5px]" style={{ color: "var(--harrow-muted)" }}>
+                      {missed > 0 && <>✗ {missed} missed · </>}
+                      {toReview > 0 && <>↻ {toReview} to review · </>}
+                      priority {score} · Review →
+                    </div>
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </div>
+        ) : next.length === 0 ? (
           <div className="note">All 23 sections revised — consolidate with questions or flashcards. <Zh>23 节全部标记已复习。</Zh></div>
         ) : (
           <div className="grid grid-cols-1 gap-2 md:grid-cols-2">

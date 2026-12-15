@@ -3,11 +3,20 @@
 import { useEffect, useMemo, useState } from "react";
 import type { FlashcardTheme } from "@/lib/loadData";
 import { Zh } from "@/components/Zh";
-import { Layers, Search, Undo2, ChevronLeft, ChevronRight } from "lucide-react";
+import { Layers, Search, Undo2, ChevronLeft, ChevronRight, Shuffle, CheckCircle2 } from "lucide-react";
 
 type Mode = "study" | "quiz";
 
 const microUnits = ["Unit 1", "Unit 3"];
+const MASTERED_KEY = "ialCardMastered";
+const REVIEW_KEY = "ialCardReview";
+const LAST_KEY = "ialFcLast";
+
+function hashStr(s: string) {
+  let h = 0;
+  for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) | 0;
+  return h;
+}
 
 export default function FlashcardClient({ themes, total }: { themes: FlashcardTheme[]; total: number }) {
   const [activeId, setActiveId] = useState<string>("all");
@@ -17,12 +26,29 @@ export default function FlashcardClient({ themes, total }: { themes: FlashcardTh
   const [flipped, setFlipped] = useState(false);
   const [kw, setKw] = useState("");
   const [mastered, setMastered] = useState<Record<string, boolean>>({});
-  const [history, setHistory] = useState<string[]>([]); // 最近评价的卡片 key（Undo 用）
+  const [review, setReview] = useState<Record<string, boolean>>({});
+  const [history, setHistory] = useState<string[]>([]);
   const [deckOpen, setDeckOpen] = useState(false);
+  const [includeKnown, setIncludeKnown] = useState(false);
+  const [seed, setSeed] = useState(0);
+  const [ready, setReady] = useState(false);
 
   useEffect(() => {
-    setMastered(JSON.parse(localStorage.getItem("ialCardMastered") || "{}"));
+    try {
+      setMastered(JSON.parse(localStorage.getItem(MASTERED_KEY) || "{}"));
+      setReview(JSON.parse(localStorage.getItem(REVIEW_KEY) || "{}"));
+      const last = JSON.parse(localStorage.getItem(LAST_KEY) || "null");
+      if (last?.activeId) setActiveId(last.activeId);
+      if (last?.scope) setScope(last.scope);
+      if (last?.mode) setMode(last.mode);
+    } catch {}
+    setReady(true);
   }, []);
+
+  useEffect(() => {
+    if (!ready) return;
+    localStorage.setItem(LAST_KEY, JSON.stringify({ activeId, scope, mode }));
+  }, [ready, activeId, scope, mode]);
 
   const themeKey = (t: FlashcardTheme, i: number) => `${t.id}:${i}`;
 
@@ -33,60 +59,104 @@ export default function FlashcardClient({ themes, total }: { themes: FlashcardTh
 
   const pool = useMemo(() => {
     const themes2 = activeId === "all" ? scoped : scoped.filter((t) => t.id === activeId);
-    return themes2.flatMap((t) =>
-      t.cards.map((c, i) => ({ ...c, key: themeKey(t, i), theme: t }))
-    );
+    return themes2.flatMap((t) => t.cards.map((c, i) => ({ ...c, key: themeKey(t, i), theme: t })));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [scoped, activeId]);
 
-  const searchPool = useMemo(() => {
+  const filtered = useMemo(() => {
     if (!kw.trim()) return pool;
     const k = kw.toLowerCase();
     return pool.filter((c) => (c.q + " " + c.a + " " + (c.zh || "")).toLowerCase().includes(k));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [pool, kw]);
 
-  const card = searchPool[idx];
+  const queue = useMemo(() => {
+    const base = includeKnown ? filtered : filtered.filter((c) => !mastered[c.key]);
+    if (!seed) return base;
+    return [...base].sort((a, b) => hashStr(a.key + seed) - hashStr(b.key + seed));
+  }, [filtered, includeKnown, mastered, seed]);
+
+  const safeIdx = Math.min(idx, Math.max(0, queue.length - 1));
+  const card = queue[safeIdx];
   const masteredCount = pool.filter((c) => mastered[c.key]).length;
+  const reviewCount = Math.max(0, pool.length - masteredCount);
   const pct = Math.round((masteredCount / Math.max(1, pool.length)) * 100);
 
-  const persist = (next: Record<string, boolean>) => {
-    setMastered(next);
-    localStorage.setItem("ialCardMastered", JSON.stringify(next));
+  const persist = (m: Record<string, boolean>, r: Record<string, boolean>) => {
+    setMastered(m);
+    setReview(r);
+    localStorage.setItem(MASTERED_KEY, JSON.stringify(m));
+    localStorage.setItem(REVIEW_KEY, JSON.stringify(r));
   };
 
-  const mark = (v: boolean) => {
+  const mark = (known: boolean) => {
     if (!card) return;
     setHistory((h) => [...h.slice(-30), card.key]);
-    const next = { ...mastered, [card.key]: v };
-    persist(next);
+    const m = { ...mastered };
+    const r = { ...review };
+    if (known) {
+      m[card.key] = true;
+      delete r[card.key];
+    } else {
+      delete m[card.key];
+      r[card.key] = true;
+    }
+    persist(m, r);
     setFlipped(false);
-    setIdx((i) => Math.min(i + 1, searchPool.length - 1));
   };
 
   const undo = () => {
     const last = history[history.length - 1];
     if (!last) return;
     setHistory((h) => h.slice(0, -1));
-    const prev = { ...mastered };
-    delete prev[last];
-    persist(prev);
+    const m = { ...mastered };
+    const r = { ...review };
+    delete m[last];
+    delete r[last];
+    persist(m, r);
+    // 定位到该卡
+    const base = includeKnown ? filtered : filtered.filter((c) => !m[c.key]);
+    const pos = base.findIndex((c) => c.key === last);
+    if (pos >= 0) setIdx(pos);
+    setFlipped(false);
   };
 
   const go = (d: number) => {
     setFlipped(false);
-    setIdx((i) => Math.min(Math.max(i + d, 0), searchPool.length - 1));
+    setIdx(Math.min(Math.max(safeIdx + d, 0), Math.max(0, queue.length - 1)));
   };
 
   const jumpTo = (key: string) => {
     const i = pool.findIndex((c) => c.key === key);
-    if (i >= 0) {
-      setActiveId("all");
-      setIdx(i);
-      setFlipped(false);
-      setDeckOpen(false);
-    }
+    if (i < 0) return;
+    const c = pool[i];
+    setActiveId("all");
+    setDeckOpen(false);
+    setFlipped(false);
+    if (mastered[key] && !includeKnown) setIncludeKnown(true);
+    const base = includeKnown ? pool : pool.filter((x) => !mastered[x.key]);
+    const base2 = mastered[key] && !includeKnown ? pool : base;
+    const pos = base2.findIndex((x) => x.key === key);
+    setIdx(Math.max(0, pos));
+    void c;
   };
+
+  // 键盘快捷键：Space 翻面；1 = Needs review；2 = I know this；Z = Undo；←/→ 切换
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      const tag = (e.target as HTMLElement)?.tagName;
+      if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
+      if (e.code === "Space") { e.preventDefault(); setFlipped((f) => !f); return; }
+      if (e.key === "1" && flipped && mode === "quiz") { mark(false); return; }
+      if (e.key === "2" && flipped && mode === "quiz") { mark(true); return; }
+      if (e.key === "z" || e.key === "Z") { undo(); return; }
+      if (e.key === "ArrowRight") { go(1); return; }
+      if (e.key === "ArrowLeft") { go(-1); return; }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [card, flipped, mode, mastered, review, history, queue.length, includeKnown, filtered]);
 
   return (
     <div className="container-x py-6">
@@ -101,11 +171,11 @@ export default function FlashcardClient({ themes, total }: { themes: FlashcardTh
             </p>
           </div>
           <div className="flex gap-2">
-            <button className="btn" onClick={() => { setActiveId("all"); setIdx(0); setMode("study"); }}>
+            <button className="btn" onClick={() => { setActiveId("all"); setIdx(0); setMode("study"); setFlipped(false); }}>
               Study all 全部学习
             </button>
             <button className="btn ghost" style={{ borderColor: "var(--harrow-wine)", color: "var(--harrow-wine)" }}
-              onClick={() => { setActiveId("all"); setIdx(0); setMode("quiz"); }}>
+              onClick={() => { setActiveId("all"); setIdx(0); setMode("quiz"); setFlipped(false); }}>
               Quiz all 全部测验
             </button>
           </div>
@@ -128,10 +198,18 @@ export default function FlashcardClient({ themes, total }: { themes: FlashcardTh
           {(["all", "micro", "macro"] as const).map((s) => (
             <button key={s} className={"rounded-full border px-3 py-1 text-[12.5px] font-semibold" + (scope === s ? " on" : "")}
               style={scope === s ? { background: "var(--harrow-navy)", color: "#fff", borderColor: "var(--harrow-navy)" } : { borderColor: "var(--harrow-line)", background: "#fff" }}
-              onClick={() => { setScope(s); setActiveId("all"); setIdx(0); }}>
+              onClick={() => { setScope(s); setActiveId("all"); setIdx(0); setFlipped(false); }}>
               {s === "all" ? "All topics 全部" : s === "micro" ? "Microeconomics 微观" : "Macroeconomics 宏观"}
             </button>
           ))}
+          <button className="rounded-full border px-3 py-1 text-[12.5px] font-semibold" style={{ borderColor: "var(--harrow-line)", background: "#fff" }}
+            onClick={() => setIncludeKnown((v) => !v)} title="Toggle known cards in the queue">
+            {includeKnown ? "Hide known cards" : "Include known cards"}
+          </button>
+          <button className="rounded-full border px-3 py-1 text-[12.5px] font-semibold" style={{ borderColor: "var(--harrow-line)", background: "#fff" }}
+            onClick={() => { setSeed(Date.now()); setIdx(0); setFlipped(false); }}>
+            <Shuffle size={13} style={{ display: "inline", verticalAlign: "-2px" }} /> Shuffle
+          </button>
           <button className="ml-auto rounded-full border px-3 py-1 text-[12.5px] font-semibold" style={{ borderColor: "var(--harrow-line)", background: "#fff" }}
             onClick={() => setDeckOpen((v) => !v)}>
             <Layers size={13} style={{ display: "inline", verticalAlign: "-2px" }} /> Explore the deck（{pool.length}）
@@ -172,7 +250,7 @@ export default function FlashcardClient({ themes, total }: { themes: FlashcardTh
           const done = t.cards.filter((c, i) => mastered[themeKey(t, i)]).length;
           const tp = Math.round((done / Math.max(1, t.cards.length)) * 100);
           return (
-            <div key={t.id} className={"rounded-xl border p-3 " + (activeId === t.id ? "" : "")}
+            <div key={t.id} className={"rounded-xl border p-3"}
               style={activeId === t.id ? { borderColor: "var(--harrow-gold)", background: "#fdf9ee" } : { borderColor: "var(--harrow-line)", background: "#fff" }}>
               <div className="flex items-center justify-between gap-2">
                 <button className="text-left text-[13.5px] font-bold" style={{ color: "var(--harrow-navy)" }}
@@ -185,11 +263,11 @@ export default function FlashcardClient({ themes, total }: { themes: FlashcardTh
                 <div className="h-full rounded-full" style={{ width: `${tp}%`, background: "var(--harrow-green)" }} />
               </div>
               <div className="mt-2 flex gap-2">
-                <button className="btn" style={{ padding: "4px 12px", fontSize: 12 }} onClick={() => { setActiveId(t.id); setIdx(0); setMode("study"); }}>
+                <button className="btn" style={{ padding: "4px 12px", fontSize: 12 }} onClick={() => { setActiveId(t.id); setIdx(0); setMode("study"); setFlipped(false); }}>
                   Study 学习
                 </button>
                 <button className="btn ghost" style={{ padding: "4px 12px", fontSize: 12, borderColor: "var(--harrow-wine)", color: "var(--harrow-wine)" }}
-                  onClick={() => { setActiveId(t.id); setIdx(0); setMode("quiz"); }}>
+                  onClick={() => { setActiveId(t.id); setIdx(0); setMode("quiz"); setFlipped(false); }}>
                   Quiz 测验
                 </button>
               </div>
@@ -200,51 +278,91 @@ export default function FlashcardClient({ themes, total }: { themes: FlashcardTh
 
       {/* 卡面 */}
       {card ? (
-        <div className="mx-auto max-w-2xl">
+        <div className="mx-auto max-w-3xl">
           <div className="mb-2 flex items-center justify-between text-[12px]" style={{ color: "var(--harrow-muted)" }}>
             <span>{card.theme.id} · {card.theme.title.slice(0, 40)}</span>
-            <span>{mode === "study" ? "Study 学习" : "Quiz 测验"} · {idx + 1}/{searchPool.length}</span>
+            <span>{mode === "study" ? "Study 学习" : "Quiz 测验"} · Card {safeIdx + 1} of {queue.length}</span>
           </div>
-          <div className="card min-h-[250px] cursor-pointer select-none text-center"
-            onClick={() => setFlipped((f) => !f)}
-            style={{ display: "flex", flexDirection: "column", justifyContent: "center", background: "linear-gradient(135deg,#fff,#faf6ec)" }}>
-            <div className="text-[11px] font-semibold tracking-widest" style={{ color: "var(--harrow-gold)" }}>
-              {card.theme.id} · {card.kind.toUpperCase()}
-            </div>
-            <div className="mt-3 px-2 text-lg font-bold">{card.q}</div>
-            {flipped && (
-              <div className="mt-4 border-t pt-4 text-left text-sm" style={{ borderColor: "var(--harrow-line)" }}>
-                {card.a}
-                {card.zh && <div className="zh mt-2 text-[13px]" style={{ color: "var(--harrow-muted)" }}>{card.zh}</div>}
+          <div className="grid grid-cols-1 gap-4 lg:grid-cols-[1fr_180px]">
+            <div>
+              <div className="card min-h-[250px] cursor-pointer select-none text-center"
+                onClick={() => setFlipped((f) => !f)}
+                style={{ display: "flex", flexDirection: "column", justifyContent: "center", background: "linear-gradient(135deg,#fff,#faf6ec)" }}>
+                <div className="text-[11px] font-semibold tracking-widest" style={{ color: "var(--harrow-gold)" }}>
+                  {card.theme.id} · {card.kind.toUpperCase()}
+                </div>
+                <div className="mt-3 px-2 text-lg font-bold">{card.q}</div>
+                {flipped && (
+                  <div className="mt-4 border-t pt-4 text-left text-sm" style={{ borderColor: "var(--harrow-line)" }}>
+                    {card.a}
+                    {card.zh && <div className="zh mt-2 text-[13px]" style={{ color: "var(--harrow-muted)" }}>{card.zh}</div>}
+                  </div>
+                )}
+                {!flipped && (
+                  <div className="mt-6 text-xs" style={{ color: "var(--harrow-muted)" }}>Tap to reveal 点击显示答案</div>
+                )}
               </div>
-            )}
-            {!flipped && (
-              <div className="mt-6 text-xs" style={{ color: "var(--harrow-muted)" }}>Tap to reveal 点击显示答案</div>
-            )}
-          </div>
-          <div className="mt-3 flex items-center justify-between gap-2">
-            <button className="btn ghost" onClick={() => go(-1)} disabled={idx === 0}><ChevronLeft size={15} /> Prev 上一张</button>
-            <button className="btn ghost" onClick={undo} disabled={!history.length}><Undo2 size={14} /> Undo</button>
-            <button className="btn ghost" onClick={() => go(1)} disabled={idx >= searchPool.length - 1}>Next 下一张 <ChevronRight size={15} /></button>
-          </div>
-          {mode === "quiz" && (
-            <div className="mt-3 flex justify-center gap-3">
-              <button className="btn" disabled={!flipped} style={flipped ? {} : { opacity: 0.45, cursor: "not-allowed" }} onClick={() => mark(false)}>
-                ✗ Needs review 再复习
-              </button>
-              <button className="btn" disabled={!flipped} style={flipped ? {} : { opacity: 0.45, cursor: "not-allowed" }} onClick={() => mark(true)}>
-                ✓ I know this 我掌握
-              </button>
+              <div className="mt-3 flex items-center justify-between gap-2">
+                <button className="btn ghost" onClick={() => go(-1)} disabled={safeIdx === 0}><ChevronLeft size={15} /> Prev 上一张</button>
+                <button className="btn ghost" onClick={undo} disabled={!history.length}><Undo2 size={14} /> Undo</button>
+                <button className="btn ghost" onClick={() => go(1)} disabled={safeIdx >= queue.length - 1}>Next 下一张 <ChevronRight size={15} /></button>
+              </div>
+              {mode === "quiz" && (
+                <div className="mt-3 flex justify-center gap-3">
+                  <button className="btn" disabled={!flipped} style={flipped ? {} : { opacity: 0.45, cursor: "not-allowed" }} onClick={() => mark(false)}>
+                    ✗ Needs review 再复习
+                  </button>
+                  <button className="btn" disabled={!flipped} style={flipped ? {} : { opacity: 0.45, cursor: "not-allowed" }} onClick={() => mark(true)}>
+                    ✓ I know this 我掌握
+                  </button>
+                </div>
+              )}
+              {mode === "quiz" && !flipped && (
+                <div className="mt-2 text-center text-xs" style={{ color: "var(--harrow-muted)" }}>
+                  Recall → flip the card → rate Needs review (1) / I know this (2) · Shortcuts: Space flip · Z undo
+                </div>
+              )}
             </div>
-          )}
-          {mode === "quiz" && !flipped && (
-            <div className="mt-2 text-center text-xs" style={{ color: "var(--harrow-muted)" }}>
-              Recall → flip the card → rate Needs review / I know this
+
+            {/* 卡堆视觉（Scridodo 式 Needs review / I know this） */}
+            <div className="hidden lg:block">
+              <div className="rounded-2xl border p-3 text-center" style={{ borderColor: "var(--harrow-line)", background: "#fff" }}>
+                <div className="relative mx-auto mb-2 h-14 w-28">
+                  <span className="absolute left-1 top-3 h-9 w-24 rotate-[-6deg] rounded-lg" style={{ background: "#e9e1cf" }} />
+                  <span className="absolute left-2 top-1.5 h-9 w-24 rotate-[-2deg] rounded-lg" style={{ background: "#d8ccb2" }} />
+                  <span className="absolute left-3 top-0 h-9 w-24 rounded-lg" style={{ background: "#bfae86" }} />
+                </div>
+                <div className="flex items-center justify-between text-[11.5px]">
+                  <span style={{ color: "var(--harrow-muted)" }}>Needs review</span>
+                  <b style={{ color: "var(--harrow-wine)" }}>{reviewCount}</b>
+                </div>
+                <div className="mt-3 border-t pt-3" style={{ borderColor: "var(--harrow-line)" }}>
+                  <div className="relative mx-auto mb-2 h-14 w-28">
+                    <span className="absolute left-1 top-3 h-9 w-24 rotate-[5deg] rounded-lg" style={{ background: "#cfe8d6" }} />
+                    <span className="absolute left-2 top-1.5 h-9 w-24 rotate-[2deg] rounded-lg" style={{ background: "#a9d6b6" }} />
+                    <span className="absolute left-3 top-0 h-9 w-24 rounded-lg" style={{ background: "#2e7d4f" }} />
+                  </div>
+                  <div className="flex items-center justify-between text-[11.5px]">
+                    <span style={{ color: "var(--harrow-muted)" }}>I know this</span>
+                    <b style={{ color: "var(--harrow-green)" }}>{masteredCount}</b>
+                  </div>
+                </div>
+              </div>
             </div>
-          )}
+          </div>
         </div>
       ) : (
-        <div className="note">No matching cards.</div>
+        <div className="note">
+          {filtered.length === 0 ? "No matching cards." : (
+            <span>
+              <CheckCircle2 size={14} style={{ display: "inline", verticalAlign: "-2px", color: "var(--harrow-green)" }} />{" "}
+              All caught up — every card in this selection is mastered.{" "}
+              <button className="btn ghost" style={{ marginLeft: 6, padding: "3px 10px", fontSize: 12 }} onClick={() => setIncludeKnown(true)}>
+                Review known cards
+              </button>
+            </span>
+          )}
+        </div>
       )}
     </div>
   );

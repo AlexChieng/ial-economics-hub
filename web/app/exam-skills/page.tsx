@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { Zh } from "@/components/Zh";
 import PageHero from "@/components/PageHero";
+import ExamSamplesClient from "@/components/ExamSamplesClient";
+import { loadAnswerBank } from "@/lib/loadData";
 import { Clock, FileText, Percent } from "lucide-react";
 
 const AO = [
@@ -27,6 +29,7 @@ const PAPERS = [
 ];
 
 export default function ExamSkillsPage() {
+  const answers = loadAnswerBank();
   return (
     <div className="container-x py-6">
       <PageHero
@@ -88,6 +91,15 @@ export default function ExamSkillsPage() {
           💡 AO2 + AO3 = over half the marks — <b>you must use the data in the extract</b>; definitions alone will not earn top marks.
           <Zh>AO2+AO3 合计超过五成——务必结合材料数据作答。</Zh>
         </div>
+      </div>
+
+      {/* 按分值档的 micro / macro 样题 + 模型答案 */}
+      <div className="mb-5">
+        <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
+          <h2 className="text-lg font-bold">Try a question 样题 · by mark tier</h2>
+          <Link href="/answers/" className="text-[13px] font-semibold">Browse all model answers 全部参考答案 →</Link>
+        </div>
+        <ExamSamplesClient items={answers} />
       </div>
 
       {/* 命令词 */}

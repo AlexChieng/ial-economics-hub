@@ -167,3 +167,40 @@ export function loadStrategies(): { totalMarks: number; totalQuestions: number; 
   }
   return { totalMarks, totalQuestions: rows.reduce((s, r) => s + r.questions, 0), tiers: rows };
 }
+
+export interface AnswerItem {
+  id: string;         // 4.3.2:0
+  section: string;    // 4.3.2
+  sectionId: string;  // 4.3.2 (slugs)
+  unit: string;       // Unit 4
+  title: string;      // Causes and effects of globalisation
+  tier: string;
+  marks: number;
+  q_en: string;
+  q_zh: string;
+  a_en: string;
+  a_zh: string;
+}
+
+/** 从 23 节的 Exam corner 汇总 Model Answers 库（69 条） */
+export function loadAnswerBank(): AnswerItem[] {
+  const out: AnswerItem[] = [];
+  for (const s of loadSections()) {
+    (s.exam_corner || []).forEach((e, i) => {
+      out.push({
+        id: `${s.section_no}:${i}`,
+        section: s.section_no,
+        sectionId: s.id,
+        unit: s.unit,
+        title: s.title.en,
+        tier: e.tier,
+        marks: e.marks,
+        q_en: e.question.en,
+        q_zh: e.question.zh,
+        a_en: e.answer.en,
+        a_zh: e.answer.zh,
+      });
+    });
+  }
+  return out;
+}
