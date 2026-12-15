@@ -536,7 +536,7 @@ export default function Diagram({ spec, state: extState, hideToggle }: { spec: a
   };
 
   return (
-    <div className="rounded-2xl border p-4" style={{ borderColor: "var(--harrow-line)", background: "linear-gradient(135deg,#fff,#fbf8f0)" }}>
+    <div className="diagram-card rounded-2xl border p-4" style={{ borderColor: "var(--harrow-line)", background: "linear-gradient(135deg,var(--surface),var(--surface-3))" }}>
       <div className="mx-auto max-w-[380px]">{render()}</div>
       {states.length > 1 && !hideToggle && (
         <div className="mt-3 flex flex-wrap justify-center gap-2">

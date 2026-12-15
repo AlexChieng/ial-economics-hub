@@ -115,7 +115,7 @@ export default function ChainsClient({ themes }: { themes: Theme[] }) {
       <div className="mb-3 flex flex-wrap items-center gap-1.5">
         {(["all", "micro", "macro"] as const).map((s) => (
           <button key={s} className={"rounded-full border px-3 py-1 text-[12.5px] font-semibold" + (scope === s ? " on" : "")}
-            style={scope === s ? { background: "var(--harrow-navy)", color: "#fff", borderColor: "var(--harrow-navy)" } : { borderColor: "var(--harrow-line)", background: "#fff" }}
+            style={scope === s ? { background: "var(--harrow-navy)", color: "#fff", borderColor: "var(--harrow-navy)" } : { borderColor: "var(--harrow-line)", background: "var(--surface)" }}
             onClick={() => setScope(s)}>
             {s === "all" ? "All topics" : s === "micro" ? "Microeconomics 微观" : "Macroeconomics 宏观"}
           </button>
@@ -132,9 +132,9 @@ export default function ChainsClient({ themes }: { themes: Theme[] }) {
               key={t.section}
               onClick={() => { setSec(t.section); }}
               className="rounded-xl border p-3 text-left transition-transform hover:-translate-y-0.5"
-              style={sec === t.section ? { borderColor: "var(--harrow-gold)", background: "#fdf9ee" } : { borderColor: "var(--harrow-line)", background: "#fff" }}
+              style={sec === t.section ? { borderColor: "var(--harrow-gold)", background: "var(--surface-warm)" } : { borderColor: "var(--harrow-line)", background: "var(--surface)" }}
             >
-              <div className="truncate text-[13px] font-bold" style={{ color: "var(--harrow-navy)" }} title={`${t.section} · ${t.title.en}`}>
+              <div className="truncate text-[13px] font-bold" style={{ color: "var(--ink)" }} title={`${t.section} · ${t.title.en}`}>
                 {t.section} · {t.title.en}
               </div>
               <div className="mt-1 flex items-center justify-between text-[11.5px]" style={{ color: "var(--harrow-muted)" }}>
@@ -166,7 +166,7 @@ export default function ChainsClient({ themes }: { themes: Theme[] }) {
                   ))}
                 </select>
               </div>
-              <h3 className="mt-2 text-xl font-extrabold" style={{ color: "var(--harrow-navy)" }}>
+              <h3 className="mt-2 text-xl font-extrabold" style={{ color: "var(--ink)" }}>
                 {chain.title.en} <Zh><span className="text-[0.7em] font-bold" style={{ color: "var(--harrow-gold)" }}>{chain.title.zh}</span></Zh>
               </h3>
               <div className="mt-1.5">
@@ -210,7 +210,7 @@ export default function ChainsClient({ themes }: { themes: Theme[] }) {
                       <CheckCircle2 size={16} /> Chain complete 链条完成
                     </span>
                     <span className="rounded-full border px-3 py-1 text-[12px] font-semibold"
-                      style={{ borderColor: "var(--harrow-green)", color: "var(--harrow-green)", background: "#eef7f0" }}>
+                      style={{ borderColor: "var(--harrow-green)", color: "var(--harrow-green)", background: "var(--tint-green)" }}>
                       ✓ Recorded 已自动记录
                     </span>
                     <button className="btn ghost" onClick={nextChain}>

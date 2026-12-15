@@ -4,9 +4,9 @@ import { Zh } from "@/components/Zh";
 import PageHero from "@/components/PageHero";
 
 const TIER = {
-  1: { label: "Tier 1 · Score engines", sub: "Green · do first", color: "var(--harrow-green)", bg: "#eef7f0", desc: "Top 50% of known marks — start here" },
-  2: { label: "Tier 2 · High yield", sub: "Amber · next", color: "var(--harrow-gold)", bg: "#fdf3e3", desc: "Cumulative 50–80% — consolidate next" },
-  3: { label: "Tier 3 · Solid base", sub: "Red · last", color: "var(--harrow-wine)", bg: "#f9eef0", desc: "The rest — final gap-filling before the exam" },
+  1: { label: "Tier 1 · Score engines", sub: "Green · do first", color: "var(--harrow-green)", bg: "var(--tint-green)", desc: "Top 50% of known marks — start here" },
+  2: { label: "Tier 2 · High yield", sub: "Amber · next", color: "var(--harrow-gold)", bg: "var(--tint-gold)", desc: "Cumulative 50–80% — consolidate next" },
+  3: { label: "Tier 3 · Solid base", sub: "Red · last", color: "var(--harrow-wine)", bg: "var(--tint-wine)", desc: "The rest — final gap-filling before the exam" },
 } as const;
 
 export default function StrategiesPage() {
@@ -44,11 +44,11 @@ export default function StrategiesPage() {
             <div key={t.label} className="rounded-2xl border p-4" style={{ borderColor: "var(--harrow-line)", background: t.bg, borderTop: `4px solid ${t.color}` }}>
               <div className="flex items-center gap-2">
                 <span className="inline-block h-3 w-3 rounded-full" style={{ background: t.color }} />
-                <b style={{ color: "var(--harrow-navy)" }}>{t.label}</b>
+                <b style={{ color: "var(--ink)" }}>{t.label}</b>
               </div>
               <div className="mt-1 text-[11.5px] font-semibold" style={{ color: t.color }}>{t.sub}</div>
               <p className="mt-1.5 text-[12.5px]" style={{ color: "var(--harrow-muted)" }}>{t.desc}</p>
-              <div className="mt-2 text-[12.5px] font-bold" style={{ color: "var(--harrow-navy)" }}>
+              <div className="mt-2 text-[12.5px] font-bold" style={{ color: "var(--ink)" }}>
                 {rows.length} sections · {marks.toLocaleString()} marks
                 <span className="ml-1 font-normal" style={{ color: "var(--harrow-muted)" }}>
                   ({totalMarks ? Math.round((marks / totalMarks) * 100) : 0}% of known marks)
@@ -77,10 +77,10 @@ export default function StrategiesPage() {
           <div className="grid grid-cols-1 gap-2 md:grid-cols-2">
             {col.rows.map((r) => (
               <Link key={r.section} href={`/#${r.section}`} className="card no-underline"
-                style={{ color: "var(--harrow-navy)", padding: "12px 14px" }}>
+                style={{ color: "var(--ink)", padding: "12px 14px" }}>
                 <div className="flex items-center justify-between gap-2">
                   <span className="text-sm font-bold">{r.section} · {r.topic.split(";")[0]}</span>
-                  <span className="chip" style={{ background: "#fff" }}>{r.questions} q · {r.marks} marks</span>
+                  <span className="chip" style={{ background: "var(--surface)" }}>{r.questions} q · {r.marks} marks</span>
                 </div>
                 <div className="mt-1 text-[12px]" style={{ color: "var(--harrow-muted)" }}>
                   {(r.share * 100).toFixed(1)}% of known marks · year-tagged {r.withYear}/{r.questions} · review →
@@ -102,10 +102,10 @@ export default function StrategiesPage() {
             const t = TIER[r.tier];
             return (
               <Link key={r.section} href={`/#${r.section}`} className="card no-underline"
-                style={{ color: "var(--harrow-navy)", borderLeft: `4px solid ${t.color}`, padding: "12px 14px" }}>
+                style={{ color: "var(--ink)", borderLeft: `4px solid ${t.color}`, padding: "12px 14px" }}>
                 <div className="flex items-center justify-between gap-2">
                   <span className="text-sm font-bold">{r.section} · {r.topic.split(";")[0]}</span>
-                  <span className="chip" style={{ background: "#fff" }}>{r.questions} q · {r.marks} marks</span>
+                  <span className="chip" style={{ background: "var(--surface)" }}>{r.questions} q · {r.marks} marks</span>
                 </div>
               </Link>
             );

@@ -34,7 +34,7 @@ export default function ExamSamplesClient({ items }: { items: AnswerItem[] }) {
           {isOpen ? "Hide answer" : "Show model answer"}
         </button>
         {isOpen && (
-          <div className="mt-2 rounded-xl border p-3 text-[13px]" style={{ borderColor: "var(--harrow-line)", background: "#faf7ef" }}>
+          <div className="mt-2 rounded-xl border p-3 text-[13px]" style={{ borderColor: "var(--harrow-line)", background: "var(--surface-2)" }}>
             <b style={{ color: "var(--harrow-gold)" }}>Model answer</b>
             <div className="mt-1">{it.a_en}</div>
             {it.a_zh && (
@@ -52,7 +52,7 @@ export default function ExamSamplesClient({ items }: { items: AnswerItem[] }) {
         {marksList.map((m) => (
           <button key={m} onClick={() => setMarks(m)}
             className={"rounded-full border px-3 py-1.5 text-[12.5px] font-semibold" + (marks === m ? " on" : "")}
-            style={marks === m ? { background: "var(--harrow-navy)", color: "#fff", borderColor: "var(--harrow-navy)" } : { borderColor: "var(--harrow-line)", background: "#fff" }}>
+            style={marks === m ? { background: "var(--harrow-navy)", color: "#fff", borderColor: "var(--harrow-navy)" } : { borderColor: "var(--harrow-line)", background: "var(--surface)" }}>
             {m} mark{m > 1 ? "s" : ""}
           </button>
         ))}

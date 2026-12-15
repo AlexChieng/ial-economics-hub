@@ -83,11 +83,11 @@ export default function AnswersClient({ items }: { items: AnswerItem[] }) {
         </select>
         <div className="flex flex-wrap gap-1.5">
           <button className={"rounded-full border px-3 py-1 text-[12.5px] font-semibold" + (marks === 0 ? " on" : "")}
-            style={marks === 0 ? { background: "var(--harrow-navy)", color: "#fff", borderColor: "var(--harrow-navy)" } : { borderColor: "var(--harrow-line)", background: "#fff" }}
+            style={marks === 0 ? { background: "var(--harrow-navy)", color: "#fff", borderColor: "var(--harrow-navy)" } : { borderColor: "var(--harrow-line)", background: "var(--surface)" }}
             onClick={() => setMarks(0)}>All marks</button>
           {markOptions.map((m) => (
             <button key={m} className={"rounded-full border px-3 py-1 text-[12.5px] font-semibold" + (marks === m ? " on" : "")}
-              style={marks === m ? { background: "var(--harrow-navy)", color: "#fff", borderColor: "var(--harrow-navy)" } : { borderColor: "var(--harrow-line)", background: "#fff" }}
+              style={marks === m ? { background: "var(--harrow-navy)", color: "#fff", borderColor: "var(--harrow-navy)" } : { borderColor: "var(--harrow-line)", background: "var(--surface)" }}
               onClick={() => setMarks(m)}>{m} mark{m > 1 ? "s" : ""}</button>
           ))}
         </div>
@@ -107,7 +107,7 @@ export default function AnswersClient({ items }: { items: AnswerItem[] }) {
         return (
           <div key={it.id} className="card mb-3 fade-in">
             <div className="mb-1.5 flex flex-wrap items-center justify-between gap-2">
-              <span className="text-[13.5px] font-bold" style={{ color: "var(--harrow-navy)" }}>
+              <span className="text-[13.5px] font-bold" style={{ color: "var(--ink)" }}>
                 {it.section} · {it.title}
               </span>
               <span>
@@ -129,14 +129,14 @@ export default function AnswersClient({ items }: { items: AnswerItem[] }) {
                     style={s === "got" ? {} : { background: "linear-gradient(135deg,#2e7d4f,#276b44)" }}
                     onClick={() => mark(it.id, "got")}>✓ Got it</button>
                   <button className="btn ghost" disabled={s === "missed"}
-                    style={s === "missed" ? { borderColor: "var(--harrow-wine)", color: "var(--harrow-wine)", background: "#f9eef0" } : { borderColor: "var(--harrow-wine)", color: "var(--harrow-wine)" }}
+                    style={s === "missed" ? { borderColor: "var(--harrow-wine)", color: "var(--harrow-wine)", background: "var(--tint-wine)" } : { borderColor: "var(--harrow-wine)", color: "var(--harrow-wine)" }}
                     onClick={() => mark(it.id, "missed")}>✗ Missed</button>
                 </>
               )}
               {s && <span className="text-[11.5px]" style={{ color: s === "got" ? "var(--harrow-green)" : "var(--harrow-wine)" }}>{s === "got" ? "✓ marked got it" : "✗ marked missed"}</span>}
             </div>
             {isOpen && (
-              <div className="mt-2 rounded-xl border p-3.5 text-sm" style={{ borderColor: "var(--harrow-line)", background: "#faf7ef" }}>
+              <div className="mt-2 rounded-xl border p-3.5 text-sm" style={{ borderColor: "var(--harrow-line)", background: "var(--surface-2)" }}>
                 <b style={{ color: "var(--harrow-gold)" }}>Model answer</b>
                 <div className="mt-1"><FileText size={13} style={{ display: "inline", verticalAlign: "-2px", color: "var(--harrow-muted)" }} /> {it.a_en}</div>
                 {it.a_zh && (

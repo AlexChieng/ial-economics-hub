@@ -16,14 +16,15 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="zh-CN">
+    <html lang="en">
       <body>
+        <script dangerouslySetInnerHTML={{ __html: 'try{if(localStorage.getItem("ialTheme")==="dark")document.documentElement.setAttribute("data-theme","dark");if(localStorage.getItem("ialLang")!=="both")document.body.classList.add("lang-en")}catch(e){}' }} />
         <Nav />
         <main>{children}</main>
         <footer className="site-footer" style={{ borderTop: "1px solid var(--harrow-line)", marginTop: 40 }}>
           <div className="container-x flex flex-wrap items-center justify-between gap-3 py-6 text-xs" style={{ color: "var(--harrow-muted)" }}>
             <span>
-              <b style={{ color: "var(--harrow-navy)" }}>A-Level Economics Hub</b> · Edexcel IAL Economics
+              <b style={{ color: "var(--ink)" }}>A-Level Economics Hub</b> · Edexcel IAL Economics
             </span>
             <span className="flex gap-3">
               <Link href="/">Booklet 复习手册</Link>

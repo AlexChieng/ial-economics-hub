@@ -29,7 +29,7 @@ export default function PapersPage() {
           ]}
         />
         <div className="mb-5 -mt-2 flex flex-wrap items-center gap-2 rounded-2xl border p-3 text-[12.5px]"
-          style={{ borderColor: "var(--harrow-line)", background: "#fdf9ee", color: "var(--harrow-muted)" }}>
+          style={{ borderColor: "var(--harrow-line)", background: "var(--surface-warm)", color: "var(--harrow-muted)" }}>
           <b style={{ color: "var(--harrow-wine)" }}>Note:</b> year labels are the data-context years in the question (e.g. 2016–2017); books are compiled from past papers with no official session label. Stems ending in "…" were cut at a table row during PDF extraction (the source contains an Extract/diagram).
           <Zh>本页不含参考答案，请结合复习手册自查。</Zh>
         </div>

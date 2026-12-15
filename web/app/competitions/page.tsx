@@ -54,10 +54,10 @@ export default function CompetitionsPage() {
               </div>
             </div>
             <p className="mt-3 text-[13px]" style={{ color: "var(--harrow-muted)" }}>
-              <b style={{ color: "var(--harrow-navy)" }}>Format:</b> {c.format.en} <Zh>{c.format.zh}</Zh>
+              <b style={{ color: "var(--ink)" }}>Format:</b> {c.format.en} <Zh>{c.format.zh}</Zh>
             </p>
             <p className="mt-1 text-[13px]" style={{ color: "var(--harrow-muted)" }}>{c.target_en || c.target_students} <Zh>{c.target_students}</Zh></p>
-            <div className="mt-3 rounded-xl px-3.5 py-2.5 text-xs" style={{ background: "linear-gradient(90deg,#f6f1e5,#faf6ec)" }}>
+            <div className="mt-3 rounded-xl px-3.5 py-2.5 text-xs" style={{ background: "linear-gradient(90deg,var(--surface-2),var(--surface-3))" }}>
               <b style={{ color: "var(--harrow-gold)" }}>🎯 Prep path 备赛路径:</b>
               {c.prep_path.map((p: any, j: number) => (
                 <div key={j} className="mt-1">

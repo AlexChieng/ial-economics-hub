@@ -118,13 +118,13 @@ export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
       {/* 分值说明卡 */}
       <div className="mb-5 grid grid-cols-2 gap-2 md:grid-cols-4">
         {[
-          { m: "1 mark", t: "MCQ", d: "One correct answer", c: "#eef2f6" },
-          { m: "4 marks", t: "SAQ", d: "One point + mechanism", c: "#eef7f0" },
-          { m: "8–14 marks", t: "Data response", d: "Two chains + extract data", c: "#fdf3e3" },
-          { m: "20 marks", t: "Essay", d: "Discuss + justified conclusion", c: "#f9eef0" },
+          { m: "1 mark", t: "MCQ", d: "One correct answer", c: "var(--tint-blue)" },
+          { m: "4 marks", t: "SAQ", d: "One point + mechanism", c: "var(--tint-green)" },
+          { m: "8–14 marks", t: "Data response", d: "Two chains + extract data", c: "var(--tint-gold)" },
+          { m: "20 marks", t: "Essay", d: "Discuss + justified conclusion", c: "var(--tint-wine)" },
         ].map((x) => (
           <div key={x.m} className="rounded-2xl border p-3" style={{ borderColor: "var(--harrow-line)", background: x.c }}>
-            <div className="text-[15px] font-extrabold" style={{ color: "var(--harrow-navy)" }}>{x.m} · {x.t}</div>
+            <div className="text-[15px] font-extrabold" style={{ color: "var(--ink)" }}>{x.m} · {x.t}</div>
             <div className="mt-0.5 text-[12px]" style={{ color: "var(--harrow-muted)" }}>{x.d}</div>
           </div>
         ))}
@@ -146,12 +146,12 @@ export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
               className="rounded-xl border p-3 text-left transition-transform hover:-translate-y-0.5"
               style={{
                 borderColor: "var(--harrow-line)",
-                background: topic === bank.que_pdf.replace(/\.pdf$/, "") ? "#fdf3e3" : "#fff",
+                background: topic === bank.que_pdf.replace(/\.pdf$/, "") ? "var(--tint-gold)" : "var(--surface)",
                 borderLeft: `4px solid ${TIER_COLOR[tier]}`,
               }}
             >
               <div className="flex items-center justify-between gap-2">
-                <span className="min-w-0 flex-1 truncate text-[13px] font-bold" style={{ color: "var(--harrow-navy)" }} title={`${bank.section} · ${bank.topic}`}>
+                <span className="min-w-0 flex-1 truncate text-[13px] font-bold" style={{ color: "var(--ink)" }} title={`${bank.section} · ${bank.topic}`}>
                   {bank.section} · {bank.topic}
                 </span>
                 <span className="text-[10.5px] font-bold" style={{ color: TIER_COLOR[tier] }}>{TIER_LABEL[tier]}</span>
@@ -159,7 +159,7 @@ export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
               <div className="mt-1 flex items-center gap-2 text-[11.5px]" style={{ color: "var(--harrow-muted)" }}>
                 <span>{bank.count} q</span><span>·</span><span>{marks} marks</span><span>·</span><span>done {done}/{bank.count}</span>
               </div>
-              <div className="mt-1.5 h-1 overflow-hidden rounded-full" style={{ background: "#efe8d8" }}>
+              <div className="mt-1.5 h-1 overflow-hidden rounded-full" style={{ background: "var(--track)" }}>
                 <div className="h-full rounded-full" style={{ width: `${(done / Math.max(1, bank.count)) * 100}%`, background: "var(--harrow-green)" }} />
               </div>
             </button>
@@ -195,7 +195,7 @@ export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
         </select>
         <button
           className={"rounded-lg border px-3 py-2 text-[13px] " + (onlyTodo ? "font-bold" : "")}
-          style={onlyTodo ? { borderColor: "var(--harrow-green)", background: "#eef7f0", color: "var(--harrow-green)" } : { borderColor: "var(--harrow-line)", background: "#fff" }}
+          style={onlyTodo ? { borderColor: "var(--harrow-green)", background: "var(--tint-green)", color: "var(--harrow-green)" } : { borderColor: "var(--harrow-line)", background: "var(--surface)" }}
           onClick={() => setOnlyTodo((v) => !v)}
         >
           To do only
@@ -221,7 +221,7 @@ export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
           <div key={`${bank.que_pdf}-${q.question_no}-${i}`} className="card mb-3 fade-in"
             style={{ borderLeft: `4px solid ${t === "MCQ" ? "var(--harrow-blue)" : "var(--harrow-green)"}` }}>
             <div className="mb-1.5 flex flex-wrap items-center justify-between gap-2">
-              <span className="flex items-center gap-2 text-[15px] font-bold" style={{ color: "var(--harrow-navy)" }}>
+              <span className="flex items-center gap-2 text-[15px] font-bold" style={{ color: "var(--ink)" }}>
                 Q{q.question_no}{q.paper_section && q.paper_section !== "?" ? ` · Section ${q.paper_section}` : ""}
                 <span className={"chip " + (t === "MCQ" ? "blue" : "green")}>{t === "MCQ" ? "MCQ" : "SAQ / long answer"}</span>
               </span>
@@ -233,7 +233,7 @@ export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
             </div>
             <div className="break-words text-sm whitespace-pre-line">{stemText(q.stem) || <span className="italic" style={{ color: "var(--harrow-muted)" }}>（stem not captured · source is a diagram/extract question）</span>}</div>
             {realParts.map((p, j) => (
-              <div key={j} className="mt-2.5 rounded-xl border p-3" style={{ borderColor: "var(--harrow-line)", background: "#faf7ef" }}>
+              <div key={j} className="mt-2.5 rounded-xl border p-3" style={{ borderColor: "var(--harrow-line)", background: "var(--surface-2)" }}>
                 <div className="text-[13px] font-semibold">
                   {p.letter ? `(${p.letter}) ` : ""}
                   <span className="chip yr">{p.marks != null ? `${p.marks} marks` : "marks n/a"}</span>
@@ -247,7 +247,7 @@ export default function PapersClient({ banks }: { banks: QuestionBank[] }) {
                 Answers not published — check the booklet
               </span>
               <button className="flex items-center gap-1.5 rounded-full border px-3 py-1 text-[12.5px] font-semibold"
-                style={done ? { borderColor: "var(--harrow-green)", background: "#eef7f0", color: "var(--harrow-green)" } : { borderColor: "var(--harrow-line)", background: "#fff", color: "var(--harrow-muted)" }}
+                style={done ? { borderColor: "var(--harrow-green)", background: "var(--tint-green)", color: "var(--harrow-green)" } : { borderColor: "var(--harrow-line)", background: "var(--surface)", color: "var(--harrow-muted)" }}
                 onClick={() => toggleAttempt(bank, q)}>
                 {done ? <CheckCircle2 size={14} /> : <Circle size={14} />}
                 {done ? "Done ✓" : "Mark done"}

@@ -54,7 +54,7 @@ export default function ExamSkillsPage() {
         {PAPERS.map((p) => (
           <div key={p.code} className="rounded-2xl border bg-white p-4" style={{ borderColor: "var(--harrow-line)" }}>
             <div className="flex items-center justify-between gap-2">
-              <b style={{ color: "var(--harrow-navy)" }}>{p.unit}</b>
+              <b style={{ color: "var(--ink)" }}>{p.unit}</b>
               <span className="chip navy">{p.code}</span>
             </div>
             <div className="mt-2 flex items-center gap-3 text-[12px]" style={{ color: "var(--harrow-muted)" }}>
@@ -78,7 +78,7 @@ export default function ExamSkillsPage() {
                 </span>
                 <b>{a.code}</b>
               </div>
-              <p className="mt-2 text-[12.5px]" style={{ color: "var(--harrow-navy)" }}>{a.desc} <span className="zh">（{a.zh}）</span></p>
+              <p className="mt-2 text-[12.5px]" style={{ color: "var(--ink)" }}>{a.desc} <span className="zh">（{a.zh}）</span></p>
               <div className="mt-2 flex gap-1.5 text-[11.5px]" style={{ color: "var(--harrow-muted)" }}>
                 <span className="chip">IAS {a.ias}</span>
                 <span className="chip">IA2 {a.ia2}</span>

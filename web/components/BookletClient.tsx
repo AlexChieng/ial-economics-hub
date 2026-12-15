@@ -48,8 +48,8 @@ function Checklist({ s }: { s: SectionContent }) {
       <ul className="space-y-1">
         {s.spec_checklist.map((c, i) => (
           <li key={i}>
-            <label className="flex cursor-pointer items-start gap-2 rounded-lg px-1.5 py-1 text-[13px] leading-snug transition-colors hover:bg-[#fdf9ee]"
-              style={{ color: done[i] ? "var(--harrow-muted)" : "var(--harrow-navy)" }}>
+            <label className="flex cursor-pointer items-start gap-2 rounded-lg px-1.5 py-1 text-[13px] leading-snug transition-colors hover:bg-[var(--surface-warm)]"
+              style={{ color: done[i] ? "var(--harrow-muted)" : "var(--ink)" }}>
               <input
                 type="checkbox"
                 className="mt-0.5 h-4 w-4 shrink-0 accent-[#2e7d4f]"
@@ -147,7 +147,7 @@ function SectionView({ s, reviewed, onMark, onNext, nextLabel }: {
               </h5>
               <p className="text-sm">{c.body_en}</p>
               {c.body_zh && (
-                <div className="zh mt-1.5 rounded-lg border-l-2 bg-[#faf7ef] px-3 py-1.5 text-[13px]"
+                <div className="zh mt-1.5 rounded-lg border-l-2 bg-[var(--surface-2)] px-3 py-1.5 text-[13px]"
                   style={{ borderColor: "var(--harrow-gold)" }}>
                   <b style={{ color: "var(--harrow-gold)" }}>中文要点：</b>
                   {c.body_zh.split("。").filter(Boolean).map((s, k) => (
@@ -209,7 +209,10 @@ function SectionView({ s, reviewed, onMark, onNext, nextLabel }: {
         </div>
 
         <div className="blk">
-          <h4 className="flex items-center gap-1.5"><Target size={15} style={{ color: "var(--harrow-wine)" }} /> Exam corner 考题链接 <span className="tag">Try first, then check</span></h4>
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h4 className="flex items-center gap-1.5"><Target size={15} style={{ color: "var(--harrow-wine)" }} /> Exam corner 考题链接 <span className="tag">Try first, then check</span></h4>
+            <Link href="/answers/" className="text-[12px] font-semibold">All model answers 全部参考答案 →</Link>
+          </div>
           <div className="chk mb-3">
             <b>IAL mark tiers 分值规则:</b>
             <span className="chip navy">1 mark MCQ</span>
@@ -362,13 +365,17 @@ export default function BookletClient({ units }: { units: Unit[] }) {
       <div className="grid grid-cols-1 gap-5 lg:grid-cols-[280px_1fr]">
         <aside className={"card sticky top-[74px] self-start " + (tocOpen ? "" : "hidden lg:block")}
           style={{ maxHeight: "calc(100vh - 96px)", overflow: "auto" }}>
-          <div className="mb-2 rounded-xl border px-3 py-2 text-xs" style={{ borderColor: "var(--harrow-line)", background: "#fdf9ee", color: "var(--harrow-muted)" }}>
-            <div className="flex items-center justify-between">
-              <b>Revision progress 复习进度</b>
-              <b style={{ color: "var(--harrow-green)" }}>{prog.length} / {sections.length}</b>
-            </div>
-            <div className="mt-1 h-1.5 overflow-hidden rounded-full" style={{ background: "#efe8d8" }}>
-              <div className="h-full rounded-full" style={{ width: `${(prog.length / Math.max(1, sections.length)) * 100}%`, background: "var(--harrow-green)" }} />
+          <div className="mb-2 rounded-xl border px-3 py-2 text-xs" style={{ borderColor: "var(--harrow-line)", background: "var(--surface-warm)", color: "var(--harrow-muted)" }}>
+            <div className="flex items-center gap-2.5">
+              <svg viewBox="0 0 36 36" className="h-10 w-10 shrink-0 -rotate-90" aria-hidden>
+                <circle cx="18" cy="18" r="14" fill="none" stroke="var(--track)" strokeWidth="4" />
+                <circle cx="18" cy="18" r="14" fill="none" stroke="var(--harrow-green)" strokeWidth="4" strokeLinecap={prog.length > 0 ? "round" : "butt"}
+                  strokeDasharray={`${(prog.length / Math.max(1, sections.length)) * 87.96} 87.96`} />
+              </svg>
+              <div className="flex-1">
+                <b>Revision progress 复习进度</b>
+                <div className="text-[10.5px]" style={{ color: "var(--harrow-muted)" }}>{prog.length} / {sections.length} sections revised</div>
+              </div>
             </div>
             <div className="mt-1.5 flex items-center gap-2">
               <button className="btn ghost" style={{ padding: "3px 10px", fontSize: 12 }} onClick={() => setProg([])}>

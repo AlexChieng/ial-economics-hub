@@ -185,7 +185,7 @@ export default function FlashcardClient({ themes, total }: { themes: FlashcardTh
             <span>{pct}% mastered 已掌握</span>
             <span>{masteredCount}/{pool.length}</span>
           </div>
-          <div className="mt-1 h-2 overflow-hidden rounded-full" style={{ background: "#efe8d8" }}>
+          <div className="mt-1 h-2 overflow-hidden rounded-full" style={{ background: "var(--track)" }}>
             <div className="h-full rounded-full transition-all" style={{ width: `${pct}%`, background: "var(--harrow-green)" }} />
           </div>
         </div>
@@ -197,32 +197,32 @@ export default function FlashcardClient({ themes, total }: { themes: FlashcardTh
           </span>
           {(["all", "micro", "macro"] as const).map((s) => (
             <button key={s} className={"rounded-full border px-3 py-1 text-[12.5px] font-semibold" + (scope === s ? " on" : "")}
-              style={scope === s ? { background: "var(--harrow-navy)", color: "#fff", borderColor: "var(--harrow-navy)" } : { borderColor: "var(--harrow-line)", background: "#fff" }}
+              style={scope === s ? { background: "var(--harrow-navy)", color: "#fff", borderColor: "var(--harrow-navy)" } : { borderColor: "var(--harrow-line)", background: "var(--surface)" }}
               onClick={() => { setScope(s); setActiveId("all"); setIdx(0); setFlipped(false); }}>
               {s === "all" ? "All topics 全部" : s === "micro" ? "Microeconomics 微观" : "Macroeconomics 宏观"}
             </button>
           ))}
-          <button className="rounded-full border px-3 py-1 text-[12.5px] font-semibold" style={{ borderColor: "var(--harrow-line)", background: "#fff" }}
+          <button className="rounded-full border px-3 py-1 text-[12.5px] font-semibold" style={{ borderColor: "var(--harrow-line)", background: "var(--surface)" }}
             onClick={() => setIncludeKnown((v) => !v)} title="Toggle known cards in the queue">
             {includeKnown ? "Hide known cards" : "Include known cards"}
           </button>
-          <button className="rounded-full border px-3 py-1 text-[12.5px] font-semibold" style={{ borderColor: "var(--harrow-line)", background: "#fff" }}
+          <button className="rounded-full border px-3 py-1 text-[12.5px] font-semibold" style={{ borderColor: "var(--harrow-line)", background: "var(--surface)" }}
             onClick={() => { setSeed(Date.now()); setIdx(0); setFlipped(false); }}>
             <Shuffle size={13} style={{ display: "inline", verticalAlign: "-2px" }} /> Shuffle
           </button>
-          <button className="ml-auto rounded-full border px-3 py-1 text-[12.5px] font-semibold" style={{ borderColor: "var(--harrow-line)", background: "#fff" }}
+          <button className="ml-auto rounded-full border px-3 py-1 text-[12.5px] font-semibold" style={{ borderColor: "var(--harrow-line)", background: "var(--surface)" }}
             onClick={() => setDeckOpen((v) => !v)}>
             <Layers size={13} style={{ display: "inline", verticalAlign: "-2px" }} /> Explore the deck（{pool.length}）
           </button>
         </div>
 
         {deckOpen && (
-          <div className="mt-3 max-h-72 overflow-auto rounded-xl border p-3" style={{ borderColor: "var(--harrow-line)", background: "#faf7ef" }}>
+          <div className="mt-3 max-h-72 overflow-auto rounded-xl border p-3" style={{ borderColor: "var(--harrow-line)", background: "var(--surface-2)" }}>
             {scoped.map((t) => {
               const done = t.cards.filter((c, i) => mastered[themeKey(t, i)]).length;
               return (
                 <section key={t.id} className="mb-2">
-                  <h3 className="text-[12.5px] font-bold" style={{ color: "var(--harrow-navy)" }}>
+                  <h3 className="text-[12.5px] font-bold" style={{ color: "var(--ink)" }}>
                     {t.id} {t.title} <span className="text-[11px] font-normal" style={{ color: "var(--harrow-muted)" }}>· {done}/{t.cards.length} mastered</span>
                   </h3>
                   <div className="flex flex-wrap gap-1.5">
@@ -231,7 +231,7 @@ export default function FlashcardClient({ themes, total }: { themes: FlashcardTh
                       return (
                         <button key={k} onClick={() => jumpTo(k)}
                           className="rounded-full border px-2.5 py-1 text-[11.5px]"
-                          style={mastered[k] ? { borderColor: "var(--harrow-green)", background: "#eef7f0", color: "var(--harrow-green)" } : { borderColor: "var(--harrow-line)", background: "#fff" }}>
+                          style={mastered[k] ? { borderColor: "var(--harrow-green)", background: "var(--tint-green)", color: "var(--harrow-green)" } : { borderColor: "var(--harrow-line)", background: "var(--surface)" }}>
                           {c.q.replace(/^(Define|Explain the key points|Memory hook for):?\s*/i, "").slice(0, 32)}
                         </button>
                       );
@@ -251,15 +251,15 @@ export default function FlashcardClient({ themes, total }: { themes: FlashcardTh
           const tp = Math.round((done / Math.max(1, t.cards.length)) * 100);
           return (
             <div key={t.id} className={"rounded-xl border p-3"}
-              style={activeId === t.id ? { borderColor: "var(--harrow-gold)", background: "#fdf9ee" } : { borderColor: "var(--harrow-line)", background: "#fff" }}>
+              style={activeId === t.id ? { borderColor: "var(--harrow-gold)", background: "var(--surface-warm)" } : { borderColor: "var(--harrow-line)", background: "var(--surface)" }}>
               <div className="flex items-center justify-between gap-2">
-                <button className="text-left text-[13.5px] font-bold" style={{ color: "var(--harrow-navy)" }}
+                <button className="text-left text-[13.5px] font-bold" style={{ color: "var(--ink)" }}
                   onClick={() => { setActiveId(t.id); setIdx(0); setFlipped(false); }}>
                   {t.id} · {t.title} <span className="zh" style={{ color: "var(--harrow-muted)" }}>{t.titleZh}</span>
                 </button>
                 <span className="text-[11.5px]" style={{ color: "var(--harrow-muted)" }}>{t.cards.length} cards · {tp}%</span>
               </div>
-              <div className="mt-1.5 h-1.5 overflow-hidden rounded-full" style={{ background: "#efe8d8" }}>
+              <div className="mt-1.5 h-1.5 overflow-hidden rounded-full" style={{ background: "var(--track)" }}>
                 <div className="h-full rounded-full" style={{ width: `${tp}%`, background: "var(--harrow-green)" }} />
               </div>
               <div className="mt-2 flex gap-2">
@@ -287,7 +287,7 @@ export default function FlashcardClient({ themes, total }: { themes: FlashcardTh
             <div>
               <div className="card min-h-[250px] cursor-pointer select-none text-center"
                 onClick={() => setFlipped((f) => !f)}
-                style={{ display: "flex", flexDirection: "column", justifyContent: "center", background: "linear-gradient(135deg,#fff,#faf6ec)" }}>
+                style={{ display: "flex", flexDirection: "column", justifyContent: "center", background: "linear-gradient(135deg,var(--surface),var(--surface-3))" }}>
                 <div className="text-[11px] font-semibold tracking-widest" style={{ color: "var(--harrow-gold)" }}>
                   {card.theme.id} · {card.kind.toUpperCase()}
                 </div>
@@ -326,7 +326,7 @@ export default function FlashcardClient({ themes, total }: { themes: FlashcardTh
 
             {/* 卡堆视觉（Scridodo 式 Needs review / I know this） */}
             <div className="hidden lg:block">
-              <div className="rounded-2xl border p-3 text-center" style={{ borderColor: "var(--harrow-line)", background: "#fff" }}>
+              <div className="rounded-2xl border p-3 text-center" style={{ borderColor: "var(--harrow-line)", background: "var(--surface)" }}>
                 <div className="relative mx-auto mb-2 h-14 w-28">
                   <span className="absolute left-1 top-3 h-9 w-24 rotate-[-6deg] rounded-lg" style={{ background: "#e9e1cf" }} />
                   <span className="absolute left-2 top-1.5 h-9 w-24 rotate-[-2deg] rounded-lg" style={{ background: "#d8ccb2" }} />

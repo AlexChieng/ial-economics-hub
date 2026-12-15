@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { BookOpen, BookOpenText, Layers, GitBranch, FileText, Compass, Target, Newspaper, Trophy, Menu, X } from "lucide-react";
+import { BookOpen, BookOpenText, Layers, GitBranch, FileText, Compass, Target, Newspaper, Trophy, Menu, X, Moon, Sun } from "lucide-react";
 import { Zh } from "@/components/Zh";
 
 const LINKS = [
@@ -23,6 +23,22 @@ export default function Nav() {
   const [both, setBoth] = useState(false);
   const [prog, setProg] = useState(0);
   const [menu, setMenu] = useState(false);
+  const [dark, setDark] = useState(false);
+
+  useEffect(() => {
+    const t = localStorage.getItem("ialTheme") === "dark";
+    setDark(t);
+    if (t) document.documentElement.setAttribute("data-theme", "dark");
+    else document.documentElement.removeAttribute("data-theme");
+  }, []);
+
+  const toggleTheme = () => {
+    const next = !dark;
+    setDark(next);
+    if (next) document.documentElement.setAttribute("data-theme", "dark");
+    else document.documentElement.removeAttribute("data-theme");
+    localStorage.setItem("ialTheme", next ? "dark" : "light");
+  };
 
   useEffect(() => {
     const saved = localStorage.getItem("ialLang");
@@ -50,7 +66,7 @@ export default function Nav() {
             🎓
           </span>
           <span className="hidden sm:block">
-            <span className="block text-[15px] font-bold leading-tight" style={{ color: "var(--harrow-navy)" }}>
+            <span className="block text-[15px] font-bold leading-tight" style={{ color: "var(--ink)" }}>
               A-Level Economics Hub
             </span>
             <span className="hidden text-[10.5px] leading-tight 2xl:block" style={{ color: "var(--harrow-muted)" }}>
@@ -63,14 +79,14 @@ export default function Nav() {
         <nav className="hidden items-center gap-0.5 lg:flex">
           {LINKS.map((l) => (
             <Link key={l.href} href={l.href} className={"nav-link flex items-center gap-0.5" + (pathname === l.href ? " on" : "")} title={`${l.en} ${l.label}`}>
-              <l.icon size={13} />
+              <l.icon size={13} className="hidden 2xl:inline" />
               {l.en}<Zh>{l.label}</Zh>
             </Link>
           ))}
         </nav>
 
         <Link href="/progress/" className="hidden items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold 2xl:inline-flex"
-          style={{ borderColor: "var(--harrow-line)", background: "#fff", color: "var(--harrow-navy)" }}
+          style={{ borderColor: "var(--harrow-line)", background: "var(--surface)", color: "var(--ink)" }}
           title="学习总览 My Progress">
           <span className="hidden 2xl:inline" style={{ color: "var(--harrow-muted)" }}>Progress</span>
           <span style={{ color: "var(--harrow-green)" }}>{prog}/23</span>
@@ -85,6 +101,11 @@ export default function Nav() {
             style={both ? { background: "var(--harrow-navy)", color: "#fff" } : { color: "var(--harrow-muted)" }}>EN+中文</button>
         </span>
 
+        <button onClick={toggleTheme} className="rounded-lg border p-1.5" aria-label="Dark mode 暗色模式" title="Dark mode 暗色模式"
+          style={{ borderColor: "var(--harrow-line)", color: "var(--ink)" }}>
+          {dark ? <Sun size={14} /> : <Moon size={14} />}
+        </button>
+
         <button className="rounded-lg border p-1.5 lg:hidden" style={{ borderColor: "var(--harrow-line)" }}
           onClick={() => setMenu((v) => !v)} aria-label="Menu 菜单">
           {menu ? <X size={18} /> : <Menu size={18} />}
@@ -97,7 +118,7 @@ export default function Nav() {
             {LINKS.map((l) => (
               <Link key={l.href} href={l.href} onClick={() => setMenu(false)}
                 className={"flex items-center gap-1.5 rounded-lg px-3 py-2 text-[13.5px] font-medium " + (pathname === l.href ? "" : "")}
-                style={pathname === l.href ? { background: "var(--harrow-navy)", color: "#fff" } : { color: "var(--harrow-navy)" }}>
+                style={pathname === l.href ? { background: "var(--harrow-navy)", color: "#fff" } : { color: "var(--ink)" }}>
                 <l.icon size={14} />
                 {l.en}<Zh>{l.label}</Zh>
               </Link>
@@ -105,7 +126,7 @@ export default function Nav() {
           </div>
           <div className="mt-2 flex items-center justify-between text-xs" style={{ color: "var(--harrow-muted)" }}>
             <span>Progress {prog}/23</span>
-            <Link href="/progress/" onClick={() => setMenu(false)} className="font-semibold" style={{ color: "var(--harrow-navy)" }}>
+            <Link href="/progress/" onClick={() => setMenu(false)} className="font-semibold" style={{ color: "var(--ink)" }}>
               My Progress 学习总览 →
             </Link>
           </div>
